@@ -136,7 +136,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 9,
+   "matched": 10,
    "products": 194,
    "score": 93
   },
@@ -396,7 +396,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.076,
-   "matched": 315,
+   "matched": 316,
    "products": 847,
    "score": 82
   },
@@ -435,8 +435,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.138,
-   "matched": 64,
+   "price_index": 1.141,
+   "matched": 65,
    "products": 673,
    "score": 78
   },
@@ -535,8 +535,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.156,
-   "matched": 86,
+   "price_index": 1.153,
+   "matched": 87,
    "products": 247,
    "score": 73
   },
@@ -3273,9 +3273,18 @@
    ]
   },
   {
-   "title": "Pokémon TCG: Phantasmal Flames Elite Trainer Box",
+   "title": "Pokemon Phantasmal Flames Elite Trainer Box",
    "saving": 56.0,
    "offers": [
+    {
+     "store": "bescards",
+     "id": "bescards:16272473194840",
+     "title": "Pokemon Phantasmal Flames Elite Trainer Box",
+     "price": 119.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-phantasmal-flames-elite-trainer-box",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16272473194840-9ae7bc78cdcd7d1e30761cbaf9ec7e62e47aa9fe.webp?v=1795642555"
+    },
     {
      "store": "candycards",
      "id": "candycards:18818",
@@ -3320,15 +3329,6 @@
      "available": false,
      "url": "https://todohits.com/products/etb-fuegos-fantasmales-elite-trainer-box-pokemon-ingles",
      "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Phatasmal_Flames_ETB_POK_MON_Ingl_s.jpg?v=1762521802"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:16272473194840",
-     "title": "Pokemon Phantasmal Flames Elite Trainer Box",
-     "price": 119.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-phantasmal-flames-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16272473194840-9ae7bc78cdcd7d1e30761cbaf9ec7e62e47aa9fe.webp?v=1795642555"
     }
    ]
   },
