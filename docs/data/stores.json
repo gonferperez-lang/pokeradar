@@ -455,8 +455,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.134,
-   "matched": 63,
+   "price_index": 1.138,
+   "matched": 64,
    "products": 673,
    "score": 78
   },
@@ -536,7 +536,7 @@
    "city": "Madrid",
    "reliability": 81,
    "price_index": 1.16,
-   "matched": 85,
+   "matched": 86,
    "products": 247,
    "score": 73
   },
@@ -615,10 +615,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.25,
+   "price_index": 1.197,
    "matched": 29,
    "products": 89,
-   "score": 62
+   "score": 67
   },
   {
    "id": "candycards",
@@ -2697,9 +2697,18 @@
    ]
   },
   {
-   "title": "Pokémon TCG: Team Rocket’s Moltres ex Ultra-Premium Collection – English",
+   "title": "Pokémon TCG: Team Rocket’s Moltres ex Ultra Premium Collection - Inglés",
    "saving": 142.0,
    "offers": [
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:10759110557960",
+     "title": "Pokémon TCG: Team Rocket’s Moltres ex Ultra Premium Collection - Inglés",
+     "price": 349.9,
+     "available": true,
+     "url": "https://kadoplay.com/products/pokemon-tcg-team-rockets-moltres-ex-ultra-premium-collection-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-team-rockets-moltres-ex-ultra-premium-collection-ingles.png?v=1771348597"
+    },
     {
      "store": "candycards",
      "id": "candycards:25004",
@@ -2717,15 +2726,6 @@
      "available": false,
      "url": "https://cardzone.es/products/team-rocket-s-moltres-ex-ultra-premium-collection-ingles-embalaje-danado",
      "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/team-rocket_s-moltres-ex-ultra-premium-collection-upc-cartas-pokemon-tcg-ingles-caardzone.png?v=1770658926"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:10759110557960",
-     "title": "Pokémon TCG: Team Rocket’s Moltres ex Ultra Premium Collection - Inglés",
-     "price": 229.9,
-     "available": false,
-     "url": "https://kadoplay.com/products/pokemon-tcg-team-rockets-moltres-ex-ultra-premium-collection-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-team-rockets-moltres-ex-ultra-premium-collection-ingles.png?v=1771348597"
     },
     {
      "store": "unsobremas",
@@ -5238,6 +5238,48 @@
    ]
   },
   {
+   "title": "Pokémon TCG Mega Charizard X ex Ultra Premium Collection – Inglés",
+   "saving": 60.0,
+   "offers": [
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:10640010641672",
+     "title": "Pokémon TCG Mega Charizard X ex Ultra Premium Collection – Inglés",
+     "price": 249.9,
+     "available": true,
+     "url": "https://kadoplay.com/products/mega-charizard-x-ex-ultra-premium-collection-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-mega-evolucion-fuegos-fantasmales-charizard-x-ex-caja-espanol.png?v=1768859988"
+    },
+    {
+     "store": "otakura",
+     "id": "otakura:10846815879502",
+     "title": "Mega Charizard X Ex - Ultra Premium Collection - Phantasmal Flames (ENG)",
+     "price": 189.9,
+     "available": false,
+     "url": "https://otakura.com/products/mega-charizard-x-ex-ultra-premium-collection-phantasmal-flames-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/PhantasmalFlamesUltrapremium.jpg?v=1764883656"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:15811054207325",
+     "title": "ULTRA-PREMIUM COLLECTION - MEGA CHARIZARD X EX [EN]",
+     "price": 214.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/ultra-premium-collection-mega-charizard-x-ex-en",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/4-2.webp?v=1763462984"
+    },
+    {
+     "store": "pikamon",
+     "id": "pikamon:9978487701833",
+     "title": "Pokémon TCG: Mega Charizard X ex Ultra Premium Collection - English",
+     "price": 240.0,
+     "available": false,
+     "url": "https://pikamon.eu/products/pokemon-tcg-mega-charizard-x-ex-ultra-premium-collection-english",
+     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/MegaCharizardXExUltraPremiumCollection-Pikamon.png?v=1765915255"
+    }
+   ]
+  },
+  {
    "title": "Pokémon - Terastal Gathering Booster Box - CHN",
    "saving": 55.09,
    "offers": [
@@ -5486,48 +5528,6 @@
      "available": false,
      "url": "https://latiendadelascartas.com/products/caja-pokemon-mega-dream-ex-m2a-japones-es",
      "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/caja-pokemon-mega-dream-m2a-japones.jpg?v=1771163595"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon - Gem Pack Vol. 3 Booster Box - CHN",
-   "saving": 34.99,
-   "offers": [
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:11403550261591",
-     "title": "Pokémon - Gem Pack Vol. 3 Booster Box - CHN",
-     "price": 69.9,
-     "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-3-booster-box-chinesich-sammler-edition-presale",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Gem_Pack_Vol_3_Booster_Box_-_CHN_4ec4bf1524059993.webp?v=1791206581"
-    },
-    {
-     "store": "monsterscollectors",
-     "id": "monsterscollectors:1589",
-     "title": "Caja de sobres Pokémon Gem Pack vol.3 Chino",
-     "price": 99.95,
-     "available": true,
-     "url": "https://monsterscollectors.com/producto-monsters/pokemon/chino-pokemon/gem-pack-3-pokemon-chino/",
-     "image": "https://monsterscollectors.com/wp-content/uploads/2025/10/Caja-de-sobre-Pokemon-Gem-pack-vol.3-Chinoq.png"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10531684254033",
-     "title": "Booster Box Gem Pack Vol. 3 [CBB3C] | POKÉMON | Chino",
-     "price": 99.99,
-     "available": true,
-     "url": "https://todohits.com/products/booster-box-gem-pack-vol-3-cbb3c-pokemon-chino",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Gem_Pack_Vol._3_CBB3C_POK_MON_Chino.jpg?v=1765674791"
-    },
-    {
-     "store": "pikamon",
-     "id": "pikamon:9916889858377",
-     "title": "Pokémon TCG: CBB3C: Gem Pack Vol. 3 (151) - Booster Box- Simplified-Chinese",
-     "price": 65.0,
-     "available": false,
-     "url": "https://pikamon.eu/products/pokemon-tcg-cbb3c-gem-pack-vol-3-151-booster-box-simplified-chinese",
-     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/PokemonTCGCBB3CGemPackVol.3_151_-BoosterBox-Simplified-Chinese-Pikamon.png?v=1762792158"
     }
    ]
   }
