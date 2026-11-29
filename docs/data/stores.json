@@ -136,7 +136,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 10,
+   "matched": 9,
    "products": 194,
    "score": 93
   },
@@ -396,7 +396,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.076,
-   "matched": 316,
+   "matched": 315,
    "products": 847,
    "score": 82
   },
@@ -455,8 +455,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.141,
-   "matched": 65,
+   "price_index": 1.138,
+   "matched": 64,
    "products": 673,
    "score": 78
   },
@@ -535,8 +535,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.153,
-   "matched": 87,
+   "price_index": 1.156,
+   "matched": 86,
    "products": 247,
    "score": 73
   },
@@ -615,10 +615,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.183,
+   "price_index": 1.223,
    "matched": 30,
    "products": 89,
-   "score": 68
+   "score": 64
   },
   {
    "id": "candycards",
@@ -3895,15 +3895,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Terastal_Festival.jpg?v=1776405825"
     },
     {
-     "store": "cardcosmos",
-     "id": "cardcosmos:9769020064087",
-     "title": "Pokémon - Terastal Festival ex 10er Display - JPN",
-     "price": 179.99,
-     "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-terastal-festival-ex-display-jpn",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Terastal_Festival_ex_10er_Display_-_JPN_ded4f7db8246e464.webp?v=1795018619"
-    },
-    {
      "store": "unsobremas",
      "id": "unsobremas:15581350003037",
      "title": "BOOSTER BOX - TERASTAL FESTIVAL EX [JP]",
@@ -3920,6 +3911,15 @@
      "available": false,
      "url": "https://www.jjcollection.es/products/pokemon-tcg-terastal-festival-booster-box-japones",
      "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/terastal-1-Photoroom.png?v=1764373837"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:9769020064087",
+     "title": "Pokémon - Terastal Festival ex 10er Display - JPN",
+     "price": 179.99,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-terastal-festival-ex-display-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Terastal_Festival_ex_10er_Display_-_JPN_ded4f7db8246e464.webp?v=1795018619"
     }
    ]
   },
