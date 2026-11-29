@@ -576,7 +576,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.208,
-   "matched": 124,
+   "matched": 125,
    "products": 441,
    "score": 70
   },
@@ -615,10 +615,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.183,
+   "price_index": 1.223,
    "matched": 30,
    "products": 89,
-   "score": 68
+   "score": 64
   },
   {
    "id": "candycards",
@@ -655,8 +655,8 @@
    "country": "ES",
    "city": "",
    "reliability": 78,
-   "price_index": 1.324,
-   "matched": 61,
+   "price_index": 1.328,
+   "matched": 60,
    "products": 169,
    "score": 54
   },
@@ -675,8 +675,8 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.406,
-   "matched": 33,
+   "price_index": 1.418,
+   "matched": 32,
    "products": 268,
    "score": 53
   },
@@ -2742,18 +2742,9 @@
    ]
   },
   {
-   "title": "Pokémon TCG: Pokémon Center Fukuoka Special Box - Box Set - Japanese",
+   "title": "Pokémon - Center Special Box Set Fukuoka - JPN",
    "saving": 149.99,
    "offers": [
-    {
-     "store": "pikamon",
-     "id": "pikamon:10370016706889",
-     "title": "Pokémon TCG: Pokémon Center Fukuoka Special Box - Box Set - Japanese",
-     "price": 100.0,
-     "available": true,
-     "url": "https://pikamon.eu/products/pokemon-tcg-pokemon-center-fukuoka-special-box-box-set-japanese",
-     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/wm_fukuoka.png?v=1788364030"
-    },
     {
      "store": "cardcosmos",
      "id": "cardcosmos:11403551342935",
@@ -2789,6 +2780,15 @@
      "available": true,
      "url": "https://www.jjcollection.es/products/special-box-pokemon-center-fukuoka-pokemon-tcg-japones",
      "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/Caja-Fukoka2-Photoroom.png?v=1761131845"
+    },
+    {
+     "store": "pikamon",
+     "id": "pikamon:10370016706889",
+     "title": "Pokémon TCG: Pokémon Center Fukuoka Special Box - Box Set - Japanese",
+     "price": 100.0,
+     "available": false,
+     "url": "https://pikamon.eu/products/pokemon-tcg-pokemon-center-fukuoka-special-box-box-set-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/wm_fukuoka.png?v=1788364030"
     },
     {
      "store": "cardzone",
