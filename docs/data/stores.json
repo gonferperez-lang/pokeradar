@@ -136,7 +136,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 10,
+   "matched": 9,
    "products": 194,
    "score": 93
   },
@@ -159,6 +159,26 @@
    "matched": 34,
    "products": 262,
    "score": 93
+  },
+  {
+   "id": "otakura",
+   "name": "Otakura",
+   "url": "https://otakura.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 273,
+    "url": "https://es.trustpilot.com/review/otakura.com"
+   },
+   "country": "IT",
+   "city": "",
+   "reliability": 89,
+   "price_index": 1.031,
+   "matched": 30,
+   "products": 138,
+   "score": 90
   },
   {
    "id": "unsobremas",
@@ -281,24 +301,24 @@
    "score": 87
   },
   {
-   "id": "otakura",
-   "name": "Otakura",
-   "url": "https://otakura.com",
+   "id": "templarsarena",
+   "name": "Templars Arena",
+   "url": "https://templarsarena.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "note": "Envía desde Portugal (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
    "trustpilot": {
-    "score": 4.8,
-    "reviews": 273,
-    "url": "https://es.trustpilot.com/review/otakura.com"
+    "score": 4.4,
+    "reviews": 45,
+    "url": "https://es.trustpilot.com/review/templarsarena.com"
    },
-   "country": "IT",
+   "country": "PT",
    "city": "",
-   "reliability": 89,
-   "price_index": 1.062,
-   "matched": 31,
-   "products": 138,
-   "score": 87
+   "reliability": 76,
+   "price_index": 1.0,
+   "matched": 17,
+   "products": 77,
+   "score": 86
   },
   {
    "id": "amazon",
@@ -361,26 +381,6 @@
    "score": 84
   },
   {
-   "id": "templarsarena",
-   "name": "Templars Arena",
-   "url": "https://templarsarena.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Portugal (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 45,
-    "url": "https://es.trustpilot.com/review/templarsarena.com"
-   },
-   "country": "PT",
-   "city": "",
-   "reliability": 76,
-   "price_index": 1.023,
-   "matched": 18,
-   "products": 77,
-   "score": 83
-  },
-  {
    "id": "todohits",
    "name": "TodoHits",
    "url": "https://todohits.com",
@@ -396,7 +396,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.076,
-   "matched": 316,
+   "matched": 315,
    "products": 847,
    "score": 82
   },
@@ -421,26 +421,6 @@
    "score": 82
   },
   {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "reliability": 80,
-   "price_index": 1.075,
-   "matched": 35,
-   "products": 431,
-   "score": 80
-  },
-  {
    "id": "pokemillon",
    "name": "Pokemillon",
    "url": "https://www.pokemillon.com",
@@ -455,8 +435,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.138,
-   "matched": 64,
+   "price_index": 1.134,
+   "matched": 63,
    "products": 673,
    "score": 78
   },
@@ -479,6 +459,26 @@
    "matched": 27,
    "products": 71,
    "score": 78
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "reliability": 80,
+   "price_index": 1.109,
+   "matched": 33,
+   "products": 431,
+   "score": 77
   },
   {
    "id": "tigercards",
@@ -535,8 +535,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.165,
-   "matched": 86,
+   "price_index": 1.163,
+   "matched": 83,
    "products": 247,
    "score": 72
   },
@@ -695,10 +695,10 @@
    "country": "ES",
    "city": "Mollet del Vallès",
    "reliability": 50,
-   "price_index": 1.328,
-   "matched": 26,
+   "price_index": 1.364,
+   "matched": 25,
    "products": 470,
-   "score": 37
+   "score": 34
   },
   {
    "id": "noticias",
