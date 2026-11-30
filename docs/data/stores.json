@@ -17,7 +17,7 @@
    "reliability": 100,
    "price_index": 1.0,
    "matched": 14,
-   "products": 117,
+   "products": 115,
    "score": 100
   },
   {
@@ -117,7 +117,7 @@
    "reliability": 88,
    "price_index": 1.0,
    "matched": 196,
-   "products": 438,
+   "products": 435,
    "score": 93
   },
   {
@@ -181,6 +181,26 @@
    "score": 89
   },
   {
+   "id": "cardzone",
+   "name": "CardZone",
+   "url": "https://cardzone.es",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 2599,
+    "url": "https://es.trustpilot.com/review/cardzone.es"
+   },
+   "country": "ES",
+   "city": "Bilbao",
+   "reliability": 92,
+   "price_index": 1.073,
+   "matched": 86,
+   "products": 317,
+   "score": 88
+  },
+  {
    "id": "pokewoke",
    "name": "Pokewoke",
    "url": "https://pokewoke.store",
@@ -199,26 +219,6 @@
    "matched": 4,
    "products": 48,
    "score": 88
-  },
-  {
-   "id": "cardzone",
-   "name": "CardZone",
-   "url": "https://cardzone.es",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 2599,
-    "url": "https://es.trustpilot.com/review/cardzone.es"
-   },
-   "country": "ES",
-   "city": "Bilbao",
-   "reliability": 92,
-   "price_index": 1.078,
-   "matched": 87,
-   "products": 318,
-   "score": 87
   },
   {
    "id": "cartadia",
@@ -357,7 +357,7 @@
    "reliability": 84,
    "price_index": 1.077,
    "matched": 4,
-   "products": 25,
+   "products": 24,
    "score": 84
   },
   {
@@ -437,7 +437,7 @@
    "reliability": 80,
    "price_index": 1.075,
    "matched": 35,
-   "products": 431,
+   "products": 430,
    "score": 80
   },
   {
@@ -576,7 +576,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.208,
-   "matched": 124,
+   "matched": 123,
    "products": 441,
    "score": 70
   },
@@ -615,10 +615,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.197,
+   "price_index": 1.25,
    "matched": 29,
    "products": 89,
-   "score": 67
+   "score": 62
   },
   {
    "id": "candycards",
@@ -635,30 +635,10 @@
    "country": "IE",
    "city": "Dublín",
    "reliability": 82,
-   "price_index": 1.3,
-   "matched": 65,
-   "products": 381,
+   "price_index": 1.304,
+   "matched": 63,
+   "products": 372,
    "score": 59
-  },
-  {
-   "id": "bescards",
-   "name": "Bescards",
-   "url": "https://www.bescards.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 6125,
-    "url": "https://es.trustpilot.com/review/bescards.com"
-   },
-   "country": "NL",
-   "city": "",
-   "reliability": 88,
-   "price_index": 1.379,
-   "matched": 35,
-   "products": 280,
-   "score": 55
   },
   {
    "id": "monsterscollectors",
@@ -675,9 +655,29 @@
    "country": "ES",
    "city": "",
    "reliability": 78,
-   "price_index": 1.324,
-   "matched": 61,
+   "price_index": 1.328,
+   "matched": 60,
    "products": 169,
+   "score": 54
+  },
+  {
+   "id": "bescards",
+   "name": "Bescards",
+   "url": "https://www.bescards.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 6125,
+    "url": "https://es.trustpilot.com/review/bescards.com"
+   },
+   "country": "NL",
+   "city": "",
+   "reliability": 88,
+   "price_index": 1.393,
+   "matched": 34,
+   "products": 274,
    "score": 54
   },
   {
@@ -697,7 +697,7 @@
    "reliability": 50,
    "price_index": 1.364,
    "matched": 26,
-   "products": 470,
+   "products": 454,
    "score": 34
   },
   {
