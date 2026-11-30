@@ -57,7 +57,7 @@
    "reliability": 96,
    "price_index": 1.112,
    "matched": 3,
-   "products": 139,
+   "products": 141,
    "score": 96
   },
   {
@@ -136,7 +136,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 8,
+   "matched": 10,
    "products": 194,
    "score": 93
   },
@@ -177,7 +177,7 @@
    "reliability": 82,
    "price_index": 1.001,
    "matched": 132,
-   "products": 273,
+   "products": 274,
    "score": 89
   },
   {
@@ -396,7 +396,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.076,
-   "matched": 314,
+   "matched": 316,
    "products": 847,
    "score": 82
   },
@@ -475,7 +475,7 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.081,
+   "price_index": 1.085,
    "matched": 27,
    "products": 71,
    "score": 78
@@ -576,7 +576,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.208,
-   "matched": 122,
+   "matched": 123,
    "products": 441,
    "score": 70
   },
@@ -615,10 +615,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.223,
+   "price_index": 1.183,
    "matched": 30,
    "products": 90,
-   "score": 64
+   "score": 68
   },
   {
    "id": "candycards",
@@ -641,26 +641,6 @@
    "score": 59
   },
   {
-   "id": "bescards",
-   "name": "Bescards",
-   "url": "https://www.bescards.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 6125,
-    "url": "https://es.trustpilot.com/review/bescards.com"
-   },
-   "country": "NL",
-   "city": "",
-   "reliability": 88,
-   "price_index": 1.379,
-   "matched": 35,
-   "products": 282,
-   "score": 55
-  },
-  {
    "id": "monsterscollectors",
    "name": "Monsters Collectors",
    "url": "https://monsterscollectors.com",
@@ -675,9 +655,29 @@
    "country": "ES",
    "city": "",
    "reliability": 78,
-   "price_index": 1.324,
-   "matched": 61,
+   "price_index": 1.328,
+   "matched": 60,
    "products": 169,
+   "score": 54
+  },
+  {
+   "id": "bescards",
+   "name": "Bescards",
+   "url": "https://www.bescards.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 6125,
+    "url": "https://es.trustpilot.com/review/bescards.com"
+   },
+   "country": "NL",
+   "city": "",
+   "reliability": 88,
+   "price_index": 1.393,
+   "matched": 34,
+   "products": 282,
    "score": 54
   },
   {
@@ -4501,13 +4501,13 @@
   },
   {
    "title": "BOOSTER BUNDLE - DELTA REIGN [EN]",
-   "saving": 17.29,
+   "saving": 19.53,
    "offers": [
     {
      "store": "unsobremas",
      "id": "unsobremas:16704418906461",
      "title": "BOOSTER BUNDLE - DELTA REIGN [EN]",
-     "price": 42.7,
+     "price": 40.46,
      "available": true,
      "url": "https://unsobremas.com/products/booster-bundle-delta-reign-en",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/boosterbundleDELTA_12c1214f-6530-48bb-988f-2cf90f3b5451.webp?v=1794839758"
