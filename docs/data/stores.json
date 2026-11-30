@@ -595,10 +595,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.223,
+   "price_index": 1.183,
    "matched": 30,
    "products": 90,
-   "score": 64
+   "score": 68
   },
   {
    "id": "candycards",
@@ -641,26 +641,6 @@
    "score": 58
   },
   {
-   "id": "monsterscollectors",
-   "name": "Monsters Collectors",
-   "url": "https://monsterscollectors.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 36,
-    "url": "https://es.trustpilot.com/review/monsterscollectors.com"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 78,
-   "price_index": 1.328,
-   "matched": 60,
-   "products": 169,
-   "score": 54
-  },
-  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -675,9 +655,29 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.393,
-   "matched": 34,
+   "price_index": 1.379,
+   "matched": 35,
    "products": 282,
+   "score": 55
+  },
+  {
+   "id": "monsterscollectors",
+   "name": "Monsters Collectors",
+   "url": "https://monsterscollectors.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 36,
+    "url": "https://es.trustpilot.com/review/monsterscollectors.com"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 78,
+   "price_index": 1.324,
+   "matched": 61,
+   "products": 169,
    "score": 54
   },
   {
@@ -819,18 +819,9 @@
    ]
   },
   {
-   "title": "HALF BOOSTER BOX - DOMINIO DELTA [ES]",
+   "title": "Caja Dominio Delta español | 18 sobres",
    "saving": 114.44,
    "offers": [
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16697430311261",
-     "title": "HALF BOOSTER BOX - DOMINIO DELTA [ES]",
-     "price": 85.46,
-     "available": true,
-     "url": "https://unsobremas.com/products/booster-box-kiosk-dominio-delta-es",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/deltakiosk.webp?v=1794488012"
-    },
     {
      "store": "reinodecartas",
      "id": "reinodecartas:5213",
@@ -857,6 +848,15 @@
      "available": true,
      "url": "https://elbazartcg.com/products/caja-de-36-sobres-dominio-delta-esp",
      "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/DominioDeltaCaja36esp.png?v=1794845019"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16697430311261",
+     "title": "HALF BOOSTER BOX - DOMINIO DELTA [ES]",
+     "price": 85.46,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-box-kiosk-dominio-delta-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/deltakiosk.webp?v=1794488012"
     },
     {
      "store": "tigercards",
