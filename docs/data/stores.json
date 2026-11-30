@@ -136,7 +136,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 10,
+   "matched": 9,
    "products": 194,
    "score": 93
   },
@@ -159,26 +159,6 @@
    "matched": 34,
    "products": 262,
    "score": 93
-  },
-  {
-   "id": "otakura",
-   "name": "Otakura",
-   "url": "https://otakura.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 273,
-    "url": "https://es.trustpilot.com/review/otakura.com"
-   },
-   "country": "IT",
-   "city": "",
-   "reliability": 89,
-   "price_index": 1.031,
-   "matched": 30,
-   "products": 138,
-   "score": 90
   },
   {
    "id": "unsobremas",
@@ -301,6 +281,26 @@
    "score": 87
   },
   {
+   "id": "otakura",
+   "name": "Otakura",
+   "url": "https://otakura.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 273,
+    "url": "https://es.trustpilot.com/review/otakura.com"
+   },
+   "country": "IT",
+   "city": "",
+   "reliability": 89,
+   "price_index": 1.062,
+   "matched": 31,
+   "products": 138,
+   "score": 87
+  },
+  {
    "id": "templarsarena",
    "name": "Templars Arena",
    "url": "https://templarsarena.com",
@@ -316,7 +316,7 @@
    "city": "",
    "reliability": 76,
    "price_index": 1.0,
-   "matched": 18,
+   "matched": 19,
    "products": 77,
    "score": 86
   },
@@ -355,8 +355,8 @@
    "country": "ES",
    "city": "",
    "reliability": 84,
-   "price_index": 1.077,
-   "matched": 4,
+   "price_index": 1.095,
+   "matched": 3,
    "products": 24,
    "score": 84
   },
@@ -396,7 +396,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.076,
-   "matched": 316,
+   "matched": 315,
    "products": 847,
    "score": 82
   },
@@ -435,10 +435,10 @@
    "country": "DE",
    "city": "",
    "reliability": 80,
-   "price_index": 1.092,
-   "matched": 34,
+   "price_index": 1.075,
+   "matched": 35,
    "products": 430,
-   "score": 79
+   "score": 80
   },
   {
    "id": "pokemillon",
@@ -535,8 +535,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.165,
-   "matched": 84,
+   "price_index": 1.166,
+   "matched": 85,
    "products": 247,
    "score": 72
   },
@@ -576,7 +576,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.208,
-   "matched": 123,
+   "matched": 122,
    "products": 441,
    "score": 70
   },
@@ -615,10 +615,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.197,
+   "price_index": 1.25,
    "matched": 29,
    "products": 89,
-   "score": 67
+   "score": 62
   },
   {
    "id": "candycards",
@@ -696,7 +696,7 @@
    "city": "Mollet del Vallès",
    "reliability": 50,
    "price_index": 1.364,
-   "matched": 25,
+   "matched": 26,
    "products": 454,
    "score": 34
   },
@@ -3777,6 +3777,66 @@
    ]
   },
   {
+   "title": "Sobre Dominio Delta | POKÉMON | Español",
+   "saving": 0.51,
+   "offers": [
+    {
+     "store": "todohits",
+     "id": "todohits:11248464298321",
+     "title": "Sobre Dominio Delta | POKÉMON | Español",
+     "price": 5.39,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-dominio-delta-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Blister_Dominio_Delta_POKEMON_Espa_ol.png?v=1795083403"
+    },
+    {
+     "store": "reinodecartas",
+     "id": "reinodecartas:5377",
+     "title": "Sobre Dominio Delta en español | Pokémon Sleeved",
+     "price": 5.49,
+     "available": true,
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/sobre-dominio-delta-en-espanol-pokemon-sleeved/",
+     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/195849_A.JPG.jpg"
+    },
+    {
+     "store": "jjcollection",
+     "id": "jjcollection:10550817685833",
+     "title": "Pokémon TCG - Sobre emblistado Dominio Delta (Español)",
+     "price": 5.5,
+     "available": true,
+     "url": "https://www.jjcollection.es/products/pokemon-tcg-sobre-emblistado-dominio-delta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/41233123-Photoroom.webp?v=1795278993"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16690881429853",
+     "title": "BOOSTER PACK - DOMINIO DELTA [ES]",
+     "price": 5.65,
+     "available": true,
+     "url": "https://unsobremas.com/products/booster-pack-dominio-delta-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/deltareigpack.webp?v=1794265737"
+    },
+    {
+     "store": "flashstore",
+     "id": "flashstore:dominio-delta-sobre",
+     "title": "Dominio Delta Sobre",
+     "price": 5.9,
+     "available": true,
+     "url": "https://flashstore.es/producto/dominio-delta-sobre/",
+     "image": "https://flashstore.es/wp-content/uploads/2026/11/deltasobre.jpg"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15397658853699:54759192854851",
+     "title": "Sobre Dominio Delta | Delta Reign – Español",
+     "price": 5.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobres-dominio-delta-delta-reign?variant=54759192854851",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/caja-36-sobres-dominio-delta-delta-reign-2.webp?v=1788134377"
+    }
+   ]
+  },
+  {
    "title": "Pokémon TCG: Terastal Festival ex Booster Box (SV8a) – Japanese",
    "saving": 70.04,
    "offers": [
@@ -5099,57 +5159,6 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-pack-oscuridad-absoluta-es",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/pitchpack.webp?v=1784198405"
-    }
-   ]
-  },
-  {
-   "title": "Sobre Dominio Delta | POKÉMON | Español",
-   "saving": 0.51,
-   "offers": [
-    {
-     "store": "todohits",
-     "id": "todohits:11248464298321",
-     "title": "Sobre Dominio Delta | POKÉMON | Español",
-     "price": 5.39,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-dominio-delta-pokemon-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Blister_Dominio_Delta_POKEMON_Espa_ol.png?v=1795083403"
-    },
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:5377",
-     "title": "Sobre Dominio Delta en español | Pokémon Sleeved",
-     "price": 5.49,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/sobre-dominio-delta-en-espanol-pokemon-sleeved/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/195849_A.JPG.jpg"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16690881429853",
-     "title": "BOOSTER PACK - DOMINIO DELTA [ES]",
-     "price": 5.65,
-     "available": true,
-     "url": "https://unsobremas.com/products/booster-pack-dominio-delta-es",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/deltareigpack.webp?v=1794265737"
-    },
-    {
-     "store": "flashstore",
-     "id": "flashstore:dominio-delta-sobre",
-     "title": "Dominio Delta Sobre",
-     "price": 5.9,
-     "available": true,
-     "url": "https://flashstore.es/producto/dominio-delta-sobre/",
-     "image": "https://flashstore.es/wp-content/uploads/2026/11/deltasobre.jpg"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15397658853699:54759192854851",
-     "title": "Sobre Dominio Delta | Delta Reign – Español",
-     "price": 5.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobres-dominio-delta-delta-reign?variant=54759192854851",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/caja-36-sobres-dominio-delta-delta-reign-2.webp?v=1788134377"
     }
    ]
   },
