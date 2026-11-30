@@ -136,7 +136,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 10,
+   "matched": 9,
    "products": 194,
    "score": 93
   },
@@ -396,7 +396,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.076,
-   "matched": 316,
+   "matched": 315,
    "products": 848,
    "score": 82
   },
@@ -455,8 +455,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.134,
-   "matched": 63,
+   "price_index": 1.138,
+   "matched": 64,
    "products": 674,
    "score": 78
   },
@@ -535,8 +535,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.166,
-   "matched": 85,
+   "price_index": 1.165,
+   "matched": 86,
    "products": 247,
    "score": 72
   },
@@ -4440,18 +4440,9 @@
    ]
   },
   {
-   "title": "BOOSTER BUNDLE - DELTA REIGN [EN]",
+   "title": "BOOSTER BUNDLE POKEMON DELTA REIGN (INGLÉS)",
    "saving": 19.53,
    "offers": [
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16704418906461",
-     "title": "BOOSTER BUNDLE - DELTA REIGN [EN]",
-     "price": 40.46,
-     "available": true,
-     "url": "https://unsobremas.com/products/booster-bundle-delta-reign-en",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/boosterbundleDELTA_12c1214f-6530-48bb-988f-2cf90f3b5451.webp?v=1794839758"
-    },
     {
      "store": "sunnystore",
      "id": "sunnystore:15434070917506",
@@ -4487,6 +4478,15 @@
      "available": true,
      "url": "https://monsterscollectors.com/producto-monsters/pokemon/ingles-pokemon/booster-bundle-pokemon-delta-reign-ingles/",
      "image": "https://monsterscollectors.com/wp-content/uploads/2026/11/PKM_MEG_DRE_EN_BND-48d96996.png"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16704418906461",
+     "title": "BOOSTER BUNDLE - DELTA REIGN [EN]",
+     "price": 40.46,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-bundle-delta-reign-en",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/boosterbundleDELTA_12c1214f-6530-48bb-988f-2cf90f3b5451.webp?v=1794839758"
     }
    ]
   },
