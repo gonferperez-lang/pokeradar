@@ -57,7 +57,7 @@
    "reliability": 96,
    "price_index": 1.112,
    "matched": 3,
-   "products": 152,
+   "products": 156,
    "score": 96
   },
   {
@@ -197,7 +197,7 @@
    "reliability": 92,
    "price_index": 1.073,
    "matched": 86,
-   "products": 319,
+   "products": 321,
    "score": 88
   },
   {
@@ -421,6 +421,26 @@
    "score": 82
   },
   {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "reliability": 80,
+   "price_index": 1.092,
+   "matched": 36,
+   "products": 430,
+   "score": 79
+  },
+  {
    "id": "pokemillon",
    "name": "Pokemillon",
    "url": "https://www.pokemillon.com",
@@ -459,26 +479,6 @@
    "matched": 27,
    "products": 71,
    "score": 78
-  },
-  {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "reliability": 80,
-   "price_index": 1.109,
-   "matched": 35,
-   "products": 430,
-   "score": 77
   },
   {
    "id": "tigercards",
@@ -535,8 +535,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.165,
-   "matched": 84,
+   "price_index": 1.166,
+   "matched": 85,
    "products": 247,
    "score": 72
   },
