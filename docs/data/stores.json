@@ -35,8 +35,8 @@
    "country": "NL",
    "city": "",
    "reliability": 96,
-   "price_index": 1.001,
-   "matched": 14,
+   "price_index": 1.0,
+   "matched": 15,
    "products": 165,
    "score": 98
   },
@@ -97,7 +97,7 @@
    "reliability": 94,
    "price_index": null,
    "matched": 2,
-   "products": 171,
+   "products": 167,
    "score": 94
   },
   {
@@ -137,7 +137,7 @@
    "reliability": 89,
    "price_index": 1.0,
    "matched": 10,
-   "products": 194,
+   "products": 193,
    "score": 93
   },
   {
@@ -161,6 +161,26 @@
    "score": 93
   },
   {
+   "id": "otakura",
+   "name": "Otakura",
+   "url": "https://otakura.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 273,
+    "url": "https://es.trustpilot.com/review/otakura.com"
+   },
+   "country": "IT",
+   "city": "",
+   "reliability": 89,
+   "price_index": 1.0,
+   "matched": 35,
+   "products": 138,
+   "score": 93
+  },
+  {
    "id": "unsobremas",
    "name": "UNSOBREMAS",
    "url": "https://unsobremas.com",
@@ -176,7 +196,7 @@
    "city": "Barcelona",
    "reliability": 82,
    "price_index": 1.003,
-   "matched": 132,
+   "matched": 134,
    "products": 274,
    "score": 89
   },
@@ -241,26 +261,6 @@
    "score": 87
   },
   {
-   "id": "jjcollection",
-   "name": "JJCOLLECTION",
-   "url": "https://www.jjcollection.es",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 89,
-    "url": "https://es.trustpilot.com/review/jjcollection.es"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 85,
-   "price_index": 1.037,
-   "matched": 54,
-   "products": 177,
-   "score": 87
-  },
-  {
    "id": "dracaugames",
    "name": "Dracau Games",
    "url": "https://www.dracaugames.com",
@@ -281,24 +281,24 @@
    "score": 87
   },
   {
-   "id": "otakura",
-   "name": "Otakura",
-   "url": "https://otakura.com",
+   "id": "jjcollection",
+   "name": "JJCOLLECTION",
+   "url": "https://www.jjcollection.es",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "note": "",
    "trustpilot": {
-    "score": 4.8,
-    "reviews": 273,
-    "url": "https://es.trustpilot.com/review/otakura.com"
+    "score": 4.9,
+    "reviews": 89,
+    "url": "https://es.trustpilot.com/review/jjcollection.es"
    },
-   "country": "IT",
-   "city": "",
-   "reliability": 89,
-   "price_index": 1.062,
-   "matched": 31,
-   "products": 138,
-   "score": 87
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 85,
+   "price_index": 1.049,
+   "matched": 48,
+   "products": 177,
+   "score": 86
   },
   {
    "id": "templarsarena",
@@ -316,7 +316,7 @@
    "city": "",
    "reliability": 76,
    "price_index": 1.0,
-   "matched": 19,
+   "matched": 26,
    "products": 78,
    "score": 86
   },
@@ -357,7 +357,7 @@
    "reliability": 84,
    "price_index": 1.077,
    "matched": 4,
-   "products": 24,
+   "products": 21,
    "score": 84
   },
   {
@@ -375,29 +375,9 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.075,
-   "matched": 315,
+   "price_index": 1.076,
+   "matched": 316,
    "products": 848,
-   "score": 82
-  },
-  {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "reliability": 80,
-   "price_index": 1.059,
-   "matched": 36,
-   "products": 430,
    "score": 82
   },
   {
@@ -421,6 +401,26 @@
    "score": 82
   },
   {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "reliability": 80,
+   "price_index": 1.092,
+   "matched": 40,
+   "products": 429,
+   "score": 79
+  },
+  {
    "id": "pokemillon",
    "name": "Pokemillon",
    "url": "https://www.pokemillon.com",
@@ -437,7 +437,7 @@
    "reliability": 86,
    "price_index": 1.134,
    "matched": 63,
-   "products": 674,
+   "products": 671,
    "score": 78
   },
   {
@@ -457,7 +457,7 @@
    "reliability": 77,
    "price_index": 1.089,
    "matched": 27,
-   "products": 71,
+   "products": 70,
    "score": 77
   },
   {
@@ -501,26 +501,6 @@
    "score": 75
   },
   {
-   "id": "kadoplay",
-   "name": "Kadoplay",
-   "url": "https://kadoplay.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 70,
-    "url": "https://es.trustpilot.com/review/kadoplay.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 81,
-   "price_index": 1.166,
-   "matched": 85,
-   "products": 247,
-   "score": 72
-  },
-  {
    "id": "universecards",
    "name": "Universe Cards",
    "url": "https://universecards00.com",
@@ -556,8 +536,28 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.208,
-   "matched": 122,
+   "matched": 123,
    "products": 441,
+   "score": 70
+  },
+  {
+   "id": "kadoplay",
+   "name": "Kadoplay",
+   "url": "https://kadoplay.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 70,
+    "url": "https://es.trustpilot.com/review/kadoplay.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 81,
+   "price_index": 1.182,
+   "matched": 88,
+   "products": 247,
    "score": 70
   },
   {
@@ -595,30 +595,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.223,
+   "price_index": 1.183,
    "matched": 30,
    "products": 90,
-   "score": 64
-  },
-  {
-   "id": "candycards",
-   "name": "CandyCards",
-   "url": "https://candycards.eu",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "Envía desde Irlanda a toda Europa (UE, sin aduanas) en 3-5 días laborables; envío gratis desde 200 €.",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 82,
-    "url": "https://es.trustpilot.com/review/candycards.eu"
-   },
-   "country": "IE",
-   "city": "Dublín",
-   "reliability": 82,
-   "price_index": 1.304,
-   "matched": 63,
-   "products": 372,
-   "score": 59
+   "score": 68
   },
   {
    "id": "pokegeek",
@@ -637,28 +617,28 @@
    "reliability": 84,
    "price_index": 1.328,
    "matched": 8,
-   "products": 312,
+   "products": 311,
    "score": 58
   },
   {
-   "id": "monsterscollectors",
-   "name": "Monsters Collectors",
-   "url": "https://monsterscollectors.com",
+   "id": "candycards",
+   "name": "CandyCards",
+   "url": "https://candycards.eu",
    "platform": "woocommerce",
    "tier": "especializada",
-   "note": "",
+   "note": "Envía desde Irlanda a toda Europa (UE, sin aduanas) en 3-5 días laborables; envío gratis desde 200 €.",
    "trustpilot": {
     "score": 4.7,
-    "reviews": 36,
-    "url": "https://es.trustpilot.com/review/monsterscollectors.com"
+    "reviews": 82,
+    "url": "https://es.trustpilot.com/review/candycards.eu"
    },
-   "country": "ES",
-   "city": "",
-   "reliability": 78,
-   "price_index": 1.328,
-   "matched": 60,
-   "products": 169,
-   "score": 54
+   "country": "IE",
+   "city": "Dublín",
+   "reliability": 82,
+   "price_index": 1.307,
+   "matched": 64,
+   "products": 367,
+   "score": 58
   },
   {
    "id": "bescards",
@@ -675,9 +655,29 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.393,
-   "matched": 34,
-   "products": 282,
+   "price_index": 1.379,
+   "matched": 39,
+   "products": 279,
+   "score": 55
+  },
+  {
+   "id": "monsterscollectors",
+   "name": "Monsters Collectors",
+   "url": "https://monsterscollectors.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 36,
+    "url": "https://es.trustpilot.com/review/monsterscollectors.com"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 78,
+   "price_index": 1.324,
+   "matched": 61,
+   "products": 169,
    "score": 54
   },
   {
@@ -695,10 +695,10 @@
    "country": "ES",
    "city": "Mollet del Vallès",
    "reliability": 50,
-   "price_index": 1.364,
-   "matched": 26,
-   "products": 454,
-   "score": 34
+   "price_index": 1.494,
+   "matched": 16,
+   "products": 385,
+   "score": 30
   },
   {
    "id": "noticias",
@@ -1887,75 +1887,6 @@
    ]
   },
   {
-   "title": "Pokémon TCG: Pokemon 151 Booster Box sv2a (JP)",
-   "saving": 334.95,
-   "offers": [
-    {
-     "store": "candycards",
-     "id": "candycards:8234",
-     "title": "Pokémon TCG: Pokemon 151 Booster Box sv2a (JP)",
-     "price": 350.95,
-     "available": true,
-     "url": "https://candycards.eu/product/pokemon-151-booster-box-sv2a-jp/",
-     "image": "https://candycards.eu/wp-content/uploads/2025/07/1600-17-Photoroom-e1776875496665.png"
-    },
-    {
-     "store": "monsterscollectors",
-     "id": "monsterscollectors:1194",
-     "title": "Caja de sobres Pokémon 151 Japonés",
-     "price": 599.95,
-     "available": true,
-     "url": "https://monsterscollectors.com/producto-monsters/pokemon/japones-pokemon/caja-de-sobres-pokemon-151-japones/",
-     "image": "https://monsterscollectors.com/wp-content/uploads/2025/10/Caja-de-sobres-Pokemon-151-Japones.png"
-    },
-    {
-     "store": "universecards",
-     "id": "universecards:15216850993482",
-     "title": "Display Pokémon Japonais – Pokémon 151 SV2a",
-     "price": 265.0,
-     "available": false,
-     "url": "https://universecards00.com/products/display-pokemon-151-sv2a",
-     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_8.png?v=1764545893"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:11394722922839",
-     "title": "Pokémon - SV2A 151 20er Display - JPN",
-     "price": 379.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-sv2a-151-20er-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_151_20er_Display_-_JPN_11685b28edf210ec.webp?v=1795018227"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831758045528",
-     "title": "Pokemon 151 Booster BOX [sv2a-JP]",
-     "price": 459.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-151-booster-box-sv2a-jap",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831758045528-ff2aef62607230f7b762cb7aa9d4297c5101d61a.jpg?v=1782435043"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:8658472665411:53406859460931",
-     "title": "Caja 20 Sobres Pokémon 151 sv2a – Japonés",
-     "price": 469.99,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-pokemon-151?variant=53406859460931",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_151_Pokemon_Sin_Fondo_Pokemillon.png?v=1759863544"
-    },
-    {
-     "store": "pokegeek",
-     "id": "pokegeek:8626302583116",
-     "title": "Display Pokémon 151 SV2a – Japonais",
-     "price": 497.5,
-     "available": false,
-     "url": "https://www.poke-geek.fr/products/display-pokemon-151-sv2a-booster-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/display-pokemon-151-sv2a-japonais-414.webp?v=1774525208"
-    }
-   ]
-  },
-  {
    "title": "Pokemon Ascended Heroes Elite Trainer Box",
    "saving": 90.04,
    "offers": [
@@ -2642,6 +2573,66 @@
      "available": false,
      "url": "https://templarsarena.com/products/pokemon-delta-reign-booster",
      "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/PKU10446-PACK-04.webp?v=1794008579"
+    }
+   ]
+  },
+  {
+   "title": "Pokémon TCG: Pokemon 151 Booster Box sv2a (JP)",
+   "saving": 334.95,
+   "offers": [
+    {
+     "store": "candycards",
+     "id": "candycards:8234",
+     "title": "Pokémon TCG: Pokemon 151 Booster Box sv2a (JP)",
+     "price": 350.95,
+     "available": true,
+     "url": "https://candycards.eu/product/pokemon-151-booster-box-sv2a-jp/",
+     "image": "https://candycards.eu/wp-content/uploads/2025/07/1600-17-Photoroom-e1776875496665.png"
+    },
+    {
+     "store": "monsterscollectors",
+     "id": "monsterscollectors:1194",
+     "title": "Caja de sobres Pokémon 151 Japonés",
+     "price": 599.95,
+     "available": true,
+     "url": "https://monsterscollectors.com/producto-monsters/pokemon/japones-pokemon/caja-de-sobres-pokemon-151-japones/",
+     "image": "https://monsterscollectors.com/wp-content/uploads/2025/10/Caja-de-sobres-Pokemon-151-Japones.png"
+    },
+    {
+     "store": "universecards",
+     "id": "universecards:15216850993482",
+     "title": "Display Pokémon Japonais – Pokémon 151 SV2a",
+     "price": 265.0,
+     "available": false,
+     "url": "https://universecards00.com/products/display-pokemon-151-sv2a",
+     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_8.png?v=1764545893"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831758045528",
+     "title": "Pokemon 151 Booster BOX [sv2a-JP]",
+     "price": 459.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-151-booster-box-sv2a-jap",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831758045528-ff2aef62607230f7b762cb7aa9d4297c5101d61a.jpg?v=1782435043"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:8658472665411:53406859460931",
+     "title": "Caja 20 Sobres Pokémon 151 sv2a – Japonés",
+     "price": 469.99,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/caja-pokemon-151?variant=53406859460931",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_151_Pokemon_Sin_Fondo_Pokemillon.png?v=1759863544"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:8626302583116",
+     "title": "Display Pokémon 151 SV2a – Japonais",
+     "price": 497.5,
+     "available": false,
+     "url": "https://www.poke-geek.fr/products/display-pokemon-151-sv2a-booster-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/display-pokemon-151-sv2a-japonais-414.webp?v=1774525208"
     }
    ]
   },
@@ -3786,6 +3777,57 @@
    ]
   },
   {
+   "title": "30th Celebration Elite Trainer Box",
+   "saving": 79.95,
+   "offers": [
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10805508309325",
+     "title": "30th Celebration Elite Trainer Box",
+     "price": 140.0,
+     "available": true,
+     "url": "https://templarsarena.com/products/30th-celebration-elite-trainer-box",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/30th-Celebration-Elite-Trainer-Box.png?v=1786627715"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16581427233117",
+     "title": "ELITE TRAINER BOX - 30TH CELEBRATION [EN]",
+     "price": 99.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/elite-trainer-box-30th-celebration-en",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/etb30.webp?v=1789569107"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:11346347524433",
+     "title": "ETB 30th Celebration | Elite Trainer Box | POKÉMON | Inglés",
+     "price": 129.99,
+     "available": false,
+     "url": "https://todohits.com/products/etb-30-aniversario-pokemon-elite-trainer-box-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_30th_Celebration_Elite_Trainer_Box_POK_MON_Ingl_s.webp?v=1794220680"
+    },
+    {
+     "store": "otakura",
+     "id": "otakura:16101099438414",
+     "title": "30th Celebration: Elite Trainer Box - Pokémon TCG (ENG)",
+     "price": 149.9,
+     "available": false,
+     "url": "https://otakura.com/products/30th-celebration-elite-trainer-box-pokemon-tcg-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/30th-celebration-elite-trainer-box-eng.webp?v=1790598702"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:11226825228631",
+     "title": "Pokémon - 30th Celebration Elite Trainer Box - EN",
+     "price": 179.9,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-30th-celebration-elite-trainer-box-englisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_30th_Celebration_Elite_Trainer_Box_-_EN_f66a7cadda024319.webp?v=1795021242"
+    }
+   ]
+  },
+  {
    "title": "Pokémon TCG: Terastal Festival ex Booster Box (SV8a) – Japanese",
    "saving": 70.04,
    "offers": [
@@ -4653,6 +4695,57 @@
    ]
   },
   {
+   "title": "Pokemon 30th Anniversary Celebration Tin Greninja Ex",
+   "saving": 11.09,
+   "offers": [
+    {
+     "store": "bescards",
+     "id": "bescards:16033134543192",
+     "title": "Pokemon 30th Anniversary Celebration Tin Greninja Ex",
+     "price": 59.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-30th-anniversary-celebration-tin-greninja-ex",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16033134543192-b11f2640e23c335de8a2ed32e6203222112c3bfa.webp?v=1790175581"
+    },
+    {
+     "store": "otakura",
+     "id": "otakura:16101099340110",
+     "title": "30th Celebration: ex Tin Greninja ex - Pokémon TCG (ENG)",
+     "price": 48.9,
+     "available": false,
+     "url": "https://otakura.com/products/30th-celebration-ex-tin-greninja-ex-pokemon-tcg-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/30th-celebration-ex-tin-greninja-eng.webp?v=1790601782"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10805513257293",
+     "title": "30th Celebration Greninja ex Tin",
+     "price": 55.0,
+     "available": false,
+     "url": "https://templarsarena.com/products/30th-celebration-greninja-ex-tin",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/30th-Celebration-Greninja-ex-Tin.png?v=1786628137"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:11243325587799",
+     "title": "Pokémon - Pokémon 30th Celebration Greninja ex Tin - EN",
+     "price": 59.9,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-pokemon-30th-celebration-greninja-ex-tin-englisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Pok_mon_30th_Celebration_Greninja_ex_Tin_-_EN_957b6516501afd6d.webp?v=1795022502"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:12297402679560",
+     "title": "Pokémon TCG 30th Celebration Tin Greninja - Inglés",
+     "price": 59.9,
+     "available": false,
+     "url": "https://kadoplay.com/products/pokemon-tcg-30th-celebration-tin-greninja-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-30th-celebration-tin-greninja-ingles.jpg?v=1790263363"
+    }
+   ]
+  },
+  {
    "title": "Pokémon TCG: Ninja Spinner Booster Box (M4) – Japanese",
    "saving": 10.79,
    "offers": [
@@ -5453,90 +5546,6 @@
      "available": false,
      "url": "https://todohits.com/products/reserva-booster-box-pitch-black-pokemon-ingles",
      "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Pitch_Black_POKEMON_Ingles.webp?v=1784120644"
-    }
-   ]
-  },
-  {
-   "title": "CAJA POKEMON ABYSS EYE M5 (JAPONÉS)",
-   "saving": 35.1,
-   "offers": [
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15334914064770",
-     "title": "CAJA POKEMON ABYSS EYE M5 (JAPONÉS)",
-     "price": 74.9,
-     "available": true,
-     "url": "https://sunnystore.es/products/caja-pokemon-abyss-eye-m5-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/transparent-Photoroom_-_2026-05-15T114433.822.png?v=1778842958"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15762179260760",
-     "title": "Caja Abyss Eye M5 - Japones",
-     "price": 79.95,
-     "available": true,
-     "url": "https://cardzone.es/products/caja-abyss-eye-m5-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/caja-de-sobres-de-cartas-pokemon-tcg-japonesa-abyss-eye-m5-mega-evolucion-cardzone.png?v=1779184110"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:12050181652744",
-     "title": "Caja Pokémon Abyss Eye M5 - Japonés",
-     "price": 88.27,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/caja-pokemon-abyss-eye-m5-japones-es",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Caja-Pokemon-Abyss-Eye-Booster-Box-Japones.webp?v=1795658025"
-    },
-    {
-     "store": "jjcollection",
-     "id": "jjcollection:10192152002889",
-     "title": "Pokémon TCG - Abyss Eye (Japonés)",
-     "price": 110.0,
-     "available": false,
-     "url": "https://www.jjcollection.es/products/pokemon-tcg-abyss-eye-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/abysss1-Photoroom.png?v=1778668721"
-    }
-   ]
-  },
-  {
-   "title": "CAJA POKEMON MEGA DREAM EX M2A (JAPONÉS)",
-   "saving": 35.09,
-   "offers": [
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15178469900674",
-     "title": "CAJA POKEMON MEGA DREAM EX M2A (JAPONÉS)",
-     "price": 99.9,
-     "available": true,
-     "url": "https://sunnystore.es/products/caja-pokemon-mega-dream-ex-m2a-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/Mega-Dream-ex-Box.jpg?v=1762969295"
-    },
-    {
-     "store": "jjcollection",
-     "id": "jjcollection:9912873255241",
-     "title": "Pokémon TCG - MEGA Dream ex  (Japonés)",
-     "price": 105.0,
-     "available": true,
-     "url": "https://www.jjcollection.es/products/pokemon-tcg-mega-dream-ex-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/1414-Photoroom.png?v=1762617049"
-    },
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:3643",
-     "title": "Mega Dream EX Caja Pokemon TCG Japonés",
-     "price": 134.99,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/mega-dream-ex-caja-pokemon-tcg-japones/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/cab2ab7441ecb55537d80644621511575fb6e48d9878ab2adc69d5450a02aaac.jpg"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:12050199281928",
-     "title": "Caja Pokémon Mega Dream EX M2A - Japonés",
-     "price": 133.05,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/caja-pokemon-mega-dream-ex-m2a-japones-es",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/caja-pokemon-mega-dream-m2a-japones.jpg?v=1771163595"
     }
    ]
   }
