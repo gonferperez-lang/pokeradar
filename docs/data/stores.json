@@ -136,7 +136,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 8,
+   "matched": 9,
    "products": 193,
    "score": 93
   },
@@ -376,7 +376,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.075,
-   "matched": 317,
+   "matched": 318,
    "products": 854,
    "score": 82
   },
@@ -399,26 +399,6 @@
    "matched": 2,
    "products": 32,
    "score": 82
-  },
-  {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "reliability": 80,
-   "price_index": 1.092,
-   "matched": 40,
-   "products": 435,
-   "score": 79
   },
   {
    "id": "pokemillon",
@@ -501,6 +481,26 @@
    "score": 75
   },
   {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "reliability": 80,
+   "price_index": 1.129,
+   "matched": 38,
+   "products": 435,
+   "score": 75
+  },
+  {
    "id": "universecards",
    "name": "Universe Cards",
    "url": "https://universecards00.com",
@@ -555,7 +555,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.182,
+   "price_index": 1.186,
    "matched": 88,
    "products": 247,
    "score": 70
@@ -595,10 +595,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.223,
+   "price_index": 1.183,
    "matched": 30,
    "products": 90,
-   "score": 64
+   "score": 68
   },
   {
    "id": "pokegeek",
@@ -641,26 +641,6 @@
    "score": 58
   },
   {
-   "id": "monsterscollectors",
-   "name": "Monsters Collectors",
-   "url": "https://monsterscollectors.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 36,
-    "url": "https://es.trustpilot.com/review/monsterscollectors.com"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 78,
-   "price_index": 1.328,
-   "matched": 60,
-   "products": 169,
-   "score": 54
-  },
-  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -675,10 +655,30 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.401,
+   "price_index": 1.379,
    "matched": 39,
    "products": 279,
-   "score": 53
+   "score": 55
+  },
+  {
+   "id": "monsterscollectors",
+   "name": "Monsters Collectors",
+   "url": "https://monsterscollectors.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 36,
+    "url": "https://es.trustpilot.com/review/monsterscollectors.com"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 78,
+   "price_index": 1.324,
+   "matched": 61,
+   "products": 169,
+   "score": 54
   },
   {
    "id": "universetcg",
@@ -2997,66 +2997,6 @@
    ]
   },
   {
-   "title": "Pokemon 30th Anniversary Celebration Elite Trainer Box",
-   "saving": 79.95,
-   "offers": [
-    {
-     "store": "bescards",
-     "id": "bescards:16025895141720",
-     "title": "Pokemon 30th Anniversary Celebration Elite Trainer Box",
-     "price": 139.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-30th-anniversary-celebration-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16025895141720-491426e99430d2d65df9284a7b8d5b02b17ab6c4.webp?v=1790004902"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10805508309325",
-     "title": "30th Celebration Elite Trainer Box",
-     "price": 140.0,
-     "available": true,
-     "url": "https://templarsarena.com/products/30th-celebration-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/30th-Celebration-Elite-Trainer-Box.png?v=1786627715"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16581427233117",
-     "title": "ELITE TRAINER BOX - 30TH CELEBRATION [EN]",
-     "price": 99.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/elite-trainer-box-30th-celebration-en",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/etb30.webp?v=1789569107"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:11346347524433",
-     "title": "ETB 30th Celebration | Elite Trainer Box | POKÉMON | Inglés",
-     "price": 129.99,
-     "available": false,
-     "url": "https://todohits.com/products/etb-30-aniversario-pokemon-elite-trainer-box-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_30th_Celebration_Elite_Trainer_Box_POK_MON_Ingl_s.webp?v=1794220680"
-    },
-    {
-     "store": "otakura",
-     "id": "otakura:16101099438414",
-     "title": "30th Celebration: Elite Trainer Box - Pokémon TCG (ENG)",
-     "price": 149.9,
-     "available": false,
-     "url": "https://otakura.com/products/30th-celebration-elite-trainer-box-pokemon-tcg-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/30th-celebration-elite-trainer-box-eng.webp?v=1790598702"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:11226825228631",
-     "title": "Pokémon - 30th Celebration Elite Trainer Box - EN",
-     "price": 179.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-30th-celebration-elite-trainer-box-englisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_30th_Celebration_Elite_Trainer_Box_-_EN_f66a7cadda024319.webp?v=1795021242"
-    }
-   ]
-  },
-  {
    "title": "Pokémon TCG: Celebración 30.º Aniversario | Caja de Entrenador Élite ETB (Español)",
    "saving": 65.09,
    "offers": [
@@ -3897,6 +3837,57 @@
    ]
   },
   {
+   "title": "30th Celebration Elite Trainer Box",
+   "saving": 79.95,
+   "offers": [
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10805508309325",
+     "title": "30th Celebration Elite Trainer Box",
+     "price": 140.0,
+     "available": true,
+     "url": "https://templarsarena.com/products/30th-celebration-elite-trainer-box",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/30th-Celebration-Elite-Trainer-Box.png?v=1786627715"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16581427233117",
+     "title": "ELITE TRAINER BOX - 30TH CELEBRATION [EN]",
+     "price": 99.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/elite-trainer-box-30th-celebration-en",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/etb30.webp?v=1789569107"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:11346347524433",
+     "title": "ETB 30th Celebration | Elite Trainer Box | POKÉMON | Inglés",
+     "price": 129.99,
+     "available": false,
+     "url": "https://todohits.com/products/etb-30-aniversario-pokemon-elite-trainer-box-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_30th_Celebration_Elite_Trainer_Box_POK_MON_Ingl_s.webp?v=1794220680"
+    },
+    {
+     "store": "otakura",
+     "id": "otakura:16101099438414",
+     "title": "30th Celebration: Elite Trainer Box - Pokémon TCG (ENG)",
+     "price": 149.9,
+     "available": false,
+     "url": "https://otakura.com/products/30th-celebration-elite-trainer-box-pokemon-tcg-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/30th-celebration-elite-trainer-box-eng.webp?v=1790598702"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:11226825228631",
+     "title": "Pokémon - 30th Celebration Elite Trainer Box - EN",
+     "price": 179.9,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-30th-celebration-elite-trainer-box-englisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_30th_Celebration_Elite_Trainer_Box_-_EN_f66a7cadda024319.webp?v=1795021242"
+    }
+   ]
+  },
+  {
    "title": "Pokémon TCG: Terastal Festival ex Booster Box (SV8a) – Japanese",
    "saving": 70.04,
    "offers": [
@@ -4505,6 +4496,57 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-box-mega-brave-1",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/12_f904697b-8a0d-4997-856a-1eb584c6ebe3.webp?v=1760455727"
+    }
+   ]
+  },
+  {
+   "title": "30th Celebration: Greninja ex Box",
+   "saving": 25.0,
+   "offers": [
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10805554413901",
+     "title": "30th Celebration: Greninja ex Box",
+     "price": 39.9,
+     "available": true,
+     "url": "https://templarsarena.com/products/30th-celebration-greninja-ex-box",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/30th-Celebration-Greninja-ex-Box.png?v=1786629706"
+    },
+    {
+     "store": "candycards",
+     "id": "candycards:32178",
+     "title": "Pokémon TCG: 30th Celebration Greninja ex Box (ENG)",
+     "price": 55.95,
+     "available": true,
+     "url": "https://candycards.eu/product/pokemon-tcg-30th-celebration-greninja-ex-box-eng/",
+     "image": "https://candycards.eu/wp-content/uploads/2026/11/16033109737816-6d8a757713e0ea3dcfbaa7e364e788b1e632e194-Photoroom-e1794574645241.png"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:16033109737816",
+     "title": "Pokemon 30th Celebration EX Box - Greninja EX",
+     "price": 59.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-30th-celebration-ex-box-greninja-ex",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16033109737816-6d8a757713e0ea3dcfbaa7e364e788b1e632e194.webp?v=1790174899"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:12297420898568",
+     "title": "Pokémon TCG 30th Celebration Ex Box Collection Greninja - Inglés",
+     "price": 64.9,
+     "available": true,
+     "url": "https://kadoplay.com/products/pokemon-tcg-30th-celebration-ex-box-collection-greninja-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-30th-celebration-ex-box-collection-greninja-ingles.jpg?v=1790263738"
+    },
+    {
+     "store": "otakura",
+     "id": "otakura:16104919499086",
+     "title": "30th Celebration: ex Box Greninja ex - Pokémon TCG (ENG)",
+     "price": 46.9,
+     "available": false,
+     "url": "https://otakura.com/products/30th-celebration-ex-box-greninja-ex-pokemon-tcg-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/30th-celebration-ex-box-greninja-ex-eng.webp?v=1790675376"
     }
    ]
   },
@@ -5522,48 +5564,6 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-box-white-flare",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/2_11505964-064e-4d9c-9a94-a636c3435f67.webp?v=1756678411"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon TCG Pitch Black - Booster Box - Inglés",
-   "saving": 36.04,
-   "offers": [
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:12113350361352",
-     "title": "Pokémon TCG Pitch Black - Booster Box - Inglés",
-     "price": 219.9,
-     "available": true,
-     "url": "https://kadoplay.com/products/pokemon-tcg-pitch-black-booster-box-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-pitch-black-booster-box-ingles.png?v=1784474430"
-    },
-    {
-     "store": "monsterscollectors",
-     "id": "monsterscollectors:8541",
-     "title": "Caja de sobres Pokémon Pitch Black Inglés",
-     "price": 245.99,
-     "available": true,
-     "url": "https://monsterscollectors.com/producto-monsters/pokemon/ingles-pokemon/caja-de-sobres-pokemon-pitch-black-ingles/",
-     "image": "https://monsterscollectors.com/wp-content/uploads/2026/06/Caja-de-sobres-Pokemon-Pitch-Black-Ingles.png"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16395063755101",
-     "title": "BOOSTER BOX - PITCH BLACK [EN]",
-     "price": 209.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-box-oscuridad-absoluta-en",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/PITCHBOX.webp?v=1784198473"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10945534493009",
-     "title": "Booster Box Pitch Black | POKÉMON | Inglés",
-     "price": 224.99,
-     "available": false,
-     "url": "https://todohits.com/products/reserva-booster-box-pitch-black-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Pitch_Black_POKEMON_Ingles.webp?v=1784120644"
     }
    ]
   }
