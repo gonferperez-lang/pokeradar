@@ -515,10 +515,10 @@
    "country": "DE",
    "city": "",
    "reliability": 80,
-   "price_index": 1.127,
-   "matched": 41,
+   "price_index": 1.138,
+   "matched": 40,
    "products": 428,
-   "score": 75
+   "score": 74
   },
   {
    "id": "universecards",
@@ -575,9 +575,29 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.182,
+   "price_index": 1.19,
    "matched": 87,
    "products": 247,
+   "score": 70
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.17,
+   "matched": 31,
+   "products": 91,
    "score": 70
   },
   {
@@ -599,26 +619,6 @@
    "matched": 88,
    "products": 172,
    "score": 68
-  },
-  {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.197,
-   "matched": 31,
-   "products": 91,
-   "score": 67
   },
   {
    "id": "candycards",
