@@ -136,7 +136,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 8,
+   "matched": 10,
    "products": 191,
    "score": 93
   },
@@ -355,8 +355,8 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.074,
-   "matched": 314,
+   "price_index": 1.073,
+   "matched": 315,
    "products": 860,
    "score": 82
   },
@@ -415,8 +415,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.133,
-   "matched": 62,
+   "price_index": 1.132,
+   "matched": 63,
    "products": 661,
    "score": 78
   },
@@ -515,10 +515,10 @@
    "country": "DE",
    "city": "",
    "reliability": 80,
-   "price_index": 1.149,
-   "matched": 39,
+   "price_index": 1.127,
+   "matched": 41,
    "products": 428,
-   "score": 73
+   "score": 75
   },
   {
    "id": "universecards",
@@ -561,6 +561,26 @@
    "score": 70
   },
   {
+   "id": "kadoplay",
+   "name": "Kadoplay",
+   "url": "https://kadoplay.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 70,
+    "url": "https://es.trustpilot.com/review/kadoplay.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 81,
+   "price_index": 1.182,
+   "matched": 88,
+   "products": 247,
+   "score": 70
+  },
+  {
    "id": "thepokeshop",
    "name": "The Poke Shop",
    "url": "https://thepoke.shop",
@@ -581,26 +601,6 @@
    "score": 68
   },
   {
-   "id": "kadoplay",
-   "name": "Kadoplay",
-   "url": "https://kadoplay.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 70,
-    "url": "https://es.trustpilot.com/review/kadoplay.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 81,
-   "price_index": 1.204,
-   "matched": 87,
-   "products": 247,
-   "score": 68
-  },
-  {
    "id": "reinodecartas",
    "name": "Reino de Cartas",
    "url": "https://reinodecartas.com",
@@ -615,10 +615,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.183,
+   "price_index": 1.223,
    "matched": 32,
    "products": 92,
-   "score": 68
+   "score": 64
   },
   {
    "id": "candycards",
@@ -2107,13 +2107,13 @@
   },
   {
    "title": "Booster Box 20 Sobres Pokémon 30th Celebration m6a – Japonés",
-   "saving": 91.71,
+   "saving": 92.09,
    "offers": [
     {
      "store": "pokemillon",
      "id": "pokemillon:15265703297347:54195959857475",
      "title": "Booster Box 20 Sobres Pokémon 30th Celebration m6a – Japonés",
-     "price": 169.9,
+     "price": 137.9,
      "available": true,
      "url": "https://www.pokemillon.com/products/pokemon-30th-anniversary?variant=54195959857475",
      "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_20_Sobres_Pokemon_30th_Anniversary_m6a_Pokemillon.png?v=1787861931"
@@ -3891,57 +3891,6 @@
    ]
   },
   {
-   "title": "30th Celebration: Greninja ex Box",
-   "saving": 25.0,
-   "offers": [
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10805554413901",
-     "title": "30th Celebration: Greninja ex Box",
-     "price": 39.9,
-     "available": true,
-     "url": "https://templarsarena.com/products/30th-celebration-greninja-ex-box",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/30th-Celebration-Greninja-ex-Box.png?v=1786629706"
-    },
-    {
-     "store": "candycards",
-     "id": "candycards:32178",
-     "title": "Pokémon TCG: 30th Celebration Greninja ex Box (ENG)",
-     "price": 55.95,
-     "available": true,
-     "url": "https://candycards.eu/product/pokemon-tcg-30th-celebration-greninja-ex-box-eng/",
-     "image": "https://candycards.eu/wp-content/uploads/2026/11/16033109737816-6d8a757713e0ea3dcfbaa7e364e788b1e632e194-Photoroom-e1794574645241.png"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:16033109737816",
-     "title": "Pokemon 30th Celebration EX Box - Greninja EX",
-     "price": 59.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-30th-celebration-ex-box-greninja-ex",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16033109737816-6d8a757713e0ea3dcfbaa7e364e788b1e632e194.webp?v=1790174899"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:12297420898568",
-     "title": "Pokémon TCG 30th Celebration Ex Box Collection Greninja - Inglés",
-     "price": 64.9,
-     "available": true,
-     "url": "https://kadoplay.com/products/pokemon-tcg-30th-celebration-ex-box-collection-greninja-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-30th-celebration-ex-box-collection-greninja-ingles.jpg?v=1790263738"
-    },
-    {
-     "store": "otakura",
-     "id": "otakura:16104919499086",
-     "title": "30th Celebration: ex Box Greninja ex - Pokémon TCG (ENG)",
-     "price": 46.9,
-     "available": false,
-     "url": "https://otakura.com/products/30th-celebration-ex-box-greninja-ex-pokemon-tcg-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/30th-celebration-ex-box-greninja-ex-eng.webp?v=1790675376"
-    }
-   ]
-  },
-  {
    "title": "Pokémon TCG: Chaos Rising Booster Bundle – English",
    "saving": 22.96,
    "offers": [
@@ -5012,6 +4961,48 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-box-mega-symphonia-1",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/13_b4a57591-4d8b-428d-8dae-e518a621be7c.webp?v=1760455775"
+    }
+   ]
+  },
+  {
+   "title": "30th Celebration: Greninja ex Box",
+   "saving": 20.09,
+   "offers": [
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10805554413901",
+     "title": "30th Celebration: Greninja ex Box",
+     "price": 39.9,
+     "available": true,
+     "url": "https://templarsarena.com/products/30th-celebration-greninja-ex-box",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/30th-Celebration-Greninja-ex-Box.png?v=1786629706"
+    },
+    {
+     "store": "candycards",
+     "id": "candycards:32178",
+     "title": "Pokémon TCG: 30th Celebration Greninja ex Box (ENG)",
+     "price": 55.95,
+     "available": true,
+     "url": "https://candycards.eu/product/pokemon-tcg-30th-celebration-greninja-ex-box-eng/",
+     "image": "https://candycards.eu/wp-content/uploads/2026/11/16033109737816-6d8a757713e0ea3dcfbaa7e364e788b1e632e194-Photoroom-e1794574645241.png"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:16033109737816",
+     "title": "Pokemon 30th Celebration EX Box - Greninja EX",
+     "price": 59.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-30th-celebration-ex-box-greninja-ex",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16033109737816-6d8a757713e0ea3dcfbaa7e364e788b1e632e194.webp?v=1790174899"
+    },
+    {
+     "store": "otakura",
+     "id": "otakura:16104919499086",
+     "title": "30th Celebration: ex Box Greninja ex - Pokémon TCG (ENG)",
+     "price": 46.9,
+     "available": false,
+     "url": "https://otakura.com/products/30th-celebration-ex-box-greninja-ex-pokemon-tcg-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/30th-celebration-ex-box-greninja-ex-eng.webp?v=1790675376"
     }
    ]
   },
