@@ -17,7 +17,7 @@
    "reliability": 100,
    "price_index": 1.0,
    "matched": 14,
-   "products": 115,
+   "products": 114,
    "score": 100
   },
   {
@@ -136,8 +136,8 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 8,
-   "products": 193,
+   "matched": 10,
+   "products": 191,
    "score": 93
   },
   {
@@ -177,7 +177,7 @@
    "reliability": 89,
    "price_index": 1.0,
    "matched": 35,
-   "products": 138,
+   "products": 137,
    "score": 93
   },
   {
@@ -337,7 +337,7 @@
    "reliability": 84,
    "price_index": 1.095,
    "matched": 3,
-   "products": 24,
+   "products": 23,
    "score": 84
   },
   {
@@ -377,7 +377,7 @@
    "reliability": 82,
    "price_index": null,
    "matched": 2,
-   "products": 32,
+   "products": 28,
    "score": 82
   },
   {
@@ -416,8 +416,8 @@
    "city": "Salou (Tarragona)",
    "reliability": 86,
    "price_index": 1.134,
-   "matched": 65,
-   "products": 674,
+   "matched": 61,
+   "products": 656,
    "score": 78
   },
   {
@@ -437,7 +437,7 @@
    "reliability": 77,
    "price_index": 1.085,
    "matched": 27,
-   "products": 70,
+   "products": 69,
    "score": 78
   },
   {
@@ -517,7 +517,7 @@
    "reliability": 80,
    "price_index": 1.127,
    "matched": 41,
-   "products": 430,
+   "products": 428,
    "score": 75
   },
   {
@@ -576,7 +576,7 @@
    "city": "Madrid",
    "reliability": 81,
    "price_index": 1.182,
-   "matched": 88,
+   "matched": 87,
    "products": 247,
    "score": 70
   },
@@ -621,6 +621,26 @@
    "score": 67
   },
   {
+   "id": "candycards",
+   "name": "CandyCards",
+   "url": "https://candycards.eu",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "Envía desde Irlanda a toda Europa (UE, sin aduanas) en 3-5 días laborables; envío gratis desde 200 €.",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 82,
+    "url": "https://es.trustpilot.com/review/candycards.eu"
+   },
+   "country": "IE",
+   "city": "Dublín",
+   "reliability": 82,
+   "price_index": 1.304,
+   "matched": 63,
+   "products": 334,
+   "score": 59
+  },
+  {
    "id": "pokegeek",
    "name": "Poke-Geek",
    "url": "https://www.poke-geek.fr",
@@ -637,27 +657,7 @@
    "reliability": 84,
    "price_index": 1.328,
    "matched": 8,
-   "products": 311,
-   "score": 58
-  },
-  {
-   "id": "candycards",
-   "name": "CandyCards",
-   "url": "https://candycards.eu",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "Envía desde Irlanda a toda Europa (UE, sin aduanas) en 3-5 días laborables; envío gratis desde 200 €.",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 82,
-    "url": "https://es.trustpilot.com/review/candycards.eu"
-   },
-   "country": "IE",
-   "city": "Dublín",
-   "reliability": 82,
-   "price_index": 1.307,
-   "matched": 64,
-   "products": 352,
+   "products": 310,
    "score": 58
   },
   {
