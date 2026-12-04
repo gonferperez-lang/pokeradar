@@ -3,7 +3,7 @@
   "pokemoncenter": {
    "seeded": true,
    "seeded_at": "2026-11-02T11:39:43+00:00",
-   "last_ok": "2026-12-04T11:49:36+00:00",
+   "last_ok": "2026-12-04T12:04:39+00:00",
    "cfg": "2ed62ade48"
   },
   "cardzone": {
@@ -46,7 +46,7 @@
    "seeded": true,
    "seeded_at": "2026-11-02T11:40:12+00:00",
    "cfg": "7bd13d7aa7",
-   "last_ok": "2026-12-04T11:49:36+00:00"
+   "last_ok": "2026-12-04T12:04:39+00:00"
   },
   "unsobremas": {
    "seeded": true,
@@ -61,13 +61,16 @@
    "seeded": true,
    "seeded_at": "2026-11-02T11:40:33+00:00",
    "last_ok": "2026-12-04T11:34:24+00:00",
-   "cfg": "9c6d1f31a1"
+   "cfg": "9c6d1f31a1",
+   "fails": 1,
+   "retry_after": "2026-12-04T13:04:39+00:00",
+   "reason": "bloqueo anti-bots"
   },
   "noticias": {
    "seeded": true,
    "seeded_at": "2026-11-02T11:55:11+00:00",
    "cfg": "e3be158657",
-   "last_ok": "2026-12-04T11:49:51+00:00"
+   "last_ok": "2026-12-04T12:04:56+00:00"
   },
   "amazon": {},
   "sunnystore": {
@@ -136,14 +139,14 @@
   "gracianocards": {
    "seeded": true,
    "seeded_at": "2026-11-02T13:02:47+00:00",
-   "last_ok": "2026-12-04T11:34:24+00:00",
+   "last_ok": "2026-12-04T12:04:39+00:00",
    "cfg": "a12c42799d"
   },
   "pokewoke": {
    "seeded": true,
    "seeded_at": "2026-11-02T13:02:47+00:00",
    "cfg": "4c3f42ded0",
-   "last_ok": "2026-12-04T11:49:36+00:00"
+   "last_ok": "2026-12-04T12:04:39+00:00"
   },
   "monsterscollectors": {
    "seeded": true,
@@ -158,7 +161,7 @@
    "seeded": true,
    "seeded_at": "2026-11-02T13:02:47+00:00",
    "cfg": "3b97ac9249",
-   "last_ok": "2026-12-04T11:49:36+00:00"
+   "last_ok": "2026-12-04T12:04:39+00:00"
   },
   "ruta151": {
    "retry_after": "2026-12-04T14:04:07+00:00",
@@ -187,61 +190,61 @@
    "seeded": true,
    "seeded_at": "2026-11-02T13:02:47+00:00",
    "cfg": "a26d28cf47",
-   "last_ok": "2026-12-04T11:49:36+00:00"
+   "last_ok": "2026-12-04T12:04:41+00:00"
   },
   "bescards": {
    "seeded": true,
    "seeded_at": "2026-11-02T13:02:47+00:00",
    "cfg": "b111b4c635",
-   "last_ok": "2026-12-04T11:49:36+00:00"
+   "last_ok": "2026-12-04T12:04:41+00:00"
   },
   "dracaugames": {
    "seeded": true,
    "seeded_at": "2026-11-02T13:02:47+00:00",
    "cfg": "df50e162c1",
-   "last_ok": "2026-12-04T11:49:39+00:00"
+   "last_ok": "2026-12-04T12:04:49+00:00"
   },
   "pikamon": {
    "seeded": true,
    "seeded_at": "2026-11-02T13:02:47+00:00",
    "cfg": "c622333411",
-   "last_ok": "2026-12-04T11:49:44+00:00"
+   "last_ok": "2026-12-04T12:04:49+00:00"
   },
   "otakura": {
    "seeded": true,
    "seeded_at": "2026-11-02T13:02:47+00:00",
    "cfg": "f4ec32b45c",
-   "last_ok": "2026-12-04T11:49:45+00:00"
+   "last_ok": "2026-12-04T12:04:51+00:00"
   },
   "pokegeek": {
    "seeded": true,
    "seeded_at": "2026-11-02T13:02:47+00:00",
    "cfg": "7b85dca0c8",
-   "last_ok": "2026-12-04T11:49:45+00:00"
+   "last_ok": "2026-12-04T12:04:52+00:00"
   },
   "cardcosmos": {
    "seeded": true,
    "seeded_at": "2026-11-02T13:02:47+00:00",
    "cfg": "2f6ff2a09f",
-   "last_ok": "2026-12-04T11:49:47+00:00"
+   "last_ok": "2026-12-04T12:04:52+00:00"
   },
   "cardverse": {
    "seeded": true,
    "seeded_at": "2026-11-02T13:02:47+00:00",
    "cfg": "0f3a900490",
-   "last_ok": "2026-12-04T11:49:49+00:00"
+   "last_ok": "2026-12-04T12:04:52+00:00"
   },
   "universecards": {
    "seeded": true,
    "seeded_at": "2026-11-02T13:02:47+00:00",
    "cfg": "09fee258d5",
-   "last_ok": "2026-12-04T11:49:49+00:00"
+   "last_ok": "2026-12-04T12:04:55+00:00"
   },
   "templarsarena": {
    "seeded": true,
    "seeded_at": "2026-11-02T13:02:47+00:00",
    "cfg": "96eb5d37c0",
-   "last_ok": "2026-12-04T11:49:49+00:00"
+   "last_ok": "2026-12-04T12:04:55+00:00"
   },
   "universetcg": {
    "last_ok": "2026-12-04T11:04:24+00:00",
