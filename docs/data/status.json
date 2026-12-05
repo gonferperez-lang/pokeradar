@@ -1,11 +1,11 @@
 {
  "version": "1.0.0",
- "generated": "2026-12-05T01:59:15+00:00",
+ "generated": "2026-12-05T02:14:48+00:00",
  "stores": [
   {
    "id": "amazon",
    "name": "Amazon.es",
-   "at": "2026-12-05T01:58:36+00:00",
+   "at": "2026-12-05T02:13:53+00:00",
    "status": "skipped",
    "message": "sin credenciales de Amazon Creators API (opcional)",
    "seconds": 0.0
@@ -13,7 +13,7 @@
   {
    "id": "pokemoncenter",
    "name": "Pokémon Center",
-   "at": "2026-12-05T01:58:36+00:00",
+   "at": "2026-12-05T02:13:53+00:00",
    "status": "ok",
    "items": 0,
    "seconds": 2.2,
@@ -22,16 +22,16 @@
   {
    "id": "cardzone",
    "name": "CardZone",
-   "at": "2026-12-05T01:58:36+00:00",
+   "at": "2026-12-05T02:13:53+00:00",
    "status": "ok",
    "items": 277,
-   "seconds": 12.3,
+   "seconds": 12.1,
    "events": 0
   },
   {
    "id": "pokemillon",
    "name": "Pokemillon",
-   "at": "2026-12-05T01:58:36+00:00",
+   "at": "2026-12-05T02:13:53+00:00",
    "status": "ok",
    "items": 571,
    "seconds": 12.2,
@@ -40,42 +40,43 @@
   {
    "id": "latiendadelascartas",
    "name": "La Tienda de las Cartas",
-   "at": "2026-12-05T01:58:36+00:00",
+   "at": "2026-12-05T02:13:53+00:00",
    "status": "ok",
    "items": 419,
-   "seconds": 12.2,
+   "seconds": 12.1,
    "events": 0
   },
   {
    "id": "cartadia",
    "name": "Cartadia",
-   "at": "2026-12-05T01:58:36+00:00",
+   "at": "2026-12-05T02:13:53+00:00",
    "status": "ok",
    "items": 38,
-   "seconds": 2.7,
+   "seconds": 2.2,
    "events": 0
   },
   {
    "id": "thepokeshop",
    "name": "The Poke Shop",
-   "at": "2026-12-05T01:58:36+00:00",
-   "status": "blocked",
-   "until": "2026-12-05T02:13:08+00:00",
-   "message": "En pausa hasta las 03:13: la tienda limita el acceso automático (bloqueo anti-bots). Se reintenta solo."
+   "at": "2026-12-05T02:13:53+00:00",
+   "status": "ok",
+   "items": 172,
+   "seconds": 14.7,
+   "events": 0
   },
   {
    "id": "unsobremas",
    "name": "UNSOBREMAS",
-   "at": "2026-12-05T01:58:36+00:00",
+   "at": "2026-12-05T02:13:56+00:00",
    "status": "ok",
    "items": 275,
-   "seconds": 2.6,
+   "seconds": 2.3,
    "events": 0
   },
   {
    "id": "flashstore",
    "name": "Flash Store",
-   "at": "2026-12-05T01:58:38+00:00",
+   "at": "2026-12-05T02:13:56+00:00",
    "status": "blocked",
    "until": "2026-12-05T03:43:25+00:00",
    "message": "En pausa hasta las 04:43: la tienda limita el acceso automático (bloqueo anti-bots). Se reintenta solo."
@@ -83,16 +84,16 @@
   {
    "id": "sunnystore",
    "name": "SunnyStore",
-   "at": "2026-12-05T01:58:38+00:00",
+   "at": "2026-12-05T02:13:56+00:00",
    "status": "ok",
    "items": 431,
-   "seconds": 10.2,
+   "seconds": 10.1,
    "events": 0
   },
   {
    "id": "elduelista",
    "name": "El Duelista",
-   "at": "2026-12-05T01:58:39+00:00",
+   "at": "2026-12-05T02:13:58+00:00",
    "status": "ok",
    "items": 66,
    "seconds": 2.3,
@@ -101,69 +102,70 @@
   {
    "id": "todohits",
    "name": "TodoHits",
-   "at": "2026-12-05T01:58:39+00:00",
+   "at": "2026-12-05T02:14:00+00:00",
    "status": "ok",
    "items": 842,
-   "seconds": 8.3,
+   "seconds": 8.4,
    "events": 0
   },
   {
    "id": "jjcollection",
    "name": "JJCOLLECTION",
-   "at": "2026-12-05T01:58:41+00:00",
+   "at": "2026-12-05T02:14:05+00:00",
    "status": "ok",
    "items": 177,
-   "seconds": 8.2,
+   "seconds": 8.1,
    "events": 0
   },
   {
    "id": "kadoplay",
    "name": "Kadoplay",
-   "at": "2026-12-05T01:58:47+00:00",
+   "at": "2026-12-05T02:14:05+00:00",
    "status": "ok",
    "items": 247,
-   "seconds": 4.3,
+   "seconds": 4.1,
    "events": 0
   },
   {
    "id": "tigercards",
    "name": "Tiger Cards",
-   "at": "2026-12-05T01:58:48+00:00",
+   "at": "2026-12-05T02:14:06+00:00",
    "status": "ok",
    "items": 177,
-   "seconds": 2.2,
+   "seconds": 2.3,
    "events": 0
   },
   {
    "id": "elbazartcg",
    "name": "El Bazar TCG",
-   "at": "2026-12-05T01:58:48+00:00",
+   "at": "2026-12-05T02:14:06+00:00",
    "status": "ok",
    "items": 61,
-   "seconds": 2.3,
+   "seconds": 2.2,
    "events": 0
   },
   {
    "id": "gracianocards",
    "name": "Graciano Cards",
-   "at": "2026-12-05T01:43:38+00:00",
-   "status": "ok",
-   "items": 146,
-   "events": 0,
-   "message": "Se consulta cada 30 min para no saturarla"
+   "at": "2026-12-05T02:14:08+00:00",
+   "status": "blocked",
+   "message": "En pausa hasta las 04:13: la tienda limita el acceso automático (bloqueo anti-bots). Se reintenta solo. Detalle: Respuesta no-JSON (posible protección anti-bot) en https://gracianocards.com/wp-json/wc/store/v1/products?per_page=100&page=1&orderby=date&order=desc",
+   "seconds": 2.0,
+   "until": "2026-12-05T03:13:53+00:00"
   },
   {
    "id": "pokewoke",
    "name": "Pokewoke",
-   "at": "2026-12-05T01:58:48+00:00",
-   "status": "blocked",
-   "until": "2026-12-05T02:13:08+00:00",
-   "message": "En pausa hasta las 03:13: la tienda limita el acceso automático (bloqueo anti-bots). Se reintenta solo."
+   "at": "2026-12-05T02:14:08+00:00",
+   "status": "ok",
+   "items": 48,
+   "seconds": 12.8,
+   "events": 0
   },
   {
    "id": "monsterscollectors",
    "name": "Monsters Collectors",
-   "at": "2026-12-05T01:58:48+00:00",
+   "at": "2026-12-05T02:14:08+00:00",
    "status": "blocked",
    "until": "2026-12-05T12:43:02+00:00",
    "message": "En pausa hasta las 13:43: la tienda limita el acceso automático (bloqueo anti-bots). Se reintenta solo."
@@ -171,23 +173,25 @@
   {
    "id": "reinodecartas",
    "name": "Reino de Cartas",
-   "at": "2026-12-05T01:58:48+00:00",
-   "status": "blocked",
-   "until": "2026-12-05T02:13:08+00:00",
-   "message": "En pausa hasta las 03:13: la tienda limita el acceso automático (bloqueo anti-bots). Se reintenta solo."
+   "at": "2026-12-05T02:14:08+00:00",
+   "status": "ok",
+   "items": 65,
+   "seconds": 12.9,
+   "events": 0
   },
   {
    "id": "ruta151",
    "name": "Ruta 151",
-   "at": "2026-12-05T01:58:48+00:00",
+   "at": "2026-12-05T02:14:08+00:00",
    "status": "blocked",
-   "until": "2026-12-05T02:12:05+00:00",
-   "message": "En pausa hasta las 03:12: la tienda limita el acceso automático (demasiadas peticiones). Se reintenta solo."
+   "message": "En pausa hasta las 06:13: la tienda limita el acceso automático (demasiadas peticiones). Se reintenta solo. Detalle: HTTP 429 (demasiadas peticiones) en https://ruta151.es/wp-json/wc/store/v1/products?per_page=50&page=1&orderby=date&order=desc",
+   "seconds": 33.0,
+   "until": "2026-12-05T05:13:53+00:00"
   },
   {
    "id": "universetcg",
    "name": "Universe TCG",
-   "at": "2026-12-05T01:58:48+00:00",
+   "at": "2026-12-05T02:14:10+00:00",
    "status": "ok",
    "items": 2,
    "seconds": 6.1,
@@ -196,7 +200,7 @@
   {
    "id": "beamcardshop",
    "name": "Beam Card Shop",
-   "at": "2026-12-05T01:58:48+00:00",
+   "at": "2026-12-05T02:14:10+00:00",
    "status": "ok",
    "items": 158,
    "seconds": 8.1,
@@ -205,79 +209,79 @@
   {
    "id": "baruzcard",
    "name": "BaruzCard",
-   "at": "2026-12-05T01:58:49+00:00",
+   "at": "2026-12-05T02:14:14+00:00",
    "status": "ok",
    "items": 98,
-   "seconds": 2.4,
+   "seconds": 2.3,
    "events": 0
   },
   {
    "id": "hikaru",
    "name": "Hikaru Distribution",
-   "at": "2026-12-05T01:58:50+00:00",
+   "at": "2026-12-05T02:14:16+00:00",
    "status": "ok",
    "items": 149,
-   "seconds": 8.2,
+   "seconds": 8.1,
    "events": 0
   },
   {
    "id": "bescards",
    "name": "Bescards",
-   "at": "2026-12-05T01:58:51+00:00",
+   "at": "2026-12-05T02:14:16+00:00",
    "status": "ok",
    "items": 218,
-   "seconds": 8.2,
+   "seconds": 8.1,
    "events": 0
   },
   {
    "id": "dracaugames",
    "name": "Dracau Games",
-   "at": "2026-12-05T01:58:51+00:00",
+   "at": "2026-12-05T02:14:18+00:00",
    "status": "ok",
    "items": 155,
-   "seconds": 6.6,
+   "seconds": 6.1,
    "events": 0
   },
   {
    "id": "pikamon",
    "name": "Pikamon",
-   "at": "2026-12-05T01:58:51+00:00",
+   "at": "2026-12-05T02:14:21+00:00",
    "status": "ok",
    "items": 262,
-   "seconds": 2.4,
+   "seconds": 2.2,
    "events": 0
   },
   {
    "id": "otakura",
    "name": "Otakura",
-   "at": "2026-12-05T01:58:54+00:00",
+   "at": "2026-12-05T02:14:21+00:00",
    "status": "ok",
    "items": 112,
-   "seconds": 4.2,
+   "seconds": 4.1,
    "events": 0
   },
   {
    "id": "pokegeek",
    "name": "Poke-Geek",
-   "at": "2026-12-05T01:58:54+00:00",
+   "at": "2026-12-05T02:14:23+00:00",
    "status": "ok",
    "items": 256,
-   "seconds": 12.2,
+   "seconds": 12.1,
    "events": 0
   },
   {
    "id": "cardcosmos",
    "name": "CardCosmos",
-   "at": "2026-12-05T01:58:57+00:00",
+   "at": "2026-12-05T02:14:24+00:00",
    "status": "ok",
    "items": 231,
-   "seconds": 12.5,
+   "seconds": 12.1,
    "events": 0
   },
   {
    "id": "cardverse",
    "name": "Cardverse",
-   "at": "2026-12-05T01:58:58+00:00",
+   "at": "2026-12-05T02:14:24+00:00",
    "status": "ok",
    "items": 12,
    "seconds": 2.2,
@@ -286,25 +290,25 @@
   {
    "id": "universecards",
    "name": "Universe Cards",
-   "at": "2026-12-05T01:58:58+00:00",
+   "at": "2026-12-05T02:14:24+00:00",
    "status": "ok",
    "items": 66,
-   "seconds": 2.2,
+   "seconds": 2.3,
    "events": 0
   },
   {
    "id": "templarsarena",
    "name": "Templars Arena",
-   "at": "2026-12-05T01:58:59+00:00",
+   "at": "2026-12-05T02:14:25+00:00",
    "status": "ok",
    "items": 60,
-   "seconds": 8.2,
+   "seconds": 8.1,
    "events": 0
   },
   {
    "id": "candycards",
    "name": "CandyCards",
-   "at": "2026-12-05T01:58:59+00:00",
+   "at": "2026-12-05T02:14:26+00:00",
    "status": "blocked",
    "until": "2026-12-05T11:57:31+00:00",
    "message": "En pausa hasta las 12:57: la tienda limita el acceso automático (bloqueo anti-bots). Se reintenta solo."
@@ -312,10 +316,10 @@
   {
    "id": "noticias",
    "name": "Noticias TCG",
-   "at": "2026-12-05T01:58:59+00:00",
+   "at": "2026-12-05T02:14:26+00:00",
    "status": "ok",
    "items": 8,
-   "seconds": 0.4,
+   "seconds": 0.1,
    "events": 0
   }
  ],
@@ -357,6 +361,10 @@
   }
  ],
  "history": [
+  {
+   "at": "2026-12-05T02:14:48+00:00",
+   "by": "reloj"
+  },
   {
    "at": "2026-12-05T01:59:15+00:00",
    "by": "reloj"
@@ -447,10 +455,6 @@
   },
   {
    "at": "2026-12-04T20:26:12+00:00",
-   "by": "reloj"
-  },
-  {
-   "at": "2026-12-04T20:11:21+00:00",
    "by": "reloj"
   }
  ]
