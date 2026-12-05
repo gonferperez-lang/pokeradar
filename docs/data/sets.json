@@ -2031,7 +2031,7 @@
    "ev_pack": null,
    "sealed": {},
    "rarities": {},
-   "meta_checked": "2026-12-05T22:25:16+00:00"
+   "meta_checked": "2026-12-05T22:40:26+00:00"
   },
   "sv07": {
    "name": "Stellar Crown",
@@ -3568,27 +3568,27 @@
   },
   "sm3.5": {
    "name": "Shining Legends",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:27+00:00",
    "cm_expansion": 1842,
    "top": [
     {
      "name": "Mewtwo GX",
-     "price": 539.84,
+     "price": 478.42,
      "r": "UR"
     },
     {
      "name": "Shining Rayquaza",
-     "price": 175.11,
+     "price": 194.68,
      "r": "UR"
     },
     {
      "name": "Shining Mew",
-     "price": 129.43,
+     "price": 120.68,
      "r": "UR"
     },
     {
      "name": "Raichu GX",
-     "price": 44.3,
+     "price": 44.56,
      "r": "UR"
     },
     {
@@ -3598,14 +3598,14 @@
     },
     {
      "name": "Shining Arceus",
-     "price": 34.38,
+     "price": 32.25,
      "r": "UR"
     }
    ],
-   "ev_pack": 6.69,
+   "ev_pack": 6.36,
    "sealed": {
-    "etb": 885.91,
-    "sobre": 48.56
+    "etb": 961.47,
+    "sobre": 47.42
    },
    "rarities": {
     "ultra rare": [
@@ -3629,13 +3629,18 @@
   },
   "sm1": {
    "name": "Sun & Moon",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:27+00:00",
    "cm_expansion": 1745,
    "top": [
     {
      "name": "Online Code Card (Booster)",
      "price": 104.14,
      "r": ""
+    },
+    {
+     "name": "Espeon GX",
+     "price": 69.84,
+     "r": "UR"
     },
     {
      "name": "Psyduck",
@@ -3653,20 +3658,15 @@
      "r": ""
     },
     {
-     "name": "Lunala GX",
-     "price": 33.0,
+     "name": "Umbreon GX",
+     "price": 33.83,
      "r": "UR"
-    },
-    {
-     "name": "Ultra Ball",
-     "price": 32.24,
-     "r": ""
     }
    ],
-   "ev_pack": 1.27,
+   "ev_pack": 1.46,
    "sealed": {
     "display": 923.18,
-    "sobre": 22.1,
+    "sobre": 22.34,
     "blister3": 97.79
    },
    "rarities": {
@@ -3702,7 +3702,7 @@
   },
   "swsh1": {
    "name": "Sword & Shield",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:27+00:00",
    "cm_expansion": 2921,
    "top": [
     {
@@ -3711,35 +3711,35 @@
      "r": ""
     },
     {
-     "name": "Pikachu",
-     "price": 39.1,
-     "r": ""
-    },
-    {
-     "name": "Marnie",
-     "price": 33.86,
+     "name": "Zacian V",
+     "price": 39.74,
      "r": "UR"
     },
     {
-     "name": "Zacian V",
-     "price": 28.99,
+     "name": "Marnie",
+     "price": 34.01,
+     "r": "UR"
+    },
+    {
+     "name": "Pikachu",
+     "price": 33.51,
+     "r": ""
+    },
+    {
+     "name": "Zamazenta V",
+     "price": 33.14,
      "r": "UR"
     },
     {
      "name": "Snorlax V",
-     "price": 26.08,
-     "r": "UR"
-    },
-    {
-     "name": "Zamazenta V",
-     "price": 22.03,
+     "price": 21.54,
      "r": "UR"
     }
    ],
-   "ev_pack": 1.18,
+   "ev_pack": 1.26,
    "sealed": {
-    "display": 466.14,
-    "sobre": 11.09,
+    "display": 438.74,
+    "sobre": 10.65,
     "blister3": 42.24
    },
    "rarities": {
@@ -3768,13 +3768,18 @@
   },
   "swsh12": {
    "name": "Silver Tempest",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:27+00:00",
    "cm_expansion": 5142,
    "top": [
     {
      "name": "Lugia V",
-     "price": 415.32,
+     "price": 466.96,
      "r": "UR"
+    },
+    {
+     "name": "Rayquaza VMAX",
+     "price": 116.79,
+     "r": ""
     },
     {
      "name": "Dragonite",
@@ -3782,33 +3787,28 @@
      "r": ""
     },
     {
-     "name": "Rayquaza VMAX",
-     "price": 108.78,
-     "r": ""
-    },
-    {
      "name": "Blaziken VMAX",
-     "price": 30.14,
+     "price": 29.41,
      "r": ""
     },
     {
      "name": "Unown V",
-     "price": 28.72,
+     "price": 29.37,
      "r": "UR"
     },
     {
-     "name": "Lugia VSTAR",
-     "price": 27.82,
+     "name": "Blaziken V",
+     "price": 27.77,
      "r": ""
     }
    ],
-   "ev_pack": 1.98,
+   "ev_pack": 2.14,
    "sealed": {
-    "sobre": 9.78,
-    "display": 441.11,
-    "bundle": 187.09,
-    "blister3": 41.95,
-    "etb": 139.26
+    "sobre": 10.0,
+    "display": 429.49,
+    "bundle": 167.29,
+    "blister3": 42.38,
+    "etb": 138.5
    },
    "rarities": {
     "ultra rare": [
@@ -3846,7 +3846,7 @@
   },
   "swsh6": {
    "name": "Chilling Reign",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:27+00:00",
    "cm_expansion": 4174,
    "top": [
     {
@@ -3856,34 +3856,34 @@
     },
     {
      "name": "Galarian Moltres V",
-     "price": 232.71,
+     "price": 244.25,
      "r": "UR"
     },
     {
      "name": "Zeraora V",
-     "price": 119.8,
+     "price": 111.78,
      "r": "UR"
     },
     {
      "name": "Galarian Slowking V",
-     "price": 91.72,
+     "price": 89.86,
      "r": "UR"
     },
     {
      "name": "Snorlax",
-     "price": 84.91,
+     "price": 80.75,
      "r": ""
     },
     {
      "name": "Shadow Rider Calyrex VMAX",
-     "price": 66.75,
+     "price": 69.06,
      "r": ""
     }
    ],
-   "ev_pack": 2.07,
+   "ev_pack": 2.09,
    "sealed": {
-    "display": 415.11,
-    "sobre": 8.55,
+    "display": 407.69,
+    "sobre": 8.57,
     "blister3": 101.41
    },
    "rarities": {
@@ -3935,12 +3935,12 @@
   },
   "sm11": {
    "name": "Unified Minds",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:27+00:00",
    "cm_expansion": 2487,
    "top": [
     {
      "name": "Mewtwo & Mew GX",
-     "price": 350.38,
+     "price": 326.37,
      "r": "UR"
     },
     {
@@ -3955,7 +3955,7 @@
     },
     {
      "name": "Misty's Favor",
-     "price": 169.98,
+     "price": 196.97,
      "r": "UR"
     },
     {
@@ -3965,14 +3965,14 @@
     },
     {
      "name": "Dragonite GX",
-     "price": 92.17,
+     "price": 86.09,
      "r": "UR"
     }
    ],
-   "ev_pack": 4.62,
+   "ev_pack": 4.65,
    "sealed": {
     "display": 3036.23,
-    "sobre": 67.97,
+    "sobre": 62.58,
     "etb": 1773.92,
     "blister3": 189.72
    },
@@ -4026,7 +4026,7 @@
   },
   "sm10": {
    "name": "Unbroken Bonds",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:27+00:00",
    "cm_expansion": 2437,
    "top": [
     {
@@ -4041,12 +4041,12 @@
     },
     {
      "name": "Reshiram & Charizard GX",
-     "price": 238.94,
+     "price": 232.08,
      "r": "UR"
     },
     {
      "name": "Marshadow & Machamp GX",
-     "price": 199.16,
+     "price": 177.82,
      "r": "UR"
     },
     {
@@ -4060,10 +4060,10 @@
      "r": "UR"
     }
    ],
-   "ev_pack": 6.12,
+   "ev_pack": 6.02,
    "sealed": {
     "etb": 1160.18,
-    "display": 3268.18,
+    "display": 3216.33,
     "sobre": 101.07,
     "blister3": 196.0
    },
@@ -4115,17 +4115,17 @@
   },
   "sm7": {
    "name": "Celestial Storm",
-   "updated": "2026-12-04T22:27:25+00:00",
+   "updated": "2026-12-05T22:40:28+00:00",
    "cm_expansion": 2320,
    "top": [
     {
      "name": "Rayquaza GX",
-     "price": 218.94,
+     "price": 117.0,
      "r": "UR"
     },
     {
      "name": "Lisia",
-     "price": 122.21,
+     "price": 114.41,
      "r": "UR"
     },
     {
@@ -4135,25 +4135,25 @@
     },
     {
      "name": "Articuno GX",
-     "price": 58.09,
+     "price": 55.94,
      "r": "UR"
-    },
-    {
-     "name": "Latios ◇",
-     "price": 56.86,
-     "r": ""
     },
     {
      "name": "TV Reporter",
-     "price": 46.07,
+     "price": 49.49,
+     "r": "UR"
+    },
+    {
+     "name": "Tate & Liza",
+     "price": 44.78,
      "r": "UR"
     }
    ],
-   "ev_pack": 3.1,
+   "ev_pack": 2.82,
    "sealed": {
     "etb": 1657.0,
     "display": 2122.23,
-    "sobre": 73.02,
+    "sobre": 72.24,
     "blister3": 174.3
    },
    "rarities": {
@@ -4194,12 +4194,12 @@
   },
   "ex9": {
    "name": "Emerald",
-   "updated": "2026-12-04T22:27:25+00:00",
+   "updated": "2026-12-05T22:40:29+00:00",
    "cm_expansion": 4029,
    "top": [
     {
      "name": "MRayquaza EX",
-     "price": 786.36,
+     "price": 832.63,
      "r": ""
     },
     {
@@ -4208,13 +4208,13 @@
      "r": ""
     },
     {
-     "name": "Winona",
-     "price": 211.09,
+     "name": "Rayquaza EX",
+     "price": 189.31,
      "r": ""
     },
     {
-     "name": "Rayquaza EX",
-     "price": 189.31,
+     "name": "Winona",
+     "price": 164.0,
      "r": ""
     },
     {
@@ -4231,49 +4231,49 @@
    "ev_pack": null,
    "sealed": {},
    "rarities": {},
-   "meta_checked": "2026-12-05T22:25:17+00:00"
+   "meta_checked": "2026-12-05T22:40:29+00:00"
   },
   "swsh7": {
    "name": "Evolving Skies",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:27+00:00",
    "cm_expansion": 4328,
    "top": [
     {
      "name": "Umbreon VMAX",
-     "price": 1934.0,
+     "price": 1865.08,
      "r": ""
     },
     {
      "name": "Rayquaza VMAX",
-     "price": 990.78,
+     "price": 880.92,
      "r": ""
     },
     {
      "name": "Rayquaza V",
-     "price": 494.34,
+     "price": 425.75,
      "r": "UR"
     },
     {
      "name": "Umbreon V",
-     "price": 415.52,
+     "price": 392.33,
      "r": "UR"
     },
     {
      "name": "Dragonite V",
-     "price": 328.84,
+     "price": 324.04,
      "r": "UR"
     },
     {
      "name": "Leafeon VMAX",
-     "price": 285.62,
+     "price": 276.16,
      "r": ""
     }
    ],
-   "ev_pack": 4.44,
+   "ev_pack": 4.31,
    "sealed": {
-    "sobre": 34.49,
-    "display": 2090.18,
-    "blister3": 215.94
+    "sobre": 33.21,
+    "display": 2026.15,
+    "blister3": 213.91
    },
    "rarities": {
     "ultra rare": [
@@ -4323,7 +4323,7 @@
   },
   "xy8": {
    "name": "BREAKthrough",
-   "updated": "2026-12-04T22:27:25+00:00",
+   "updated": "2026-12-05T22:40:28+00:00",
    "cm_expansion": 1678,
    "top": [
     {
@@ -4342,24 +4342,24 @@
      "r": ""
     },
     {
-     "name": "MGlalie EX",
-     "price": 40.59,
-     "r": ""
-    },
-    {
      "name": "Gengar",
-     "price": 36.21,
+     "price": 42.78,
      "r": ""
     },
     {
      "name": "Houndoom EX",
-     "price": 34.95,
+     "price": 41.37,
      "r": "UR"
+    },
+    {
+     "name": "MGlalie EX",
+     "price": 40.68,
+     "r": ""
     }
    ],
-   "ev_pack": 3.93,
+   "ev_pack": 3.94,
    "sealed": {
-    "sobre": 76.6,
+    "sobre": 82.94,
     "display": 2965.03,
     "blister3": 97.25
    },
@@ -4397,17 +4397,17 @@
   },
   "xy11": {
    "name": "Steam Siege",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:28+00:00",
    "cm_expansion": 1716,
    "top": [
     {
      "name": "Gardevoir EX",
-     "price": 102.65,
+     "price": 91.92,
      "r": "UR"
     },
     {
      "name": "MGardevoir EX",
-     "price": 69.63,
+     "price": 63.11,
      "r": ""
     },
     {
@@ -4417,26 +4417,26 @@
     },
     {
      "name": "Volcanion EX",
-     "price": 61.28,
+     "price": 55.85,
+     "r": "UR"
+    },
+    {
+     "name": "Steelix EX",
+     "price": 21.85,
      "r": "UR"
     },
     {
      "name": "Magearna EX",
-     "price": 28.18,
+     "price": 21.53,
      "r": "UR"
-    },
-    {
-     "name": "MSteelix EX",
-     "price": 22.34,
-     "r": ""
     }
    ],
-   "ev_pack": 1.6,
+   "ev_pack": 1.5,
    "sealed": {
-    "sobre": 36.33,
+    "sobre": 36.9,
     "display": 1758.8,
     "etb": 1698.08,
-    "blister3": 136.69
+    "blister3": 136.28
    },
    "rarities": {
     "ultra rare": [
@@ -4469,12 +4469,12 @@
   },
   "sm3": {
    "name": "Burning Shadows",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:28+00:00",
    "cm_expansion": 1824,
    "top": [
     {
      "name": "Charizard GX",
-     "price": 159.23,
+     "price": 75.47,
      "r": "UR"
     },
     {
@@ -4499,15 +4499,15 @@
     },
     {
      "name": "Darkrai GX",
-     "price": 35.43,
+     "price": 35.86,
      "r": "UR"
     }
    ],
-   "ev_pack": 1.79,
+   "ev_pack": 1.6,
    "sealed": {
     "etb": 411.66,
-    "display": 1092.08,
-    "sobre": 19.76,
+    "display": 1085.15,
+    "sobre": 18.96,
     "blister3": 89.67
    },
    "rarities": {
@@ -4550,12 +4550,12 @@
   },
   "sm5": {
    "name": "Ultra Prism",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:27+00:00",
    "cm_expansion": 2065,
    "top": [
     {
      "name": "Cynthia",
-     "price": 156.59,
+     "price": 173.99,
      "r": "UR"
     },
     {
@@ -4580,14 +4580,14 @@
     },
     {
      "name": "Leafeon GX",
-     "price": 91.28,
+     "price": 85.31,
      "r": "UR"
     }
    ],
-   "ev_pack": 3.12,
+   "ev_pack": 3.17,
    "sealed": {
     "display": 2031.55,
-    "sobre": 24.8,
+    "sobre": 25.53,
     "blister3": 128.3
    },
    "rarities": {
@@ -4625,7 +4625,7 @@
   },
   "sm6": {
    "name": "Forbidden Light",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:27+00:00",
    "cm_expansion": 2075,
    "top": [
     {
@@ -4635,7 +4635,7 @@
     },
     {
      "name": "Palkia GX",
-     "price": 102.32,
+     "price": 92.33,
      "r": "UR"
     },
     {
@@ -4659,11 +4659,11 @@
      "r": "UR"
     }
    ],
-   "ev_pack": 2.85,
+   "ev_pack": 2.82,
    "sealed": {
     "etb": 837.0,
     "display": 2137.5,
-    "sobre": 23.46,
+    "sobre": 20.36,
     "blister3": 68.12
    },
    "rarities": {
@@ -4697,46 +4697,46 @@
   },
   "swsh9": {
    "name": "Brilliant Stars",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:27+00:00",
    "cm_expansion": 4434,
    "top": [
     {
      "name": "Charizard V",
-     "price": 247.38,
+     "price": 235.17,
      "r": "UR"
     },
     {
+     "name": "Mimikyu V",
+     "price": 71.13,
+     "r": ""
+    },
+    {
      "name": "Umbreon V",
-     "price": 74.59,
+     "price": 63.31,
      "r": ""
     },
     {
      "name": "Umbreon VMAX",
-     "price": 65.65,
+     "price": 62.84,
+     "r": ""
+    },
+    {
+     "name": "Mimikyu VMAX",
+     "price": 55.83,
      "r": ""
     },
     {
      "name": "Sylveon V",
-     "price": 54.09,
-     "r": ""
-    },
-    {
-     "name": "Sylveon VMAX",
-     "price": 52.59,
-     "r": ""
-    },
-    {
-     "name": "Mimikyu V",
-     "price": 48.9,
+     "price": 50.68,
      "r": ""
     }
    ],
-   "ev_pack": 1.82,
+   "ev_pack": 1.77,
    "sealed": {
-    "etb": 163.05,
-    "display": 411.65,
-    "sobre": 8.91,
-    "blister3": 61.91
+    "etb": 175.6,
+    "display": 413.83,
+    "sobre": 8.96,
+    "blister3": 54.27
    },
    "rarities": {
     "ultra rare": [
@@ -4769,45 +4769,45 @@
   },
   "swsh5": {
    "name": "Battle Styles",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:27+00:00",
    "cm_expansion": 3675,
    "top": [
     {
      "name": "Tyranitar V",
-     "price": 131.61,
+     "price": 134.04,
      "r": "UR"
     },
     {
      "name": "Rapid Strike Urshifu VMAX",
-     "price": 56.13,
+     "price": 56.15,
      "r": ""
     },
     {
      "name": "Single Strike Urshifu VMAX",
-     "price": 41.89,
+     "price": 41.28,
      "r": ""
     },
     {
      "name": "Empoleon V",
-     "price": 38.22,
+     "price": 40.21,
+     "r": "UR"
+    },
+    {
+     "name": "Mimikyu V",
+     "price": 32.37,
      "r": "UR"
     },
     {
      "name": "Sandaconda",
      "price": 25.1,
      "r": ""
-    },
-    {
-     "name": "Houndoom",
-     "price": 24.15,
-     "r": ""
     }
    ],
-   "ev_pack": 1.39,
+   "ev_pack": 1.44,
    "sealed": {
-    "display": 280.71,
-    "sobre": 8.28,
-    "blister3": 33.38
+    "display": 281.81,
+    "sobre": 8.38,
+    "blister3": 33.61
    },
    "rarities": {
     "ultra rare": [
@@ -4841,45 +4841,45 @@
   },
   "swsh4": {
    "name": "Vivid Voltage",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:27+00:00",
    "cm_expansion": 3484,
    "top": [
     {
      "name": "Pikachu VMAX",
-     "price": 158.45,
+     "price": 136.74,
      "r": ""
     },
     {
      "name": "Pikachu V",
-     "price": 38.71,
+     "price": 38.66,
      "r": "UR"
     },
     {
      "name": "Rayquaza",
-     "price": 31.68,
+     "price": 35.38,
      "r": ""
     },
     {
      "name": "Pokémon Center Lady",
-     "price": 26.36,
+     "price": 25.11,
      "r": "UR"
     },
     {
      "name": "Togekiss VMAX",
-     "price": 15.85,
+     "price": 15.42,
      "r": ""
     },
     {
-     "name": "Celebi",
-     "price": 14.44,
+     "name": "Charizard",
+     "price": 14.39,
      "r": ""
     }
    ],
-   "ev_pack": 0.96,
+   "ev_pack": 0.95,
    "sealed": {
-    "etb": 146.21,
-    "display": 285.86,
-    "sobre": 9.41,
+    "etb": 139.22,
+    "display": 287.1,
+    "sobre": 14.71,
     "blister3": 44.48
    },
    "rarities": {
@@ -4912,32 +4912,32 @@
   },
   "swsh8": {
    "name": "Fusion Strike",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:27+00:00",
    "cm_expansion": 4382,
    "top": [
     {
      "name": "Gengar VMAX",
-     "price": 460.16,
-     "r": ""
-    },
-    {
-     "name": "Mew VMAX",
-     "price": 242.25,
+     "price": 503.45,
      "r": ""
     },
     {
      "name": "Espeon VMAX",
-     "price": 241.65,
+     "price": 235.17,
+     "r": ""
+    },
+    {
+     "name": "Mew VMAX",
+     "price": 200.72,
      "r": ""
     },
     {
      "name": "Mew V",
-     "price": 103.03,
+     "price": 89.71,
      "r": "UR"
     },
     {
      "name": "Celebi V",
-     "price": 75.84,
+     "price": 81.59,
      "r": "UR"
     },
     {
@@ -4946,12 +4946,12 @@
      "r": ""
     }
    ],
-   "ev_pack": 1.41,
+   "ev_pack": 1.37,
    "sealed": {
-    "sobre": 11.67,
-    "display": 817.86,
+    "sobre": 12.72,
+    "display": 830.0,
     "etb": 309.2,
-    "blister3": 74.53
+    "blister3": 73.64
    },
    "rarities": {
     "ultra rare": [
@@ -4983,7 +4983,7 @@
   },
   "ex3": {
    "name": "Dragon",
-   "updated": "2026-12-04T22:27:26+00:00",
+   "updated": "2026-12-05T22:40:29+00:00",
    "cm_expansion": 2351,
    "top": [
     {
@@ -4993,7 +4993,7 @@
     },
     {
      "name": "Salamence GX",
-     "price": 109.51,
+     "price": 98.09,
      "r": ""
     },
     {
@@ -5007,24 +5007,24 @@
      "r": ""
     },
     {
-     "name": "White Kyurem GX",
-     "price": 51.74,
+     "name": "Dragonite GX",
+     "price": 52.0,
      "r": ""
     },
     {
-     "name": "Dragonite GX",
-     "price": 51.41,
+     "name": "White Kyurem GX",
+     "price": 51.74,
      "r": ""
     }
    ],
    "ev_pack": null,
    "sealed": {},
    "rarities": {},
-   "meta_checked": "2026-12-05T22:25:18+00:00"
+   "meta_checked": "2026-12-05T22:40:29+00:00"
   },
   "xy5": {
    "name": "Primal Clash",
-   "updated": "2026-12-04T22:27:25+00:00",
+   "updated": "2026-12-05T22:40:29+00:00",
    "cm_expansion": 1585,
    "top": [
     {
@@ -5034,7 +5034,7 @@
     },
     {
      "name": "Kyogre EX",
-     "price": 219.87,
+     "price": 207.27,
      "r": "UR"
     },
     {
@@ -5044,7 +5044,7 @@
     },
     {
      "name": "Groudon EX",
-     "price": 169.14,
+     "price": 142.78,
      "r": "UR"
     },
     {
@@ -5058,9 +5058,9 @@
      "r": ""
     }
    ],
-   "ev_pack": 4.26,
+   "ev_pack": 4.16,
    "sealed": {
-    "sobre": 128.73,
+    "sobre": 127.56,
     "display": 3605.62,
     "blister3": 104.46
    },
@@ -5102,7 +5102,7 @@
   },
   "xy9": {
    "name": "BREAKpoint",
-   "updated": "2026-12-04T22:27:25+00:00",
+   "updated": "2026-12-05T22:40:29+00:00",
    "cm_expansion": 1687,
    "top": [
     {
@@ -5112,12 +5112,12 @@
     },
     {
      "name": "Gyarados EX",
-     "price": 278.5,
+     "price": 219.49,
      "r": "UR"
     },
     {
      "name": "Espeon EX",
-     "price": 109.63,
+     "price": 89.87,
      "r": "UR"
     },
     {
@@ -5127,20 +5127,20 @@
     },
     {
      "name": "Delinquent",
-     "price": 75.9,
+     "price": 77.49,
      "r": ""
     },
     {
-     "name": "Darkrai EX",
-     "price": 65.82,
+     "name": "Ho-Oh EX",
+     "price": 69.21,
      "r": "UR"
     }
    ],
-   "ev_pack": 3.02,
+   "ev_pack": 2.91,
    "sealed": {
-    "sobre": 87.28,
+    "sobre": 80.52,
     "display": 2919.18,
-    "etb": 1190.6,
+    "etb": 1233.25,
     "blister3": 841.66
    },
    "rarities": {
@@ -5178,12 +5178,12 @@
   },
   "sm2": {
    "name": "Guardians Rising",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:27+00:00",
    "cm_expansion": 1800,
    "top": [
     {
      "name": "Sylveon GX",
-     "price": 70.11,
+     "price": 79.61,
      "r": "UR"
     },
     {
@@ -5193,30 +5193,30 @@
     },
     {
      "name": "Alolan Vulpix",
-     "price": 27.33,
+     "price": 26.78,
      "r": ""
     },
     {
      "name": "Metagross GX",
-     "price": 26.57,
+     "price": 25.3,
      "r": "UR"
     },
     {
-     "name": "Incineroar GX",
-     "price": 21.67,
+     "name": "Decidueye GX",
+     "price": 20.52,
      "r": ""
     },
     {
-     "name": "Decidueye GX",
-     "price": 20.05,
+     "name": "Incineroar GX",
+     "price": 20.49,
      "r": ""
     }
    ],
-   "ev_pack": 1.33,
+   "ev_pack": 1.32,
    "sealed": {
-    "etb": 567.56,
+    "etb": 559.5,
     "display": 1264.04,
-    "sobre": 22.78,
+    "sobre": 22.56,
     "blister3": 74.5
    },
    "rarities": {
@@ -5255,12 +5255,12 @@
   },
   "sm4": {
    "name": "Crimson Invasion",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:27+00:00",
    "cm_expansion": 1843,
    "top": [
     {
      "name": "Gyarados GX",
-     "price": 96.22,
+     "price": 99.37,
      "r": "UR"
     },
     {
@@ -5270,8 +5270,13 @@
     },
     {
      "name": "Lusamine",
-     "price": 25.34,
+     "price": 23.91,
      "r": "UR"
+    },
+    {
+     "name": "Gengar",
+     "price": 18.45,
+     "r": ""
     },
     {
      "name": "Regigigas",
@@ -5280,21 +5285,16 @@
     },
     {
      "name": "Gladion",
-     "price": 15.56,
-     "r": "UR"
-    },
-    {
-     "name": "Olivia",
-     "price": 15.4,
+     "price": 15.32,
      "r": "UR"
     }
    ],
-   "ev_pack": 1.44,
+   "ev_pack": 1.43,
    "sealed": {
     "etb": 265.48,
     "display": 578.23,
-    "sobre": 17.07,
-    "blister3": 63.65
+    "sobre": 16.64,
+    "blister3": 65.22
    },
    "rarities": {
     "ultra rare": [
@@ -5325,7 +5325,7 @@
   },
   "sm7.5": {
    "name": "Dragon Majesty",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:27+00:00",
    "cm_expansion": 2351,
    "top": [
     {
@@ -5335,7 +5335,7 @@
     },
     {
      "name": "Salamence GX",
-     "price": 109.51,
+     "price": 98.09,
      "r": "UR"
     },
     {
@@ -5349,20 +5349,20 @@
      "r": "UR"
     },
     {
-     "name": "White Kyurem GX",
-     "price": 51.74,
+     "name": "Dragonite GX",
+     "price": 52.0,
      "r": "UR"
     },
     {
-     "name": "Dragonite GX",
-     "price": 51.41,
+     "name": "White Kyurem GX",
+     "price": 51.74,
      "r": "UR"
     }
    ],
-   "ev_pack": 3.36,
+   "ev_pack": 3.27,
    "sealed": {
-    "etb": 962.7,
-    "sobre": 38.32
+    "etb": 974.03,
+    "sobre": 71.54
    },
    "rarities": {
     "ultra rare": [
@@ -5386,43 +5386,43 @@
   },
   "base3": {
    "name": "Fossil",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:27+00:00",
    "cm_expansion": 1526,
    "top": [
     {
      "name": "Gengar",
-     "price": 133.11,
-     "r": ""
-    },
-    {
-     "name": "Dragonite",
-     "price": 89.46,
+     "price": 196.27,
      "r": ""
     },
     {
      "name": "Moltres",
-     "price": 66.7,
+     "price": 89.05,
+     "r": ""
+    },
+    {
+     "name": "Dragonite",
+     "price": 87.04,
+     "r": ""
+    },
+    {
+     "name": "Hypno",
+     "price": 56.35,
      "r": ""
     },
     {
      "name": "Kabutops",
-     "price": 66.48,
-     "r": ""
-    },
-    {
-     "name": "Articuno",
-     "price": 39.82,
+     "price": 52.35,
      "r": ""
     },
     {
      "name": "Aerodactyl",
-     "price": 38.87,
+     "price": 48.59,
      "r": ""
     }
    ],
    "ev_pack": null,
    "sealed": {
-    "sobre": 412.7,
+    "sobre": 378.37,
     "display": 9431.9
    },
    "rarities": {},
@@ -5432,7 +5432,7 @@
   },
   "base2": {
    "name": "Jungle",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:27+00:00",
    "cm_expansion": 1525,
    "top": [
     {
@@ -5447,28 +5447,28 @@
     },
     {
      "name": "Flareon",
-     "price": 68.38,
-     "r": ""
-    },
-    {
-     "name": "Snorlax",
-     "price": 48.26,
+     "price": 69.7,
      "r": ""
     },
     {
      "name": "Jolteon",
-     "price": 47.16,
+     "price": 56.47,
+     "r": ""
+    },
+    {
+     "name": "Snorlax",
+     "price": 45.88,
      "r": ""
     },
     {
      "name": "Wigglytuff",
-     "price": 32.59,
+     "price": 37.62,
      "r": ""
     }
    ],
    "ev_pack": null,
    "sealed": {
-    "sobre": 308.11,
+    "sobre": 328.92,
     "display": 10111.7
    },
    "rarities": {},
@@ -5478,37 +5478,37 @@
   },
   "neo2": {
    "name": "Neo Discovery",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:28+00:00",
    "cm_expansion": 1532,
    "top": [
     {
      "name": "Espeon",
-     "price": 173.1,
-     "r": ""
-    },
-    {
-     "name": "Umbreon",
-     "price": 147.83,
+     "price": 125.89,
      "r": ""
     },
     {
      "name": "Tyranitar",
-     "price": 126.6,
+     "price": 115.1,
+     "r": ""
+    },
+    {
+     "name": "Umbreon",
+     "price": 101.23,
      "r": ""
     },
     {
      "name": "Politoed",
-     "price": 47.25,
+     "price": 37.38,
      "r": ""
     },
     {
      "name": "Kabutops",
-     "price": 39.61,
+     "price": 25.92,
      "r": ""
     },
     {
-     "name": "Smeargle",
-     "price": 20.93,
+     "name": "Ursaring",
+     "price": 21.37,
      "r": ""
     }
    ],
@@ -5518,21 +5518,21 @@
     "display": 99.99
    },
    "rarities": {},
-   "meta_checked": "2026-12-05T22:25:17+00:00"
+   "meta_checked": "2026-12-05T22:40:28+00:00"
   },
   "base4": {
    "name": "Base Set 2",
-   "updated": "2026-12-04T22:27:26+00:00",
+   "updated": "2026-12-05T22:40:30+00:00",
    "cm_expansion": 1527,
    "top": [
     {
      "name": "Charizard",
-     "price": 337.13,
+     "price": 298.93,
      "r": ""
     },
     {
      "name": "Venusaur",
-     "price": 123.78,
+     "price": 116.1,
      "r": ""
     },
     {
@@ -5546,27 +5546,27 @@
      "r": ""
     },
     {
-     "name": "Gyarados",
-     "price": 35.11,
+     "name": "Mewtwo",
+     "price": 36.41,
      "r": ""
     },
     {
-     "name": "Zapdos",
-     "price": 33.84,
+     "name": "Hitmonchan",
+     "price": 36.22,
      "r": ""
     }
    ],
    "ev_pack": null,
    "sealed": {
-    "sobre": 468.78,
+    "sobre": 483.11,
     "display": 21669.12
    },
    "rarities": {},
-   "meta_checked": "2026-12-05T22:25:18+00:00"
+   "meta_checked": "2026-12-05T22:40:30+00:00"
   },
   "xy2": {
    "name": "Flashfire",
-   "updated": "2026-12-04T22:27:25+00:00",
+   "updated": "2026-12-05T22:40:29+00:00",
    "cm_expansion": 1583,
    "top": [
     {
@@ -5586,23 +5586,23 @@
     },
     {
      "name": "Blacksmith",
-     "price": 37.18,
+     "price": 42.47,
      "r": ""
     },
     {
-     "name": "Lysandre",
-     "price": 36.35,
+     "name": "Pokémon Center Lady",
+     "price": 37.94,
      "r": "UR"
     },
     {
-     "name": "Toxicroak EX",
-     "price": 30.96,
+     "name": "Lysandre",
+     "price": 36.75,
      "r": "UR"
     }
    ],
-   "ev_pack": 3.05,
+   "ev_pack": 3.15,
    "sealed": {
-    "sobre": 108.45,
+    "sobre": 105.42,
     "display": 4742.92,
     "blister3": 500.0
    },
@@ -5741,7 +5741,7 @@
      "Team Magma's Groudon EX"
     ]
    },
-   "meta_checked": "2026-12-05T22:25:18+00:00"
+   "meta_checked": "2026-12-05T22:40:30+00:00"
   },
   "xy6": {
    "name": "Roaring Skies",
@@ -5897,45 +5897,45 @@
   },
   "swsh3": {
    "name": "Darkness Ablaze",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:28+00:00",
    "cm_expansion": 3199,
    "top": [
     {
      "name": "Charizard VMAX",
-     "price": 34.42,
-     "r": ""
-    },
-    {
-     "name": "Scizor VMAX",
-     "price": 20.5,
+     "price": 31.27,
      "r": ""
     },
     {
      "name": "Salamence VMAX",
-     "price": 19.91,
+     "price": 19.46,
+     "r": ""
+    },
+    {
+     "name": "Scizor VMAX",
+     "price": 19.34,
+     "r": ""
+    },
+    {
+     "name": "Rillaboom",
+     "price": 18.6,
      "r": ""
     },
     {
      "name": "Butterfree VMAX",
-     "price": 17.37,
+     "price": 17.81,
      "r": ""
     },
     {
      "name": "Houndoom V",
-     "price": 12.18,
+     "price": 10.9,
      "r": "UR"
-    },
-    {
-     "name": "Rillaboom",
-     "price": 11.64,
-     "r": ""
     }
    ],
-   "ev_pack": 0.71,
+   "ev_pack": 0.7,
    "sealed": {
-    "etb": 111.99,
-    "display": 363.37,
-    "sobre": 10.75,
+    "etb": 108.1,
+    "display": 354.11,
+    "sobre": 22.87,
     "blister3": 48.85
    },
    "rarities": {
@@ -5961,27 +5961,27 @@
   },
   "sm8": {
    "name": "Lost Thunder",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:28+00:00",
    "cm_expansion": 2370,
    "top": [
     {
      "name": "Lugia GX",
-     "price": 196.12,
+     "price": 177.94,
      "r": "UR"
     },
     {
      "name": "Mimikyu GX",
-     "price": 195.55,
+     "price": 172.18,
      "r": "UR"
     },
     {
      "name": "Professor Elm's Lecture",
-     "price": 141.5,
+     "price": 158.35,
      "r": "UR"
     },
     {
      "name": "Tyranitar GX",
-     "price": 84.82,
+     "price": 79.57,
      "r": "UR"
     },
     {
@@ -5991,15 +5991,15 @@
     },
     {
      "name": "Whitney",
-     "price": 55.63,
+     "price": 52.62,
      "r": "UR"
     }
    ],
-   "ev_pack": 3.65,
+   "ev_pack": 3.57,
    "sealed": {
     "etb": 675.04,
     "display": 2146.09,
-    "sobre": 49.91,
+    "sobre": 49.04,
     "blister3": 101.73
    },
    "rarities": {
@@ -6045,43 +6045,43 @@
   },
   "det1": {
    "name": "Detective Pikachu",
-   "updated": "2026-12-04T22:27:25+00:00",
+   "updated": "2026-12-05T22:40:28+00:00",
    "cm_expansion": 2438,
    "top": [
     {
      "name": "Detective Pikachu",
-     "price": 14.55,
+     "price": 14.14,
      "r": ""
     },
     {
      "name": "Charizard",
-     "price": 11.3,
-     "r": "UR"
-    },
-    {
-     "name": "Ditto",
-     "price": 8.03,
-     "r": "UR"
-    },
-    {
-     "name": "Greninja",
-     "price": 6.4,
+     "price": 11.36,
      "r": "UR"
     },
     {
      "name": "Mewtwo",
-     "price": 5.76,
+     "price": 9.6,
+     "r": "UR"
+    },
+    {
+     "name": "Ditto",
+     "price": 8.92,
+     "r": "UR"
+    },
+    {
+     "name": "Greninja",
+     "price": 7.33,
      "r": "UR"
     },
     {
      "name": "Arcanine",
-     "price": 4.81,
+     "price": 4.67,
      "r": ""
     }
    ],
-   "ev_pack": 0.92,
+   "ev_pack": 1.02,
    "sealed": {
-    "sobre": 28.36
+    "sobre": 27.55
    },
    "rarities": {
     "ultra rare": [
@@ -6097,7 +6097,7 @@
   },
   "ex8": {
    "name": "Deoxys",
-   "updated": "2026-12-04T22:27:25+00:00",
+   "updated": "2026-12-05T22:40:28+00:00",
    "cm_expansion": 1645,
    "top": [
     {
@@ -6119,31 +6119,26 @@
    "ev_pack": null,
    "sealed": {},
    "rarities": {},
-   "meta_checked": "2026-12-05T22:25:17+00:00"
+   "meta_checked": "2026-12-05T22:40:28+00:00"
   },
   "gym2": {
    "name": "Gym Challenge",
-   "updated": "2026-12-04T22:27:25+00:00",
+   "updated": "2026-12-05T22:40:29+00:00",
    "cm_expansion": 1530,
    "top": [
     {
      "name": "Blaine's Charizard",
-     "price": 519.67,
+     "price": 492.08,
      "r": ""
     },
     {
      "name": "Misty's Gyarados",
-     "price": 405.79,
+     "price": 366.04,
      "r": ""
     },
     {
      "name": "Erika's Venusaur",
      "price": 223.83,
-     "r": ""
-    },
-    {
-     "name": "Rocket's Mewtwo",
-     "price": 182.14,
      "r": ""
     },
     {
@@ -6153,7 +6148,12 @@
     },
     {
      "name": "Sabrina's Gengar",
-     "price": 164.51,
+     "price": 137.25,
+     "r": ""
+    },
+    {
+     "name": "Rocket's Mewtwo",
+     "price": 136.35,
      "r": ""
     }
    ],
@@ -6163,7 +6163,7 @@
     "display": 7975.02
    },
    "rarities": {},
-   "meta_checked": "2026-12-05T22:25:17+00:00"
+   "meta_checked": "2026-12-05T22:40:29+00:00"
   },
   "ecard1": {
    "name": "Expedition Base Set",
@@ -6284,46 +6284,46 @@
   },
   "sm9": {
    "name": "Team Up",
-   "updated": "2026-12-04T22:27:24+00:00",
+   "updated": "2026-12-05T22:40:27+00:00",
    "cm_expansion": 2407,
    "top": [
     {
      "name": "Gengar & Mimikyu GX",
-     "price": 1397.4,
+     "price": 1350.95,
      "r": "UR"
     },
     {
      "name": "Latias & Latios GX",
-     "price": 1237.68,
+     "price": 854.91,
      "r": "UR"
     },
     {
      "name": "Magikarp & Wailord GX",
-     "price": 637.92,
+     "price": 709.83,
      "r": "UR"
     },
     {
      "name": "Eevee & Snorlax GX",
-     "price": 259.34,
-     "r": "UR"
-    },
-    {
-     "name": "Celebi & Venusaur GX",
-     "price": 86.55,
+     "price": 234.57,
      "r": "UR"
     },
     {
      "name": "Erika's Hospitality",
-     "price": 85.57,
+     "price": 82.58,
+     "r": "UR"
+    },
+    {
+     "name": "Pikachu & Zekrom GX",
+     "price": 82.38,
      "r": "UR"
     }
    ],
-   "ev_pack": 12.01,
+   "ev_pack": 11.24,
    "sealed": {
-    "etb": 2680.17,
+    "etb": 3098.51,
     "display": 4951.64,
-    "sobre": 204.27,
-    "blister3": 933.15
+    "sobre": 169.57,
+    "blister3": 932.51
    },
    "rarities": {
     "ultra rare": [
@@ -6369,12 +6369,12 @@
   },
   "sm115": {
    "name": "Hidden Fates",
-   "updated": "2026-12-04T22:27:25+00:00",
+   "updated": "2026-12-05T22:40:28+00:00",
    "cm_expansion": 2514,
    "top": [
     {
      "name": "Charizard GX",
-     "price": 393.98,
+     "price": 373.19,
      "r": "UR"
     },
     {
@@ -6389,7 +6389,7 @@
     },
     {
      "name": "Cynthia",
-     "price": 162.42,
+     "price": 164.25,
      "r": ""
     },
     {
@@ -6399,14 +6399,14 @@
     },
     {
      "name": "Espeon GX",
-     "price": 94.79,
+     "price": 85.99,
      "r": ""
     }
    ],
-   "ev_pack": 4.17,
+   "ev_pack": 4.06,
    "sealed": {
-    "etb": 406.81,
-    "sobre": 40.95
+    "etb": 392.5,
+    "sobre": 39.14
    },
    "rarities": {
     "ultra rare": [
@@ -6431,45 +6431,45 @@
   },
   "sm12": {
    "name": "Cosmic Eclipse",
-   "updated": "2026-12-04T22:27:25+00:00",
+   "updated": "2026-12-05T22:40:28+00:00",
    "cm_expansion": 2644,
    "top": [
     {
      "name": "Arceus & Dialga & Palkia GX",
-     "price": 546.33,
+     "price": 512.51,
      "r": "UR"
     },
     {
      "name": "Togepi & Cleffa & Igglybuff GX",
-     "price": 512.87,
+     "price": 486.65,
      "r": "UR"
     },
     {
      "name": "Blastoise & Piplup GX",
-     "price": 403.93,
-     "r": "UR"
-    },
-    {
-     "name": "Solgaleo & Lunala GX",
-     "price": 321.31,
+     "price": 398.32,
      "r": "UR"
     },
     {
      "name": "Reshiram & Zekrom GX",
-     "price": 318.13,
+     "price": 310.36,
+     "r": "UR"
+    },
+    {
+     "name": "Solgaleo & Lunala GX",
+     "price": 289.72,
      "r": "UR"
     },
     {
      "name": "Mega Lopunny & Jigglypuff GX",
-     "price": 314.96,
+     "price": 273.77,
      "r": "UR"
     }
    ],
-   "ev_pack": 7.72,
+   "ev_pack": 7.38,
    "sealed": {
     "etb": 848.42,
     "display": 3886.43,
-    "sobre": 51.05,
+    "sobre": 55.73,
     "blister3": 227.15
    },
    "rarities": {
@@ -6525,44 +6525,44 @@
   },
   "swsh4.5": {
    "name": "Shining Fates",
-   "updated": "2026-12-04T22:27:25+00:00",
+   "updated": "2026-12-05T22:40:28+00:00",
    "cm_expansion": 3630,
    "top": [
     {
      "name": "Charizard VMAX",
-     "price": 155.78,
+     "price": 133.2,
      "r": ""
     },
     {
      "name": "Galarian Ponyta",
-     "price": 19.15,
+     "price": 17.13,
      "r": ""
     },
     {
      "name": "Suicune",
-     "price": 15.39,
+     "price": 16.92,
      "r": ""
     },
     {
      "name": "Arctozolt",
-     "price": 12.42,
-     "r": ""
-    },
-    {
-     "name": "Lapras VMAX",
-     "price": 11.35,
+     "price": 12.89,
      "r": ""
     },
     {
      "name": "Ditto VMAX",
-     "price": 9.63,
+     "price": 10.46,
+     "r": ""
+    },
+    {
+     "name": "Lapras VMAX",
+     "price": 9.58,
      "r": ""
     }
    ],
-   "ev_pack": 0.62,
+   "ev_pack": 0.61,
    "sealed": {
-    "etb": 121.48,
-    "sobre": 13.99
+    "etb": 117.46,
+    "sobre": 13.86
    },
    "rarities": {
     "ultra rare": [
@@ -6585,37 +6585,37 @@
   },
   "gym1": {
    "name": "Gym Heroes",
-   "updated": "2026-12-04T22:27:26+00:00",
+   "updated": "2026-12-05T22:40:29+00:00",
    "cm_expansion": 1529,
    "top": [
     {
      "name": "Sabrina's Gengar",
-     "price": 415.21,
-     "r": ""
-    },
-    {
-     "name": "Rocket's Moltres",
-     "price": 93.42,
+     "price": 257.16,
      "r": ""
     },
     {
      "name": "Rocket's Hitmonchan",
-     "price": 68.18,
+     "price": 106.93,
+     "r": ""
+    },
+    {
+     "name": "Blaine's Moltres",
+     "price": 84.37,
      "r": ""
     },
     {
      "name": "Rocket's Scyther",
-     "price": 66.37,
+     "price": 80.49,
+     "r": ""
+    },
+    {
+     "name": "Rocket's Moltres",
+     "price": 73.9,
      "r": ""
     },
     {
      "name": "Lt. Surge's Magneton",
-     "price": 64.36,
-     "r": ""
-    },
-    {
-     "name": "Erika's Clefable",
-     "price": 62.03,
+     "price": 72.24,
      "r": ""
     }
    ],
@@ -6625,11 +6625,11 @@
     "display": 15868.25
    },
    "rarities": {},
-   "meta_checked": "2026-12-05T22:25:18+00:00"
+   "meta_checked": "2026-12-05T22:40:29+00:00"
   },
   "pl4": {
    "name": "Arceus",
-   "updated": "2026-12-04T22:27:27+00:00",
+   "updated": "2026-12-05T22:40:30+00:00",
    "cm_expansion": 1645,
    "top": [
     {
