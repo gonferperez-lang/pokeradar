@@ -136,7 +136,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 8,
+   "matched": 9,
    "products": 175,
    "score": 93
   },
@@ -396,7 +396,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.074,
-   "matched": 315,
+   "matched": 316,
    "products": 860,
    "score": 82
   },
@@ -501,6 +501,26 @@
    "score": 75
   },
   {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "reliability": 80,
+   "price_index": 1.138,
+   "matched": 42,
+   "products": 436,
+   "score": 74
+  },
+  {
    "id": "universecards",
    "name": "Universe Cards",
    "url": "https://universecards00.com",
@@ -519,26 +539,6 @@
    "matched": 15,
    "products": 66,
    "score": 72
-  },
-  {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "reliability": 80,
-   "price_index": 1.174,
-   "matched": 40,
-   "products": 436,
-   "score": 71
   },
   {
    "id": "latiendadelascartas",
@@ -561,6 +561,26 @@
    "score": 70
   },
   {
+   "id": "kadoplay",
+   "name": "Kadoplay",
+   "url": "https://kadoplay.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 70,
+    "url": "https://es.trustpilot.com/review/kadoplay.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 81,
+   "price_index": 1.182,
+   "matched": 87,
+   "products": 247,
+   "score": 70
+  },
+  {
    "id": "thepokeshop",
    "name": "The Poke Shop",
    "url": "https://thepoke.shop",
@@ -578,26 +598,6 @@
    "price_index": 1.125,
    "matched": 88,
    "products": 172,
-   "score": 68
-  },
-  {
-   "id": "kadoplay",
-   "name": "Kadoplay",
-   "url": "https://kadoplay.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 70,
-    "url": "https://es.trustpilot.com/review/kadoplay.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 81,
-   "price_index": 1.204,
-   "matched": 87,
-   "products": 247,
    "score": 68
   },
   {
@@ -4947,48 +4947,6 @@
    ]
   },
   {
-   "title": "30th Celebration: Greninja ex Box",
-   "saving": 25.0,
-   "offers": [
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10805554413901",
-     "title": "30th Celebration: Greninja ex Box",
-     "price": 39.9,
-     "available": true,
-     "url": "https://templarsarena.com/products/30th-celebration-greninja-ex-box",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/30th-Celebration-Greninja-ex-Box.png?v=1786629706"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:16033109737816",
-     "title": "Pokemon 30th Celebration EX Box - Greninja EX",
-     "price": 59.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-30th-celebration-ex-box-greninja-ex",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16033109737816-6d8a757713e0ea3dcfbaa7e364e788b1e632e194.webp?v=1790174899"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:12297420898568",
-     "title": "Pokémon TCG 30th Celebration Ex Box Collection Greninja - Inglés",
-     "price": 64.9,
-     "available": true,
-     "url": "https://kadoplay.com/products/pokemon-tcg-30th-celebration-ex-box-collection-greninja-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-30th-celebration-ex-box-collection-greninja-ingles.jpg?v=1790263738"
-    },
-    {
-     "store": "otakura",
-     "id": "otakura:16104919499086",
-     "title": "30th Celebration: ex Box Greninja ex - Pokémon TCG (ENG)",
-     "price": 46.9,
-     "available": false,
-     "url": "https://otakura.com/products/30th-celebration-ex-box-greninja-ex-pokemon-tcg-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/30th-celebration-ex-box-greninja-ex-eng.webp?v=1790675376"
-    }
-   ]
-  },
-  {
    "title": "Pokémon TCG: Mega Symphonia - Booster Box - Korean",
    "saving": 21.06,
    "offers": [
@@ -5195,6 +5153,48 @@
      "available": false,
      "url": "https://kadoplay.com/products/pokemon-tcg-30th-celebration-poster-collection-ingles",
      "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-30th-celebration-poster-collection-ingles.jpg?v=1790264593"
+    }
+   ]
+  },
+  {
+   "title": "Pokémon TCG: Perfect Order Booster Bundle – English",
+   "saving": 13.79,
+   "offers": [
+    {
+     "store": "candycards",
+     "id": "candycards:32274",
+     "title": "Pokémon TCG: Perfect Order Booster Bundle – English",
+     "price": 48.74,
+     "available": true,
+     "url": "https://candycards.eu/product/pokemon-tcg-perfect-order-booster-bundle-english-2/",
+     "image": "https://candycards.eu/wp-content/uploads/2026/05/815QGoL-oEL._AC_SL1500_-Photoroom.png"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16155621327197",
+     "title": "BOOSTER BUNDLE - PERFECT ORDER [EN]",
+     "price": 34.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-bundle-perfect-order-en",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/4_9ed300b6-ac8c-4418-9791-56637f97ff54.webp?v=1777314613"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:15712310919512",
+     "title": "Booster Bundle Perfect Order - Ingles",
+     "price": 39.95,
+     "available": false,
+     "url": "https://cardzone.es/products/booster-bundle-perfect-order-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-bundle-equilibrio-perfecto-perfect-order-sobres-cartas-pokemon-tcg-cardzone.png?v=1776413289"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10705332339025",
+     "title": "Booster Bundle Perfect Order | POKÉMON | Inglés",
+     "price": 39.99,
+     "available": false,
+     "url": "https://todohits.com/products/booster-bundle-perfect-order-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Bundle_Perfect_Order_POKeMON_Ingles.jpg?v=1776347387"
     }
    ]
   }
