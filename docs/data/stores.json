@@ -36,7 +36,7 @@
    "city": "",
    "reliability": 96,
    "price_index": 1.0,
-   "matched": 15,
+   "matched": 16,
    "products": 165,
    "score": 98
   },
@@ -116,7 +116,7 @@
    "city": "Burgos",
    "reliability": 88,
    "price_index": 1.0,
-   "matched": 196,
+   "matched": 197,
    "products": 440,
    "score": 93
   },
@@ -136,7 +136,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 9,
+   "matched": 10,
    "products": 175,
    "score": 93
   },
@@ -376,7 +376,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.074,
-   "matched": 315,
+   "matched": 316,
    "products": 860,
    "score": 82
   },
@@ -515,10 +515,10 @@
    "country": "DE",
    "city": "",
    "reliability": 80,
-   "price_index": 1.149,
-   "matched": 43,
+   "price_index": 1.138,
+   "matched": 42,
    "products": 436,
-   "score": 73
+   "score": 74
   },
   {
    "id": "universecards",
@@ -561,26 +561,6 @@
    "score": 70
   },
   {
-   "id": "kadoplay",
-   "name": "Kadoplay",
-   "url": "https://kadoplay.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 70,
-    "url": "https://es.trustpilot.com/review/kadoplay.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 81,
-   "price_index": 1.197,
-   "matched": 92,
-   "products": 261,
-   "score": 69
-  },
-  {
    "id": "thepokeshop",
    "name": "The Poke Shop",
    "url": "https://thepoke.shop",
@@ -601,6 +581,26 @@
    "score": 68
   },
   {
+   "id": "kadoplay",
+   "name": "Kadoplay",
+   "url": "https://kadoplay.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 70,
+    "url": "https://es.trustpilot.com/review/kadoplay.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 81,
+   "price_index": 1.218,
+   "matched": 100,
+   "products": 269,
+   "score": 67
+  },
+  {
    "id": "reinodecartas",
    "name": "Reino de Cartas",
    "url": "https://reinodecartas.com",
@@ -615,10 +615,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.183,
+   "price_index": 1.223,
    "matched": 32,
    "products": 73,
-   "score": 68
+   "score": 64
   },
   {
    "id": "pokegeek",
@@ -734,6 +734,15 @@
      "available": true,
      "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/caja-dominio-delta-espanol-18-sobres/",
      "image": "https://reinodecartas.com/wp-content/uploads/2026/11/dominio-delta-caja-18-sobres-espanol.jpg"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:12540104245512",
+     "title": "Pokémon TCG Dominio Delta Booster Box - Español",
+     "price": 179.9,
+     "available": true,
+     "url": "https://kadoplay.com/products/pokemon-tcg-dominio-delta-booster-box-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-dominio-delta-booster-box-espanol.png?v=1796644023"
     },
     {
      "store": "jjcollection",
@@ -1710,6 +1719,75 @@
    ]
   },
   {
+   "title": "Pokémon TCG Oscuridad Absoluta Booster Box - Español",
+   "saving": 10.05,
+   "offers": [
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:12540101394696",
+     "title": "Pokémon TCG Oscuridad Absoluta Booster Box - Español",
+     "price": 179.9,
+     "available": true,
+     "url": "https://kadoplay.com/products/pokemon-tcg-oscuridad-absoluta-booster-box-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-oscuridad-absoluta-booster-box-espanol.png?v=1796643919"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10935228662097:54501520572753",
+     "title": "Booster Box Oscuridad Absoluta | POKÉMON | Español – x1 Booster Box",
+     "price": 184.99,
+     "available": true,
+     "url": "https://todohits.com/products/booster-box-oscuridad-absoluta-pokemon-espanol?variant=54501520572753",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Oscuridad_Absoluta_POKEMON_Espa_ol.jpg?v=1783694830"
+    },
+    {
+     "store": "elbazartcg",
+     "id": "elbazartcg:15670482010460",
+     "title": "Caja de 36 Sobres Oscuridad Absoluta (ESP)",
+     "price": 184.99,
+     "available": true,
+     "url": "https://elbazartcg.com/products/reservacaja-de-36-sobres-oscuridad-absoluta-esp",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/OscuridadAbsolutaCaja36espanol.png?v=1783792092"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:15873968603480",
+     "title": "Caja de 36 Sobres de Oscuridad Absoluta - Español",
+     "price": 189.95,
+     "available": true,
+     "url": "https://cardzone.es/products/caja-de-36-sobres-de-oscuridad-absoluta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-box-caja-de-36-sobres-oscuridad-absoluta-cartas-pokemon-tcg-cardzone.png?v=1784022252"
+    },
+    {
+     "store": "cartadia",
+     "id": "cartadia:15626239541588",
+     "title": "Caja de 36 Sobres de Oscuridad Absoluta - Español",
+     "price": 179.9,
+     "available": false,
+     "url": "https://cartadia.com/products/caja-de-36-sobres-de-oscuridad-absoluta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/1007/1077/7172/files/booster-box-caja-de-36-sobres-oscuridad-absoluta-cartas-pokemon-tcg-cardzone.webp?v=1784586515"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16320082116957",
+     "title": "BOOSTER BOX - OSCURIDAD ABSOLUTA [ES]",
+     "price": 179.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-box-oscuridad-absoluta-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/PITCHBOX.webp?v=1784198473"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15369751855490",
+     "title": "CAJA POKEMON OSCURIDAD ABSOLUTA 36 SOBRES (ESPAÑOL)",
+     "price": 189.9,
+     "available": false,
+     "url": "https://sunnystore.es/products/caja-pokemon-oscuridad-absoluta-36-sobres-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/booster-box-caja-de-36-sobres-oscuridad-absoluta-cartas-pokemon-tcg-cardzone.jpg?v=1784620008"
+    }
+   ]
+  },
+  {
    "title": "BOOSTER POKEMON SV8A TERASTAL FESTIVAL EX - SOBRE JAPONÉS",
    "saving": 7.55,
    "offers": [
@@ -1844,66 +1922,6 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-pack-chaos-rising-en",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/bpchaos.webp?v=1779813844"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon TCG: Pokemon 151 Booster Box sv2a (JP)",
-   "saving": 204.99,
-   "offers": [
-    {
-     "store": "candycards",
-     "id": "candycards:8234",
-     "title": "Pokémon TCG: Pokemon 151 Booster Box sv2a (JP)",
-     "price": 350.95,
-     "available": true,
-     "url": "https://candycards.eu/product/pokemon-151-booster-box-sv2a-jp/",
-     "image": "https://candycards.eu/wp-content/uploads/2025/07/1600-17-Photoroom-e1776875496665.png"
-    },
-    {
-     "store": "pokegeek",
-     "id": "pokegeek:8626302583116",
-     "title": "Display Pokémon 151 SV2a – Japonais",
-     "price": 455.9,
-     "available": true,
-     "url": "https://www.poke-geek.fr/products/display-pokemon-151-sv2a-booster-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/display-pokemon-151-sv2a-japonais-414.webp?v=1774525208"
-    },
-    {
-     "store": "universecards",
-     "id": "universecards:15216850993482",
-     "title": "Display Pokémon Japonais – Pokémon 151 SV2a",
-     "price": 265.0,
-     "available": false,
-     "url": "https://universecards00.com/products/display-pokemon-151-sv2a",
-     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_8.png?v=1764545893"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:11394722922839",
-     "title": "Pokémon - SV2A 151 20er Display - JPN",
-     "price": 379.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-sv2a-151-20er-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_151_20er_Display_-_JPN_11685b28edf210ec.webp?v=1795018227"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831758045528",
-     "title": "Pokemon 151 Booster BOX [sv2a-JP]",
-     "price": 459.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-151-booster-box-sv2a-jap",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831758045528-ff2aef62607230f7b762cb7aa9d4297c5101d61a.jpg?v=1782435043"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:8658472665411:53406859460931",
-     "title": "Caja 20 Sobres Pokémon 151 sv2a – Japonés",
-     "price": 469.99,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-pokemon-151?variant=53406859460931",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_151_Pokemon_Sin_Fondo_Pokemillon.png?v=1759863544"
     }
    ]
   },
@@ -2688,66 +2706,6 @@
    ]
   },
   {
-   "title": "Booster Box Oscuridad Absoluta | POKÉMON | Español – x1 Booster Box",
-   "saving": 10.05,
-   "offers": [
-    {
-     "store": "todohits",
-     "id": "todohits:10935228662097:54501520572753",
-     "title": "Booster Box Oscuridad Absoluta | POKÉMON | Español – x1 Booster Box",
-     "price": 184.99,
-     "available": true,
-     "url": "https://todohits.com/products/booster-box-oscuridad-absoluta-pokemon-espanol?variant=54501520572753",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Oscuridad_Absoluta_POKEMON_Espa_ol.jpg?v=1783694830"
-    },
-    {
-     "store": "elbazartcg",
-     "id": "elbazartcg:15670482010460",
-     "title": "Caja de 36 Sobres Oscuridad Absoluta (ESP)",
-     "price": 184.99,
-     "available": true,
-     "url": "https://elbazartcg.com/products/reservacaja-de-36-sobres-oscuridad-absoluta-esp",
-     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/OscuridadAbsolutaCaja36espanol.png?v=1783792092"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15873968603480",
-     "title": "Caja de 36 Sobres de Oscuridad Absoluta - Español",
-     "price": 189.95,
-     "available": true,
-     "url": "https://cardzone.es/products/caja-de-36-sobres-de-oscuridad-absoluta-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-box-caja-de-36-sobres-oscuridad-absoluta-cartas-pokemon-tcg-cardzone.png?v=1784022252"
-    },
-    {
-     "store": "cartadia",
-     "id": "cartadia:15626239541588",
-     "title": "Caja de 36 Sobres de Oscuridad Absoluta - Español",
-     "price": 179.9,
-     "available": false,
-     "url": "https://cartadia.com/products/caja-de-36-sobres-de-oscuridad-absoluta-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/1007/1077/7172/files/booster-box-caja-de-36-sobres-oscuridad-absoluta-cartas-pokemon-tcg-cardzone.webp?v=1784586515"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16320082116957",
-     "title": "BOOSTER BOX - OSCURIDAD ABSOLUTA [ES]",
-     "price": 179.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-box-oscuridad-absoluta-es",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/PITCHBOX.webp?v=1784198473"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15369751855490",
-     "title": "CAJA POKEMON OSCURIDAD ABSOLUTA 36 SOBRES (ESPAÑOL)",
-     "price": 189.9,
-     "available": false,
-     "url": "https://sunnystore.es/products/caja-pokemon-oscuridad-absoluta-36-sobres-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/booster-box-caja-de-36-sobres-oscuridad-absoluta-cartas-pokemon-tcg-cardzone.jpg?v=1784620008"
-    }
-   ]
-  },
-  {
    "title": "Booster Bundle Pokémon Pitch Black - Inglés",
    "saving": 10.05,
    "offers": [
@@ -3164,6 +3122,57 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-pack-dominio-delta-es",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/deltareigpack.webp?v=1794265737"
+    }
+   ]
+  },
+  {
+   "title": "Pokémon TCG: Pokemon 151 Booster Box sv2a (JP)",
+   "saving": 204.99,
+   "offers": [
+    {
+     "store": "candycards",
+     "id": "candycards:8234",
+     "title": "Pokémon TCG: Pokemon 151 Booster Box sv2a (JP)",
+     "price": 350.95,
+     "available": true,
+     "url": "https://candycards.eu/product/pokemon-151-booster-box-sv2a-jp/",
+     "image": "https://candycards.eu/wp-content/uploads/2025/07/1600-17-Photoroom-e1776875496665.png"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:8626302583116",
+     "title": "Display Pokémon 151 SV2a – Japonais",
+     "price": 455.9,
+     "available": true,
+     "url": "https://www.poke-geek.fr/products/display-pokemon-151-sv2a-booster-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/display-pokemon-151-sv2a-japonais-414.webp?v=1774525208"
+    },
+    {
+     "store": "universecards",
+     "id": "universecards:15216850993482",
+     "title": "Display Pokémon Japonais – Pokémon 151 SV2a",
+     "price": 265.0,
+     "available": false,
+     "url": "https://universecards00.com/products/display-pokemon-151-sv2a",
+     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_8.png?v=1764545893"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831758045528",
+     "title": "Pokemon 151 Booster BOX [sv2a-JP]",
+     "price": 459.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-151-booster-box-sv2a-jap",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831758045528-ff2aef62607230f7b762cb7aa9d4297c5101d61a.jpg?v=1782435043"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:8658472665411:53406859460931",
+     "title": "Caja 20 Sobres Pokémon 151 sv2a – Japonés",
+     "price": 469.99,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/caja-pokemon-151?variant=53406859460931",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_151_Pokemon_Sin_Fondo_Pokemillon.png?v=1759863544"
     }
    ]
   },
@@ -4035,18 +4044,9 @@
    ]
   },
   {
-   "title": "Pokémon TCG Elite Trainer Box ETB Caos Creciente - Español",
-   "saving": 12.58,
+   "title": "ETB Caos Creciente | Elite Trainer Box | POKÉMON | Español – x1 Unidad",
+   "saving": 12.49,
    "offers": [
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:11993081872648",
-     "title": "Pokémon TCG Elite Trainer Box ETB Caos Creciente - Español",
-     "price": 59.9,
-     "available": true,
-     "url": "https://kadoplay.com/products/pokemon-tcg-caja-de-entrenador-elite-etb-caos-creciente-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-caja-de-entrenador-elite-etb-caos-creciente-espanol.png?v=1780233212"
-    },
     {
      "store": "todohits",
      "id": "todohits:10814073241937:54347134894417",
@@ -4064,6 +4064,15 @@
      "available": true,
      "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/pokemon-tcg-caos-creciente-caja-de-entrenador-elite-etb-espanol/",
      "image": "https://reinodecartas.com/wp-content/uploads/2026/05/Pokemon-Caos-Creciente-Chaos-Rising-espanol-caja-entrenador-elite-trainer-box-2-etb-cardcenter.es_.jpg"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:11993081872648",
+     "title": "Pokémon TCG Elite Trainer Box ETB Caos Creciente - Español",
+     "price": 64.9,
+     "available": true,
+     "url": "https://kadoplay.com/products/pokemon-tcg-caja-de-entrenador-elite-etb-caos-creciente-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-caja-de-entrenador-elite-etb-caos-creciente-espanol.png?v=1780233212"
     },
     {
      "store": "sunnystore",
