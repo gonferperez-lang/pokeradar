@@ -156,7 +156,7 @@
    "city": "",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 35,
+   "matched": 34,
    "products": 262,
    "score": 93
   },
@@ -175,7 +175,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.008,
+   "price_index": 1.016,
    "matched": 135,
    "products": 276,
    "score": 88
@@ -301,26 +301,6 @@
    "score": 86
   },
   {
-   "id": "templarsarena",
-   "name": "Templars Arena",
-   "url": "https://templarsarena.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Portugal (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 45,
-    "url": "https://es.trustpilot.com/review/templarsarena.com"
-   },
-   "country": "PT",
-   "city": "",
-   "reliability": 76,
-   "price_index": 1.0,
-   "matched": 27,
-   "products": 70,
-   "score": 86
-  },
-  {
    "id": "amazon",
    "name": "Amazon.es",
    "url": "https://www.amazon.es",
@@ -355,8 +335,8 @@
    "country": "ES",
    "city": "",
    "reliability": 84,
-   "price_index": 1.131,
-   "matched": 4,
+   "price_index": 1.204,
+   "matched": 3,
    "products": 24,
    "score": 84
   },
@@ -375,8 +355,8 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.075,
-   "matched": 316,
+   "price_index": 1.076,
+   "matched": 315,
    "products": 860,
    "score": 82
   },
@@ -421,24 +401,24 @@
    "score": 80
   },
   {
-   "id": "elbazartcg",
-   "name": "El Bazar TCG",
-   "url": "https://elbazartcg.com",
+   "id": "templarsarena",
+   "name": "Templars Arena",
+   "url": "https://templarsarena.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "",
+   "note": "Envía desde Portugal (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
    "trustpilot": {
-    "score": 4.7,
-    "reviews": 31,
-    "url": "https://es.trustpilot.com/review/elbazartcg.com"
+    "score": 4.4,
+    "reviews": 45,
+    "url": "https://es.trustpilot.com/review/templarsarena.com"
    },
-   "country": "ES",
-   "city": "Cádiz",
-   "reliability": 77,
-   "price_index": 1.085,
+   "country": "PT",
+   "city": "",
+   "reliability": 76,
+   "price_index": 1.057,
    "matched": 27,
-   "products": 67,
-   "score": 78
+   "products": 70,
+   "score": 80
   },
   {
    "id": "monsterscollectors",
@@ -459,6 +439,26 @@
    "matched": 0,
    "products": 0,
    "score": 78
+  },
+  {
+   "id": "elbazartcg",
+   "name": "El Bazar TCG",
+   "url": "https://elbazartcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 31,
+    "url": "https://es.trustpilot.com/review/elbazartcg.com"
+   },
+   "country": "ES",
+   "city": "Cádiz",
+   "reliability": 77,
+   "price_index": 1.089,
+   "matched": 27,
+   "products": 67,
+   "score": 77
   },
   {
    "id": "tigercards",
@@ -575,9 +575,29 @@
    "country": "ES",
    "city": "",
    "reliability": 68,
-   "price_index": 1.129,
-   "matched": 88,
+   "price_index": 1.125,
+   "matched": 87,
    "products": 172,
+   "score": 68
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.183,
+   "matched": 32,
+   "products": 73,
    "score": 68
   },
   {
@@ -595,30 +615,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.225,
-   "matched": 101,
-   "products": 270,
-   "score": 66
-  },
-  {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.223,
-   "matched": 32,
-   "products": 73,
-   "score": 64
+   "price_index": 1.218,
+   "matched": 102,
+   "products": 273,
+   "score": 67
   },
   {
    "id": "pokegeek",
@@ -1076,6 +1076,84 @@
      "available": false,
      "url": "https://latiendadelascartas.com/products/caja-pokemon-36-sobres-caos-creciente-espanol-es",
      "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pokemon-tcg-caos-creciente-booster-box-caja-sobres.jpg?v=1777832719"
+    }
+   ]
+  },
+  {
+   "title": "Delta Reign Elite Trainer Box",
+   "saving": 30.05,
+   "offers": [
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10984331805005",
+     "title": "Delta Reign Elite Trainer Box",
+     "price": 84.9,
+     "available": true,
+     "url": "https://templarsarena.com/products/delta-reign-elite-trainer-box",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/shopping_5d7f1050-33d9-4e8c-bae2-cbcb065423f0.webp?v=1793201202"
+    },
+    {
+     "store": "elbazartcg",
+     "id": "elbazartcg:15993353404764:59938742796636",
+     "title": "ETB Delta Reign (ENG) – APERTURA",
+     "price": 84.99,
+     "available": true,
+     "url": "https://elbazartcg.com/products/etb-delta-reign-eng?variant=59938742796636",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/DominioDeltaETBingles.png?v=1794845388"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:16237232882008",
+     "title": "Pokemon Delta Reign Elite Trainer Box",
+     "price": 89.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-delta-reign-elite-trainer-box",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16237232882008-a509a47124be4dfb705aec59abecf3d924b0ac45.webp?v=1794584802"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:12560650141960",
+     "title": "Pokémon TCG Delta Reign Elite Trainer Box ETB - Inglés",
+     "price": 69.9,
+     "available": false,
+     "url": "https://kadoplay.com/products/pokemon-tcg-delta-reign-elite-trainer-box-etb-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-delta-reign-elite-trainer-box-etb-ingles.png?v=1796646181"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15434061808002",
+     "title": "ETB POKEMON TCG DELTA REIGN ELITE TRAINER BOX (INGLÉS)",
+     "price": 84.9,
+     "available": false,
+     "url": "https://sunnystore.es/products/etb-pokemon-tcg-delta-reign-elite-trainer-box-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/DME0088_001_2x_c6cc6f7f-e780-4925-a457-99490b848f2c.jpg?v=1795000013"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16704420053341",
+     "title": "ELITE TRAINER BOX - DELTA REIGN [EN]",
+     "price": 84.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/elite-trainer-box-dominio-delta-en",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/etbdelta.webp?v=1793891903"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:11325002842449",
+     "title": "ETB Delta Reign | Elite Trainer Box | POKÉMON | Inglés",
+     "price": 84.99,
+     "available": false,
+     "url": "https://todohits.com/products/etb-delta-reign-elite-trainer-box-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Delta_Reign_Elite_Trainer_Box_POKEMON_Ingl_s.webp?v=1793780741"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:16285427007832",
+     "title": "ETB Caja de Entrenador Elite Delta Reign - Inglés",
+     "price": 99.95,
+     "available": false,
+     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-delta-reign-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/caja-entrenador-elite-dominio-delta-reign-etb-cartas-pokemon-tcg-cardzone.png?v=1796064173"
     }
    ]
   },
@@ -1655,75 +1733,6 @@
      "available": false,
      "url": "https://latiendadelascartas.com/products/caja-pokemon-36-sobres-chispas-fulgurantes-espanol-es",
      "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/caja-Pokemon_TCG_booster-box-chispas-fulgurantes.jpg?v=1781209313"
-    }
-   ]
-  },
-  {
-   "title": "Delta Reign Elite Trainer Box",
-   "saving": 15.05,
-   "offers": [
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10984331805005",
-     "title": "Delta Reign Elite Trainer Box",
-     "price": 84.9,
-     "available": true,
-     "url": "https://templarsarena.com/products/delta-reign-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/shopping_5d7f1050-33d9-4e8c-bae2-cbcb065423f0.webp?v=1793201202"
-    },
-    {
-     "store": "elbazartcg",
-     "id": "elbazartcg:15993353404764:59938742796636",
-     "title": "ETB Delta Reign (ENG) – APERTURA",
-     "price": 84.99,
-     "available": true,
-     "url": "https://elbazartcg.com/products/etb-delta-reign-eng?variant=59938742796636",
-     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/DominioDeltaETBingles.png?v=1794845388"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:16237232882008",
-     "title": "Pokemon Delta Reign Elite Trainer Box",
-     "price": 89.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-delta-reign-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16237232882008-a509a47124be4dfb705aec59abecf3d924b0ac45.webp?v=1794584802"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15434061808002",
-     "title": "ETB POKEMON TCG DELTA REIGN ELITE TRAINER BOX (INGLÉS)",
-     "price": 84.9,
-     "available": false,
-     "url": "https://sunnystore.es/products/etb-pokemon-tcg-delta-reign-elite-trainer-box-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/DME0088_001_2x_c6cc6f7f-e780-4925-a457-99490b848f2c.jpg?v=1795000013"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16704420053341",
-     "title": "ELITE TRAINER BOX - DELTA REIGN [EN]",
-     "price": 84.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/elite-trainer-box-dominio-delta-en",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/etbdelta.webp?v=1793891903"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:11325002842449",
-     "title": "ETB Delta Reign | Elite Trainer Box | POKÉMON | Inglés",
-     "price": 84.99,
-     "available": false,
-     "url": "https://todohits.com/products/etb-delta-reign-elite-trainer-box-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Delta_Reign_Elite_Trainer_Box_POKEMON_Ingl_s.webp?v=1793780741"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:16285427007832",
-     "title": "ETB Caja de Entrenador Elite Delta Reign - Inglés",
-     "price": 99.95,
-     "available": false,
-     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-delta-reign-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/caja-entrenador-elite-dominio-delta-reign-etb-cartas-pokemon-tcg-cardzone.png?v=1796064173"
     }
    ]
   },
@@ -2535,6 +2544,66 @@
    ]
   },
   {
+   "title": "ETB Caja de Entrenador Elite Destined Rivals - Ingles",
+   "saving": 40.05,
+   "offers": [
+    {
+     "store": "cartadia",
+     "id": "cartadia:15917946995028",
+     "title": "ETB Caja de Entrenador Elite Destined Rivals - Ingles",
+     "price": 129.9,
+     "available": true,
+     "url": "https://cartadia.com/products/etb-caja-de-entrenador-elite-destined-rivals-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/1007/1077/7172/files/siguemeeninstagram_1920x1920px_-2025-05-30T104011.418.webp?v=1793031286"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:11403556061527",
+     "title": "Pokémon - Scarlet & Violet: Destined Rivals Elite Trainer Box - EN",
+     "price": 139.9,
+     "available": true,
+     "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-destined-rivals-elite-trainer-box-en-presale",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_Destined_Rivals_Elite_Trainer_Box_-_EN_0d83bd27a4c1fb85.webp?v=1791208067"
+    },
+    {
+     "store": "jjcollection",
+     "id": "jjcollection:9761645297993:55582827970889",
+     "title": "Pokémon TCG - Elite Trainer Box Destined Rivals (Inglés) – ETB",
+     "price": 140.0,
+     "available": true,
+     "url": "https://www.jjcollection.es/products/pokemon-tcg-elite-trainer-box-destined-rivals-ingles?variant=55582827970889",
+     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/etb-rivales-Photoroom.png?v=1770590521"
+    },
+    {
+     "store": "thepokeshop",
+     "id": "thepokeshop:1332",
+     "title": "ETB Destined Rivals Elite Trainer Box – Inglés",
+     "price": 99.95,
+     "available": false,
+     "url": "https://thepoke.shop/comprar/etb-destined-rivals-elite-trainer-box-ingles/",
+     "image": "https://thepoke.shop/wp-content/uploads/2025/07/etb-destined-rivals.webp"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:12560634577160",
+     "title": "Pokémon TCG Destined Rivals Elite Trainer Box – Inglés",
+     "price": 119.9,
+     "available": false,
+     "url": "https://kadoplay.com/products/pokemon-tcg-destined-rivals-elite-trainer-box-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-destined-rivals-elite-trainer-box-ingles.png?v=1796645981"
+    },
+    {
+     "store": "pikamon",
+     "id": "pikamon:10367287820617:55176357577033",
+     "title": "Pokémon TCG: Destined Rivals - Elite Trainer Box - English – Sealed",
+     "price": 129.95,
+     "available": false,
+     "url": "https://pikamon.eu/products/pokemon-tcg-destined-rivals-elite-trainer-box-english?variant=55176357577033",
+     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/2008825-d8bb13e0.jpg?v=1789505685"
+    }
+   ]
+  },
+  {
    "title": "Pokémon TCG: Celebración 30.º Aniversario | Caja de Entrenador Élite ETB (Español)",
    "saving": 35.09,
    "offers": [
@@ -3075,6 +3144,66 @@
    ]
   },
   {
+   "title": "Sobre Dominio Delta | POKÉMON | Español",
+   "saving": 0.56,
+   "offers": [
+    {
+     "store": "todohits",
+     "id": "todohits:11248464298321",
+     "title": "Sobre Dominio Delta | POKÉMON | Español",
+     "price": 5.39,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-dominio-delta-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Blister_Dominio_Delta_POKEMON_Espa_ol.png?v=1795083403"
+    },
+    {
+     "store": "reinodecartas",
+     "id": "reinodecartas:5377",
+     "title": "Sobre Dominio Delta en español | Pokémon Sleeved",
+     "price": 5.49,
+     "available": true,
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/sobre-dominio-delta-en-espanol-pokemon-sleeved/",
+     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/195849_A.JPG.jpg"
+    },
+    {
+     "store": "jjcollection",
+     "id": "jjcollection:10550817685833",
+     "title": "Pokémon TCG - Sobre emblistado Dominio Delta (Español)",
+     "price": 5.5,
+     "available": true,
+     "url": "https://www.jjcollection.es/products/pokemon-tcg-sobre-emblistado-dominio-delta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/41233123-Photoroom.webp?v=1795278993"
+    },
+    {
+     "store": "tigercards",
+     "id": "tigercards:15674327367865",
+     "title": "Sobre Dominio Delta Pokémon Español | 10 cartas TCG Coleccionables",
+     "price": 5.79,
+     "available": true,
+     "url": "https://www.tigercards.es/products/sobre-dominio-delta-pokemon-espanol-10-cartas-tcg-coleccionables",
+     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/sobre-dominio-delta-espanol-pokemon-tcg-tiger-cards.png?v=1796387320"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15397658853699:54759192854851",
+     "title": "Sobre Dominio Delta | Delta Reign – Español",
+     "price": 5.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobres-dominio-delta-delta-reign?variant=54759192854851",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/caja-36-sobres-dominio-delta-delta-reign-2.webp?v=1788134377"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16690881429853",
+     "title": "BOOSTER PACK - DOMINIO DELTA [ES]",
+     "price": 5.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-pack-dominio-delta-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/deltareigpack.webp?v=1794265737"
+    }
+   ]
+  },
+  {
    "title": "Pokémon TCG: Pokemon 151 Booster Box sv2a (JP)",
    "saving": 204.99,
    "offers": [
@@ -3479,57 +3608,6 @@
      "available": false,
      "url": "https://thepoke.shop/comprar/booster-box-evoluciones-en-paldea-pokemon-espanol/",
      "image": "https://thepoke.shop/wp-content/uploads/2026/09/paldeaevolvedespanol.webp"
-    }
-   ]
-  },
-  {
-   "title": "ETB Caja de Entrenador Elite Destined Rivals - Ingles",
-   "saving": 40.05,
-   "offers": [
-    {
-     "store": "cartadia",
-     "id": "cartadia:15917946995028",
-     "title": "ETB Caja de Entrenador Elite Destined Rivals - Ingles",
-     "price": 129.9,
-     "available": true,
-     "url": "https://cartadia.com/products/etb-caja-de-entrenador-elite-destined-rivals-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/1007/1077/7172/files/siguemeeninstagram_1920x1920px_-2025-05-30T104011.418.webp?v=1793031286"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:11403556061527",
-     "title": "Pokémon - Scarlet & Violet: Destined Rivals Elite Trainer Box - EN",
-     "price": 139.9,
-     "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-destined-rivals-elite-trainer-box-en-presale",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_Destined_Rivals_Elite_Trainer_Box_-_EN_0d83bd27a4c1fb85.webp?v=1791208067"
-    },
-    {
-     "store": "jjcollection",
-     "id": "jjcollection:9761645297993:55582827970889",
-     "title": "Pokémon TCG - Elite Trainer Box Destined Rivals (Inglés) – ETB",
-     "price": 140.0,
-     "available": true,
-     "url": "https://www.jjcollection.es/products/pokemon-tcg-elite-trainer-box-destined-rivals-ingles?variant=55582827970889",
-     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/etb-rivales-Photoroom.png?v=1770590521"
-    },
-    {
-     "store": "thepokeshop",
-     "id": "thepokeshop:1332",
-     "title": "ETB Destined Rivals Elite Trainer Box – Inglés",
-     "price": 99.95,
-     "available": false,
-     "url": "https://thepoke.shop/comprar/etb-destined-rivals-elite-trainer-box-ingles/",
-     "image": "https://thepoke.shop/wp-content/uploads/2025/07/etb-destined-rivals.webp"
-    },
-    {
-     "store": "pikamon",
-     "id": "pikamon:10367287820617:55176357577033",
-     "title": "Pokémon TCG: Destined Rivals - Elite Trainer Box - English – Sealed",
-     "price": 129.95,
-     "available": false,
-     "url": "https://pikamon.eu/products/pokemon-tcg-destined-rivals-elite-trainer-box-english?variant=55176357577033",
-     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/2008825-d8bb13e0.jpg?v=1789505685"
     }
    ]
   },
@@ -4448,57 +4526,6 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-pack-oscuridad-absoluta-es",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/pitchpack.webp?v=1784198405"
-    }
-   ]
-  },
-  {
-   "title": "Sobre Dominio Delta | POKÉMON | Español",
-   "saving": 0.56,
-   "offers": [
-    {
-     "store": "todohits",
-     "id": "todohits:11248464298321",
-     "title": "Sobre Dominio Delta | POKÉMON | Español",
-     "price": 5.39,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-dominio-delta-pokemon-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Blister_Dominio_Delta_POKEMON_Espa_ol.png?v=1795083403"
-    },
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:5377",
-     "title": "Sobre Dominio Delta en español | Pokémon Sleeved",
-     "price": 5.49,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/sobre-dominio-delta-en-espanol-pokemon-sleeved/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/195849_A.JPG.jpg"
-    },
-    {
-     "store": "tigercards",
-     "id": "tigercards:15674327367865",
-     "title": "Sobre Dominio Delta Pokémon Español | 10 cartas TCG Coleccionables",
-     "price": 5.79,
-     "available": true,
-     "url": "https://www.tigercards.es/products/sobre-dominio-delta-pokemon-espanol-10-cartas-tcg-coleccionables",
-     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/sobre-dominio-delta-espanol-pokemon-tcg-tiger-cards.png?v=1796387320"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15397658853699:54759192854851",
-     "title": "Sobre Dominio Delta | Delta Reign – Español",
-     "price": 5.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobres-dominio-delta-delta-reign?variant=54759192854851",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/caja-36-sobres-dominio-delta-delta-reign-2.webp?v=1788134377"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16690881429853",
-     "title": "BOOSTER PACK - DOMINIO DELTA [ES]",
-     "price": 5.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-pack-dominio-delta-es",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/deltareigpack.webp?v=1794265737"
     }
    ]
   },
