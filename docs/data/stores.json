@@ -136,7 +136,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 10,
+   "matched": 9,
    "products": 175,
    "score": 93
   },
@@ -355,8 +355,8 @@
    "country": "ES",
    "city": "",
    "reliability": 84,
-   "price_index": 1.204,
-   "matched": 3,
+   "price_index": 1.131,
+   "matched": 4,
    "products": 24,
    "score": 84
   },
@@ -375,7 +375,7 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.074,
+   "price_index": 1.075,
    "matched": 316,
    "products": 860,
    "score": 82
@@ -575,7 +575,7 @@
    "country": "ES",
    "city": "",
    "reliability": 68,
-   "price_index": 1.125,
+   "price_index": 1.129,
    "matched": 88,
    "products": 172,
    "score": 68
@@ -595,10 +595,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.218,
-   "matched": 100,
-   "products": 269,
-   "score": 67
+   "price_index": 1.225,
+   "matched": 101,
+   "products": 270,
+   "score": 66
   },
   {
    "id": "reinodecartas",
@@ -655,10 +655,10 @@
    "country": "IE",
    "city": "Dublín",
    "reliability": 82,
-   "price_index": 1.293,
+   "price_index": 1.3,
    "matched": 55,
    "products": 274,
-   "score": 60
+   "score": 59
   },
   {
    "id": "bescards",
@@ -819,6 +819,102 @@
    ]
   },
   {
+   "title": "ETB Chaos Rising – Pokemon TCG inglés",
+   "saving": 28.43,
+   "offers": [
+    {
+     "store": "thepokeshop",
+     "id": "thepokeshop:1938",
+     "title": "ETB Chaos Rising – Pokemon TCG inglés",
+     "price": 79.99,
+     "available": true,
+     "url": "https://thepoke.shop/comprar/etb-chaos-rising-pokemon-tcg-ingles/",
+     "image": "https://thepoke.shop/wp-content/uploads/2026/05/CHAOSETB.webp"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15337329918338",
+     "title": "ELITE TRAINER BOX POKEMON TCG CHAOS RISING ETB (INGLÉS)",
+     "price": 84.9,
+     "available": true,
+     "url": "https://sunnystore.es/products/elite-trainer-box-pokemon-tcg-chaos-rising-etb-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/Pokemon-TCG-Mega-Evolution_Chaos-Rising-Elite-Trainer-Box_EN-1024x976.jpg?v=1779203772"
+    },
+    {
+     "store": "tigercards",
+     "id": "tigercards:8532083441849",
+     "title": "ETB Chaos Rising Pokémon Inglés | Elite Trainer Box",
+     "price": 89.95,
+     "available": true,
+     "url": "https://www.tigercards.es/products/etb-chaos-rising-pokemon-ingles-elite-trainer-box",
+     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/etb-pokemon-chaos-rising-ingles-tiger-cards_2.png?v=1780068374"
+    },
+    {
+     "store": "candycards",
+     "id": "candycards:31426",
+     "title": "Pokémon TCG: Chaos Rising Elite Trainer Box – English",
+     "price": 98.33,
+     "available": true,
+     "url": "https://candycards.eu/product/pokemon-tcg-chaos-rising-elite-trainer-box-english/",
+     "image": "https://candycards.eu/wp-content/uploads/2026/05/17436_6x-19.png"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:12560595616008",
+     "title": "Pokémon TCG Elite Trainer Box ETB Chaos Rising - Inglés",
+     "price": 69.9,
+     "available": false,
+     "url": "https://kadoplay.com/products/pokemon-tcg-elite-trainer-box-etb-chaos-rising-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-elite-trainer-box-etb-chaos-rising-ingles.png?v=1796645583"
+    },
+    {
+     "store": "cartadia",
+     "id": "cartadia:15480545935700",
+     "title": "ETB Caja de Entrenador Elite Chaos Rising - Ingles",
+     "price": 79.9,
+     "available": false,
+     "url": "https://cartadia.com/products/etb-caja-de-entrenador-elite-caos-creciente-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/1007/1077/7172/files/etb-caja-de-entrenador-elite-chaos-rising-cartas-pokemon-tcg-cardzone.webp?v=1779961988"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10816279773521",
+     "title": "ETB Chaos Rising | Elite Trainer Box | POKÉMON | Inglés",
+     "price": 82.99,
+     "available": false,
+     "url": "https://todohits.com/products/etb-chaos-rising-elite-trainer-box-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Chaos_Rising_Elite_Trainer_Box_POKEMON_Ingles.jpg?v=1779200078"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16238816854365",
+     "title": "ELITE TRAINER BOX - CHAOS RISING [EN]",
+     "price": 84.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/elite-trainer-box-chaos-rising-en",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/etbchaos.webp?v=1779813909"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:15760634773848",
+     "title": "ETB Caja de Entrenador Elite Chaos Rising - Ingles",
+     "price": 84.95,
+     "available": false,
+     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-chaos-rising-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/etb-caja-de-entrenador-elite-chaos-rising-cartas-pokemon-tcg-cardzone.png?v=1779106282"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:12050182209800",
+     "title": "ETB Pokémon Caja De Entrenador Elite Chaos Rising - Inglés",
+     "price": 96.75,
+     "available": false,
+     "url": "https://latiendadelascartas.com/products/etb-pokemon-caja-de-entrenador-elite-chaos-rising-ingles-es",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/ETB_Pokemon_TCG_Mega_Evolution_Chaos_Rising_Elite_Trainer_box.jpg?v=1777832278"
+    }
+   ]
+  },
+  {
    "title": "Pokémon TCG - Elite Trainer Box Pitch Black (Inglés) – Sellado roto",
    "saving": 20.35,
    "offers": [
@@ -902,93 +998,6 @@
      "available": false,
      "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-pitch-black-ingles",
      "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/etb-caja-de-entrenador-elite-oscuridad-absoluta-pitch-black-ingles-cartas-pokemon-tcg-cardzone.png?v=1784020266"
-    }
-   ]
-  },
-  {
-   "title": "ETB Chaos Rising – Pokemon TCG inglés",
-   "saving": 18.43,
-   "offers": [
-    {
-     "store": "thepokeshop",
-     "id": "thepokeshop:1938",
-     "title": "ETB Chaos Rising – Pokemon TCG inglés",
-     "price": 79.99,
-     "available": true,
-     "url": "https://thepoke.shop/comprar/etb-chaos-rising-pokemon-tcg-ingles/",
-     "image": "https://thepoke.shop/wp-content/uploads/2026/05/CHAOSETB.webp"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15337329918338",
-     "title": "ELITE TRAINER BOX POKEMON TCG CHAOS RISING ETB (INGLÉS)",
-     "price": 84.9,
-     "available": true,
-     "url": "https://sunnystore.es/products/elite-trainer-box-pokemon-tcg-chaos-rising-etb-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/Pokemon-TCG-Mega-Evolution_Chaos-Rising-Elite-Trainer-Box_EN-1024x976.jpg?v=1779203772"
-    },
-    {
-     "store": "tigercards",
-     "id": "tigercards:8532083441849",
-     "title": "ETB Chaos Rising Pokémon Inglés | Elite Trainer Box",
-     "price": 89.95,
-     "available": true,
-     "url": "https://www.tigercards.es/products/etb-chaos-rising-pokemon-ingles-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/etb-pokemon-chaos-rising-ingles-tiger-cards_2.png?v=1780068374"
-    },
-    {
-     "store": "candycards",
-     "id": "candycards:31426",
-     "title": "Pokémon TCG: Chaos Rising Elite Trainer Box – English",
-     "price": 98.33,
-     "available": true,
-     "url": "https://candycards.eu/product/pokemon-tcg-chaos-rising-elite-trainer-box-english/",
-     "image": "https://candycards.eu/wp-content/uploads/2026/05/17436_6x-19.png"
-    },
-    {
-     "store": "cartadia",
-     "id": "cartadia:15480545935700",
-     "title": "ETB Caja de Entrenador Elite Chaos Rising - Ingles",
-     "price": 79.9,
-     "available": false,
-     "url": "https://cartadia.com/products/etb-caja-de-entrenador-elite-caos-creciente-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/1007/1077/7172/files/etb-caja-de-entrenador-elite-chaos-rising-cartas-pokemon-tcg-cardzone.webp?v=1779961988"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10816279773521",
-     "title": "ETB Chaos Rising | Elite Trainer Box | POKÉMON | Inglés",
-     "price": 82.99,
-     "available": false,
-     "url": "https://todohits.com/products/etb-chaos-rising-elite-trainer-box-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Chaos_Rising_Elite_Trainer_Box_POKEMON_Ingles.jpg?v=1779200078"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16238816854365",
-     "title": "ELITE TRAINER BOX - CHAOS RISING [EN]",
-     "price": 84.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/elite-trainer-box-chaos-rising-en",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/etbchaos.webp?v=1779813909"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15760634773848",
-     "title": "ETB Caja de Entrenador Elite Chaos Rising - Ingles",
-     "price": 84.95,
-     "available": false,
-     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-chaos-rising-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/etb-caja-de-entrenador-elite-chaos-rising-cartas-pokemon-tcg-cardzone.png?v=1779106282"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:12050182209800",
-     "title": "ETB Pokémon Caja De Entrenador Elite Chaos Rising - Inglés",
-     "price": 96.75,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/etb-pokemon-caja-de-entrenador-elite-chaos-rising-ingles-es",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/ETB_Pokemon_TCG_Mega_Evolution_Chaos_Rising_Elite_Trainer_box.jpg?v=1777832278"
     }
    ]
   },
@@ -3066,66 +3075,6 @@
    ]
   },
   {
-   "title": "Sobre Dominio Delta | POKÉMON | Español",
-   "saving": 0.56,
-   "offers": [
-    {
-     "store": "todohits",
-     "id": "todohits:11248464298321",
-     "title": "Sobre Dominio Delta | POKÉMON | Español",
-     "price": 5.39,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-dominio-delta-pokemon-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Blister_Dominio_Delta_POKEMON_Espa_ol.png?v=1795083403"
-    },
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:5377",
-     "title": "Sobre Dominio Delta en español | Pokémon Sleeved",
-     "price": 5.49,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/sobre-dominio-delta-en-espanol-pokemon-sleeved/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/195849_A.JPG.jpg"
-    },
-    {
-     "store": "jjcollection",
-     "id": "jjcollection:10550817685833",
-     "title": "Pokémon TCG - Sobre emblistado Dominio Delta (Español)",
-     "price": 5.5,
-     "available": true,
-     "url": "https://www.jjcollection.es/products/pokemon-tcg-sobre-emblistado-dominio-delta-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/41233123-Photoroom.webp?v=1795278993"
-    },
-    {
-     "store": "tigercards",
-     "id": "tigercards:15674327367865",
-     "title": "Sobre Dominio Delta Pokémon Español | 10 cartas TCG Coleccionables",
-     "price": 5.79,
-     "available": true,
-     "url": "https://www.tigercards.es/products/sobre-dominio-delta-pokemon-espanol-10-cartas-tcg-coleccionables",
-     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/sobre-dominio-delta-espanol-pokemon-tcg-tiger-cards.png?v=1796387320"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15397658853699:54759192854851",
-     "title": "Sobre Dominio Delta | Delta Reign – Español",
-     "price": 5.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobres-dominio-delta-delta-reign?variant=54759192854851",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/caja-36-sobres-dominio-delta-delta-reign-2.webp?v=1788134377"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16690881429853",
-     "title": "BOOSTER PACK - DOMINIO DELTA [ES]",
-     "price": 5.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-pack-dominio-delta-es",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/deltareigpack.webp?v=1794265737"
-    }
-   ]
-  },
-  {
    "title": "Pokémon TCG: Pokemon 151 Booster Box sv2a (JP)",
    "saving": 204.99,
    "offers": [
@@ -4499,6 +4448,57 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-pack-oscuridad-absoluta-es",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/pitchpack.webp?v=1784198405"
+    }
+   ]
+  },
+  {
+   "title": "Sobre Dominio Delta | POKÉMON | Español",
+   "saving": 0.56,
+   "offers": [
+    {
+     "store": "todohits",
+     "id": "todohits:11248464298321",
+     "title": "Sobre Dominio Delta | POKÉMON | Español",
+     "price": 5.39,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-dominio-delta-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Blister_Dominio_Delta_POKEMON_Espa_ol.png?v=1795083403"
+    },
+    {
+     "store": "reinodecartas",
+     "id": "reinodecartas:5377",
+     "title": "Sobre Dominio Delta en español | Pokémon Sleeved",
+     "price": 5.49,
+     "available": true,
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/sobre-dominio-delta-en-espanol-pokemon-sleeved/",
+     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/195849_A.JPG.jpg"
+    },
+    {
+     "store": "tigercards",
+     "id": "tigercards:15674327367865",
+     "title": "Sobre Dominio Delta Pokémon Español | 10 cartas TCG Coleccionables",
+     "price": 5.79,
+     "available": true,
+     "url": "https://www.tigercards.es/products/sobre-dominio-delta-pokemon-espanol-10-cartas-tcg-coleccionables",
+     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/sobre-dominio-delta-espanol-pokemon-tcg-tiger-cards.png?v=1796387320"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15397658853699:54759192854851",
+     "title": "Sobre Dominio Delta | Delta Reign – Español",
+     "price": 5.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobres-dominio-delta-delta-reign?variant=54759192854851",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/caja-36-sobres-dominio-delta-delta-reign-2.webp?v=1788134377"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16690881429853",
+     "title": "BOOSTER PACK - DOMINIO DELTA [ES]",
+     "price": 5.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-pack-dominio-delta-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/deltareigpack.webp?v=1794265737"
     }
    ]
   },
