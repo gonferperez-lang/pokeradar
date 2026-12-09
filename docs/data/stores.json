@@ -55,8 +55,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.002,
-   "matched": 15,
+   "price_index": 1.001,
+   "matched": 18,
    "products": 185,
    "score": 96
   },
@@ -96,7 +96,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 12,
+   "matched": 11,
    "products": 197,
    "score": 93
   },
@@ -181,6 +181,26 @@
    "score": 89
   },
   {
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
+   },
+   "country": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.029,
+   "matched": 192,
+   "products": 776,
+   "score": 88
+  },
+  {
    "id": "jjcollection",
    "name": "JJCOLLECTION",
    "url": "https://www.jjcollection.es",
@@ -235,29 +255,9 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.081,
-   "matched": 253,
+   "price_index": 1.079,
+   "matched": 254,
    "products": 700,
-   "score": 87
-  },
-  {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
-   },
-   "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.03,
-   "matched": 192,
-   "products": 776,
    "score": 87
   },
   {
@@ -301,26 +301,6 @@
    "score": 85
   },
   {
-   "id": "flashstore",
-   "name": "Flash Store",
-   "url": "https://flashstore.es",
-   "platform": "woo_rss",
-   "tier": "especializada",
-   "note": "Publica pocas fichas en su feed: aquí verás sus últimas novedades, no todo su catálogo.",
-   "trustpilot": {
-    "score": 4.3,
-    "reviews": 669,
-    "url": "https://es.trustpilot.com/review/flashstore.es"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 84,
-   "price_index": 1.131,
-   "matched": 4,
-   "products": 24,
-   "score": 84
-  },
-  {
    "id": "unsobremas",
    "name": "UNSOBREMAS",
    "url": "https://unsobremas.com",
@@ -335,10 +315,30 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.058,
+   "price_index": 1.054,
    "matched": 132,
    "products": 276,
-   "score": 83
+   "score": 84
+  },
+  {
+   "id": "flashstore",
+   "name": "Flash Store",
+   "url": "https://flashstore.es",
+   "platform": "woo_rss",
+   "tier": "especializada",
+   "note": "Publica pocas fichas en su feed: aquí verás sus últimas novedades, no todo su catálogo.",
+   "trustpilot": {
+    "score": 4.3,
+    "reviews": 669,
+    "url": "https://es.trustpilot.com/review/flashstore.es"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 84,
+   "price_index": 1.204,
+   "matched": 3,
+   "products": 24,
+   "score": 84
   },
   {
    "id": "cartadia",
@@ -381,26 +381,6 @@
    "score": 80
   },
   {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "reliability": 96,
-   "price_index": 1.183,
-   "matched": 93,
-   "products": 925,
-   "score": 79
-  },
-  {
    "id": "pokemillon",
    "name": "Pokemillon",
    "url": "https://www.pokemillon.com",
@@ -415,8 +395,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.134,
-   "matched": 255,
+   "price_index": 1.141,
+   "matched": 252,
    "products": 1666,
    "score": 78
   },
@@ -436,7 +416,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.114,
-   "matched": 391,
+   "matched": 392,
    "products": 860,
    "score": 78
   },
@@ -458,6 +438,26 @@
    "price_index": 1.093,
    "matched": 27,
    "products": 66,
+   "score": 77
+  },
+  {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "reliability": 96,
+   "price_index": 1.203,
+   "matched": 92,
+   "products": 925,
    "score": 77
   },
   {
@@ -535,10 +535,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.236,
-   "matched": 116,
+   "price_index": 1.2,
+   "matched": 117,
    "products": 273,
-   "score": 65
+   "score": 69
   },
   {
    "id": "thepokeshop",
@@ -596,7 +596,7 @@
    "city": "",
    "reliability": 80,
    "price_index": 1.304,
-   "matched": 193,
+   "matched": 192,
    "products": 1113,
    "score": 58
   },
@@ -635,8 +635,8 @@
    "country": "FR",
    "city": "",
    "reliability": 87,
-   "price_index": 1.351,
-   "matched": 21,
+   "price_index": 1.352,
+   "matched": 20,
    "products": 457,
    "score": 57
   },
@@ -655,8 +655,8 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.438,
-   "matched": 193,
+   "price_index": 1.439,
+   "matched": 192,
    "products": 615,
    "score": 53
   },
@@ -675,7 +675,7 @@
    "country": "PT",
    "city": "",
    "reliability": 76,
-   "price_index": 1.455,
+   "price_index": 1.461,
    "matched": 173,
    "products": 421,
    "score": 46
