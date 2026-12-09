@@ -16,7 +16,7 @@
    "city": "",
    "reliability": 98,
    "price_index": 1.002,
-   "matched": 228,
+   "matched": 227,
    "products": 860,
    "score": 99
   },
@@ -255,8 +255,8 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.08,
-   "matched": 253,
+   "price_index": 1.079,
+   "matched": 254,
    "products": 700,
    "score": 87
   },
@@ -396,7 +396,7 @@
    "city": "Salou (Tarragona)",
    "reliability": 86,
    "price_index": 1.141,
-   "matched": 252,
+   "matched": 251,
    "products": 1666,
    "score": 78
   },
@@ -416,7 +416,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.114,
-   "matched": 391,
+   "matched": 392,
    "products": 860,
    "score": 78
   },
@@ -535,10 +535,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.213,
+   "price_index": 1.248,
    "matched": 116,
    "products": 273,
-   "score": 67
+   "score": 64
   },
   {
    "id": "thepokeshop",
@@ -556,7 +556,7 @@
    "city": "",
    "reliability": 68,
    "price_index": 1.18,
-   "matched": 91,
+   "matched": 90,
    "products": 172,
    "score": 63
   },
@@ -596,7 +596,7 @@
    "city": "",
    "reliability": 80,
    "price_index": 1.304,
-   "matched": 193,
+   "matched": 189,
    "products": 1113,
    "score": 58
   },
@@ -1087,15 +1087,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/DominioDeltaCaja36esp.png?v=1794845019"
     },
     {
-     "store": "sunnystore",
-     "id": "sunnystore:15434027041154",
-     "title": "CAJA POKEMON 36 SOBRES DOMINIO DELTA (ESPAÑOL)",
-     "price": 199.9,
-     "available": true,
-     "url": "https://sunnystore.es/products/caja-pokemon-dominio-delta-36-sobres-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/61FhspmdysL._AC_UF894_1000_QL80__2x_1.jpg?v=1794997828"
-    },
-    {
      "store": "unsobremas",
      "id": "unsobremas:16697430311261",
      "title": "HALF BOOSTER BOX - DOMINIO DELTA [ES]",
@@ -1139,6 +1130,15 @@
      "available": false,
      "url": "https://todohits.com/products/booster-box-dominio-delta-pokemon-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Sobre_Dominio_Delta_POK_MON_Espa_ol.jpg?v=1793883112"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15434027041154",
+     "title": "CAJA POKEMON 36 SOBRES DOMINIO DELTA (ESPAÑOL)",
+     "price": 199.9,
+     "available": false,
+     "url": "https://sunnystore.es/products/caja-pokemon-dominio-delta-36-sobres-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/61FhspmdysL._AC_UF894_1000_QL80__2x_1.jpg?v=1794997828"
     }
    ]
   },
