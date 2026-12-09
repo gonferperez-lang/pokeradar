@@ -121,26 +121,6 @@
    "score": 93
   },
   {
-   "id": "gracianocards",
-   "name": "Graciano Cards",
-   "url": "https://gracianocards.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 193,
-    "url": "https://es.trustpilot.com/review/gracianocards.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 89,
-   "price_index": 1.0,
-   "matched": 8,
-   "products": 165,
-   "score": 93
-  },
-  {
    "id": "pikamon",
    "name": "Pikamon",
    "url": "https://pikamon.eu",
@@ -179,6 +159,26 @@
    "matched": 34,
    "products": 134,
    "score": 90
+  },
+  {
+   "id": "gracianocards",
+   "name": "Graciano Cards",
+   "url": "https://gracianocards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 193,
+    "url": "https://es.trustpilot.com/review/gracianocards.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 89,
+   "price_index": 1.0,
+   "matched": 7,
+   "products": 165,
+   "score": 89
   },
   {
    "id": "pokewoke",
@@ -355,8 +355,8 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.077,
-   "matched": 314,
+   "price_index": 1.078,
+   "matched": 313,
    "products": 860,
    "score": 82
   },
@@ -398,6 +398,26 @@
    "price_index": 1.116,
    "matched": 52,
    "products": 639,
+   "score": 80
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "reliability": 80,
+   "price_index": 1.075,
+   "matched": 41,
+   "products": 432,
    "score": 80
   },
   {
@@ -458,26 +478,6 @@
    "price_index": 1.089,
    "matched": 27,
    "products": 68,
-   "score": 77
-  },
-  {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "reliability": 80,
-   "price_index": 1.109,
-   "matched": 39,
-   "products": 432,
    "score": 77
   },
   {
@@ -556,7 +556,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.208,
-   "matched": 126,
+   "matched": 125,
    "products": 458,
    "score": 70
   },
@@ -595,10 +595,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.247,
+   "price_index": 1.225,
    "matched": 101,
    "products": 273,
-   "score": 64
+   "score": 66
   },
   {
    "id": "reinodecartas",
@@ -4521,48 +4521,6 @@
    ]
   },
   {
-   "title": "Pokémon - Gem Pack Vol. 2 Booster Box - CHN",
-   "saving": 63.04,
-   "offers": [
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:11403550359895",
-     "title": "Pokémon - Gem Pack Vol. 2 Booster Box - CHN",
-     "price": 69.9,
-     "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-2-booster-box-chinesisch-sammler-edition-presale",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Gem_Pack_Vol_2_Booster_Box_-_CHN_7b1e6cccc9a37288.webp?v=1791206583"
-    },
-    {
-     "store": "tigercards",
-     "id": "tigercards:8662432809145",
-     "title": "Caja Pókemon Gem Pack Vol.2 | Booster Box Chino",
-     "price": 94.95,
-     "available": true,
-     "url": "https://www.tigercards.es/products/caja-gem-pack-vol-2-chino-tcg",
-     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/etb-pokemon-chaos-rising-ingles-tiger-cards_12.png?v=1787568837"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10531681010001",
-     "title": "Booster Box Gem Pack Vol. 2 [CBB2C] | POKÉMON | Chino",
-     "price": 106.99,
-     "available": true,
-     "url": "https://todohits.com/products/booster-box-gem-pack-vol-2-cbb2c-pokemon-chino",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Gem_Pack_Vol._2_CBB2C_POK_MON_Chino.webp?v=1765673890"
-    },
-    {
-     "store": "thepokeshop",
-     "id": "thepokeshop:1093",
-     "title": "Pokemon Gem Pack Vol 2 Booster Box Caja 15 Sobres – Chino 2025",
-     "price": 43.95,
-     "available": false,
-     "url": "https://thepoke.shop/comprar/pokemon-gem-pack-vol-2/",
-     "image": "https://thepoke.shop/wp-content/uploads/2025/04/gem2caja.webp"
-    }
-   ]
-  },
-  {
    "title": "Pokémon TCG Mega Charizard X ex Ultra Premium Collection – Inglés",
    "saving": 60.0,
    "offers": [
@@ -4601,6 +4559,48 @@
      "available": false,
      "url": "https://pikamon.eu/products/pokemon-tcg-mega-charizard-x-ex-ultra-premium-collection-english",
      "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/MegaCharizardXExUltraPremiumCollection-Pikamon.png?v=1765915255"
+    }
+   ]
+  },
+  {
+   "title": "Pokémon - Gem Pack Vol. 2 Booster Box - CHN",
+   "saving": 56.04,
+   "offers": [
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:11403550359895",
+     "title": "Pokémon - Gem Pack Vol. 2 Booster Box - CHN",
+     "price": 69.9,
+     "available": true,
+     "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-2-booster-box-chinesisch-sammler-edition-presale",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Gem_Pack_Vol_2_Booster_Box_-_CHN_7b1e6cccc9a37288.webp?v=1791206583"
+    },
+    {
+     "store": "tigercards",
+     "id": "tigercards:8662432809145",
+     "title": "Caja Pókemon Gem Pack Vol.2 | Booster Box Chino",
+     "price": 94.95,
+     "available": true,
+     "url": "https://www.tigercards.es/products/caja-gem-pack-vol-2-chino-tcg",
+     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/etb-pokemon-chaos-rising-ingles-tiger-cards_12.png?v=1787568837"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10531681010001",
+     "title": "Booster Box Gem Pack Vol. 2 [CBB2C] | POKÉMON | Chino",
+     "price": 99.99,
+     "available": true,
+     "url": "https://todohits.com/products/booster-box-gem-pack-vol-2-cbb2c-pokemon-chino",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Gem_Pack_Vol._2_CBB2C_POK_MON_Chino.webp?v=1765673890"
+    },
+    {
+     "store": "thepokeshop",
+     "id": "thepokeshop:1093",
+     "title": "Pokemon Gem Pack Vol 2 Booster Box Caja 15 Sobres – Chino 2025",
+     "price": 43.95,
+     "available": false,
+     "url": "https://thepoke.shop/comprar/pokemon-gem-pack-vol-2/",
+     "image": "https://thepoke.shop/wp-content/uploads/2025/04/gem2caja.webp"
     }
    ]
   },
@@ -4983,90 +4983,6 @@
    ]
   },
   {
-   "title": "30th Celebration: Greninja ex Box",
-   "saving": 25.0,
-   "offers": [
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10805554413901",
-     "title": "30th Celebration: Greninja ex Box",
-     "price": 39.9,
-     "available": true,
-     "url": "https://templarsarena.com/products/30th-celebration-greninja-ex-box",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/30th-Celebration-Greninja-ex-Box.png?v=1786629706"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:16033109737816",
-     "title": "Pokemon 30th Celebration EX Box - Greninja EX",
-     "price": 59.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-30th-celebration-ex-box-greninja-ex",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16033109737816-6d8a757713e0ea3dcfbaa7e364e788b1e632e194.webp?v=1790174899"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:12297420898568",
-     "title": "Pokémon TCG 30th Celebration Ex Box Collection Greninja - Inglés",
-     "price": 64.9,
-     "available": true,
-     "url": "https://kadoplay.com/products/pokemon-tcg-30th-celebration-ex-box-collection-greninja-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-30th-celebration-ex-box-collection-greninja-ingles.jpg?v=1790263738"
-    },
-    {
-     "store": "otakura",
-     "id": "otakura:16104919499086",
-     "title": "30th Celebration: ex Box Greninja ex - Pokémon TCG (ENG)",
-     "price": 46.9,
-     "available": false,
-     "url": "https://otakura.com/products/30th-celebration-ex-box-greninja-ex-pokemon-tcg-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/30th-celebration-ex-box-greninja-ex-eng.webp?v=1790675376"
-    }
-   ]
-  },
-  {
-   "title": "30th Celebration: Sylveon ex Box",
-   "saving": 25.0,
-   "offers": [
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10805546910029",
-     "title": "30th Celebration: Sylveon ex Box",
-     "price": 39.9,
-     "available": true,
-     "url": "https://templarsarena.com/products/30th-celebration-sylveon-ex-box",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/30th-Celebration-Sylveon-ex-Box.png?v=1786629643"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:16454641746265",
-     "title": "Pokémon 30th Celebration EX Box",
-     "price": 39.95,
-     "available": true,
-     "url": "https://beamcardshop.com/products/30th-celebration-sylveon-ex-box",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/80abeef1-eab5-4f79-a93b-95878cb76771.png?v=1789028159"
-    },
-    {
-     "store": "otakura",
-     "id": "otakura:16101103272270",
-     "title": "30th Celebration: ex Box Sylveon ex - Pokémon TCG (ENG)",
-     "price": 46.9,
-     "available": false,
-     "url": "https://otakura.com/products/30th-celebration-ex-box-sylveon-ex-pokemon-tcg-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/30th-celebration-ex-box-sylveon-eng.webp?v=1790601476"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:12297430401288",
-     "title": "Pokémon TCG 30th Celebration Ex Box Collection Sylveon - Inglés",
-     "price": 64.9,
-     "available": false,
-     "url": "https://kadoplay.com/products/pokemon-tcg-30th-celebration-ex-box-collection-sylveon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-30th-celebration-ex-box-collection-sylveon-ingles.jpg?v=1790263805"
-    }
-   ]
-  },
-  {
    "title": "Pokémon TCG: Mega Symphonia - Booster Box - Korean",
    "saving": 22.67,
    "offers": [
@@ -5231,6 +5147,90 @@
      "available": false,
      "url": "https://otakura.com/products/collezione-illustrazione-primi-compagni-avventura-serie-1-eng",
      "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/FirstPartnerIllustrationCollection_Series1_ENG.webp?v=1776185507"
+    }
+   ]
+  },
+  {
+   "title": "Pokemon 30th Anniversary Celebration Tin Sylveon ex",
+   "saving": 16.09,
+   "offers": [
+    {
+     "store": "bescards",
+     "id": "bescards:16033136673112",
+     "title": "Pokemon 30th Anniversary Celebration Tin Sylveon ex",
+     "price": 64.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-30th-anniversary-celebration-tin-sylveon-ex",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16033136673112-a6b1a348e550564cfbea40ef48691c011c3cdbe2.webp?v=1790175698"
+    },
+    {
+     "store": "otakura",
+     "id": "otakura:16101099307342",
+     "title": "30th Celebration: ex Tin Sylveon ex - Pokémon TCG (ENG)",
+     "price": 48.9,
+     "available": false,
+     "url": "https://otakura.com/products/30th-celebration-ex-tin-sylveon-ex-pokemon-tcg-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/30th-celebration-ex-tin-sylveon-eng.webp?v=1790601777"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:11243518296407",
+     "title": "Pokémon - Pokémon 30th Celebration Sylveon ex Tin - EN",
+     "price": 59.9,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-pokemon-30th-celebration-sylveon-ex-tin-englisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Pok_mon_30th_Celebration_Sylveon_ex_Tin_-_EN_a7c38959c466ccfb.webp?v=1795022496"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:12297414082824",
+     "title": "Pokémon TCG 30th Celebration Tin Sylveon - Inglés",
+     "price": 59.9,
+     "available": false,
+     "url": "https://kadoplay.com/products/pokemon-tcg-30th-celebration-tin-sylveon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-30th-celebration-tin-sylveon-ingles.jpg?v=1790263509"
+    }
+   ]
+  },
+  {
+   "title": "Pokémon TCG Iono’s Bellibolt ex Premium Collection – Inglés",
+   "saving": 15.96,
+   "offers": [
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:10536085848328",
+     "title": "Pokémon TCG Iono’s Bellibolt ex Premium Collection – Inglés",
+     "price": 59.9,
+     "available": true,
+     "url": "https://kadoplay.com/products/ionos-bellibolt-ex-premium-collection-pokemon-tcg-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-ionos-bellibolt-ex-premium-collection-box-ingles_30ee70b9-50f5-40b3-a99f-5529747b0340.png?v=1768859887"
+    },
+    {
+     "store": "candycards",
+     "id": "candycards:29097",
+     "title": "Pokémon TCG: Iono’s Bellibolt ex Premium Collection – English",
+     "price": 59.95,
+     "available": true,
+     "url": "https://candycards.eu/product/pokemon-tcg-ionos-bellibolt-ex-premium-collection-english/",
+     "image": "https://candycards.eu/wp-content/uploads/2026/05/ionos-bell-Photoroom.png"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10320890233169",
+     "title": "Iono´s Bellibolt Premium Collection | POKÉMON | Inglés",
+     "price": 43.99,
+     "available": false,
+     "url": "https://todohits.com/products/premium-collection-iono-s-bellibolt-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Colecci_n_Premium_Bellibolt_EX_de_e-Nigma_POK_MON_Espa_ol.webp?v=1756573738"
+    },
+    {
+     "store": "thepokeshop",
+     "id": "thepokeshop:1154",
+     "title": "Pokemon Iono’s Bellibolt EX – Premium Collection inglés",
+     "price": 54.99,
+     "available": false,
+     "url": "https://thepoke.shop/comprar/pokemon-ionos-bellibolt-ex-premium-collection/",
+     "image": "https://thepoke.shop/wp-content/uploads/2025/04/348172-0-0000-pokemon-tcg-iono-s-bellibolt-ex-premium-collection.webp"
     }
    ]
   }
