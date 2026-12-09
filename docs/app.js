@@ -487,25 +487,64 @@ function lowText(c) {
     : `${pct} % por debajo del precio medio de otras ${c.n || 2} tiendas (${money(c.ref)})`;
 }
 
+// Iconos de «energía» (dibujos propios): cada tipo de dato tiene su color en toda la app
+const ENERGY = {
+  fuego: 'M12 2.5c.9 3.3 5.3 5.4 5.3 10.3a5.3 5.3 0 0 1-10.6 0c0-2.4 1.1-4 2.4-5.2.2 1.7 1 2.9 2.2 3.3-.6-3.2.1-6 .7-8.4Z',
+  planta: 'M11 4h2v10.2l3.6-3.6 1.4 1.4-6 6-6-6 1.4-1.4 3.6 3.6V4Z',
+  psiquico: 'M7 3h10v3.2a5 5 0 0 1-3 4.6v2.4a5 5 0 0 1 3 4.6V21H7v-3.2a5 5 0 0 1 3-4.6v-2.4a5 5 0 0 1-3-4.6V3Zm2 2v1.2c0 1.6 1.3 2.8 3 2.8s3-1.2 3-2.8V5H9Z',
+  rayo: 'M13.6 2 5 13.6h5.6L9.6 22 19 9.8h-5.8L13.6 2Z',
+};
+const energy = (k) => `<span class="energy e-${k}"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="${ENERGY[k]}"/></svg></span>`;
+const SWEEP_S = 6; // una vuelta del radar, en segundos
+
+// Portada: una «carta» con el radar de tiendas y las cifras del momento
 function heroHTML() {
   const D = S.data;
   const day = Date.now() - 86400000;
   const recentKey = (p) => p.created || (p.first_seen === D.seededAt[p.store] ? '' : p.first_seen) || '';
+  const deals = D.products.filter((p) => dealOf(p) && !unconfirmed(p));
   const n = {
-    deals: D.products.filter((p) => dealOf(p) && !unconfirmed(p)).length,
+    deals: deals.length,
     lows: D.products.filter((p) => lowOf(p) && !unconfirmed(p)).length,
     pre: D.products.filter((p) => isPre(p) && inStock(p)).length,
     nuevos: D.products.filter((p) => p.kind !== 'news' && new Date(recentKey(p) || 0).getTime() > day).length,
   };
-  const stores = (D.status.stores || []).filter((s) => s.status !== 'skipped' && s.id !== 'noticias').length;
-  return `<section class="hero">
-    <h2>El radar de Pokémon TCG<span>, en tu iPhone.</span></h2>
-    <p>Vigilamos <b>${stores} tiendas</b> de España y la UE cada 15 minutos y te avisamos de lo nuevo, de las reposiciones y de los chollos.</p>
-    <div class="kpis">
-      <button class="kpi hot" data-go="ofertas:chollos"><b>${n.deals}</b><span>🔥 Chollos ahora</span></button>
-      <button class="kpi good" data-go="ofertas:bajos"><b>${n.lows}</b><span>📉 Bajo la media</span></button>
-      <button class="kpi" data-go="preventas"><b>${n.pre}</b><span>📅 Preventas abiertas</span></button>
-      <button class="kpi" data-go="productos"><b>${n.nuevos}</b><span>🆕 Nuevos en 24 h</span></button>
+  const shops = (D.status.stores || []).filter((s) => s.status !== 'skipped' && s.id !== 'noticias' && s.id !== 'pokemoncenter');
+  const live = (D.status.stores || []).filter((s) => s.status === 'ok').length;
+  const all = (D.status.stores || []).length;
+  const hot = new Set(deals.map((p) => p.store));
+  const es = shops.filter((s) => countryOf(s.id) === 'ES');
+  const eu = shops.filter((s) => countryOf(s.id) !== 'ES');
+  // la fase del barrido sigue el reloj: no vuelve a empezar al cambiar de filtro
+  const phase = (Date.now() / 1000) % SWEEP_S;
+  const blips = (ring, r, shift) => ring.map((s, i) => {
+    const a = ((i + shift) / ring.length) * 360;
+    const rad = (a * Math.PI) / 180;
+    const cls = s.status !== 'ok' ? ' off' : hot.has(s.id) ? ' hot' : '';
+    const delay = ((a / 360) * SWEEP_S - SWEEP_S - phase).toFixed(2);
+    return `<i class="blip${cls}" style="--x:${(Math.sin(rad) * r).toFixed(1)}px;--y:${(-Math.cos(rad) * r).toFixed(1)}px;--d:${delay}s"></i>`;
+  }).join('');
+  const move = (k, go, label, help, value) => `<button class="move" data-go="${go}">${energy(k)}
+      <span class="move-name">${label}<small>${help}</small></span><b>${value}</b></button>`;
+  return `<section class="hero" aria-label="Resumen de hoy">
+    <div class="tcg">
+      <header class="tcg-head">
+        <h2>Radar de hoy</h2>
+        <span class="hp"><b>${shops.length}</b> tiendas</span>${energy('rayo')}
+      </header>
+      <div class="radar" aria-hidden="true">
+        <span class="sweep" style="animation-delay:-${phase.toFixed(2)}s"></span>
+        ${blips(es, 30, 0.5)}${blips(eu, 60, 0)}
+        <span class="core"></span>
+      </div>
+      <p class="tcg-strip">${es.length} en España, en el centro, y ${eu.length} en la UE, alrededor. En rojo, las que tienen chollos.</p>
+      <div class="moves">
+        ${move('fuego', 'ofertas:chollos', 'Chollos ahora', 'muy por debajo de lo habitual', n.deals)}
+        ${move('planta', 'ofertas:bajos', 'Bajo la media', 'más baratos que en otras tiendas', n.lows)}
+        ${move('psiquico', 'preventas', 'Preventas abiertas', 'ya se pueden reservar', n.pre)}
+        ${move('rayo', 'productos', 'Nuevos en 24 h', 'acaban de aparecer en las tiendas', n.nuevos)}
+      </div>
+      <footer class="tcg-foot"><span>Revisión cada 15 minutos</span><span>${live}/${all} fuentes conectadas</span></footer>
     </div>
   </section>`;
 }

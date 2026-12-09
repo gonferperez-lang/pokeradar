@@ -1,7 +1,7 @@
 /* Service worker: la app abre al instante y funciona sin conexión con los últimos datos. */
-const VERSION = 'pokeradar-v11';
+const VERSION = 'pokeradar-v12';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest',
-  'icons/icon-192.png', 'icons/apple-touch-icon.png'];
+  'icons/icon-192.png', 'icons/apple-touch-icon.png', 'fonts/archivo-latin.woff2'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
