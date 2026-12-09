@@ -16,7 +16,7 @@
    "city": "",
    "reliability": 98,
    "price_index": 1.002,
-   "matched": 228,
+   "matched": 227,
    "products": 860,
    "score": 99
   },
@@ -255,7 +255,7 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.079,
+   "price_index": 1.082,
    "matched": 254,
    "products": 700,
    "score": 87
@@ -301,26 +301,6 @@
    "score": 85
   },
   {
-   "id": "unsobremas",
-   "name": "UNSOBREMAS",
-   "url": "https://unsobremas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 122,
-    "url": "https://es.trustpilot.com/review/unsobremas.com"
-   },
-   "country": "ES",
-   "city": "Barcelona",
-   "reliability": 82,
-   "price_index": 1.054,
-   "matched": 132,
-   "products": 276,
-   "score": 84
-  },
-  {
    "id": "flashstore",
    "name": "Flash Store",
    "url": "https://flashstore.es",
@@ -339,6 +319,26 @@
    "matched": 4,
    "products": 24,
    "score": 84
+  },
+  {
+   "id": "unsobremas",
+   "name": "UNSOBREMAS",
+   "url": "https://unsobremas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 122,
+    "url": "https://es.trustpilot.com/review/unsobremas.com"
+   },
+   "country": "ES",
+   "city": "Barcelona",
+   "reliability": 82,
+   "price_index": 1.058,
+   "matched": 132,
+   "products": 276,
+   "score": 83
   },
   {
    "id": "cartadia",
@@ -381,26 +381,6 @@
    "score": 80
   },
   {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "reliability": 96,
-   "price_index": 1.183,
-   "matched": 93,
-   "products": 925,
-   "score": 79
-  },
-  {
    "id": "pokemillon",
    "name": "Pokemillon",
    "url": "https://www.pokemillon.com",
@@ -416,7 +396,7 @@
    "city": "Salou (Tarragona)",
    "reliability": 86,
    "price_index": 1.141,
-   "matched": 251,
+   "matched": 252,
    "products": 1666,
    "score": 78
   },
@@ -436,7 +416,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.114,
-   "matched": 392,
+   "matched": 391,
    "products": 860,
    "score": 78
   },
@@ -458,6 +438,26 @@
    "price_index": 1.093,
    "matched": 27,
    "products": 67,
+   "score": 77
+  },
+  {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "reliability": 96,
+   "price_index": 1.203,
+   "matched": 92,
+   "products": 925,
    "score": 77
   },
   {
@@ -535,10 +535,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.248,
+   "price_index": 1.236,
    "matched": 116,
    "products": 273,
-   "score": 64
+   "score": 65
   },
   {
    "id": "thepokeshop",
@@ -556,7 +556,7 @@
    "city": "",
    "reliability": 68,
    "price_index": 1.18,
-   "matched": 91,
+   "matched": 89,
    "products": 172,
    "score": 63
   },
@@ -596,7 +596,7 @@
    "city": "",
    "reliability": 80,
    "price_index": 1.304,
-   "matched": 189,
+   "matched": 192,
    "products": 1113,
    "score": 58
   },
@@ -635,8 +635,8 @@
    "country": "FR",
    "city": "",
    "reliability": 87,
-   "price_index": 1.351,
-   "matched": 21,
+   "price_index": 1.352,
+   "matched": 20,
    "products": 457,
    "score": 57
   },
@@ -655,7 +655,7 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.433,
+   "price_index": 1.438,
    "matched": 193,
    "products": 615,
    "score": 53
@@ -6662,12 +6662,12 @@
     },
     {
      "store": "universetcg",
-     "id": "universetcg:11463765262677:55786861298005",
-     "title": "Pokémon TCG: 30th Celebration Battle Deck – Umbreon ex (Zeraora) / English",
+     "id": "universetcg:11463765262677:55616479101269",
+     "title": "Pokémon TCG: 30th Celebration Battle Deck – Espeon ex (Victini) / English",
      "price": 60.0,
      "available": false,
-     "url": "https://www.universetcg.com/products/pokemon-tcg-30th-anniversary-battle-deck-spanish?variant=55786861298005",
-     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/f11463765262677_1.jpg?v=1794575430"
+     "url": "https://www.universetcg.com/products/pokemon-tcg-30th-anniversary-battle-deck-spanish?variant=55616479101269",
+     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/f11463765262677_0.jpg?v=1794575425"
     }
    ]
   },
