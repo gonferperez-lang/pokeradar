@@ -16,7 +16,7 @@
    "city": "",
    "reliability": 98,
    "price_index": 1.002,
-   "matched": 227,
+   "matched": 228,
    "products": 860,
    "score": 99
   },
@@ -35,8 +35,8 @@
    "country": "NL",
    "city": "",
    "reliability": 96,
-   "price_index": 1.007,
-   "matched": 101,
+   "price_index": 1.004,
+   "matched": 102,
    "products": 326,
    "score": 97
   },
@@ -255,30 +255,10 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.079,
-   "matched": 254,
+   "price_index": 1.08,
+   "matched": 253,
    "products": 700,
    "score": 87
-  },
-  {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "reliability": 96,
-   "price_index": 1.112,
-   "matched": 67,
-   "products": 881,
-   "score": 86
   },
   {
    "id": "pikamon",
@@ -335,8 +315,8 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.053,
-   "matched": 131,
+   "price_index": 1.054,
+   "matched": 132,
    "products": 276,
    "score": 84
   },
@@ -355,8 +335,8 @@
    "country": "ES",
    "city": "",
    "reliability": 84,
-   "price_index": 1.204,
-   "matched": 3,
+   "price_index": 1.131,
+   "matched": 4,
    "products": 24,
    "score": 84
   },
@@ -401,6 +381,26 @@
    "score": 80
   },
   {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "reliability": 96,
+   "price_index": 1.183,
+   "matched": 93,
+   "products": 925,
+   "score": 79
+  },
+  {
    "id": "pokemillon",
    "name": "Pokemillon",
    "url": "https://www.pokemillon.com",
@@ -415,8 +415,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.14,
-   "matched": 251,
+   "price_index": 1.141,
+   "matched": 250,
    "products": 1666,
    "score": 78
   },
@@ -481,26 +481,6 @@
    "score": 75
   },
   {
-   "id": "pokegeek",
-   "name": "Poke-Geek",
-   "url": "https://www.poke-geek.fr",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 184,
-    "url": "https://es.trustpilot.com/review/poke-geek.fr"
-   },
-   "country": "FR",
-   "city": "",
-   "reliability": 84,
-   "price_index": 1.18,
-   "matched": 81,
-   "products": 903,
-   "score": 72
-  },
-  {
    "id": "universecards",
    "name": "Universe Cards",
    "url": "https://universecards00.com",
@@ -521,6 +501,26 @@
    "score": 71
   },
   {
+   "id": "pokegeek",
+   "name": "Poke-Geek",
+   "url": "https://www.poke-geek.fr",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 184,
+    "url": "https://es.trustpilot.com/review/poke-geek.fr"
+   },
+   "country": "FR",
+   "city": "",
+   "reliability": 84,
+   "price_index": 1.2,
+   "matched": 81,
+   "products": 903,
+   "score": 70
+  },
+  {
    "id": "kadoplay",
    "name": "Kadoplay",
    "url": "https://kadoplay.com",
@@ -535,10 +535,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.2,
-   "matched": 115,
+   "price_index": 1.213,
+   "matched": 116,
    "products": 273,
-   "score": 69
+   "score": 67
   },
   {
    "id": "thepokeshop",
@@ -575,30 +575,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.242,
-   "matched": 32,
+   "price_index": 1.251,
+   "matched": 31,
    "products": 72,
-   "score": 63
-  },
-  {
-   "id": "godofcards",
-   "name": "God of Cards",
-   "url": "https://godofcards.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1370,
-    "url": "https://es.trustpilot.com/review/godofcards.com"
-   },
-   "country": "DE",
-   "city": "",
-   "reliability": 96,
-   "price_index": 1.387,
-   "matched": 54,
-   "products": 300,
-   "score": 59
+   "score": 62
   },
   {
    "id": "cardcosmos",
@@ -621,6 +601,26 @@
    "score": 58
   },
   {
+   "id": "godofcards",
+   "name": "God of Cards",
+   "url": "https://godofcards.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1370,
+    "url": "https://es.trustpilot.com/review/godofcards.com"
+   },
+   "country": "DE",
+   "city": "",
+   "reliability": 96,
+   "price_index": 1.4,
+   "matched": 55,
+   "products": 300,
+   "score": 58
+  },
+  {
    "id": "dracaugames",
    "name": "Dracau Games",
    "url": "https://www.dracaugames.com",
@@ -635,8 +635,8 @@
    "country": "FR",
    "city": "",
    "reliability": 87,
-   "price_index": 1.352,
-   "matched": 20,
+   "price_index": 1.351,
+   "matched": 21,
    "products": 457,
    "score": 57
   },
@@ -656,7 +656,7 @@
    "city": "",
    "reliability": 88,
    "price_index": 1.433,
-   "matched": 191,
+   "matched": 193,
    "products": 615,
    "score": 53
   },
@@ -675,8 +675,8 @@
    "country": "PT",
    "city": "",
    "reliability": 76,
-   "price_index": 1.442,
-   "matched": 172,
+   "price_index": 1.455,
+   "matched": 173,
    "products": 421,
    "score": 46
   },
@@ -746,11 +746,11 @@
     },
     {
      "store": "cardcosmos",
-     "id": "cardcosmos:11403556061527",
+     "id": "cardcosmos:9972344455511",
      "title": "Pokémon - Scarlet & Violet: Destined Rivals Elite Trainer Box - EN",
      "price": 139.9,
      "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-destined-rivals-elite-trainer-box-en-presale",
+     "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-destined-rivals-elite-trainer-box-en",
      "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_Destined_Rivals_Elite_Trainer_Box_-_EN_0d83bd27a4c1fb85.webp?v=1791208067"
     },
     {
@@ -842,11 +842,11 @@
    "offers": [
     {
      "store": "cardcosmos",
-     "id": "cardcosmos:11403554226519",
+     "id": "cardcosmos:10200859017559",
      "title": "Pokémon - Mega Symphonia 30er Display - JPN",
      "price": 59.9,
      "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-mega-symphonia-30er-display-japanisch-presale",
+     "url": "https://cardcosmos.de/products/pokemon-mega-symphonia-30er-display-japanisch",
      "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Mega_Symphonia_30er_Display_-_JPN_c9fc05134bafe5f1.webp?v=1791207722"
     },
     {
@@ -938,6 +938,111 @@
      "available": false,
      "url": "https://www.tigercards.es/products/mega-symphonia-m1s-booster-box-jp",
      "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/booster-box-mega-symphonia-m1s-japones.png?v=1775891830"
+    }
+   ]
+  },
+  {
+   "title": "BOOSTER POKEMON MEGA DREAM EX M2A - SOBRE JAPONÉS",
+   "saving": 5.5,
+   "offers": [
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15197285941634",
+     "title": "BOOSTER POKEMON MEGA DREAM EX M2A - SOBRE JAPONÉS",
+     "price": 10.5,
+     "available": true,
+     "url": "https://sunnystore.es/products/booster-pokemon-mega-dream-ex-m2a-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/product-img-01-Photoroom_1.jpg?v=1764867990"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10542108148049",
+     "title": "Sobre Mega Dream EX | POKÉMON | Japonés",
+     "price": 12.49,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-mega-dream-ex-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Mega_Dream_EX_POK_MON_Japon_s.jpg?v=1766237703"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:15472178561356",
+     "title": "Booster Pokémon M2a Mega Dream EX – Japonais",
+     "price": 12.5,
+     "available": true,
+     "url": "https://www.poke-geek.fr/products/booster-pokemon-mega-dream-ex-m2a-scelle-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-mega-dream-ex-m2a-scelle-japonais-550.webp?v=1774899717"
+    },
+    {
+     "store": "reinodecartas",
+     "id": "reinodecartas:5449",
+     "title": "Sobre Pokémon Mega Dream EX japonés | 10 cartas",
+     "price": 14.9,
+     "available": true,
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/sobre-pokemon-mega-dream-ex-japones-10-cartas/",
+     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/product-img-01.png"
+    },
+    {
+     "store": "hikaru",
+     "id": "hikaru:10407033995597",
+     "title": "Booster MEGA Dream ex - M2A - Japonais",
+     "price": 9.5,
+     "available": false,
+     "url": "https://hikarudistribution.com/products/booster-mega-dream-ex-m2a-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-mega-dream-ex-m2a_1cb2f9d9-a5dc-4cc9-88f2-eb071f6f3397.jpg?v=1764520468"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:15810911306077",
+     "title": "BOOSTER PACK - MEGA DREAM EX [JP]",
+     "price": 9.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-pack-mega-dream-ex-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/6_d178c861-cbdc-4292-853b-98b8aa7e678a.webp?v=1765528377"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:10746136723720",
+     "title": "Sobre Pokémon Mega Dream EX M2A - Japonés",
+     "price": 12.5,
+     "available": false,
+     "url": "https://latiendadelascartas.com/products/sobre-pokemon-mega-dream-ex-m2a-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/sobre-pokemon-Mega-Dream-M2A.jpg?v=1770753745"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10418838143319",
+     "title": "Pokémon - Mega Dream EX Highclass Booster Pack - JPN",
+     "price": 12.9,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-mega-dream-ex-highclass-booster-pack-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Mega_Dream_EX_Highclass_Booster_Pack_-_JPN_8baa897943bf85e0.webp?v=1791207150"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15275742363971:54239057314115",
+     "title": "Sobre Mega Dream ex m2a – Japonés",
+     "price": 13.99,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobre-mega-dream-ex-m2a-japones-y-coreano?variant=54239057314115",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Sobre_Mega_Dream_Ex.webp?v=1772314110"
+    },
+    {
+     "store": "universecards",
+     "id": "universecards:15446802891082",
+     "title": "Booster Pokémon Japonais – Mega Dream ex M2a",
+     "price": 15.0,
+     "available": false,
+     "url": "https://universecards00.com/products/booster-pokemon-mega-dream-ex",
+     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_50.png?v=1770471321"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10449465213261",
+     "title": "Mega Dream EX Booster Pack JP",
+     "price": 15.0,
+     "available": false,
+     "url": "https://templarsarena.com/products/mega-dream-ex-booster-pack-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/mega-dream-ex-booster-box-jp-2849244_403e96f6-59ba-402f-be7e-2e2347e9e835.webp?v=1766314145"
     }
    ]
   },
@@ -1043,11 +1148,11 @@
    "offers": [
     {
      "store": "cardcosmos",
-     "id": "cardcosmos:11403554324823",
+     "id": "cardcosmos:10200847941975",
      "title": "Pokémon - Mega Brave 30er Display - JPN",
      "price": 64.9,
      "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-mega-brave-display-japanisch-presale",
+     "url": "https://cardcosmos.de/products/pokemon-mega-brave-display-japanisch",
      "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Mega_Brave_30er_Display_-_JPN_8089330c88046099.webp?v=1791207724"
     },
     {
@@ -1322,102 +1427,6 @@
      "available": false,
      "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-chaos-rising-ingles",
      "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/etb-caja-de-entrenador-elite-chaos-rising-cartas-pokemon-tcg-cardzone.png?v=1779106282"
-    }
-   ]
-  },
-  {
-   "title": "BOOSTER POKEMON MEGA DREAM EX M2A - SOBRE JAPONÉS",
-   "saving": 5.05,
-   "offers": [
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15197285941634",
-     "title": "BOOSTER POKEMON MEGA DREAM EX M2A - SOBRE JAPONÉS",
-     "price": 10.5,
-     "available": true,
-     "url": "https://sunnystore.es/products/booster-pokemon-mega-dream-ex-m2a-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/product-img-01-Photoroom_1.jpg?v=1764867990"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10542108148049",
-     "title": "Sobre Mega Dream EX | POKÉMON | Japonés",
-     "price": 12.49,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-mega-dream-ex-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Mega_Dream_EX_POK_MON_Japon_s.jpg?v=1766237703"
-    },
-    {
-     "store": "pokegeek",
-     "id": "pokegeek:15472178561356",
-     "title": "Booster Pokémon M2a Mega Dream EX – Japonais",
-     "price": 12.5,
-     "available": true,
-     "url": "https://www.poke-geek.fr/products/booster-pokemon-mega-dream-ex-m2a-scelle-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-mega-dream-ex-m2a-scelle-japonais-550.webp?v=1774899717"
-    },
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:5449",
-     "title": "Sobre Pokémon Mega Dream EX japonés | 10 cartas",
-     "price": 14.9,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/sobre-pokemon-mega-dream-ex-japones-10-cartas/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/product-img-01.png"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15810911306077",
-     "title": "BOOSTER PACK - MEGA DREAM EX [JP]",
-     "price": 9.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-pack-mega-dream-ex-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/6_d178c861-cbdc-4292-853b-98b8aa7e678a.webp?v=1765528377"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:10746136723720",
-     "title": "Sobre Pokémon Mega Dream EX M2A - Japonés",
-     "price": 12.5,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/sobre-pokemon-mega-dream-ex-m2a-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/sobre-pokemon-Mega-Dream-M2A.jpg?v=1770753745"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10418838143319",
-     "title": "Pokémon - Mega Dream EX Highclass Booster Pack - JPN",
-     "price": 12.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-mega-dream-ex-highclass-booster-pack-jpn",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Mega_Dream_EX_Highclass_Booster_Pack_-_JPN_8baa897943bf85e0.webp?v=1791207150"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15275742363971:54239057314115",
-     "title": "Sobre Mega Dream ex m2a – Japonés",
-     "price": 13.99,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobre-mega-dream-ex-m2a-japones-y-coreano?variant=54239057314115",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Sobre_Mega_Dream_Ex.webp?v=1772314110"
-    },
-    {
-     "store": "universecards",
-     "id": "universecards:15446802891082",
-     "title": "Booster Pokémon Japonais – Mega Dream ex M2a",
-     "price": 15.0,
-     "available": false,
-     "url": "https://universecards00.com/products/booster-pokemon-mega-dream-ex",
-     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_50.png?v=1770471321"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10449465213261",
-     "title": "Mega Dream EX Booster Pack JP",
-     "price": 15.0,
-     "available": false,
-     "url": "https://templarsarena.com/products/mega-dream-ex-booster-pack-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/mega-dream-ex-booster-box-jp-2849244_403e96f6-59ba-402f-be7e-2e2347e9e835.webp?v=1766314145"
     }
    ]
   },
@@ -2118,6 +2127,354 @@
    ]
   },
   {
+   "title": "Sobre The Glory of Team Rocket | POKÉMON | Japonés",
+   "saving": 5.0,
+   "offers": [
+    {
+     "store": "todohits",
+     "id": "todohits:10411148214609",
+     "title": "Sobre The Glory of Team Rocket | POKÉMON | Japonés",
+     "price": 5.99,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-the-glory-of-team-rocket-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_The_Glory_of_Team_Rocket_POK_MON_Japon_s.webp?v=1760099569"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:14967467934082",
+     "title": "BOOSTER POKEMON SV10 THE GLORY OF THE TEAM ROCKET - SOBRE JAPONÉS",
+     "price": 7.0,
+     "available": true,
+     "url": "https://sunnystore.es/products/booster-pokemon-sv10-the-glory-of-the-team-rocket-japones-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/Pokemon_Japanese_TCG_Glory_of_Team_Rocket_SV10__JP_f9a21ce7-6a5f-49b6-be3e-5ca55d96abcc.webp?v=1745052248"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10636839813453",
+     "title": "The Glory of Team Rocket Booster - Japanese",
+     "price": 7.0,
+     "available": true,
+     "url": "https://templarsarena.com/products/the-glory-of-team-rocket-booster-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Image_Editor-36-2-1.png?v=1776971773"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:10387689242888",
+     "title": "Sobre Pokémon Glory Of Team Rocket SV10 - Japonés",
+     "price": 7.99,
+     "available": true,
+     "url": "https://latiendadelascartas.com/products/sobre-glory-of-team-rocket-japones-1",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pokemon-Glory-of-tem-rocket-sv10-booster-sobre.jpg?v=1749830139"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10179473080663",
+     "title": "Pokémon - The Glory of Team Rocket (SV10) Booster Pack - JPN",
+     "price": 9.9,
+     "available": true,
+     "url": "https://cardcosmos.de/products/pokemon-the-glory-of-team-rocket-booster-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_The_Glory_of_Team_Rocket_Display_-_JPN_7df38e54ce8c52e7.webp?v=1791208013"
+    },
+    {
+     "store": "universecards",
+     "id": "universecards:15320823169354",
+     "title": "Booster Pokémon Japonais – Glory of the Team Rocket SV10",
+     "price": 4.9,
+     "available": false,
+     "url": "https://universecards00.com/products/booster-glory-of-the-team-rocket",
+     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_35.png?v=1764892832"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:15720377123165",
+     "title": "BOOSTER PACK - THE GLORY OF TEAM ROCKET [JP]",
+     "price": 5.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-pack-glory-of-team-rocket-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/rocket.webp?v=1761827754"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15349975286083:54549264924995",
+     "title": "Sobres Glory of Team Rocket sv10 – Japonés",
+     "price": 7.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobres-glory-of-team-rocket-sv10?variant=54549264924995",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Glory_Of_Team_Rocket_Japones_Sobre_Pokemillon.png?v=1770545444"
+    },
+    {
+     "store": "hikaru",
+     "id": "hikaru:10050201059661",
+     "title": "Booster Glory of Team Rocket - SV10 - Japonais",
+     "price": 8.5,
+     "available": false,
+     "url": "https://hikarudistribution.com/products/booster-glory-of-team-rocket-sv10-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-glory-of-team-rocket-sv10.jpg?v=1742817465"
+    }
+   ]
+  },
+  {
+   "title": "Booster Pokémon SV9a Heat Wave Arena – Japonais",
+   "saving": 4.01,
+   "offers": [
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:14782289969484",
+     "title": "Booster Pokémon SV9a Heat Wave Arena – Japonais",
+     "price": 5.9,
+     "available": true,
+     "url": "https://www.poke-geek.fr/products/booster-pokemon-sv9a-japonais-heat-wave",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-sv9a-heat-wave-arena-japonais-987.webp?v=1778717466"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10741543600465",
+     "title": "Sobre Heat Wave Arena | POKÉMON | Japonés",
+     "price": 5.99,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-heat-wave-arena-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Heat_Wave_Arena_POKeMON_Japones.webp?v=1775740017"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:14929095393666",
+     "title": "BOOSTER POKEMON SV9A HEAT WAVE ARENA - SOBRE JAPONÉS",
+     "price": 6.0,
+     "available": true,
+     "url": "https://sunnystore.es/products/booster-pokemon-sv9a-heat-wave-arena-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/heat_wave_arena_pokemon_sv9a_booster_box_jp_df69772f-ffe6-49a4-aa99-5d0cc0940e14.webp?v=1741768926"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10681073402189",
+     "title": "Pokemon TCG: Heat Wave Arena Booster Booster - Japanese",
+     "price": 7.0,
+     "available": true,
+     "url": "https://templarsarena.com/products/pokemon-tcg-heat-wave-arena-booster-booster-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/2963_pokemon-heat-wave-arena-booster-japanese--1.webp?v=1780050993"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831775052120",
+     "title": "Pokemon Heat Wave Booster Pack [JP]",
+     "price": 2.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-heat-wave-booster-pack-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831775052120-27e219bbff1022b514e7f7dac6978cb09b0a46c0.webp?v=1782436024"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:10197317845256",
+     "title": "Sobre Pokémon Heat Wave Arena SV9A - Japonés",
+     "price": 3.0,
+     "available": false,
+     "url": "https://latiendadelascartas.com/products/sobre-heat-wave-arena-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pokemon_sv9a_heat_wave_arena_booster_jp_png.jpg?v=1745497975"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15297553826115:54308948345155",
+     "title": "Sobre Heat Wave Arena sv9a – Japonés",
+     "price": 3.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobre-heat-wave-arena?variant=54308948345155",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2025-03-04_003609.png?v=1774633825"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:15690277355869",
+     "title": "BOOSTER PACK - HEAT WAVE ARENA [JP]",
+     "price": 3.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-pack-heat-wave-arena",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/6_a268439b-2f7e-4ff6-a2a5-c09b56b1653d.webp?v=1760453454"
+    },
+    {
+     "store": "hikaru",
+     "id": "hikaru:9978505396557",
+     "title": "Booster Heat Wave Arena - SV9A - Japonais",
+     "price": 4.5,
+     "available": false,
+     "url": "https://hikarudistribution.com/products/booster-heat-wave-arena-sv9a-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-heat-wave-arena-sv9a_f3483ade-263b-4a7b-91c4-fe96303660d6.jpg?v=1740508783"
+    }
+   ]
+  },
+  {
+   "title": "Pokemon Battle Partners Booster Pack [JP]",
+   "saving": 2.35,
+   "offers": [
+    {
+     "store": "bescards",
+     "id": "bescards:15831762796888",
+     "title": "Pokemon Battle Partners Booster Pack [JP]",
+     "price": 3.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-battle-partners-booster-pack-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831762796888-b66c4a12c3c3837d7117b148d6b74d9726813ab6.webp?v=1782435328"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10758546260305",
+     "title": "Sobre Battle Partners | POKÉMON | Japonés",
+     "price": 3.99,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-battle-partners-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Battle_Partners_POKeMON_Japones.webp?v=1776404961"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:10215025836296",
+     "title": "Sobre Battle Partners - Japonés",
+     "price": 2.6,
+     "available": false,
+     "url": "https://latiendadelascartas.com/products/sobre-battle-partners-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon-Battle-Partners-Sv9-Booster-JP-Photoroom_png.jpg?v=1746542942"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:14898873074050",
+     "title": "BOOSTER POKEMON SV9 BATTLE PARTNERS - SOBRE JAPONÉS",
+     "price": 3.0,
+     "available": false,
+     "url": "https://sunnystore.es/products/booster-pokemon-sv9-battle-partners-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/Pokemon-Battle-Partners-Sv9-Booster-JP-Photoroom.jpg?v=1738526124"
+    },
+    {
+     "store": "hikaru",
+     "id": "hikaru:9934476968269",
+     "title": "Booster Battle Partners - SV9 - Japonais",
+     "price": 3.9,
+     "available": false,
+     "url": "https://hikarudistribution.com/products/booster-battle-partners-sv9",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/Battle-partners-SV9_8201378d-5fb9-4946-a39f-d0c1dfb1e53c.png?v=1737824243"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10636821332301",
+     "title": "SV9 Battle Partners - Booster - Japanese",
+     "price": 4.0,
+     "available": false,
+     "url": "https://templarsarena.com/products/sv9-battle-partners-booster-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Polish_20250912_080304554-600x600.png?v=1776970886"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:9916077867351",
+     "title": "Pokémon - Battle Partners (SV9) Booster Pack - JPN",
+     "price": 4.19,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-super-electric-breaker-sv9-boosterpack-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Battle_Partners_SV9_Booster_Pack_-_JPN_c847c16c2e2eba01.webp?v=1795018580"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:14695568048460",
+     "title": "Booster Pokémon SV9 Battle Partners – Japonais",
+     "price": 4.7,
+     "available": false,
+     "url": "https://www.poke-geek.fr/products/booster-pokemon-battle-partners-aventures-ensemble-sv9-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-sv9-battle-partners-japonais-361.webp?v=1778716925"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:15690281222493",
+     "title": "BOOSTER PACK - BATTLE PARTNERS [JP]",
+     "price": 4.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-pack-battle-partners",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/3_98a0641b-2eff-4088-b4f5-21ff6dd3bfd8.webp?v=1760453489"
+    }
+   ]
+  },
+  {
+   "title": "Sobre Abyss Eye | POKÉMON | Japonés",
+   "saving": 2.2,
+   "offers": [
+    {
+     "store": "todohits",
+     "id": "todohits:10836908507473",
+     "title": "Sobre Abyss Eye | POKÉMON | Japonés",
+     "price": 3.49,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-abyss-eye-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Abyss_Eye_POKEMON_Japones.webp?v=1780048488"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10919187906903",
+     "title": "Pokémon - Abyss Eye Booster Pack - JPN",
+     "price": 3.99,
+     "available": true,
+     "url": "https://cardcosmos.de/products/pokemon-abyss-eye-booster-pack-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Abyss_Eye_30er_Display_-_JPN_9953b8b5d3cbf9ac.webp?v=1791206561"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831760011608",
+     "title": "Pokemon Abyss Eye Booster PACK [JP]",
+     "price": 4.5,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-abyss-eye-booster-pack-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831760011608-65674de470f2123e47c17c9e82623166f45f2f2b.webp?v=1782435147"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:15782381748556",
+     "title": "Booster Pokémon MEGA Abyss Eye (M5) – Japonais",
+     "price": 4.9,
+     "available": true,
+     "url": "https://www.poke-geek.fr/products/booster-pokemon-tcg-mega-abyss-eye-japonais-unite",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-mega-abyss-eye-m5-japonais-311.webp?v=1780998847"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15346804425090",
+     "title": "BOOSTER POKEMON ABYSS EYE M5 - SOBRE JAPONÉS",
+     "price": 2.8,
+     "available": false,
+     "url": "https://sunnystore.es/products/booster-pokemon-abyss-eye-m5-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/transparent-Photoroom_-_2026-05-15T130312.424_3489fae6-088b-4f18-ae26-4b94b05ce054.png?v=1780644973"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15344073703747:54524373270851",
+     "title": "Sobre Abyss Eye M5 – Japonés",
+     "price": 2.97,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobre-abyss-eye-m5?variant=54524373270851",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Abyss_Eye_Sobre_Pokemillon.png?v=1779968438"
+    },
+    {
+     "store": "hikaru",
+     "id": "hikaru:10633665053005",
+     "title": "Booster Abyss Eye - M5 - Japonais",
+     "price": 3.99,
+     "available": false,
+     "url": "https://hikarudistribution.com/products/booster-abyss-eye-m5-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/Booster_Abyss_Eye_M5.png?v=1779271886"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:11995896480008",
+     "title": "Sobre Pokémon Abyss Eye M5 - Japonés",
+     "price": 3.99,
+     "available": false,
+     "url": "https://latiendadelascartas.com/products/sobre-pokemon-abyss-eye-m5-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/sobre-pokemon-abyss-eye-japones.jpg?v=1780420881"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10691624501581",
+     "title": "Pokémon TCG: Abyss Eye Booster Pack JP",
+     "price": 5.0,
+     "available": false,
+     "url": "https://templarsarena.com/products/pokemon-tcg-abyss-eye-booster-pack-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/abyss-eye-booster-box-jp-8579843.webp?v=1780661556"
+    }
+   ]
+  },
+  {
    "title": "Pokemon Ascended Heroes Elite Trainer Box",
    "saving": 100.0,
    "offers": [
@@ -2591,11 +2948,11 @@
    "offers": [
     {
      "store": "cardcosmos",
-     "id": "cardcosmos:11403812110679",
+     "id": "cardcosmos:8981193982295",
      "title": "Pokémon - Ancient Roar 30er Display - JPN",
      "price": 89.9,
      "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-ancient-roar-30er-display-japanisch-presale",
+     "url": "https://cardcosmos.de/products/pokemon-ancient-roar-30er-display-japanisch",
      "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Ancient_Roar_30er_Display_-_JPN_023efa741ffd410c.webp?v=1795018676"
     },
     {
@@ -3444,314 +3801,470 @@
    ]
   },
   {
-   "title": "Sobre The Glory of Team Rocket | POKÉMON | Japonés",
-   "saving": 5.0,
+   "title": "Booster Inferno X - M2 - Japonais",
+   "saving": 3.9,
    "offers": [
     {
-     "store": "todohits",
-     "id": "todohits:10411148214609",
-     "title": "Sobre The Glory of Team Rocket | POKÉMON | Japonés",
+     "store": "hikaru",
+     "id": "hikaru:10270303846733",
+     "title": "Booster Inferno X - M2 - Japonais",
      "price": 5.99,
      "available": true,
-     "url": "https://todohits.com/products/sobre-the-glory-of-team-rocket-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_The_Glory_of_Team_Rocket_POK_MON_Japon_s.webp?v=1760099569"
+     "url": "https://hikarudistribution.com/products/booster-inferno-x-m2-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-inferno-x_d9105820-8359-424a-a00b-055773936897.jpg?v=1757862140"
     },
     {
      "store": "sunnystore",
-     "id": "sunnystore:14967467934082",
-     "title": "BOOSTER POKEMON SV10 THE GLORY OF THE TEAM ROCKET - SOBRE JAPONÉS",
-     "price": 7.0,
+     "id": "sunnystore:15116435685762",
+     "title": "BOOSTER POKEMON MEGA INFERNO X M2 - SOBRE JAPONÉS",
+     "price": 6.0,
      "available": true,
-     "url": "https://sunnystore.es/products/booster-pokemon-sv10-the-glory-of-the-team-rocket-japones-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/Pokemon_Japanese_TCG_Glory_of_Team_Rocket_SV10__JP_f9a21ce7-6a5f-49b6-be3e-5ca55d96abcc.webp?v=1745052248"
+     "url": "https://sunnystore.es/products/booster-pokemon-mega-inferno-x-m2-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/mega-expansion-pack-inferno-x-booster-m2-mega-expansion-pack-inferno-x_56ea470c-6048-4cc3-b5fc-8d07b5357670.jpg?v=1759420890"
     },
     {
-     "store": "templarsarena",
-     "id": "templarsarena:10636839813453",
-     "title": "The Glory of Team Rocket Booster - Japanese",
-     "price": 7.0,
+     "store": "pokegeek",
+     "id": "pokegeek:15134905860428",
+     "title": "Booster Pokémon m2 Inferno X – Méga-Dracaufeu X – Japonais",
+     "price": 6.9,
      "available": true,
-     "url": "https://templarsarena.com/products/the-glory-of-team-rocket-booster-japanese",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Image_Editor-36-2-1.png?v=1776971773"
+     "url": "https://www.poke-geek.fr/products/1-booster-pokemon-m2-inferno-x-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-m2-inferno-x-mega-dracaufeu-japonais-973.webp?v=1778666587"
     },
     {
      "store": "latiendadelascartas",
-     "id": "latiendadelascartas:10387689242888",
-     "title": "Sobre Pokémon Glory Of Team Rocket SV10 - Japonés",
-     "price": 7.99,
+     "id": "latiendadelascartas:10548172652808",
+     "title": "Sobre Pokémon Inferno X M2 - Japonés",
+     "price": 7.5,
      "available": true,
-     "url": "https://latiendadelascartas.com/products/sobre-glory-of-team-rocket-japones-1",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pokemon-Glory-of-tem-rocket-sv10-booster-sobre.jpg?v=1749830139"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10179473080663",
-     "title": "Pokémon - The Glory of Team Rocket (SV10) Booster Pack - JPN",
-     "price": 9.9,
-     "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-the-glory-of-team-rocket-booster-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_The_Glory_of_Team_Rocket_Display_-_JPN_7df38e54ce8c52e7.webp?v=1791208013"
+     "url": "https://latiendadelascartas.com/products/sobre-inferno-x-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/sobre-pokemon-inferno-x-m2-japones.jpg?v=1771166702"
     },
     {
      "store": "universecards",
-     "id": "universecards:15320823169354",
-     "title": "Booster Pokémon Japonais – Glory of the Team Rocket SV10",
-     "price": 4.9,
-     "available": false,
-     "url": "https://universecards00.com/products/booster-glory-of-the-team-rocket",
-     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_35.png?v=1764892832"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15720377123165",
-     "title": "BOOSTER PACK - THE GLORY OF TEAM ROCKET [JP]",
-     "price": 5.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-pack-glory-of-team-rocket-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/rocket.webp?v=1761827754"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15349975286083:54549264924995",
-     "title": "Sobres Glory of Team Rocket sv10 – Japonés",
-     "price": 7.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobres-glory-of-team-rocket-sv10?variant=54549264924995",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Glory_Of_Team_Rocket_Japones_Sobre_Pokemillon.png?v=1770545444"
-    }
-   ]
-  },
-  {
-   "title": "Booster Pokémon SV9a Heat Wave Arena – Japonais",
-   "saving": 4.01,
-   "offers": [
-    {
-     "store": "pokegeek",
-     "id": "pokegeek:14782289969484",
-     "title": "Booster Pokémon SV9a Heat Wave Arena – Japonais",
-     "price": 5.9,
-     "available": true,
-     "url": "https://www.poke-geek.fr/products/booster-pokemon-sv9a-japonais-heat-wave",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-sv9a-heat-wave-arena-japonais-987.webp?v=1778717466"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10741543600465",
-     "title": "Sobre Heat Wave Arena | POKÉMON | Japonés",
-     "price": 5.99,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-heat-wave-arena-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Heat_Wave_Arena_POKeMON_Japones.webp?v=1775740017"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:14929095393666",
-     "title": "BOOSTER POKEMON SV9A HEAT WAVE ARENA - SOBRE JAPONÉS",
-     "price": 6.0,
-     "available": true,
-     "url": "https://sunnystore.es/products/booster-pokemon-sv9a-heat-wave-arena-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/heat_wave_arena_pokemon_sv9a_booster_box_jp_df69772f-ffe6-49a4-aa99-5d0cc0940e14.webp?v=1741768926"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10681073402189",
-     "title": "Pokemon TCG: Heat Wave Arena Booster Booster - Japanese",
-     "price": 7.0,
-     "available": true,
-     "url": "https://templarsarena.com/products/pokemon-tcg-heat-wave-arena-booster-booster-japanese",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/2963_pokemon-heat-wave-arena-booster-japanese--1.webp?v=1780050993"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831775052120",
-     "title": "Pokemon Heat Wave Booster Pack [JP]",
-     "price": 2.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-heat-wave-booster-pack-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831775052120-27e219bbff1022b514e7f7dac6978cb09b0a46c0.webp?v=1782436024"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:10197317845256",
-     "title": "Sobre Pokémon Heat Wave Arena SV9A - Japonés",
-     "price": 3.0,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/sobre-heat-wave-arena-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pokemon_sv9a_heat_wave_arena_booster_jp_png.jpg?v=1745497975"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15297553826115:54308948345155",
-     "title": "Sobre Heat Wave Arena sv9a – Japonés",
-     "price": 3.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobre-heat-wave-arena?variant=54308948345155",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2025-03-04_003609.png?v=1774633825"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15690277355869",
-     "title": "BOOSTER PACK - HEAT WAVE ARENA [JP]",
-     "price": 3.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-pack-heat-wave-arena",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/6_a268439b-2f7e-4ff6-a2a5-c09b56b1653d.webp?v=1760453454"
-    }
-   ]
-  },
-  {
-   "title": "Pokemon Battle Partners Booster Pack [JP]",
-   "saving": 2.35,
-   "offers": [
-    {
-     "store": "bescards",
-     "id": "bescards:15831762796888",
-     "title": "Pokemon Battle Partners Booster Pack [JP]",
-     "price": 3.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-battle-partners-booster-pack-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831762796888-b66c4a12c3c3837d7117b148d6b74d9726813ab6.webp?v=1782435328"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10758546260305",
-     "title": "Sobre Battle Partners | POKÉMON | Japonés",
-     "price": 3.99,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-battle-partners-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Battle_Partners_POKeMON_Japones.webp?v=1776404961"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:10215025836296",
-     "title": "Sobre Battle Partners - Japonés",
-     "price": 2.6,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/sobre-battle-partners-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon-Battle-Partners-Sv9-Booster-JP-Photoroom_png.jpg?v=1746542942"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:14898873074050",
-     "title": "BOOSTER POKEMON SV9 BATTLE PARTNERS - SOBRE JAPONÉS",
-     "price": 3.0,
-     "available": false,
-     "url": "https://sunnystore.es/products/booster-pokemon-sv9-battle-partners-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/Pokemon-Battle-Partners-Sv9-Booster-JP-Photoroom.jpg?v=1738526124"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10636821332301",
-     "title": "SV9 Battle Partners - Booster - Japanese",
+     "id": "universecards:15319748968778",
+     "title": "Booster Pokémon Japonais – Mega Inferno X",
      "price": 4.0,
      "available": false,
-     "url": "https://templarsarena.com/products/sv9-battle-partners-booster-japanese",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Polish_20250912_080304554-600x600.png?v=1776970886"
+     "url": "https://universecards00.com/products/booster-mega-inferno-x",
+     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_34.png?v=1764889485"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831778787672",
+     "title": "Pokemon MEGA Evolution Inferno X Booster PACK M2 [JP]",
+     "price": 5.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-mega-evolution-inferno-x-booster-pack-m2-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831778787672-3f1436282371bf3552625a7e4334aa5abdd15144.webp?v=1782436217"
     },
     {
      "store": "cardcosmos",
-     "id": "cardcosmos:9916077867351",
-     "title": "Pokémon - Battle Partners (SV9) Booster Pack - JPN",
-     "price": 4.19,
+     "id": "cardcosmos:10284589711703",
+     "title": "Pokémon - Mega Inferno X Booster Pack - JPN",
+     "price": 7.9,
      "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-super-electric-breaker-sv9-boosterpack-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Battle_Partners_SV9_Booster_Pack_-_JPN_c847c16c2e2eba01.webp?v=1795018580"
+     "url": "https://cardcosmos.de/products/pokemon-mega-inferno-x-booster-pack-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Mega_Inferno_X_Booster_Pack_-_JPN_ee7f797599ced837.webp?v=1791207496"
     },
     {
-     "store": "pokegeek",
-     "id": "pokegeek:14695568048460",
-     "title": "Booster Pokémon SV9 Battle Partners – Japonais",
-     "price": 4.7,
+     "store": "pokemillon",
+     "id": "pokemillon:15297532789059:54308895260995",
+     "title": "Sobre Inferno X m2 – Japonés",
+     "price": 7.9,
      "available": false,
-     "url": "https://www.poke-geek.fr/products/booster-pokemon-battle-partners-aventures-ensemble-sv9-jpn",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-sv9-battle-partners-japonais-361.webp?v=1778716925"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15690281222493",
-     "title": "BOOSTER PACK - BATTLE PARTNERS [JP]",
-     "price": 4.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-pack-battle-partners",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/3_98a0641b-2eff-4088-b4f5-21ff6dd3bfd8.webp?v=1760453489"
+     "url": "https://www.pokemillon.com/products/sobre-inferno-x-m2?variant=54308895260995",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/rn-image_picker_lib_temp_a191824c-8de5-4edf-b4d4-fc46c59b2b08.png?v=1774630711"
     }
    ]
   },
   {
-   "title": "Sobre Abyss Eye | POKÉMON | Japonés",
-   "saving": 2.2,
+   "title": "Booster SV7a Paradise Dragona JPN",
+   "saving": 2.99,
    "offers": [
     {
-     "store": "todohits",
-     "id": "todohits:10836908507473",
-     "title": "Sobre Abyss Eye | POKÉMON | Japonés",
-     "price": 3.49,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-abyss-eye-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Abyss_Eye_POKEMON_Japones.webp?v=1780048488"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10919187906903",
-     "title": "Pokémon - Abyss Eye Booster Pack - JPN",
-     "price": 3.99,
-     "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-abyss-eye-booster-pack-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Abyss_Eye_30er_Display_-_JPN_9953b8b5d3cbf9ac.webp?v=1791206561"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831760011608",
-     "title": "Pokemon Abyss Eye Booster PACK [JP]",
-     "price": 4.5,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-abyss-eye-booster-pack-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831760011608-65674de470f2123e47c17c9e82623166f45f2f2b.webp?v=1782435147"
-    },
-    {
      "store": "pokegeek",
-     "id": "pokegeek:15782381748556",
-     "title": "Booster Pokémon MEGA Abyss Eye (M5) – Japonais",
-     "price": 4.9,
+     "id": "pokegeek:9347422028108",
+     "title": "Booster SV7a Paradise Dragona JPN",
+     "price": 3.9,
      "available": true,
-     "url": "https://www.poke-geek.fr/products/booster-pokemon-tcg-mega-abyss-eye-japonais-unite",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-mega-abyss-eye-m5-japonais-311.webp?v=1780998847"
+     "url": "https://www.poke-geek.fr/products/opie",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-sv7a-paradise-dragona-jpn-pokemon-606.webp?v=1782831853"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10758553076049",
+     "title": "Sobre Paradise Dragona | POKÉMON | Japonés",
+     "price": 4.49,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-paradise-dragona-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Paradise_Dragona_POKeMON_Japones.png?v=1776406448"
     },
     {
      "store": "sunnystore",
-     "id": "sunnystore:15346804425090",
-     "title": "BOOSTER POKEMON ABYSS EYE M5 - SOBRE JAPONÉS",
-     "price": 2.8,
-     "available": false,
-     "url": "https://sunnystore.es/products/booster-pokemon-abyss-eye-m5-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/transparent-Photoroom_-_2026-05-15T130312.424_3489fae6-088b-4f18-ae26-4b94b05ce054.png?v=1780644973"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15344073703747:54524373270851",
-     "title": "Sobre Abyss Eye M5 – Japonés",
-     "price": 2.97,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobre-abyss-eye-m5?variant=54524373270851",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Abyss_Eye_Sobre_Pokemillon.png?v=1779968438"
+     "id": "sunnystore:14691304210818",
+     "title": "BOOSTER POKEMON SV7A PARADISE DRAGONA - SOBRE JAPONÉS",
+     "price": 5.0,
+     "available": true,
+     "url": "https://sunnystore.es/products/booster-pokemon-sv7a-paradise-dragona-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/sv7a_pillow-Photoroom_d387924f-9637-4b99-8618-6663fb3ee63b.jpg?v=1728738044"
     },
     {
      "store": "latiendadelascartas",
-     "id": "latiendadelascartas:11995896480008",
-     "title": "Sobre Pokémon Abyss Eye M5 - Japonés",
-     "price": 3.99,
+     "id": "latiendadelascartas:10336943472904",
+     "title": "Sobre Pokémon Paradise Dragona SV7A - Japonés",
+     "price": 2.7,
      "available": false,
-     "url": "https://latiendadelascartas.com/products/sobre-pokemon-abyss-eye-m5-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/sobre-pokemon-abyss-eye-japones.jpg?v=1780420881"
+     "url": "https://latiendadelascartas.com/products/sobre-paradise-dragona-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pokemon-Paradise-dragona-sv7a-booster-sobre.jpg?v=1749829373"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15277498073411:54244576887107",
+     "title": "Sobre Paradise Dragona sv7a – Sobre Japonés",
+     "price": 4.37,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobre-paradise-dragona-sv7a?variant=54244576887107",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Paradise_Dragona_Sobre_Pokemillon.png?v=1772530527"
+    },
+    {
+     "store": "hikaru",
+     "id": "hikaru:9976664785229",
+     "title": "Booster Paradise Dragona - SV7A - Japonais",
+     "price": 4.46,
+     "available": false,
+     "url": "https://hikarudistribution.com/products/booster-paradise-dragona-sv7a-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-sv7a.png?v=1740413367"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831786881368",
+     "title": "Pokemon Paradise Dragona Booster PACK (Sv7a)[JP]",
+     "price": 4.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-paradise-dragona-sv7a-booster-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831786881368-77081a3eafa1573164b96144a5c5e2a85a6127cd.webp?v=1782436604"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:9915951350103",
+     "title": "Pokémon - Paradise Dragona (SV7A) Booster Pack - JPN",
+     "price": 5.69,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-paradise-dragona-sv7a-booster-pack-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Paradise_Dragona_SV7A_Booster_Pack_-_JPN_280545220033177f.webp?v=1795018424"
+    }
+   ]
+  },
+  {
+   "title": "Booster Cyber Judge - SV5M - Japonais",
+   "saving": 2.59,
+   "offers": [
+    {
+     "store": "hikaru",
+     "id": "hikaru:9976663703885",
+     "title": "Booster Cyber Judge - SV5M - Japonais",
+     "price": 3.2,
+     "available": true,
+     "url": "https://hikarudistribution.com/products/booster-cyber-judge-sv5m-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-sv5M.png?v=1740413157"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:9464915493161",
+     "title": "BOOSTER POKEMON SV5M CYBER JUDGE - SOBRE JAPONÉS",
+     "price": 3.5,
+     "available": true,
+     "url": "https://sunnystore.es/products/booster-pokemon-sv5m-cyber-judge-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/CYBER-1-Photoroom.jpg?v=1725014432"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10758660981073",
+     "title": "Sobre Cyber Judge | POKÉMON | Japonés",
+     "price": 3.99,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-cyber-judge-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Cyber_Judge_POKeMON_Japones.webp?v=1776414440"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:10747949678856",
+     "title": "Sobre Pokémon Cyber Judge SV5M - Japonés",
+     "price": 2.4,
+     "available": false,
+     "url": "https://latiendadelascartas.com/products/sobre-pokemon-cyber-judge-sv5m-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/sobre-Pokemon-cyber-jusdge-sv5m-japones.jpg?v=1770834127"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15297525842243:54308868227395",
+     "title": "Sobre Cyber Judge sv5M – Sobre Japonés",
+     "price": 2.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobre-cyber-judge-sv5m?variant=54308868227395",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Cyber_Judge_Sobre_Pokemillon.png?v=1774629496"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:9347418194252",
+     "title": "Booster Pokémon SV5M Cyber Judge – Japonais",
+     "price": 3.1,
+     "available": false,
+     "url": "https://www.poke-geek.fr/products/booster-sv5m-cyber-judge-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-sv5m-cyber-judge-japonais-649.webp?v=1779003485"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10284573622615",
+     "title": "Pokémon - Cyber Judge Booster Pack - JPN",
+     "price": 4.19,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-cyber-judge-booster-pack-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Cyber_Judge_Booster_Pack_-_JPN_54b41a2790ad0fb4.webp?v=1791207498"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831770300760",
+     "title": "Pokemon Cyber Judge Booster Pack [JP]",
+     "price": 4.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-cyber-judge-booster-pack-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831770300760-453368b1f8443a72542fe6eb7108217779d4954d.webp?v=1782435707"
+    }
+   ]
+  },
+  {
+   "title": "BOOSTER POKEMON SV4M FUTURE FLASH - SOBRE JAPONÉS",
+   "saving": 2.45,
+   "offers": [
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:9464917360937",
+     "title": "BOOSTER POKEMON SV4M FUTURE FLASH - SOBRE JAPONÉS",
+     "price": 2.8,
+     "available": true,
+     "url": "https://sunnystore.es/products/booster-pokemon-sv4m-future-flash-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/SV4KSOBRE_de67fe13-73bf-4ac8-9b90-1b5e4a53f23a-1-Photoroom.jpg?v=1725014847"
+    },
+    {
+     "store": "hikaru",
+     "id": "hikaru:10233193300301",
+     "title": "Booster Pokémon - Future Flash - SV4M - Japonais",
+     "price": 3.5,
+     "available": true,
+     "url": "https://hikarudistribution.com/products/booster-pokemon-future-flash-sv4m",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/Shopify-Product-import-2_7d08c05b-df11-4077-acb2-80d5dcd7a317.png?v=1756112303"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10758735855953",
+     "title": "Sobre Future Flash | POKÉMON | Japonés",
+     "price": 3.99,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-future-flash-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Future_Flash_POKeMON_Japones.jpg?v=1776417649"
     },
     {
      "store": "templarsarena",
-     "id": "templarsarena:10691624501581",
-     "title": "Pokémon TCG: Abyss Eye Booster Pack JP",
-     "price": 5.0,
+     "id": "templarsarena:10570143170893",
+     "title": "Pokémon TCG: Future Flash Booster Japanese",
+     "price": 4.5,
+     "available": true,
+     "url": "https://templarsarena.com/products/pokemon-tcg-future-flash-booster-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/1540-1_1_48c1cd26-b363-4862-9866-ce64d7c1f602.jpg?v=1772904932"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:10747966456072",
+     "title": "Sobre Pokémon Future Flash SV4M - Japonés",
+     "price": 2.45,
      "available": false,
-     "url": "https://templarsarena.com/products/pokemon-tcg-abyss-eye-booster-pack-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/abyss-eye-booster-box-jp-8579843.webp?v=1780661556"
+     "url": "https://latiendadelascartas.com/products/sobre-pokemon-future-flash-sv4m-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Sobre-Pokemon-Future-Flash-Japones-sv4m.jpg?v=1770834977"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15297528627523:54308878090563",
+     "title": "Sobre Future Flash sv4M – Japonés",
+     "price": 2.5,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobre-future-flash-sv4m?variant=54308878090563",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2025-07-05_164455.png?v=1774629932"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15873928069464",
+     "title": "Pokemon Future Flash Booster Pack [JP]",
+     "price": 3.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/1-pack-pokemon-tcg-japanese-scarlet-violet-sv4m-future-flash-booster-pack-5-cards-per-pack-exclusive-japanese-set",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15873928069464-3b1b4bcbf19c559792a83ccabf69ee7701a91c2a.jpg?v=1784020679"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:9915947614551",
+     "title": "Pokémon - Future Flash (SV4M) Booster Pack - JPN",
+     "price": 4.9,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-future-flash-sv4m-booster-pack-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Future_Flash_SV4M_Booster_Pack_-_JPN_03c653ac71dfda27.webp?v=1791208151"
+    }
+   ]
+  },
+  {
+   "title": "Sobre Violet EX - Japonés",
+   "saving": 2.04,
+   "offers": [
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:10554571522312",
+     "title": "Sobre Violet EX - Japonés",
+     "price": 2.95,
+     "available": true,
+     "url": "https://latiendadelascartas.com/products/sobre-violet-ex-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/POKEMON_SOBRE_VIOLET_EX.jpg?v=1770836578"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10758843236689",
+     "title": "Sobre Violet EX | POKÉMON | Japonés",
+     "price": 3.89,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-violet-ex-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Violet_EX_POKeMON_Japones.png?v=1776423343"
+    },
+    {
+     "store": "hikaru",
+     "id": "hikaru:9976649515341",
+     "title": "Booster Violet Ex - SV1V - Japonais",
+     "price": 3.9,
+     "available": true,
+     "url": "https://hikarudistribution.com/products/booster-violet-ex-sv1v-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-sv1V.png?v=1740411592"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10636734234957",
+     "title": "Pokémon TCG: Violet EX Sv1V Booster Japanese",
+     "price": 4.0,
+     "available": true,
+     "url": "https://templarsarena.com/products/pokemon-tcg-violet-ex-sv1v-booster-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Pokemon-Violet-EX-Sv1V-Booster-Pack-Japanese.webp?v=1776969223"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:9464934498601",
+     "title": "BOOSTER POKEMON SV1V SCARLET VIOLET EX - SOBRE JAPONÉS",
+     "price": 3.0,
+     "available": false,
+     "url": "https://sunnystore.es/products/booster-pokemon-sv1v-scarlet-violet-ex-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/s-l1200-1.jpg?v=1725019916"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15297528660291:54308878254403",
+     "title": "Sobre Violet ex sv1V – Japonés",
+     "price": 3.12,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobre-violet-ex-sv1v?variant=54308878254403",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/pokemon-tcg-sobre-pokemon-scarlet-violet-sv1v-violet-ex-coreano.png?v=1782470333"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:9915888107863",
+     "title": "Pokémon - Violet EX (SV1V) Booster Pack - JPN",
+     "price": 4.19,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-violet-ex-sv1v-booster-pack-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Violet_EX_SV1V_Booster_Pack_-_JPN_f8012b1d1c5bf0fb.webp?v=1791208163"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831794811224",
+     "title": "Pokemon Scarlet EX Booster Pack [JP]",
+     "price": 4.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-scarlet-ex-booster-pack-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831794811224-43562fa9ec64debcd132a211924be74d186ad882.jpg?v=1782437051"
+    }
+   ]
+  },
+  {
+   "title": "Pokemon TCG: Wild Force Booster - Japanese",
+   "saving": 1.52,
+   "offers": [
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10681519178061",
+     "title": "Pokemon TCG: Wild Force Booster - Japanese",
+     "price": 3.9,
+     "available": true,
+     "url": "https://templarsarena.com/products/pokemon-tcg-wild-force-booster-japanese-copy",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Pokemon-Scarlet-Violet-Wild_Force-Booster-Pack-Japanese.avif?v=1780065639"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10758675792209",
+     "title": "Sobre Wild Force | POKÉMON | Japonés",
+     "price": 3.99,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-wild-force-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Wild_Force_POKeMON_Japones.png?v=1776414803"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:9464854380841",
+     "title": "BOOSTER POKEMON SV5K WILD FORCE - SOBRE JAPONÉS",
+     "price": 4.0,
+     "available": true,
+     "url": "https://sunnystore.es/products/booster-pokemon-sv5k-wild-force-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/WILDFORCESOBRE-1-Photoroom.jpg?v=1725005940"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15277503578435:54244597498179",
+     "title": "Sobre Wild Force sv5K – Japonés",
+     "price": 3.47,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobre-wild-force-sv5k?variant=54244597498179",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Wild_Force_Sobre_Pokemillon.png?v=1772529912"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:9915929133399",
+     "title": "Pokémon - Wild Force (SV5K) Booster Pack - JPN",
+     "price": 4.59,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-wild-force-sv5k-booster-pack-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Wild_Force_SV5K_Booster_Pack_-_JPN_ead8809548df9404.webp?v=1791208156"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:14782215192908",
+     "title": "Booster Pokémon SV5K Wild Force – Japonais",
+     "price": 4.9,
+     "available": false,
+     "url": "https://www.poke-geek.fr/products/booster-pokemon-wild-force-sv5k",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-sv5k-wild-force-japonais-118.webp?v=1778717593"
+    },
+    {
+     "store": "hikaru",
+     "id": "hikaru:9976663212365",
+     "title": "Booster Wild Force - SV5K - Japonais",
+     "price": 4.9,
+     "available": false,
+     "url": "https://hikarudistribution.com/products/booster-wild-force-sv5k-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-sv5K.png?v=1740413066"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831807000920",
+     "title": "Pokemon Wild Force Booster Pack [JP]",
+     "price": 4.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-wild-force-booster-pack-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831807000920-6ac34b00d6cf818906192d10fe345e1ad4042a6d.jpg?v=1782437599"
     }
    ]
   },
@@ -4382,11 +4895,11 @@
    "offers": [
     {
      "store": "cardcosmos",
-     "id": "cardcosmos:11403549344087",
+     "id": "cardcosmos:10766383317335",
      "title": "Pokémon - Abyss Eye 30er Display - JPN",
      "price": 69.9,
      "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-abyss-eye-30er-display-japanisch-presale",
+     "url": "https://cardcosmos.de/products/pokemon-abyss-eye-30er-display-japanisch",
      "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Abyss_Eye_30er_Display_-_JPN_c5a6494b49afd576.webp?v=1791206560"
     },
     {
@@ -4460,11 +4973,11 @@
     },
     {
      "store": "cardcosmos",
-     "id": "cardcosmos:11403554128215",
+     "id": "cardcosmos:10252190220631",
      "title": "Pokémon - Black Bolt Display - KOR",
      "price": 59.9,
      "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-black-bolt-booster-display-koreanisch-presale",
+     "url": "https://cardcosmos.de/products/pokemon-black-bolt-booster-display-koreanisch",
      "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Black_Bolt_Display_-_KOR_89d1abb02ff8b897.webp?v=1791207595"
     },
     {
@@ -4791,6 +5304,75 @@
    ]
   },
   {
+   "title": "Booster Pokémon S12A VSTAR Universe – Japonais",
+   "saving": 17.9,
+   "offers": [
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:8266757964007",
+     "title": "Booster Pokémon S12A VSTAR Universe – Japonais",
+     "price": 27.9,
+     "available": true,
+     "url": "https://www.poke-geek.fr/products/copie-de-pokemon-booster-de-10-cartes-s12a-v-star-universe-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-s12a-vstar-universe-japonais-509.webp?v=1778716807"
+    },
+    {
+     "store": "hikaru",
+     "id": "hikaru:9976670486861",
+     "title": "Booster VSTAR Universe - S12A - Japonais",
+     "price": 31.9,
+     "available": true,
+     "url": "https://hikarudistribution.com/products/booster-vstar-universe-s12a-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-sv12a.png?v=1740413701"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:10273815396616",
+     "title": "Sobre Pokémon VSTAR Universe S12A - Japonés",
+     "price": 14.0,
+     "available": false,
+     "url": "https://latiendadelascartas.com/products/sobre-vstar-universe-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/vstar_universe_sobre_booster_pack.jpg?v=1748713625"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:9464833212713",
+     "title": "BOOSTER POKEMON S12A VSTAR UNIVERSE JAPONÉS - SOBRE JAPONÉS",
+     "price": 17.0,
+     "available": false,
+     "url": "https://sunnystore.es/products/booster-pokemon-s12a-vstar-universe-japones-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/61Ee2-MwJTL._AC_UF894_1000_QL80_-Photoroom_f12bae08-8607-42af-86c3-e9f3e4557b40.jpg?v=1725004252"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831805362520",
+     "title": "Pokemon VSTAR Universe Booster PACK (JP)",
+     "price": 24.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-vstar-universe-booster-pack-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831805362520-f8f91a86e092d330e6a48bee18fdae35e0957a7b.webp?v=1782437513"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15297529676099:54308880023875",
+     "title": "Sobre VStar Universe s12a – Japonés",
+     "price": 26.99,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobre-vstar-universe-s12a?variant=54308880023875",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/71iC-sfywDL.png?v=1782470337"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:9915907932503",
+     "title": "Pokémon - VStar Universe (S12a) Booster Pack - JPN",
+     "price": 29.99,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-vstar-universe-s12a-booster-pack-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_VStar_Universe_S12a_Booster_Pack_-_JPN_5ec4f0c5d1260693.webp?v=1795018493"
+    }
+   ]
+  },
+  {
    "title": "Pokémon - Gem Pack Vol. 6 Booster Box - CHN",
    "saving": 17.1,
    "offers": [
@@ -5067,140 +5649,71 @@
    ]
   },
   {
-   "title": "BOOSTER POKEMON MEGA INFERNO X M2 - SOBRE JAPONÉS",
-   "saving": 3.9,
+   "title": "Sobre de Crimson Haze | POKÉMON | Japonés",
+   "saving": 3.0,
    "offers": [
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15116435685762",
-     "title": "BOOSTER POKEMON MEGA INFERNO X M2 - SOBRE JAPONÉS",
-     "price": 6.0,
-     "available": true,
-     "url": "https://sunnystore.es/products/booster-pokemon-mega-inferno-x-m2-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/mega-expansion-pack-inferno-x-booster-m2-mega-expansion-pack-inferno-x_56ea470c-6048-4cc3-b5fc-8d07b5357670.jpg?v=1759420890"
-    },
-    {
-     "store": "pokegeek",
-     "id": "pokegeek:15134905860428",
-     "title": "Booster Pokémon m2 Inferno X – Méga-Dracaufeu X – Japonais",
-     "price": 6.9,
-     "available": true,
-     "url": "https://www.poke-geek.fr/products/1-booster-pokemon-m2-inferno-x-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-m2-inferno-x-mega-dracaufeu-japonais-973.webp?v=1778666587"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:10548172652808",
-     "title": "Sobre Pokémon Inferno X M2 - Japonés",
-     "price": 7.5,
-     "available": true,
-     "url": "https://latiendadelascartas.com/products/sobre-inferno-x-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/sobre-pokemon-inferno-x-m2-japones.jpg?v=1771166702"
-    },
-    {
-     "store": "universecards",
-     "id": "universecards:15319748968778",
-     "title": "Booster Pokémon Japonais – Mega Inferno X",
-     "price": 4.0,
-     "available": false,
-     "url": "https://universecards00.com/products/booster-mega-inferno-x",
-     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_34.png?v=1764889485"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831778787672",
-     "title": "Pokemon MEGA Evolution Inferno X Booster PACK M2 [JP]",
-     "price": 5.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-mega-evolution-inferno-x-booster-pack-m2-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831778787672-3f1436282371bf3552625a7e4334aa5abdd15144.webp?v=1782436217"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10284589711703",
-     "title": "Pokémon - Mega Inferno X Booster Pack - JPN",
-     "price": 7.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-mega-inferno-x-booster-pack-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Mega_Inferno_X_Booster_Pack_-_JPN_ee7f797599ced837.webp?v=1791207496"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15297532789059:54308895260995",
-     "title": "Sobre Inferno X m2 – Japonés",
-     "price": 7.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobre-inferno-x-m2?variant=54308895260995",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/rn-image_picker_lib_temp_a191824c-8de5-4edf-b4d4-fc46c59b2b08.png?v=1774630711"
-    }
-   ]
-  },
-  {
-   "title": "Booster SV7a Paradise Dragona JPN",
-   "saving": 2.99,
-   "offers": [
-    {
-     "store": "pokegeek",
-     "id": "pokegeek:9347422028108",
-     "title": "Booster SV7a Paradise Dragona JPN",
-     "price": 3.9,
-     "available": true,
-     "url": "https://www.poke-geek.fr/products/opie",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-sv7a-paradise-dragona-jpn-pokemon-606.webp?v=1782831853"
-    },
     {
      "store": "todohits",
-     "id": "todohits:10758553076049",
-     "title": "Sobre Paradise Dragona | POKÉMON | Japonés",
+     "id": "todohits:10758631620945",
+     "title": "Sobre de Crimson Haze | POKÉMON | Japonés",
      "price": 4.49,
      "available": true,
-     "url": "https://todohits.com/products/sobre-paradise-dragona-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Paradise_Dragona_POKeMON_Japones.png?v=1776406448"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:14691304210818",
-     "title": "BOOSTER POKEMON SV7A PARADISE DRAGONA - SOBRE JAPONÉS",
-     "price": 5.0,
-     "available": true,
-     "url": "https://sunnystore.es/products/booster-pokemon-sv7a-paradise-dragona-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/sv7a_pillow-Photoroom_d387924f-9637-4b99-8618-6663fb3ee63b.jpg?v=1728738044"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:10336943472904",
-     "title": "Sobre Pokémon Paradise Dragona SV7A - Japonés",
-     "price": 2.7,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/sobre-paradise-dragona-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pokemon-Paradise-dragona-sv7a-booster-sobre.jpg?v=1749829373"
+     "url": "https://todohits.com/products/sobre-de-crimson-haze-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_de_Crimson_Haze_POKeMON_Japones.webp?v=1776412392"
     },
     {
      "store": "pokemillon",
-     "id": "pokemillon:15277498073411:54244576887107",
-     "title": "Sobre Paradise Dragona sv7a – Sobre Japonés",
-     "price": 4.37,
+     "id": "pokemillon:9081074975043:54001334780227",
+     "title": "Sobre Crimson Haze sv5a – Sobre Japonés",
+     "price": 2.9,
      "available": false,
-     "url": "https://www.pokemillon.com/products/sobre-paradise-dragona-sv7a?variant=54244576887107",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Paradise_Dragona_Sobre_Pokemillon.png?v=1772530527"
+     "url": "https://www.pokemillon.com/products/caja-crimson-haze?variant=54001334780227",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/a2-ff6e48cb-bab3-4280-92d5-e74b3d3712f8_348x700_f73fe639-c60e-46ce-a4f4-4fd3e5880138.jpg?v=1772530943"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:9464878039337",
+     "title": "BOOSTER POKEMON SV5A CRIMSON HAZE - SOBRE JAPONÉS",
+     "price": 4.5,
+     "available": false,
+     "url": "https://sunnystore.es/products/booster-pokemon-sv5a-crimson-haze-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/CRIMSON-1-Photoroom.jpg?v=1725008258"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:16132952686924",
+     "title": "Booster Pokémon Crimson Haze SV5A – Japonais",
+     "price": 4.5,
+     "available": false,
+     "url": "https://www.poke-geek.fr/products/booster-pokemon-crimson-haze-sv5a-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-crimson-haze-sv5a-japonais.jpg?v=1790160465"
     },
     {
      "store": "bescards",
-     "id": "bescards:15831786881368",
-     "title": "Pokemon Paradise Dragona Booster PACK (Sv7a)[JP]",
+     "id": "bescards:15831768367448",
+     "title": "Pokemon Crimson Haze Booster Pack [JP]",
      "price": 4.99,
      "available": false,
-     "url": "https://www.bescards.com/products/pokemon-paradise-dragona-sv7a-booster-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831786881368-77081a3eafa1573164b96144a5c5e2a85a6127cd.webp?v=1782436604"
+     "url": "https://www.bescards.com/products/pokemon-crimson-haze-booster-pack-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831768367448-9dc84cea5d513f5922f64192a38300017d92f173.webp?v=1782435595"
     },
     {
      "store": "cardcosmos",
-     "id": "cardcosmos:9915951350103",
-     "title": "Pokémon - Paradise Dragona (SV7A) Booster Pack - JPN",
-     "price": 5.69,
+     "id": "cardcosmos:9915937751383",
+     "title": "Pokémon - Crimson Haze (SV5a) Booster Pack - JPN",
+     "price": 5.49,
      "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-paradise-dragona-sv7a-booster-pack-jpn",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Paradise_Dragona_SV7A_Booster_Pack_-_JPN_280545220033177f.webp?v=1795018424"
+     "url": "https://cardcosmos.de/products/pokemon-crimson-haze-sv5a-booster-pack-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Crimson_Haze_SV5a_Booster_Pack_-_JPN_9cb7e53409982c1b.webp?v=1795018452"
+    },
+    {
+     "store": "hikaru",
+     "id": "hikaru:9976662458701",
+     "title": "Booster Crimson Haze - SV5A - Japonais",
+     "price": 5.9,
+     "available": false,
+     "url": "https://hikarudistribution.com/products/booster-crimson-haze-sv5a-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-sv5a.png?v=1740412946"
     }
    ]
   },
@@ -5274,278 +5787,278 @@
    ]
   },
   {
-   "title": "BOOSTER POKEMON SV5M CYBER JUDGE - SOBRE JAPONÉS",
-   "saving": 2.59,
+   "title": "Sobre Mask of Change | POKÉMON | Japonés",
+   "saving": 2.5,
    "offers": [
     {
-     "store": "sunnystore",
-     "id": "sunnystore:9464915493161",
-     "title": "BOOSTER POKEMON SV5M CYBER JUDGE - SOBRE JAPONÉS",
-     "price": 3.5,
-     "available": true,
-     "url": "https://sunnystore.es/products/booster-pokemon-sv5m-cyber-judge-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/CYBER-1-Photoroom.jpg?v=1725014432"
-    },
-    {
      "store": "todohits",
-     "id": "todohits:10758660981073",
-     "title": "Sobre Cyber Judge | POKÉMON | Japonés",
-     "price": 3.99,
+     "id": "todohits:10758644302161",
+     "title": "Sobre Mask of Change | POKÉMON | Japonés",
+     "price": 3.39,
      "available": true,
-     "url": "https://todohits.com/products/sobre-cyber-judge-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Cyber_Judge_POKeMON_Japones.webp?v=1776414440"
+     "url": "https://todohits.com/products/sobre-mask-of-change-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Mask_of_Change_POKeMON_Japones.webp?v=1776413107"
     },
     {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:10747949678856",
-     "title": "Sobre Pokémon Cyber Judge SV5M - Japonés",
+     "store": "hikaru",
+     "id": "hikaru:10233221185869",
+     "title": "Booster Pokémon – Mask of Change – SV6 – Japonais",
+     "price": 4.9,
+     "available": true,
+     "url": "https://hikarudistribution.com/products/booster-pokemon-mask-of-change-sv6-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/Shopify-Product-import-4_efa9fb0d-238f-4489-a06b-542d27dab2d8.png?v=1756113691"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15297520566595:54308827988291",
+     "title": "Sobre Mask of Change sv6 – Sobre Japonés",
      "price": 2.4,
      "available": false,
-     "url": "https://latiendadelascartas.com/products/sobre-pokemon-cyber-judge-sv5m-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/sobre-Pokemon-cyber-jusdge-sv5m-japones.jpg?v=1770834127"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15297525842243:54308868227395",
-     "title": "Sobre Cyber Judge sv5M – Sobre Japonés",
-     "price": 2.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobre-cyber-judge-sv5m?variant=54308868227395",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Cyber_Judge_Sobre_Pokemillon.png?v=1774629496"
-    },
-    {
-     "store": "pokegeek",
-     "id": "pokegeek:9347418194252",
-     "title": "Booster Pokémon SV5M Cyber Judge – Japonais",
-     "price": 3.1,
-     "available": false,
-     "url": "https://www.poke-geek.fr/products/booster-sv5m-cyber-judge-jpn",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-sv5m-cyber-judge-japonais-649.webp?v=1779003485"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10284573622615",
-     "title": "Pokémon - Cyber Judge Booster Pack - JPN",
-     "price": 4.19,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-cyber-judge-booster-pack-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Cyber_Judge_Booster_Pack_-_JPN_54b41a2790ad0fb4.webp?v=1791207498"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831770300760",
-     "title": "Pokemon Cyber Judge Booster Pack [JP]",
-     "price": 4.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-cyber-judge-booster-pack-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831770300760-453368b1f8443a72542fe6eb7108217779d4954d.webp?v=1782435707"
-    }
-   ]
-  },
-  {
-   "title": "BOOSTER POKEMON SV4M FUTURE FLASH - SOBRE JAPONÉS",
-   "saving": 2.45,
-   "offers": [
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:9464917360937",
-     "title": "BOOSTER POKEMON SV4M FUTURE FLASH - SOBRE JAPONÉS",
-     "price": 2.8,
-     "available": true,
-     "url": "https://sunnystore.es/products/booster-pokemon-sv4m-future-flash-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/SV4KSOBRE_de67fe13-73bf-4ac8-9b90-1b5e4a53f23a-1-Photoroom.jpg?v=1725014847"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10758735855953",
-     "title": "Sobre Future Flash | POKÉMON | Japonés",
-     "price": 3.99,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-future-flash-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Future_Flash_POKeMON_Japones.jpg?v=1776417649"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10570143170893",
-     "title": "Pokémon TCG: Future Flash Booster Japanese",
-     "price": 4.5,
-     "available": true,
-     "url": "https://templarsarena.com/products/pokemon-tcg-future-flash-booster-japanese",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/1540-1_1_48c1cd26-b363-4862-9866-ce64d7c1f602.jpg?v=1772904932"
+     "url": "https://www.pokemillon.com/products/sobre-de-mask-of-change-sv6?variant=54308827988291",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Untitled-design-2024-04-19T104519.703_4c47ea74-feba-4409-8ea1-0ede10e5af99.png?v=1774628720"
     },
     {
      "store": "latiendadelascartas",
-     "id": "latiendadelascartas:10747966456072",
-     "title": "Sobre Pokémon Future Flash SV4M - Japonés",
-     "price": 2.45,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/sobre-pokemon-future-flash-sv4m-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Sobre-Pokemon-Future-Flash-Japones-sv4m.jpg?v=1770834977"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15297528627523:54308878090563",
-     "title": "Sobre Future Flash sv4M – Japonés",
+     "id": "latiendadelascartas:10200559911176",
+     "title": "Sobre Pokémon Mask Of Change SV6 - Japonés",
      "price": 2.5,
      "available": false,
-     "url": "https://www.pokemillon.com/products/sobre-future-flash-sv4m?variant=54308878090563",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2025-07-05_164455.png?v=1774629932"
+     "url": "https://latiendadelascartas.com/products/sobre-mask-of-change-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/SV61-1-Photoroom_png.jpg?v=1745592689"
     },
     {
      "store": "bescards",
-     "id": "bescards:15873928069464",
-     "title": "Pokemon Future Flash Booster Pack [JP]",
+     "id": "bescards:15831779377496",
+     "title": "Pokemon Mask of Change Booster PACK [SV6-JP]",
      "price": 3.99,
      "available": false,
-     "url": "https://www.bescards.com/products/1-pack-pokemon-tcg-japanese-scarlet-violet-sv4m-future-flash-booster-pack-5-cards-per-pack-exclusive-japanese-set",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15873928069464-3b1b4bcbf19c559792a83ccabf69ee7701a91c2a.jpg?v=1784020679"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:9915947614551",
-     "title": "Pokémon - Future Flash (SV4M) Booster Pack - JPN",
-     "price": 4.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-future-flash-sv4m-booster-pack-jpn",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Future_Flash_SV4M_Booster_Pack_-_JPN_03c653ac71dfda27.webp?v=1791208151"
-    }
-   ]
-  },
-  {
-   "title": "Sobre Violet EX - Japonés",
-   "saving": 2.04,
-   "offers": [
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:10554571522312",
-     "title": "Sobre Violet EX - Japonés",
-     "price": 2.95,
-     "available": true,
-     "url": "https://latiendadelascartas.com/products/sobre-violet-ex-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/POKEMON_SOBRE_VIOLET_EX.jpg?v=1770836578"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10758843236689",
-     "title": "Sobre Violet EX | POKÉMON | Japonés",
-     "price": 3.89,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-violet-ex-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Violet_EX_POKeMON_Japones.png?v=1776423343"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10636734234957",
-     "title": "Pokémon TCG: Violet EX Sv1V Booster Japanese",
-     "price": 4.0,
-     "available": true,
-     "url": "https://templarsarena.com/products/pokemon-tcg-violet-ex-sv1v-booster-japanese",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Pokemon-Violet-EX-Sv1V-Booster-Pack-Japanese.webp?v=1776969223"
+     "url": "https://www.bescards.com/products/pokemon-mask-of-change-sv6-booster-pack-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831779377496-fafacef455fbb0e475eb7b90eb53662b7d9c4d94.webp?v=1782436274"
     },
     {
      "store": "sunnystore",
-     "id": "sunnystore:9464934498601",
-     "title": "BOOSTER POKEMON SV1V SCARLET VIOLET EX - SOBRE JAPONÉS",
-     "price": 3.0,
+     "id": "sunnystore:9464864473385",
+     "title": "BOOSTER POKEMON SV6 MASK OF CHANGE - SOBRE JAPONÉS",
+     "price": 4.0,
      "available": false,
-     "url": "https://sunnystore.es/products/booster-pokemon-sv1v-scarlet-violet-ex-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/s-l1200-1.jpg?v=1725019916"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15297528660291:54308878254403",
-     "title": "Sobre Violet ex sv1V – Japonés",
-     "price": 3.12,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobre-violet-ex-sv1v?variant=54308878254403",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/pokemon-tcg-sobre-pokemon-scarlet-violet-sv1v-violet-ex-coreano.png?v=1782470333"
+     "url": "https://sunnystore.es/products/booster-pokemon-sv6-mask-of-change-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/SV61-1-Photoroom.jpg?v=1725006304"
     },
     {
      "store": "cardcosmos",
-     "id": "cardcosmos:9915888107863",
-     "title": "Pokémon - Violet EX (SV1V) Booster Pack - JPN",
-     "price": 4.19,
+     "id": "cardcosmos:9915954168151",
+     "title": "Pokémon - Mask of Change (SV6) Booster Pack - JPN",
+     "price": 4.79,
      "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-violet-ex-sv1v-booster-pack-jpn",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Violet_EX_SV1V_Booster_Pack_-_JPN_f8012b1d1c5bf0fb.webp?v=1791208163"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831794811224",
-     "title": "Pokemon Scarlet EX Booster Pack [JP]",
-     "price": 4.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-scarlet-ex-booster-pack-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831794811224-43562fa9ec64debcd132a211924be74d186ad882.jpg?v=1782437051"
+     "url": "https://cardcosmos.de/products/pokemon-mask-of-change-sv6-booster-pack-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Mask_of_Change_SV6_Booster_Pack_-_JPN_466f8536e3ca1397.webp?v=1791208149"
     }
    ]
   },
   {
-   "title": "Pokemon TCG: Wild Force Booster - Japanese",
-   "saving": 1.52,
+   "title": "Booster Snow Hazard - SV2P - Japonais",
+   "saving": 2.49,
    "offers": [
     {
-     "store": "templarsarena",
-     "id": "templarsarena:10681519178061",
-     "title": "Pokemon TCG: Wild Force Booster - Japanese",
+     "store": "hikaru",
+     "id": "hikaru:9976653873485",
+     "title": "Booster Snow Hazard - SV2P - Japonais",
      "price": 3.9,
      "available": true,
-     "url": "https://templarsarena.com/products/pokemon-tcg-wild-force-booster-japanese-copy",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Pokemon-Scarlet-Violet-Wild_Force-Booster-Pack-Japanese.avif?v=1780065639"
+     "url": "https://hikarudistribution.com/products/booster-snow-hazard-sv2p-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-sv2P.png?v=1740411882"
     },
     {
      "store": "todohits",
-     "id": "todohits:10758675792209",
-     "title": "Sobre Wild Force | POKÉMON | Japonés",
+     "id": "todohits:10758837862737",
+     "title": "Sobre Snow Hazard | POKÉMON | Japonés",
      "price": 3.99,
      "available": true,
-     "url": "https://todohits.com/products/sobre-wild-force-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Wild_Force_POKeMON_Japones.png?v=1776414803"
+     "url": "https://todohits.com/products/sobre-snow-hazard-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Snow_Hazard_POKeMON_Japones.webp?v=1776423072"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10582428582221",
+     "title": "Pokémon TCG: Snow Hazard Booster Japanese",
+     "price": 4.5,
+     "available": true,
+     "url": "https://templarsarena.com/products/pokemon-tcg-snow-hazard-booster-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Snow-Hazard-Booster.png?v=1773930946"
     },
     {
      "store": "sunnystore",
-     "id": "sunnystore:9464854380841",
-     "title": "BOOSTER POKEMON SV5K WILD FORCE - SOBRE JAPONÉS",
-     "price": 4.0,
-     "available": true,
-     "url": "https://sunnystore.es/products/booster-pokemon-sv5k-wild-force-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/WILDFORCESOBRE-1-Photoroom.jpg?v=1725005940"
+     "id": "sunnystore:9464934072617",
+     "title": "BOOSTER POKEMON SV2P SNOW HAZARD - SOBRE JAPONÉS",
+     "price": 2.5,
+     "available": false,
+     "url": "https://sunnystore.es/products/booster-pokemon-sv2p-snow-hazard-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/SV2P-1.jpg?v=1744369980"
     },
     {
      "store": "pokemillon",
-     "id": "pokemillon:15277503578435:54244597498179",
-     "title": "Sobre Wild Force sv5K – Japonés",
-     "price": 3.47,
+     "id": "pokemillon:15297527415107:54308875993411",
+     "title": "Sobre Snow Hazard sv2P – Japonés",
+     "price": 3.42,
      "available": false,
-     "url": "https://www.pokemillon.com/products/sobre-wild-force-sv5k?variant=54244597498179",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Wild_Force_Sobre_Pokemillon.png?v=1772529912"
+     "url": "https://www.pokemillon.com/products/sobre-snow-hazard-sv2p?variant=54308875993411",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Snow_Hazard_Japones_Sobre_Pokemillon__1.png?v=1774629797"
     },
     {
      "store": "cardcosmos",
-     "id": "cardcosmos:9915929133399",
-     "title": "Pokémon - Wild Force (SV5K) Booster Pack - JPN",
-     "price": 4.59,
+     "id": "cardcosmos:10123789959511",
+     "title": "Pokémon - Snow Hazard (SV2P) Booster Pack - JPN",
+     "price": 4.19,
      "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-wild-force-sv5k-booster-pack-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Wild_Force_SV5K_Booster_Pack_-_JPN_ead8809548df9404.webp?v=1791208156"
+     "url": "https://cardcosmos.de/products/pokemon-snow-hazard-sv2p-booster-pack-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Snow_Hazard_SV2P_Booster_Pack_-_JPN_eb0d94254a07ea6b.webp?v=1791207792"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831797236056",
+     "title": "Pokemon Snow Hazard Booster Pack (JP)",
+     "price": 4.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-snow-hazard-booster-pack-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831797236056-72f42c3aa5112c9a0606c9133fda63442d30a541.webp?v=1782437139"
+    }
+   ]
+  },
+  {
+   "title": "BOOSTER POKEMON SV4K ANCIENT ROAR - SOBRE JAPONÉS",
+   "saving": 1.79,
+   "offers": [
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:9464918016297",
+     "title": "BOOSTER POKEMON SV4K ANCIENT ROAR - SOBRE JAPONÉS",
+     "price": 3.2,
+     "available": true,
+     "url": "https://sunnystore.es/products/booster-pokemon-sv4k-ancient-roar-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/SV4KSOBRE-1-Photoroom.jpg?v=1725015141"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10758702465361",
+     "title": "Sobre Ancient Roar | POKÉMON | Japonés",
+     "price": 3.99,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-ancient-roar-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Ancient_Roar_POKeMON_Japones.webp?v=1776415999"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10569446228301",
+     "title": "Pokémon TCG: Ancient Roar Booster Japanese",
+     "price": 4.5,
+     "available": true,
+     "url": "https://templarsarena.com/products/pokemon-tcg-ancient-roar-booster-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/PokemonAncientRoarBoosterJapanischKomprimiert.webp?v=1772830001"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15297530233155:54308883169603",
+     "title": "Sobre Ancient Roar sv4K – Sobre Japonés",
+     "price": 3.3,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobre-ancient-roar-sv4k?variant=54308883169603",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2026-03-27_175106.png?v=1782469872"
+    },
+    {
+     "store": "hikaru",
+     "id": "hikaru:9976662163789",
+     "title": "Booster Ancient Roar - SV4K - Japonais",
+     "price": 3.5,
+     "available": false,
+     "url": "https://hikarudistribution.com/products/booster-ancient-roar-sv4k-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-sv4K.png?v=1740412858"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:9915923628375",
+     "title": "Pokémon - Ancient Roar (SV4K) Booster Pack - JPN",
+     "price": 4.29,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-ancient-roar-sv4k-booster-pack-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Ancient_Roar_SV4K_Booster_Pack_-_JPN_93599fa7fc87a363.webp?v=1795018463"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831760208216",
+     "title": "Pokemon Ancient Roar Booster Pack [JP]",
+     "price": 4.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-ancient-roar-booster-pack-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831760208216-24006a7ccbcc6e07bec457405952d81bb681f566.jpg?v=1782435142"
+    }
+   ]
+  },
+  {
+   "title": "Booster Pokémon – Night Wanderer - SV6A - Japonais",
+   "saving": 1.25,
+   "offers": [
+    {
+     "store": "hikaru",
+     "id": "hikaru:10233206702413",
+     "title": "Booster Pokémon – Night Wanderer - SV6A - Japonais",
+     "price": 3.25,
+     "available": true,
+     "url": "https://hikarudistribution.com/products/booster-pokemon-night-wanderer-sv6a-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/Shopify-Product-import-3_33697480-2803-4f25-90f9-beb43a5fe30b.png?v=1756112834"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10758622380369",
+     "title": "Sobre Night Wanderer | POKÉMON | Japonés",
+     "price": 3.39,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-night-wanderer-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Night_Wanderer_POKeMON_Japones.jpg?v=1776411914"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:9464876138793",
+     "title": "BOOSTER POKEMON SV6A NIGHT WANDERER - SOBRE JAPONÉS",
+     "price": 3.8,
+     "available": true,
+     "url": "https://sunnystore.es/products/booster-pokemon-sv6a-night-wanderer-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/night_sv6a_pokemon_caja_japones_sobre_booster-1-Photoroom.jpg?v=1725008057"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10570145726797",
+     "title": "Pokémon TCG: Night Wanderer Booster Japanese",
+     "price": 4.5,
+     "available": true,
+     "url": "https://templarsarena.com/products/pokemon-tcg-night-wanderer-booster-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/night-wanderer-scarlet--violet-booster-sv6a-pokemon-card-game.jpg?v=1772905578"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15277502103875:54244591534403",
+     "title": "Sobre Night Wanderer sv6a – Sobre Japonés",
+     "price": 3.38,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobre-night-wanderer-sv6a?variant=54244591534403",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Imagen1_8ee93713-557b-4e61-9cf5-9ab4623fb02b.png?v=1772529982"
     },
     {
      "store": "pokegeek",
-     "id": "pokegeek:14782215192908",
-     "title": "Booster Pokémon SV5K Wild Force – Japonais",
-     "price": 4.9,
+     "id": "pokegeek:9347414982988",
+     "title": "Booster Pokémon SV6a Night Wanderer – Japonais",
+     "price": 3.99,
      "available": false,
-     "url": "https://www.poke-geek.fr/products/booster-pokemon-wild-force-sv5k",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-sv5k-wild-force-japonais-118.webp?v=1778717593"
+     "url": "https://www.poke-geek.fr/products/booster-sv6a-night-wanderer-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-sv6a-night-wanderer-japonais-508.webp?v=1778835546"
     },
     {
-     "store": "bescards",
-     "id": "bescards:15831807000920",
-     "title": "Pokemon Wild Force Booster Pack [JP]",
-     "price": 4.99,
+     "store": "cardcosmos",
+     "id": "cardcosmos:9915942043991",
+     "title": "Pokémon - Night Wanderer (SV6a) Booster Pack - JPN",
+     "price": 4.49,
      "available": false,
-     "url": "https://www.bescards.com/products/pokemon-wild-force-booster-pack-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831807000920-6ac34b00d6cf818906192d10fe345e1ad4042a6d.jpg?v=1782437599"
+     "url": "https://cardcosmos.de/products/pokemon-night-wanderer-sv6a-booster-pack-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Night_Wanderer_SV6a_Booster_Pack_-_JPN_51a9d2e2c7182deb.webp?v=1795018445"
     }
    ]
   },
@@ -5615,6 +6128,66 @@
      "available": false,
      "url": "https://kadoplay.com/products/pokemon-tcg-rivales-predestinados-sleeved-booster-pack-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-rivales-predestinados-sleeved-booster-pack-espanol.png?v=1768865261"
+    }
+   ]
+  },
+  {
+   "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
+   "saving": 204.99,
+   "offers": [
+    {
+     "store": "hikaru",
+     "id": "hikaru:9704948957517:53964564824397",
+     "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
+     "price": 379.9,
+     "available": true,
+     "url": "https://hikarudistribution.com/products/display-pokemon-151-sv2a-japonais?variant=53964564824397",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/display-pokemon-151-sv2A.png?v=1729122336"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:8626302583116",
+     "title": "Display Pokémon 151 SV2a – Japonais",
+     "price": 455.9,
+     "available": true,
+     "url": "https://www.poke-geek.fr/products/display-pokemon-151-sv2a-booster-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/display-pokemon-151-sv2a-japonais-414.webp?v=1774525208"
+    },
+    {
+     "store": "universecards",
+     "id": "universecards:15216850993482",
+     "title": "Display Pokémon Japonais – Pokémon 151 SV2a",
+     "price": 265.0,
+     "available": false,
+     "url": "https://universecards00.com/products/display-pokemon-151-sv2a",
+     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_8.png?v=1764545893"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:11394722922839",
+     "title": "Pokémon - SV2A 151 20er Display - JPN",
+     "price": 379.9,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-sv2a-151-20er-display-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_151_20er_Display_-_JPN_11685b28edf210ec.webp?v=1795018227"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831758045528",
+     "title": "Pokemon 151 Booster BOX [sv2a-JP]",
+     "price": 459.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-151-booster-box-sv2a-jap",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831758045528-ff2aef62607230f7b762cb7aa9d4297c5101d61a.jpg?v=1782435043"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:8658472665411:53406859460931",
+     "title": "Caja 20 Sobres Pokémon 151 sv2a – Japonés",
+     "price": 469.99,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/caja-pokemon-151?variant=53406859460931",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_151_Pokemon_Sin_Fondo_Pokemillon.png?v=1759863544"
     }
    ]
   },
@@ -5864,11 +6437,11 @@
    "offers": [
     {
      "store": "cardcosmos",
-     "id": "cardcosmos:11403550359895",
+     "id": "cardcosmos:10753260192087",
      "title": "Pokémon - Gem Pack Vol. 2 Booster Box - CHN",
      "price": 69.9,
      "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-2-booster-box-chinesisch-sammler-edition-presale",
+     "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-2-booster-box-chinesisch-sammler-edition",
      "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Gem_Pack_Vol_2_Booster_Box_-_CHN_7b1e6cccc9a37288.webp?v=1791206583"
     },
     {
@@ -5993,11 +6566,11 @@
     },
     {
      "store": "cardcosmos",
-     "id": "cardcosmos:11403554062679",
+     "id": "cardcosmos:10252196774231",
      "title": "Pokémon - White Flare Display - KOR",
      "price": 59.9,
      "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-white-flare-booster-display-koreanisch-presale",
+     "url": "https://cardcosmos.de/products/pokemon-white-flare-booster-display-koreanisch",
      "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_White_Flare_Display_-_KOR_3cf1e342e6a6d072.webp?v=1791207594"
     },
     {
@@ -6095,66 +6668,6 @@
      "available": false,
      "url": "https://todohits.com/products/etb-30-aniversario-pokemon-elite-trainer-box-pokemon-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_30_Aniversario_Pokemon_Elite_Trainer_Box_POKEMON_Espa_ol.png?v=1787744192"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon Inferno X MEGA M2 | Caja de Sobres (Coreano)",
-   "saving": 33.04,
-   "offers": [
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:4281",
-     "title": "Pokémon Inferno X MEGA M2 | Caja de Sobres (Coreano)",
-     "price": 75.99,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/pokemon-inferno-x-mega-m2-caja-de-sobres-coreano/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/04/S57ea1a65a13c4cf3b159d2a8f893aed17.jpg"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15210198729027",
-     "title": "Pokémon Inferno X Koreaans Booster Box",
-     "price": 79.99,
-     "available": true,
-     "url": "https://pokeca.nl/products/pokemon-inferno-x-koreaans-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/35862122672059777_1533710787_700x700_bdcdf278-b554-4e48-b08c-e683f0b6265a.webp?v=1765304380"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10493948428625",
-     "title": "Booster Box Inferno X | POKÉMON | Coreano",
-     "price": 87.99,
-     "available": true,
-     "url": "https://todohits.com/products/booster-box-inferno-x-pokemon-coreano",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booste_Box_InfernoX_POK_MON_Coreano.jpg?v=1776498573"
-    },
-    {
-     "store": "elduelista",
-     "id": "elduelista:15476106035531",
-     "title": "Pokémon Inferno X Booster Box [M2]",
-     "price": 54.95,
-     "available": false,
-     "url": "https://www.elduelista.com/products/inferno-x-booster-box-inferno-x-845910",
-     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/sin-fondo-original-15476106035531.webp?v=1796327302"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15097990152515:53622428696899",
-     "title": "Caja 30 Sobres Inferno X m2 – Coreano",
-     "price": 57.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-inferno-x?variant=53622428696899",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Ilustracion_sin_titulo_3aa8e084-ace3-43d4-91fa-a5720d749c21.png?v=1767181560"
-    },
-    {
-     "store": "tigercards",
-     "id": "tigercards:8662457876665",
-     "title": "Booster Box Inferno X M2 Coreano | Caja sellada 30 sobres Pokémon TCG",
-     "price": 69.95,
-     "available": false,
-     "url": "https://www.tigercards.es/products/booster-box-inferno-x-coreano-caja-sellada-30-sobres-pokemon-tcg-copia",
-     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/etb-pokemon-chaos-rising-ingles-tiger-cards_15.png?v=1787571405"
     }
    ]
   },
@@ -6275,366 +6788,6 @@
      "available": false,
      "url": "https://templarsarena.com/products/pokemon-ex-box-mega-kangaskhan-ex-english",
      "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Gamenerdzimage7457__03382.png?v=1770231551"
-    }
-   ]
-  },
-  {
-   "title": "Booster Box Pitch Black - Inglés",
-   "saving": 30.0,
-   "offers": [
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:12557634273544",
-     "title": "Booster Box Pitch Black - Inglés",
-     "price": 199.95,
-     "available": true,
-     "url": "https://latiendadelascartas.com/products/booster-box-pitch-black-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pitch-black-booster-box-ingles-pokemon.webp?v=1796511850"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:12113350361352",
-     "title": "Pokémon TCG Pitch Black - Booster Box - Inglés",
-     "price": 219.9,
-     "available": true,
-     "url": "https://kadoplay.com/products/pokemon-tcg-pitch-black-booster-box-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-pitch-black-booster-box-ingles.png?v=1784474430"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15873293910360",
-     "title": "Pokemon Pitch Black Booster Box",
-     "price": 219.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pitch-black-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15873293910360-68b51df8139c5b505ddabf027fc43c15b320b3c1.webp?v=1788023851"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16395063755101",
-     "title": "BOOSTER BOX - PITCH BLACK [EN]",
-     "price": 209.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-box-oscuridad-absoluta-en",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/PITCHBOX.webp?v=1784198473"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10945534493009",
-     "title": "Booster Box Pitch Black | POKÉMON | Inglés",
-     "price": 224.99,
-     "available": false,
-     "url": "https://todohits.com/products/reserva-booster-box-pitch-black-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Pitch_Black_POKEMON_Ingles.webp?v=1784120644"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15873973387608",
-     "title": "Caja de 36 Sobres de Pitch Black - Ingles",
-     "price": 229.95,
-     "available": false,
-     "url": "https://cardzone.es/products/caja-de-36-sobres-de-pitch-black-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-box-caja-de-36-sobres-pitch-black-cartas-pokemon-tcg-cardzone.png?v=1784022807"
-    }
-   ]
-  },
-  {
-   "title": "Display Cyber Judge - SV5M - Japonais",
-   "saving": 30.0,
-   "offers": [
-    {
-     "store": "hikaru",
-     "id": "hikaru:9712327393613",
-     "title": "Display Cyber Judge - SV5M - Japonais",
-     "price": 99.9,
-     "available": true,
-     "url": "https://hikarudistribution.com/products/display-cyber-judge-sv5m",
-     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/cyber-judge-sv5m-box.png?v=1729124333"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320889119057",
-     "title": "Booster Box Cyber Judge | POKÉMON | Japonés",
-     "price": 99.99,
-     "available": true,
-     "url": "https://todohits.com/products/booster-box-cyber-judge-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Cyber_Judge_POK_MON_Japon_s.webp?v=1776414440"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:8981208334679",
-     "title": "Pokémon - Cyber Judge 30er Display - JPN",
-     "price": 99.99,
-     "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-cyber-judge-30er-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Cyber_Judge_30er_Display_-_JPN_3e60f0c3e54c6324.webp?v=1795018663"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831769973080",
-     "title": "Pokemon Cyber Judge Booster Box [JP]",
-     "price": 69.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-cyber-judge-booster-box-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831769973080-541b1c710af20223da0295746a3269a1b1652365.webp?v=1782435661"
-    },
-    {
-     "store": "cardverse",
-     "id": "cardverse:9366360260950",
-     "title": "Pokémon - Cyber Judge Booster Box (JP)",
-     "price": 69.99,
-     "available": false,
-     "url": "https://cardverse.it/products/pokemon-cyber-judge-booster-box-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/CyberJudge.png?v=1734188071"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:14955974623555:53419928289603",
-     "title": "Caja 30 Sobres Cyber Judge sv5M – Japonés",
-     "price": 99.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-cyber-judge?variant=53419928289603",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_Cyber_Judge_Sin_Fondo_Pokemillon.png?v=1774629496"
-    }
-   ]
-  },
-  {
-   "title": "Pokemon Charizard Ex Special Collection",
-   "saving": 30.0,
-   "offers": [
-    {
-     "store": "bescards",
-     "id": "bescards:15831766270296",
-     "title": "Pokemon Charizard Ex Special Collection",
-     "price": 59.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-charizard-ex-special-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831766270296-ae930e77c7490568ac4842b88ca7425d5e8ac647.jpg?v=1782435491"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:15580422996313",
-     "title": "Pokémon – Charizard ex Special Collection",
-     "price": 29.99,
-     "available": false,
-     "url": "https://beamcardshop.com/products/pokemon-charizard-ex-special-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/POC1145_1.png?v=1751979177"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320888234321",
-     "title": "Charizard EX Special Collection | POKÉMON | Inglés",
-     "price": 36.99,
-     "available": false,
-     "url": "https://todohits.com/products/charizard-ex-special-collection-pokemon-ingles-1",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Charizard_EX_Special_Collection_Lenticular_POK_MON_Ingl_s.jpg?v=1756573672"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:14758633472323",
-     "title": "Pokémon Charizard ex Special Collection Box",
-     "price": 44.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-charizard-ex-special-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-charizard-ex-special-collection-box-1688724.webp?v=1755460076"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15188178862424",
-     "title": "Caja Charizard EX Special Collection - Ingles",
-     "price": 45.95,
-     "available": false,
-     "url": "https://cardzone.es/products/caja-charizard-ex-special-collection-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/siguemeeninstagram_1920x1920px_-2025-06-26T132756.621_d63fa3e5-15a4-4636-b1d7-2b7e4f929ed1.png?v=1750937552"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10139049787725",
-     "title": "Charizard EX Special Collection - EN",
-     "price": 55.0,
-     "available": false,
-     "url": "https://templarsarena.com/products/charizard-ex-special-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/pkm-charizard-ex-special-collection-preorder.jpg?v=1750878117"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon TCG Perfect Order - Booster Box - Inglés",
-   "saving": 29.05,
-   "offers": [
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:11993054150920",
-     "title": "Pokémon TCG Perfect Order - Booster Box - Inglés",
-     "price": 219.0,
-     "available": true,
-     "url": "https://kadoplay.com/products/pokemon-tcg-perfect-order-booster-box-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-perfect-order-booster-box-ingles.png?v=1780225659"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:16131374874969",
-     "title": "Pokémon Perfect Order - Booster Box",
-     "price": 189.95,
-     "available": false,
-     "url": "https://beamcardshop.com/products/pokemon-perfect-order-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/Perfect-Order-Booster-Box_2_-Photoroom.png?v=1776858183"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10757500469585",
-     "title": "Booster Box Perfect Order | POKÉMON | Inglés",
-     "price": 189.99,
-     "available": false,
-     "url": "https://todohits.com/products/booster-box-perfect-order-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Perfect_Order_POKeMON_Ingles.jpg?v=1776345439"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16155626406237",
-     "title": "BOOSTER BOX - PERFECT ORDER [EN]",
-     "price": 199.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-box-perfect-order-en",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/1_95565daf-76e4-47f1-97ba-6d6dd11fac2c.webp?v=1777314453"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15699920191832",
-     "title": "Caja de 36 Sobres de Perfect Order - Ingles",
-     "price": 199.95,
-     "available": false,
-     "url": "https://cardzone.es/products/caja-de-36-sobres-de-perfect-order-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-box-caja-de-36-sobres-equilibrio-perfecto-perfect-order-cartas-pokemon-tcg-ingles-cardzone.png?v=1775817007"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15308595429699",
-     "title": "Pokémon Perfect Order Booster Box",
-     "price": 199.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-perfect-order-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/Pokemon-Mega-Evolution-Perfect-Order-booster-box.webp?v=1775764764"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon TCG: Mega Brave - Booster Box - Korean",
-   "saving": 28.21,
-   "offers": [
-    {
-     "store": "pikamon",
-     "id": "pikamon:10444914753865",
-     "title": "Pokémon TCG: Mega Brave - Booster Box - Korean",
-     "price": 46.78,
-     "available": true,
-     "url": "https://pikamon.eu/products/pokemon-tcg-mega-brave-booster-box-korean",
-     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/0001-4112307389575181579.png?v=1793636414"
-    },
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:4277",
-     "title": "Pokémon M1L Mega Brave | Caja de Sobres (Coreano)",
-     "price": 64.99,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/pokemon-m1l-mega-brave-caja-de-sobres-coreano/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/04/Pokemon-M1L-Mega-Brave-_-Caja-de-Sobres.png"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10494068031825",
-     "title": "Booster Box Mega Brave | POKÉMON | Coreano",
-     "price": 74.99,
-     "available": true,
-     "url": "https://todohits.com/products/booster-box-mega-brave-pokemon-coreano",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Mega_Brave_POK_MON_Coreano.webp?v=1776499825"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15164411085123",
-     "title": "Pokémon Mega Brave Koreaans Booster Box",
-     "price": 47.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-mega-brave-koreaans-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/Pokemon-Card-Mega-Evolution-Brave-M1L-Booster-Box.webp?v=1761237048"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15690451419485",
-     "title": "BOOSTER BOX - MEGA BRAVE [KR]",
-     "price": 57.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-box-mega-brave-1",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/12_f904697b-8a0d-4997-856a-1eb584c6ebe3.webp?v=1760455727"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15026523996483:53378474148163",
-     "title": "Caja 30 Sobres Mega Brave m1L – Coreano",
-     "price": 74.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-mega-brave?variant=53378474148163",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20250913_114146_Chrome.jpg?v=1759413767"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon - Nihil Zero 30er Display - JPN",
-   "saving": 23.99,
-   "offers": [
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10504165851479",
-     "title": "Pokémon - Nihil Zero 30er Display - JPN",
-     "price": 69.9,
-     "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-nihil-zero-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Nihil_Zero_30er_Display_-_JPN_5236303cc5760c1a.webp?v=1791206920"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10586478215505",
-     "title": "Booster Box Nihil Zero [Munikis Zero] | POKÉMON | Japonés",
-     "price": 83.99,
-     "available": true,
-     "url": "https://todohits.com/products/reserva-booster-munikis-zero-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Nihil_Zero_Munikis_Zero_POK_MON_Japon_s.jpg?v=1769698491"
-    },
-    {
-     "store": "pikamon",
-     "id": "pikamon:10055426769225:53815522885961",
-     "title": "Pokémon TCG: Nihil Zero - Booster Box - Japanese – Sealed",
-     "price": 60.0,
-     "available": false,
-     "url": "https://pikamon.eu/products/pokemon-tcg-nihil-zero-booster-box-japanese?variant=53815522885961",
-     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/NihilZeroJapaneseBoosterBox-Pikamon.png?v=1770373572"
-    },
-    {
-     "store": "universecards",
-     "id": "universecards:15446429630794",
-     "title": "Display Pokémon Japonais – Nihil Zero M3",
-     "price": 69.9,
-     "available": false,
-     "url": "https://universecards00.com/products/display-pokemon-mega-dream-m2a-1",
-     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_42_0e2d721e-1476-484a-921f-9e7f5528f0fb.png?v=1770460456"
-    },
-    {
-     "store": "tigercards",
-     "id": "tigercards:8458649993401",
-     "title": "Booster Box Nihil Zero M3 Japonés | Caja sellada 30 sobres Pokémon TCG",
-     "price": 72.5,
-     "available": false,
-     "url": "https://www.tigercards.es/products/booster-box-nihil-zero-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/booster-box-nihil-zero-m3-japones-sellada-tiger-cards.png?v=1776332559"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15896842305885",
-     "title": "BOOSTER BOX - NIHIL ZERO [JP]",
-     "price": 74.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-box-nihil-zero-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/1_3092de0c-fe89-453e-8dc7-fa4e2b500438.webp?v=1770215392"
     }
    ]
   }
