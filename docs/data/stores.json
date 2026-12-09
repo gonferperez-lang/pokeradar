@@ -461,6 +461,26 @@
    "score": 77
   },
   {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "reliability": 80,
+   "price_index": 1.109,
+   "matched": 41,
+   "products": 432,
+   "score": 77
+  },
+  {
    "id": "tigercards",
    "name": "Tiger Cards",
    "url": "https://www.tigercards.es",
@@ -499,26 +519,6 @@
    "matched": 0,
    "products": 0,
    "score": 75
-  },
-  {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "reliability": 80,
-   "price_index": 1.149,
-   "matched": 39,
-   "products": 432,
-   "score": 73
   },
   {
    "id": "universecards",
@@ -595,10 +595,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.247,
+   "price_index": 1.225,
    "matched": 101,
    "products": 273,
-   "score": 64
+   "score": 66
   },
   {
    "id": "reinodecartas",
@@ -4983,48 +4983,6 @@
    ]
   },
   {
-   "title": "30th Celebration: Greninja ex Box",
-   "saving": 25.0,
-   "offers": [
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10805554413901",
-     "title": "30th Celebration: Greninja ex Box",
-     "price": 39.9,
-     "available": true,
-     "url": "https://templarsarena.com/products/30th-celebration-greninja-ex-box",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/30th-Celebration-Greninja-ex-Box.png?v=1786629706"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:16033109737816",
-     "title": "Pokemon 30th Celebration EX Box - Greninja EX",
-     "price": 59.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-30th-celebration-ex-box-greninja-ex",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16033109737816-6d8a757713e0ea3dcfbaa7e364e788b1e632e194.webp?v=1790174899"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:12297420898568",
-     "title": "Pokémon TCG 30th Celebration Ex Box Collection Greninja - Inglés",
-     "price": 64.9,
-     "available": true,
-     "url": "https://kadoplay.com/products/pokemon-tcg-30th-celebration-ex-box-collection-greninja-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-30th-celebration-ex-box-collection-greninja-ingles.jpg?v=1790263738"
-    },
-    {
-     "store": "otakura",
-     "id": "otakura:16104919499086",
-     "title": "30th Celebration: ex Box Greninja ex - Pokémon TCG (ENG)",
-     "price": 46.9,
-     "available": false,
-     "url": "https://otakura.com/products/30th-celebration-ex-box-greninja-ex-pokemon-tcg-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/30th-celebration-ex-box-greninja-ex-eng.webp?v=1790675376"
-    }
-   ]
-  },
-  {
    "title": "Pokémon - First Partner Illustration Collection Series 3 - EN",
    "saving": 24.95,
    "offers": [
@@ -5231,6 +5189,48 @@
      "available": false,
      "url": "https://kadoplay.com/products/pokemon-tcg-30th-celebration-tin-sylveon-ingles",
      "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-30th-celebration-tin-sylveon-ingles.jpg?v=1790263509"
+    }
+   ]
+  },
+  {
+   "title": "Pokémon TCG Iono’s Bellibolt ex Premium Collection – Inglés",
+   "saving": 15.96,
+   "offers": [
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:10536085848328",
+     "title": "Pokémon TCG Iono’s Bellibolt ex Premium Collection – Inglés",
+     "price": 59.9,
+     "available": true,
+     "url": "https://kadoplay.com/products/ionos-bellibolt-ex-premium-collection-pokemon-tcg-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-ionos-bellibolt-ex-premium-collection-box-ingles_30ee70b9-50f5-40b3-a99f-5529747b0340.png?v=1768859887"
+    },
+    {
+     "store": "candycards",
+     "id": "candycards:29097",
+     "title": "Pokémon TCG: Iono’s Bellibolt ex Premium Collection – English",
+     "price": 59.95,
+     "available": true,
+     "url": "https://candycards.eu/product/pokemon-tcg-ionos-bellibolt-ex-premium-collection-english/",
+     "image": "https://candycards.eu/wp-content/uploads/2026/05/ionos-bell-Photoroom.png"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10320890233169",
+     "title": "Iono´s Bellibolt Premium Collection | POKÉMON | Inglés",
+     "price": 43.99,
+     "available": false,
+     "url": "https://todohits.com/products/premium-collection-iono-s-bellibolt-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Colecci_n_Premium_Bellibolt_EX_de_e-Nigma_POK_MON_Espa_ol.webp?v=1756573738"
+    },
+    {
+     "store": "thepokeshop",
+     "id": "thepokeshop:1154",
+     "title": "Pokemon Iono’s Bellibolt EX – Premium Collection inglés",
+     "price": 54.99,
+     "available": false,
+     "url": "https://thepoke.shop/comprar/pokemon-ionos-bellibolt-ex-premium-collection/",
+     "image": "https://thepoke.shop/wp-content/uploads/2025/04/348172-0-0000-pokemon-tcg-iono-s-bellibolt-ex-premium-collection.webp"
     }
    ]
   }
