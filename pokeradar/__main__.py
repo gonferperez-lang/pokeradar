@@ -29,7 +29,7 @@ from .sources import PLATFORMS
 from .state import State
 
 ROOT = Path(__file__).resolve().parent.parent
-DETECTORS_VERSION = "variantes-1"   # cámbialo al mejorar la detección para re-sembrar sin avisos
+DETECTORS_VERSION = "colecciones-pokemon-1"   # cámbialo al mejorar la detección para re-sembrar sin avisos
 # opciones de una tienda que cambian QUÉ productos se leen: si cambian, esa tienda se re-siembra sin avisos
 FETCH_KEYS = ("platform", "url", "collection", "collections", "max_pages", "collection_pages", "per_page",
               "feeds", "pokemon_only", "must_include", "must_include_any", "exclude")
@@ -224,7 +224,8 @@ def run(args: argparse.Namespace) -> int:
         if not any(r["id"] == s["id"] for r in results) and s["id"] in prev_status:
             results.append(prev_status[s["id"]])
 
-    state.prune(int(gen.get("forget_after_days", 21)), {s["id"] for s in cfg["stores"]})
+    state.prune(int(gen.get("forget_after_days", 21)), {s["id"] for s in cfg["stores"]},
+                int(gen.get("forget_unseen_days", 3)))
     # lo que ahora está excluido por los filtros sale del catálogo ya (no esperar 21 días)
     excl = cfg.get("filters", {}).get("exclude", [])
     state.items = {k: p for k, p in state.items.items() if p.kind != "product" or not matches_any(p.title, excl)}

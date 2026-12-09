@@ -12,6 +12,7 @@ user_agent = "PokeRadar/1.0 (monitor personal de novedades Pokemon TCG)"
 request_delay_seconds = 2.0        # pausa mínima entre peticiones al mismo dominio
 respect_robots_txt = true          # nunca se desactiva para webs de tiendas
 forget_after_days = 21             # productos no vistos en N días se eliminan del catálogo
+forget_unseen_days = 3             # cartas sueltas y accesorios que ya no aparecen: se quitan a los N días
 parallel_stores = 6                # tiendas consultadas a la vez (cada una con su pausa propia)
 blocked_pause_hours = 12           # si una tienda bloquea el acceso: pausa de 1 h, 2 h, 4 h… hasta N horas
 ratelimit_pause_hours = 3          # si pide bajar el ritmo (HTTP 429): pausa de 1 h, 2 h… hasta N horas
@@ -155,7 +156,8 @@ platform = "shopify"
 url = "https://cardzone.es"
 tier = "especializada"
 max_pages = 3
-collections = ["pokemon-151", "prismatic-evolutions", "pokemon-30-aniversario"]   # colecciones vigiladas al completo
+collections = ["cartas-pokemon-tcg", "japones",                                   # todo su Pokémon sellado (dic. 2026)
+               "pokemon-151", "prismatic-evolutions", "pokemon-30-aniversario"]   # + colecciones vigiladas
 trustpilot = { score = 4.6, reviews = 2599, url = "https://es.trustpilot.com/review/cardzone.es" }
 
 [[stores]]
@@ -168,7 +170,9 @@ url = "https://www.pokemillon.com"
 tier = "especializada"
 max_pages = 3
 note = "Algunas reseñas mencionan precios altos en preventas: compara antes de reservar."
-collections = ["prismatic-evolutions", "scarlet-violet-151", "eternos-30-aniversario-eternals-30th-anniversary"]   # colecciones vigiladas al completo
+collections = ["pokemon",                                                          # todo su Pokémon (~1.100 productos)
+               "prismatic-evolutions", "scarlet-violet-151", "eternos-30-aniversario-eternals-30th-anniversary"]
+collection_pages = 6
 trustpilot = { score = 4.3, reviews = 1070, url = "https://es.trustpilot.com/review/pokemillon.com" }
 
 [[stores]]
@@ -181,7 +185,8 @@ url = "https://latiendadelascartas.com"
 tier = "especializada"
 max_pages = 3
 note = "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península."
-collections = ["pokemon-151", "prismatic-evolution", "pokemon-30-aniversario"]   # colecciones vigiladas al completo
+collections = ["pokemon-todo",                                                     # todo su Pokémon sellado
+               "pokemon-151", "prismatic-evolution", "pokemon-30-aniversario"]
 trustpilot = { score = 4.9, reviews = 74, url = "https://es.trustpilot.com/review/latiendadelascartas.com" }
 
 [[stores]]
@@ -257,6 +262,7 @@ tier = "especializada"
 country = "ES"
 city = "Valladolid"
 max_pages = 1
+collections = ["pokemon"]          # su sección Pokémon entera (sin cartas sueltas)
 trustpilot = { score = 4.9, reviews = 445, url = "https://es.trustpilot.com/review/elduelista.com" }
 
 [[stores]]
@@ -323,7 +329,7 @@ url = "https://gracianocards.com"
 tier = "especializada"
 country = "ES"
 city = "Madrid"
-max_pages = 2
+max_pages = 3                      # ~260 productos: se leen todos
 every_minutes = 30                 # su protección anti-bots salta con muchas peticiones
 trustpilot = { score = 4.9, reviews = 193, url = "https://es.trustpilot.com/review/gracianocards.com" }
 
@@ -335,18 +341,8 @@ url = "https://pokewoke.store"
 tier = "especializada"
 country = "ES"
 city = "Barcelona"
-max_pages = 2
+max_pages = 3                      # ~250 productos: se leen todos
 trustpilot = { score = 4.9, reviews = 161, url = "https://es.trustpilot.com/review/pokewoke.store" }
-
-[[stores]]
-id = "monsterscollectors"
-name = "Monsters Collectors"
-platform = "woocommerce"
-url = "https://monsterscollectors.com"
-tier = "especializada"
-country = "ES"
-max_pages = 2
-trustpilot = { score = 4.7, reviews = 36, url = "https://es.trustpilot.com/review/monsterscollectors.com" }
 
 [[stores]]
 id = "reinodecartas"
@@ -359,19 +355,6 @@ city = "Sevilla"
 max_pages = 2
 trustpilot = { score = 4.7, reviews = 35, url = "https://es.trustpilot.com/review/reinodecartas.com" }
 
-[[stores]]
-id = "ruta151"
-name = "Ruta 151"
-platform = "woocommerce"
-url = "https://ruta151.es"
-tier = "especializada"
-country = "ES"
-city = "Madrid"
-max_pages = 1
-per_page = 50                      # su servidor limita las peticiones grandes
-every_minutes = 60                 # su servidor limita mucho las peticiones (HTTP 429)
-trustpilot = { score = 4.6, reviews = 23, url = "https://es.trustpilot.com/review/ruta151.es" }
-
 # Excepción al criterio de reseñas: aún no tiene reseñas en Trustpilot, pero es tienda física
 # en Mollet del Vallès (Barcelona) y organizadora oficial de torneos Play! Pokémon (nov. 2026).
 [[stores]]
@@ -383,7 +366,8 @@ url = "https://www.universetcg.com"
 tier = "especializada"
 city = "Mollet del Vallès"
 max_pages = 1                                  # catálogo de +2.000 productos: novedades…
-collections = ["151", "30th-celebration"]      # …y las colecciones vigiladas al completo
+collections = ["pokemon-card-151", "pokemon-jp-sv2a", "pokemon-prismatic-evolutions",
+               "pokemon-tcg-30th-celebration", "pokemon-jp-m6a"]   # …y las colecciones vigiladas al completo
 note = "Tienda física en Mollet del Vallès (Barcelona) y organizadora oficial de torneos Play! Pokémon. Aún sin reseñas en Trustpilot."
 trustpilot = { score = 0, reviews = 0, url = "" }
 
@@ -399,7 +383,7 @@ platform = "shopify"
 url = "https://beamcardshop.com"
 tier = "especializada"
 country = "NL"
-max_pages = 1
+max_pages = 3                      # catálogo de ~600 productos: se lee entero
 note = "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España."
 collections = ["151", "prismatic-evolutions", "30th-celebration"]   # colecciones vigiladas al completo
 trustpilot = { score = 4.8, reviews = 3668, url = "https://es.trustpilot.com/review/beamcardshop.com" }
@@ -412,6 +396,7 @@ url = "https://baruzcard.it"
 tier = "especializada"
 country = "IT"
 max_pages = 1
+collections = ["pokemon"]          # todo su Pokémon (~650 productos)
 note = "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España."
 trustpilot = { score = 5.0, reviews = 1566, url = "https://es.trustpilot.com/review/baruzcard.it" }
 
@@ -424,7 +409,8 @@ tier = "especializada"
 country = "FR"
 max_pages = 1
 note = "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España."
-collections = ["ecarlate-violet-evolution-prismatiques-ev8-5", "terastal-festival-ex-sv8a-evolutions-prismatiques", "collection-pokemon-30-ans-cartes-produits-anniversaire-officiels"]   # colecciones vigiladas al completo
+collections = ["pokemon-francais", "coffret-pokemon", "display-pokemon-japonais", "pokemon-chinois",   # su Pokémon sellado
+               "ecarlate-violet-evolution-prismatiques-ev8-5", "terastal-festival-ex-sv8a-evolutions-prismatiques", "collection-pokemon-30-ans-cartes-produits-anniversaire-officiels"]   # colecciones vigiladas al completo
 trustpilot = { score = 4.8, reviews = 1452, url = "https://es.trustpilot.com/review/hikarudistribution.com" }
 
 [[stores]]
@@ -436,7 +422,8 @@ tier = "especializada"
 country = "NL"
 max_pages = 1
 note = "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España."
-collections = ["pokemon-151", "pokemon-prismatic-evolutions", "pokemon-30th-anniversary"]   # colecciones vigiladas al completo
+collections = ["pokemon-sealed",                                                    # todo su Pokémon sellado
+               "pokemon-151", "pokemon-prismatic-evolutions", "pokemon-30th-anniversary"]
 trustpilot = { score = 4.4, reviews = 6125, url = "https://es.trustpilot.com/review/bescards.com" }
 
 [[stores]]
@@ -448,7 +435,8 @@ tier = "especializada"
 country = "FR"
 max_pages = 1
 note = "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España."
-collections = ["ev03-5-ecarlate-et-violet-151-mew", "me05-5-collection-30e-anniversaire"]   # colecciones vigiladas al completo
+collections = ["pokemon-2",                                                         # todo su Pokémon sellado
+               "ev03-5-ecarlate-et-violet-151-mew", "me05-5-collection-30e-anniversaire"]
 trustpilot = { score = 4.5, reviews = 485, url = "https://es.trustpilot.com/review/dracaugames.com" }
 
 [[stores]]
@@ -471,7 +459,7 @@ tier = "especializada"
 country = "IT"
 max_pages = 1
 note = "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España."
-collections = ["scarlatto-e-violetto-151"]   # colecciones vigiladas al completo
+collections = ["carte-pokemon", "scarlatto-e-violetto-151"]   # todo su Pokémon sellado + 151
 trustpilot = { score = 4.8, reviews = 273, url = "https://es.trustpilot.com/review/otakura.com" }
 
 [[stores]]
@@ -483,7 +471,8 @@ tier = "especializada"
 country = "FR"
 max_pages = 1
 note = "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España."
-collections = ["ecarlate-et-violet-151", "sv2a-pokemon-card-151", "ecarlate-et-violet-08-5-evolutions-prismatiques", "sv8a-terastal-fest-ex", "pokemon-jcc-30e-anniversaire-2026-produits-disponibilites"]   # colecciones vigiladas al completo
+collections = ["produits-scelles-fr", "produit-scelle-japonais", "produit-scelle-anglais",   # su Pokémon sellado
+               "ecarlate-et-violet-151", "sv2a-pokemon-card-151", "ecarlate-et-violet-08-5-evolutions-prismatiques", "sv8a-terastal-fest-ex", "pokemon-jcc-30e-anniversaire-2026-produits-disponibilites"]   # colecciones vigiladas al completo
 trustpilot = { score = 4.6, reviews = 184, url = "https://es.trustpilot.com/review/poke-geek.fr" }
 
 [[stores]]
@@ -495,7 +484,9 @@ tier = "especializada"
 country = "DE"
 max_pages = 1
 note = "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España."
-collections = ["pokemon-prismatische-entwicklungen", "pokemon-display-151-japanisch", "pokemon-display-koreanisch-151", "pokemon-terastal-festival-ex-kaufen", "pokemon-30th-celebration"]   # colecciones vigiladas al completo
+collection_pages = 8
+collections = ["the-pokemon-company-international", "japanische-pokemon-karten",      # todo su Pokémon sellado
+               "pokemon-prismatische-entwicklungen", "pokemon-display-151-japanisch", "pokemon-display-koreanisch-151", "pokemon-terastal-festival-ex-kaufen", "pokemon-30th-celebration"]   # colecciones vigiladas al completo
 trustpilot = { score = 4.4, reviews = 128, url = "https://es.trustpilot.com/review/cardcosmos.de" }
 
 [[stores]]
@@ -506,6 +497,7 @@ url = "https://cardverse.it"
 tier = "especializada"
 country = "IT"
 max_pages = 1
+collections = ["pokemon"]          # todo su Pokémon (~630 productos)
 note = "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España."
 trustpilot = { score = 4.6, reviews = 111, url = "https://es.trustpilot.com/review/cardverse.it" }
 
@@ -529,23 +521,54 @@ tier = "especializada"
 country = "PT"
 max_pages = 1
 note = "Envía desde Portugal (UE, sin aduanas). Revisa gastos y plazos de envío a España."
-collections = ["pokemon-tcg-scarlet-violet-151", "pokemon-tcg-prismatic-evolutions", "pokemon-tcg-30th-celebration"]   # colecciones vigiladas al completo
+collections = ["pokemon",                                                           # todo su Pokémon
+               "pokemon-tcg-scarlet-violet-151", "pokemon-tcg-prismatic-evolutions", "pokemon-tcg-30th-celebration"]
 trustpilot = { score = 4.4, reviews = 45, url = "https://es.trustpilot.com/review/templarsarena.com" }
 
+# Añadidas en dic. 2026 (Trustpilot consultado el 9 dic. 2026 · envío a España según su tienda)
 [[stores]]
-id = "candycards"
-name = "CandyCards"
-platform = "woocommerce"
-url = "https://candycards.eu"
+id = "godofcards"
+name = "God of Cards"
+platform = "shopify"
+url = "https://godofcards.com"
 tier = "especializada"
-country = "IE"
-city = "Dublín"
-search = "pokemon"                 # vende varios juegos de cartas: solo su catálogo de Pokémon (~300)
-max_pages = 3
-focus_search = false               # ya se lee todo lo de Pokémon
-every_minutes = 30
-note = "Envía desde Irlanda a toda Europa (UE, sin aduanas) en 3-5 días laborables; envío gratis desde 200 €."
-trustpilot = { score = 4.7, reviews = 82, url = "https://es.trustpilot.com/review/candycards.eu" }
+country = "DE"
+max_pages = 1
+collections = ["pokemon-tcg", "pokemon-br-ocg",                    # todo su Pokémon sellado (inglés/alemán y japonés)
+               "pokemon-151-sv2a", "pokemon-set-terastal-festival-ex-sv2a"]   # + colecciones vigiladas
+note = "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España."
+trustpilot = { score = 4.8, reviews = 1370, url = "https://es.trustpilot.com/review/godofcards.com" }
+
+[[stores]]
+id = "pokeca"
+name = "Pokeca"
+platform = "shopify"
+url = "https://pokeca.nl"
+tier = "especializada"
+country = "NL"
+max_pages = 1
+collections = ["pokemon", "pristmatic-evolutions", "151-set"]   # todo su Pokémon (~750 productos) + colecciones vigiladas
+note = "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España."
+trustpilot = { score = 4.9, reviews = 987, url = "https://es.trustpilot.com/review/pokeca.nl" }
+
+[[stores]]
+id = "pokestock"
+name = "Pokestock"
+platform = "shopify"
+url = "https://pokestock.com"
+tier = "especializada"
+country = "NL"
+max_pages = 1                      # catálogo pequeño (~50 productos)
+note = "Envía desde Países Bajos (UE, sin aduanas). Catálogo pequeño, con exclusivas de Pokémon Center."
+trustpilot = { score = 4.7, reviews = 60, url = "https://es.trustpilot.com/review/pokestock.com" }
+
+# ─────────────────────────────────────────────────────────────────────────────
+#  TIENDAS RETIRADAS (no se pueden leer sin saltarse sus protecciones, y eso no se hace)
+#  · Monsters Collectors: desde nov. 2026 su robots.txt prohíbe leer su catálogo (/wp-json/).
+#  · CandyCards: desde el 21 nov. 2026 rechaza todo acceso automático (HTTP 403).
+#  · Ruta 151: responde «demasiadas peticiones» (HTTP 429) a la primera petición desde GitHub.
+#  Si alguna vuelve a permitirlo, basta con volver a añadir su bloque [[stores]].
+# ─────────────────────────────────────────────────────────────────────────────
 
 # ─────────────────────────────────────────────────────────────────────────────
 #  NOTICIAS DE LANZAMIENTOS (preventas, nuevas expansiones…)

@@ -5,9 +5,13 @@ Opciones de la tienda en config.toml:
 - `collection`: leer solo esa colección en vez de todo el catálogo.
 - `collections`: colecciones que se leen ENTERAS además de `/products.json` (p. ej. la colección
   «Pokémon» de una tienda grande, para no perder productos antiguos sin descargar toda la tienda).
+  Deben ser colecciones solo de Pokémon: sus productos no necesitan decir «Pokémon» en el título
+  (muchas cajas japonesas solo llevan el nombre de la expansión); las exclusiones se aplican igual.
+- `collection_pages`: páginas de 250 productos por colección (4 por defecto).
 """
 from __future__ import annotations
 
+import html
 import re
 from typing import Any
 
@@ -25,11 +29,12 @@ def fetch(client: PoliteClient, store: dict[str, Any], cfg: dict[str, Any]) -> l
                 for c in store.get("collections", [])]
     out: list[Product] = []
     seen: set[str] = set()
+    only_pokemon = {**store, "pokemon_only": True}   # colecciones Pokémon (ver arriba)
     for n, (path, max_pages) in enumerate(sources):
         for page in range(1, max_pages + 1):
             data = client.get_json(f"{base}{path}?limit=250&page={page}")
             items = data.get("products", []) if isinstance(data, dict) else []
-            for prod in _parse(items, store, cfg, base):
+            for prod in _parse(items, only_pokemon if n else store, cfg, base):
                 # de las colecciones extra solo interesa lo sellado (no cientos de cartas sueltas o gradeadas)
                 if n and prod.category == "carta suelta":
                     continue
@@ -60,7 +65,8 @@ def _parse(items: list[dict[str, Any]], store: dict[str, Any], cfg: dict[str, An
         variants = p.get("variants") or []
         images = p.get("images") or []
         image = images[0].get("src") if images else None
-        title = p.get("title", "").strip()
+        # algunas tiendas meten HTML en el título («Pokemon <br> Sun & Moon <br> Theme Deck»)
+        title = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(p.get("title", "")))).strip()
         base_url = f"{base}/products/{p.get('handle', '')}"
         category = categorize(title, ptype)
         common = dict(store=store["id"], currency=currency, created=p.get("created_at") or p.get("published_at"))

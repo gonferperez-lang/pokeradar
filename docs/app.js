@@ -47,9 +47,9 @@ const EVENT = {
 };
 // idioma de la edición (las tiendas de la UE que no lo indican venden la inglesa)
 const LANGS = [['todos', 'Todos los idiomas'], ['es', '🇪🇸 Español'], ['en', '🇬🇧 Inglés'], ['asia', '🇯🇵 Japonés y Asia']];
-const RX_ASIA = /japon|japan|giappon|jpn\b|\bjp\b|[(\[]ch[)\]]|corean|korean|\bkor\b|\bkr\b|chin[oaei]|chinese|cinese|\bchn\b|\bschn\b|simplified|\btc\b|\bsc\b/;
+const RX_ASIA = /japon|japan|giappon|jpn\b|\bjp\b|[(\[]ch[)\]]|corean|korean|koreaan|\bkor\b|\bkr\b|chin[oaei]|chinese|cinese|\bchn\b|\bschn\b|simplified|\btc\b|\bsc\b/;
 const RX_ES = /espanol|spanish|castellano|[(\[]esp?[)\]]|[-–]\s*esp?\s*$/;
-const RX_EN = /ingles|english|\beng\b|[(\[]en[)\]]|[-–]\s*en\s*$|anglais|inglese|englisch/;
+const RX_EN = /ingles|english|\bengelse?\b|\beng\b|[(\[]en[)\]]|[-–]\s*en\s*$|anglais|inglese|englisch/;
 // otras ediciones europeas (italiana, francesa, alemana, portuguesa)
 const RX_OTHER = /\bita\b|[(\[]ita?\b|italian|buste|collezione|mazzo|[(\[]fr[)\]]|francais|french|coffret|[(\[]de[)\]]|\bdeu\b|deutsch|\bgerman|portugu|[(\[]pt[)\]]/;
 // en una tienda española, un título en español sin idioma indicado suele ser la edición española
@@ -308,7 +308,7 @@ function refLine(p) {
 // código del idioma de la edición para la esquina de la foto
 function langCode(p) {
   const l = langOf(p);
-  if (l === 'asia') { const t = fold(p.title); return /corean|korean|\bkor\b|\bkr\b/.test(t) ? 'KR' : /chin|chinese|cinese|\bchn\b|\bschn\b|simplified|[(\[]ch[)\]]/.test(t) ? 'CN' : 'JP'; }
+  if (l === 'asia') { const t = fold(p.title); return /corean|korean|koreaan|\bkor\b|\bkr\b/.test(t) ? 'KR' : /chin|chinese|cinese|\bchn\b|\bschn\b|simplified|[(\[]ch[)\]]/.test(t) ? 'CN' : 'JP'; }
   return { es: 'ES', en: 'EN', otro: 'UE' }[l] || '';
 }
 const langBadge = (p) => { const c = langCode(p); return c ? `<span class="pill lang">${c}</span>` : ''; };

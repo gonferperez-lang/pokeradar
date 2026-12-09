@@ -96,10 +96,10 @@ _SYNONYMS: list[tuple[re.Pattern[str], str]] = [(re.compile(p), r) for p, r in [
     (r"\bblister\b", " t_blister "),
     (r"\bcoleccion\b|\bcollection\b", " collection "),
     (r"\bespanol\b|\bspanish\b|\bcastellano\b|[(\[]esp?[)\]]|[-–]\s*esp?\s*$", " l_es "),
-    (r"\bingles\b|\benglish\b|\beng\b|[(\[]en[)\]]|[-–]\s*en\s*$", " l_en "),
-    (r"\bjapones(a)?\b|\bjapanese\b|\bjaponais\b|\bgiapponese\b|\bjapanisch\b|\bjpn?\b|[(\[]jp[)\]]", " l_jp "),
-    (r"\bcoreano\b|\bkorean\b|\bcoreen\b|\bcoreano\b|\bkoreanisch\b|\bkor\b|[(\[]kr[)\]]", " l_kr "),
-    (r"\bchino\b|\bchinese\b|\bchinois\b|\bcinese\b|\bchinesisch\b|\bsimplified\b|\bchn\b|\bschn\b|[(\[](cn|sc|tc|chi)[)\]]", " l_cn "),
+    (r"\bingles\b|\benglish\b|\bengelse?\b|\beng\b|[(\[]en[)\]]|[-–]\s*en\s*$", " l_en "),
+    (r"\bjapones(a)?\b|\bjapanese\b|\bjapanse?\b|\bjaponais\b|\bgiapponese\b|\bjapanisch\b|\bjpn?\b|[(\[]jp[)\]]", " l_jp "),
+    (r"\bcoreano\b|\bkorean\b|\bkoreaanse?\b|\bcoreen\b|\bcoreano\b|\bkoreanisch\b|\bkor\b|[(\[]kr[)\]]", " l_kr "),
+    (r"\bchino\b|\bchinese\b|\bchinees\b|\bchinois\b|\bcinese\b|\bchinesisch\b|\bsimplified\b|\bchn\b|\bschn\b|[(\[](cn|sc|tc|chi)[)\]]", " l_cn "),
 ]]
 _STOP = set("""
 pokemon tcg juego juegos cartas carta coleccionables coleccionable trading card cards game de del la el los las

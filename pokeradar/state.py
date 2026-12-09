@@ -164,12 +164,21 @@ class State:
         return e
 
     # ── limpieza y guardado ────────────────────────────────────────────────
-    def prune(self, forget_after_days: int, active_store_ids: set[str]) -> None:
-        limit = datetime.now(timezone.utc) - timedelta(days=forget_after_days)
-        self.items = {
-            k: p for k, p in self.items.items()
-            if p.store in active_store_ids and (parse_iso(p.last_seen) or limit) >= limit
-        }
+    def prune(self, forget_after_days: int, active_store_ids: set[str], forget_unseen_days: int = 3) -> None:
+        now = datetime.now(timezone.utc)
+        limit = now - timedelta(days=forget_after_days)
+        # Cartas sueltas, accesorios… que ya no aparecen en lo que se lee de la tienda: solo se leen sus
+        # novedades, así que al salir de esas páginas no se pueden seguir y quedarían «sin confirmar»
+        # semanas. Se olvidan a los pocos días; lo sellado se guarda más (suele volver a stock).
+        unseen_limit = now - timedelta(days=forget_unseen_days)
+
+        def keep(p: Product) -> bool:
+            if p.store not in active_store_ids or (parse_iso(p.last_seen) or limit) < limit:
+                return False
+            unseen = parse_iso((p.extra or {}).get("unseen"))
+            return not (unseen and p.kind == "product" and p.category != "sellado" and unseen < unseen_limit)
+
+        self.items = {k: p for k, p in self.items.items() if keep(p)}
         self.events = [e for e in self.events if e.get("store") in active_store_ids][:MAX_EVENTS]
         self.store_state = {k: v for k, v in self.store_state.items() if k in active_store_ids}
 

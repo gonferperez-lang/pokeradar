@@ -764,3 +764,42 @@ class HistoryFollowDigestTest(unittest.TestCase):
         self.assertIn("🆕 1 nuevos", msg.body)
         self.assertIn("🔥 1 chollos", msg.body)
         self.assertIn("ETB Vol.6 · 50,00 € (−20 %) · Tienda", msg.body)
+
+
+class CatalogCoverageTest(unittest.TestCase):
+    """Que se lea el catálogo Pokémon entero de cada tienda y no se arrastren datos viejos."""
+
+    def test_collection_products_need_not_say_pokemon(self):
+        prod = lambda i, title: {"id": i, "title": title, "handle": f"h{i}", "variants": [{"price": "30.00", "available": True}]}
+        jp = "Caja Aura Seeker M7 Booster Box - Japones"           # solo el nombre de la expansión
+        client = FakeClient([
+            {"products": [prod(1, jp)]},                                          # /products.json (toda la tienda)
+            {"products": [prod(1, jp), prod(2, "One Piece OP-10 Booster Box")]},  # colección Pokémon
+        ])
+        store = {"id": "cz", "url": "https://cz.test", "max_pages": 1, "collections": ["cartas-pokemon-tcg"]}
+        items = shopify.fetch(client, store, CFG)
+        self.assertEqual([p.id for p in items], ["cz:1"])   # entra por la colección; las exclusiones se aplican igual
+
+    def test_html_in_title_is_cleaned(self):
+        data = {"products": [{"id": 7, "title": "Pokemon <br> Sun &amp; Moon <br> Theme Deck", "handle": "td",
+                              "variants": [{"price": "49.95", "available": True}]}]}
+        items = shopify.fetch(FakeClient([data]), {"id": "g", "url": "https://g.test", "max_pages": 1}, CFG)
+        self.assertEqual(items[0].title, "Pokemon Sun & Moon Theme Deck")
+
+    def test_unseen_singles_are_forgotten_sooner_than_sealed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            st = State(Path(tmp))
+            today = datetime.now(timezone.utc).date().isoformat()
+            mk = lambda pid, cat, days: Product(id=pid, store="s", title="Pokémon", url="u", price=5.0, available=True,
+                                                category=cat, last_seen=today, extra={"unseen": iso(days)})
+            for p in (mk("s:single-old", "carta suelta", 5), mk("s:single-new", "carta suelta", 1),
+                      mk("s:sealed-old", "sellado", 5)):
+                st.items[p.id] = p
+            st.prune(21, {"s"}, 3)
+            self.assertEqual(sorted(st.items), ["s:sealed-old", "s:single-new"])
+
+    def test_dutch_language_words(self):
+        self.assertIn("l_kr", match_tokens("Pokémon Eevee Heroes Koreaans Booster Box"))
+        self.assertIn("l_jp", match_tokens("Pokémon 30th Celebration Booster Box JAPANS"))
+        self.assertIn("l_cn", match_tokens("Pokemon Collect 151 Coin Set S-Chinesisch"))
+        self.assertIn("l_en", match_tokens("Pokémon Booster Box Engelse versie"))

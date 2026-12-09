@@ -14,9 +14,9 @@ Vigila las tiendas de **Pokémon TCG** más baratas y fiables, te enseña dónde
 
 ## ¿Qué tiendas vigila?
 
-**36 fuentes**: Amazon y Pokémon Center (principales), **20 tiendas especializadas en España**, **13 tiendas de la UE que envían a España** y noticias de lanzamientos.
+**36 fuentes**: Amazon y Pokémon Center (principales), **18 tiendas especializadas en España**, **15 tiendas de la UE que envían a España** y noticias de lanzamientos.
 
-Criterios para que una tienda entre (revisados en noviembre de 2026, sobre más de 170 tiendas de los directorios StockTCG y PokeOfertaTCG):
+Criterios para que una tienda entre (revisados en noviembre de 2026 sobre más de 170 tiendas de los directorios StockTCG y PokeOfertaTCG, y en diciembre de 2026 sobre otras 50):
 1. **Vende Pokémon TCG y envía a España.** En las tiendas Shopify se comprueba en la configuración pública de envíos de la propia tienda.
 2. **Reseñas positivas verificables en Trustpilot.**
    - Tiendas españolas: nota de 4,0 o más con al menos 10 reseñas.
@@ -26,10 +26,14 @@ Criterios para que una tienda entre (revisados en noviembre de 2026, sobre más 
 
 | | Tiendas |
 |---|---|
-| 🇪🇸 **España** | Universe TCG · El Duelista · SunnyStore · Graciano Cards · Pokewoke · TodoHits · JJCOLLECTION · Kadoplay · Tiger Cards · El Bazar TCG · Monsters Collectors · Reino de Cartas · Ruta 151 · CardZone · Pokemillon · UNSOBREMAS · La Tienda de las Cartas · Cartadia · Flash Store · The Poke Shop |
-| 🇪🇺 **UE** | BaruzCard 🇮🇹 · Beam Card Shop 🇳🇱 · Hikaru Distribution 🇫🇷 · Pikamon 🇳🇱 · Otakura 🇮🇹 · Dracau Games 🇫🇷 · Poke-Geek 🇫🇷 · Bescards 🇳🇱 · CardCosmos 🇩🇪 · Cardverse 🇮🇹 · Universe Cards 🇫🇷 · Templars Arena 🇵🇹 · CandyCards 🇮🇪 |
+| 🇪🇸 **España** | Universe TCG · El Duelista · SunnyStore · Graciano Cards · Pokewoke · TodoHits · JJCOLLECTION · Kadoplay · Tiger Cards · El Bazar TCG · Reino de Cartas · CardZone · Pokemillon · UNSOBREMAS · La Tienda de las Cartas · Cartadia · Flash Store · The Poke Shop |
+| 🇪🇺 **UE** | BaruzCard 🇮🇹 · Beam Card Shop 🇳🇱 · Hikaru Distribution 🇫🇷 · Pikamon 🇳🇱 · Otakura 🇮🇹 · Dracau Games 🇫🇷 · Poke-Geek 🇫🇷 · Bescards 🇳🇱 · CardCosmos 🇩🇪 · Cardverse 🇮🇹 · Universe Cards 🇫🇷 · Templars Arena 🇵🇹 · God of Cards 🇩🇪 · Pokeca 🇳🇱 · Pokestock 🇳🇱 |
 | ⭐ **Principales** | Amazon.es (API oficial, opcional) · Pokémon Center (vía noticias) |
 | 📰 **Noticias** | PokéBeach (portada): nuevas colecciones, cajas y preventas |
+
+**Catálogo completo.** De cada tienda se lee su sección Pokémon entera (todas sus páginas), no solo lo más reciente: así no se pierden productos antiguos que siguen a la venta ni se quedan «sin confirmar» por salir de la primera página. Esas colecciones son solo de Pokémon, así que entran también las cajas japonesas o chinas cuyo título solo nombra la expansión. Las cartas sueltas y accesorios que dejan de aparecer se quitan a los 3 días; el producto sellado se guarda 21 días por si vuelve a stock.
+
+**Retiradas en diciembre de 2026** (no se pueden leer sin saltarse sus protecciones, y eso no se hace): Monsters Collectors (su `robots.txt` ahora lo prohíbe), CandyCards (rechaza todo acceso automático desde el 21 de noviembre) y Ruta 151 (responde «demasiadas peticiones» a la primera petición desde GitHub). Si alguna vuelve a permitirlo, basta con volver a añadirla en `config.toml`.
 
 La nota de **fiabilidad** (0-100) sale de Trustpilot ponderado por el número de reseñas: un 4,9 con 74 reseñas pesa menos que un 4,6 con 2.599. La **puntuación** del ranking combina fiabilidad (60 %) y precio (40 %). El precio se mide comparando el mismo producto, en el mismo idioma, entre tiendas, y solo cuenta cuando hay al menos 8 comparaciones.
 
@@ -201,6 +205,8 @@ El programador de GitHub queda como **respaldo**: si el reloj acaba de revisar, 
 
 **Si GitHub falla** (como el 5 de noviembre de 2026, cuando un error 502 de su API dejó una vuelta del reloj colgada y la cadena se paró): cada paso del reloj reintenta hasta 3 veces, las vueltas colgadas de más de 25 minutos se ignoran, el vigilante vuelve a arrancar el reloj en la siguiente revisión de respaldo y, si por un fallo hubiera dos cadenas a la vez, la más antigua se detiene sola. La app avisa en **Avisos** si el reloj está parado.
 
+**Publicación de la web:** a veces GitHub tarda en «ver» la web recién subida y la publicación falla (en diciembre de 2026 pasaba en 1 de cada 5 revisiones, y la app se saltaba esa actualización). Ahora se reintenta a los 30 segundos y al minuto.
+
 **Activación (una sola vez, 30 segundos):** en GitHub, ve a **Settings → Environments → reloj**, marca **Wait timer**, escribe **15** y pulsa **Save protection rules**. Después pulsa **Revisar** en la app para poner el reloj en marcha. Sin el temporizador, el reloj se detiene solo y avisa (para no lanzar revisiones sin pausa).
 
 **Cómo comprobarlo:** en la app, en **Avisos**, aparece «⏱️ Reloj puntual activo» y la lista de *Últimas revisiones* con la hora de cada una (⏱️ reloj, 👆 botón, 🐢 respaldo de GitHub). En GitHub → Actions, las revisiones del reloj se llaman «Reloj · cada 15 min».
@@ -209,7 +215,7 @@ El programador de GitHub queda como **respaldo**: si el reloj acaba de revisar, 
 
 El radar revisa todas las tiendas cada 15 minutos, día y noche. Algunas tiendas tienen protecciones que **limitan el acceso automático** cuando reciben muchas peticiones (sobre todo desde los servidores de GitHub). El radar **las respeta y no intenta saltárselas**: se identifica siempre como PokeRadar, cumple su `robots.txt` y, si una tienda le corta el paso:
 - hace una **pausa progresiva** (1 h, 2 h, 4 h… hasta 12 h; 1 h, 2 h… hasta 3 h si pide bajar el ritmo) y vuelve a intentarlo solo; al reconectar, el contador vuelve a cero;
-- las tiendas más sensibles se consultan con menos frecuencia (`every_minutes`): Flash Store y Graciano Cards cada 30 min y Ruta 151 cada hora.
+- las tiendas más sensibles se consultan con menos frecuencia (`every_minutes`): Flash Store y Graciano Cards cada 30 min.
 
 En la app, **Avisos → Tiendas conectadas** muestra cuántas fuentes están conectadas y, si alguna está en pausa, hasta qué hora. Si una tienda bloquea siempre, lo correcto es pedirle permiso (por ejemplo, que acepte el agente `PokeRadar/1.0`).
 
