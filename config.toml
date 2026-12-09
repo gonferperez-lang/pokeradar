@@ -355,6 +355,31 @@ city = "Sevilla"
 max_pages = 2
 trustpilot = { score = 4.7, reviews = 35, url = "https://es.trustpilot.com/review/reinodecartas.com" }
 
+[[stores]]
+id = "supercollectors"
+name = "SuperCollectors"
+platform = "woocommerce"
+url = "https://www.supercollectors.es"
+tier = "especializada"
+country = "ES"
+search = "pokemon"                 # vende varios juegos y coleccionables: solo su catálogo de Pokémon (~220)
+max_pages = 3
+focus_search = false               # ya se lee todo lo de Pokémon
+trustpilot = { score = 4.9, reviews = 865, url = "https://es.trustpilot.com/review/supercollectors.es" }
+
+[[stores]]
+id = "asturcards"
+name = "Asturcards"
+platform = "woocommerce"
+url = "https://www.asturcards.com"
+tier = "especializada"
+country = "ES"
+search = "pokemon"                 # solo su catálogo de Pokémon (~100)
+max_pages = 1
+focus_search = false
+note = "Pocas reseñas en Trustpilot (11): buena nota, pero con poca muestra."
+trustpilot = { score = 4.4, reviews = 11, url = "https://es.trustpilot.com/review/asturcards.com" }
+
 # Excepción al criterio de reseñas: aún no tiene reseñas en Trustpilot, pero es tienda física
 # en Mollet del Vallès (Barcelona) y organizadora oficial de torneos Play! Pokémon (nov. 2026).
 [[stores]]
@@ -573,6 +598,57 @@ trustpilot = { score = 4.7, reviews = 60, url = "https://es.trustpilot.com/revie
 # ─────────────────────────────────────────────────────────────────────────────
 #  NOTICIAS DE LANZAMIENTOS (preventas, nuevas expansiones…)
 # ─────────────────────────────────────────────────────────────────────────────
+
+[[stores]]
+id = "noxcollectibles"
+name = "Nox Collectibles"
+platform = "shopify"
+url = "https://noxcollectibles.it"
+tier = "especializada"
+country = "IT"
+city = "Zinasco (Pavía)"
+max_pages = 1
+collections = ["pokemon"]          # su sección Pokémon entera (~330)
+note = "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España."
+trustpilot = { score = 4.8, reviews = 138, url = "https://es.trustpilot.com/review/noxcollectibles.it" }
+
+[[stores]]
+id = "wolfcards"
+name = "Wolfcards"
+platform = "shopify"
+url = "https://wolfcards.nl"
+tier = "especializada"
+country = "NL"
+city = "Schiedam"
+max_pages = 2                      # catálogo de ~330 productos: se lee entero
+note = "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España."
+trustpilot = { score = 4.8, reviews = 57, url = "https://es.trustpilot.com/review/wolfcards.nl" }
+
+[[stores]]
+id = "batcards"
+name = "BatCards"
+platform = "shopify"
+url = "https://batcards.it"
+tier = "especializada"
+country = "IT"
+city = "Sant'Agata Bolognese"
+max_pages = 2                      # catálogo de ~290 productos: se lee entero
+note = "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España."
+trustpilot = { score = 4.7, reviews = 41, url = "https://es.trustpilot.com/review/batcards.it" }
+
+[[stores]]
+id = "kingcards"
+name = "King Cards"
+platform = "shopify"
+url = "https://www.kingcards.nl"
+tier = "especializada"
+country = "NL"
+city = "Zevenhuizen"
+max_pages = 1
+collections = ["pokemon-totaal"]   # su sección Pokémon entera (~340)
+note = "Envía desde Países Bajos (UE, sin aduanas). Una reseña de nov. 2026 denuncia una caja resellada: revisa el precinto al recibirla."
+trustpilot = { score = 4.4, reviews = 53, url = "https://es.trustpilot.com/review/kingcards.nl" }
+
 
 [[stores]]
 id = "noticias"
