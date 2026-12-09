@@ -116,7 +116,7 @@
    "city": "Burgos",
    "reliability": 88,
    "price_index": 1.0,
-   "matched": 197,
+   "matched": 194,
    "products": 440,
    "score": 93
   },
@@ -137,7 +137,7 @@
    "reliability": 89,
    "price_index": 1.0,
    "matched": 9,
-   "products": 173,
+   "products": 165,
    "score": 93
   },
   {
@@ -197,7 +197,7 @@
    "reliability": 92,
    "price_index": 1.078,
    "matched": 86,
-   "products": 310,
+   "products": 305,
    "score": 87
   },
   {
@@ -221,26 +221,6 @@
    "score": 87
   },
   {
-   "id": "unsobremas",
-   "name": "UNSOBREMAS",
-   "url": "https://unsobremas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 122,
-    "url": "https://es.trustpilot.com/review/unsobremas.com"
-   },
-   "country": "ES",
-   "city": "Barcelona",
-   "reliability": 82,
-   "price_index": 1.026,
-   "matched": 134,
-   "products": 276,
-   "score": 87
-  },
-  {
    "id": "dracaugames",
    "name": "Dracau Games",
    "url": "https://www.dracaugames.com",
@@ -257,7 +237,7 @@
    "reliability": 87,
    "price_index": null,
    "matched": 2,
-   "products": 175,
+   "products": 171,
    "score": 87
   },
   {
@@ -275,10 +255,30 @@
    "country": "IT",
    "city": "",
    "reliability": 89,
-   "price_index": 1.062,
-   "matched": 35,
-   "products": 135,
+   "price_index": 1.067,
+   "matched": 34,
+   "products": 134,
    "score": 87
+  },
+  {
+   "id": "unsobremas",
+   "name": "UNSOBREMAS",
+   "url": "https://unsobremas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 122,
+    "url": "https://es.trustpilot.com/review/unsobremas.com"
+   },
+   "country": "ES",
+   "city": "Barcelona",
+   "reliability": 82,
+   "price_index": 1.027,
+   "matched": 132,
+   "products": 276,
+   "score": 86
   },
   {
    "id": "jjcollection",
@@ -335,30 +335,10 @@
    "country": "ES",
    "city": "",
    "reliability": 84,
-   "price_index": 1.204,
-   "matched": 3,
-   "products": 26,
+   "price_index": 1.131,
+   "matched": 4,
+   "products": 25,
    "score": 84
-  },
-  {
-   "id": "pokemillon",
-   "name": "Pokemillon",
-   "url": "https://www.pokemillon.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Algunas reseñas mencionan precios altos en preventas: compara antes de reservar.",
-   "trustpilot": {
-    "score": 4.3,
-    "reviews": 1070,
-    "url": "https://es.trustpilot.com/review/pokemillon.com"
-   },
-   "country": "ES",
-   "city": "Salou (Tarragona)",
-   "reliability": 86,
-   "price_index": 1.1,
-   "matched": 61,
-   "products": 650,
-   "score": 82
   },
   {
    "id": "todohits",
@@ -397,8 +377,28 @@
    "reliability": 82,
    "price_index": 1.466,
    "matched": 3,
-   "products": 19,
+   "products": 18,
    "score": 82
+  },
+  {
+   "id": "pokemillon",
+   "name": "Pokemillon",
+   "url": "https://www.pokemillon.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Algunas reseñas mencionan precios altos en preventas: compara antes de reservar.",
+   "trustpilot": {
+    "score": 4.3,
+    "reviews": 1070,
+    "url": "https://es.trustpilot.com/review/pokemillon.com"
+   },
+   "country": "ES",
+   "city": "Salou (Tarragona)",
+   "reliability": 86,
+   "price_index": 1.116,
+   "matched": 52,
+   "products": 636,
+   "score": 80
   },
   {
    "id": "monsterscollectors",
@@ -477,7 +477,7 @@
    "reliability": 80,
    "price_index": 1.109,
    "matched": 41,
-   "products": 434,
+   "products": 432,
    "score": 77
   },
   {
@@ -595,10 +595,30 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.218,
-   "matched": 102,
+   "price_index": 1.225,
+   "matched": 101,
    "products": 273,
-   "score": 67
+   "score": 66
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.224,
+   "matched": 34,
+   "products": 72,
+   "score": 64
   },
   {
    "id": "pokegeek",
@@ -617,28 +637,8 @@
    "reliability": 84,
    "price_index": 1.276,
    "matched": 9,
-   "products": 305,
+   "products": 300,
    "score": 63
-  },
-  {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.266,
-   "matched": 34,
-   "products": 75,
-   "score": 60
   },
   {
    "id": "candycards",
@@ -655,10 +655,10 @@
    "country": "IE",
    "city": "Dublín",
    "reliability": 82,
-   "price_index": 1.3,
-   "matched": 55,
-   "products": 274,
-   "score": 59
+   "price_index": 1.293,
+   "matched": 53,
+   "products": 270,
+   "score": 60
   },
   {
    "id": "bescards",
@@ -677,7 +677,7 @@
    "reliability": 88,
    "price_index": 1.401,
    "matched": 39,
-   "products": 265,
+   "products": 263,
    "score": 53
   },
   {
@@ -3093,66 +3093,6 @@
    ]
   },
   {
-   "title": "Sobre The Glory of Team Rocket | POKÉMON | Japonés",
-   "saving": 3.0,
-   "offers": [
-    {
-     "store": "todohits",
-     "id": "todohits:10411148214609",
-     "title": "Sobre The Glory of Team Rocket | POKÉMON | Japonés",
-     "price": 5.99,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-the-glory-of-team-rocket-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_The_Glory_of_Team_Rocket_POK_MON_Japon_s.webp?v=1760099569"
-    },
-    {
-     "store": "candycards",
-     "id": "candycards:31052",
-     "title": "Pokémon TCG: Glory of Team Rocket Booster Pack (SV10) – Japanese",
-     "price": 6.87,
-     "available": true,
-     "url": "https://candycards.eu/product/pokemon-tcg-glory-of-team-rocket-booster-pack-sv10-japanese/",
-     "image": "https://candycards.eu/wp-content/uploads/2025/09/product_629198.webp"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:14967467934082",
-     "title": "BOOSTER POKEMON SV10 THE GLORY OF THE TEAM ROCKET - SOBRE JAPONÉS",
-     "price": 7.0,
-     "available": true,
-     "url": "https://sunnystore.es/products/booster-pokemon-sv10-the-glory-of-the-team-rocket-japones-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/Pokemon_Japanese_TCG_Glory_of_Team_Rocket_SV10__JP_f9a21ce7-6a5f-49b6-be3e-5ca55d96abcc.webp?v=1745052248"
-    },
-    {
-     "store": "universecards",
-     "id": "universecards:15320823169354",
-     "title": "Booster Pokémon Japonais – Glory of the Team Rocket SV10",
-     "price": 4.9,
-     "available": false,
-     "url": "https://universecards00.com/products/booster-glory-of-the-team-rocket",
-     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_35.png?v=1764892832"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15720377123165",
-     "title": "BOOSTER PACK - THE GLORY OF TEAM ROCKET [JP]",
-     "price": 5.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-pack-glory-of-team-rocket-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/rocket.webp?v=1761827754"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15349975286083:54549264924995",
-     "title": "Sobres Glory of Team Rocket sv10 – Japonés",
-     "price": 7.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobres-glory-of-team-rocket-sv10?variant=54549264924995",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Glory_Of_Team_Rocket_Japones_Sobre_Pokemillon.png?v=1770545444"
-    }
-   ]
-  },
-  {
    "title": "Sobre Rivales Predestinados",
    "saving": 0.91,
    "offers": [
@@ -3209,66 +3149,6 @@
      "available": false,
      "url": "https://kadoplay.com/products/pokemon-tcg-rivales-predestinados-sleeved-booster-pack-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-rivales-predestinados-sleeved-booster-pack-espanol.png?v=1768865261"
-    }
-   ]
-  },
-  {
-   "title": "Sobre Dominio Delta | POKÉMON | Español",
-   "saving": 0.56,
-   "offers": [
-    {
-     "store": "todohits",
-     "id": "todohits:11248464298321",
-     "title": "Sobre Dominio Delta | POKÉMON | Español",
-     "price": 5.39,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-dominio-delta-pokemon-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Blister_Dominio_Delta_POKEMON_Espa_ol.png?v=1795083403"
-    },
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:5377",
-     "title": "Sobre Dominio Delta en español | Pokémon Sleeved",
-     "price": 5.49,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/sobre-dominio-delta-en-espanol-pokemon-sleeved/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/195849_A.JPG.jpg"
-    },
-    {
-     "store": "jjcollection",
-     "id": "jjcollection:10550817685833",
-     "title": "Pokémon TCG - Sobre emblistado Dominio Delta (Español)",
-     "price": 5.5,
-     "available": true,
-     "url": "https://www.jjcollection.es/products/pokemon-tcg-sobre-emblistado-dominio-delta-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/41233123-Photoroom.webp?v=1795278993"
-    },
-    {
-     "store": "tigercards",
-     "id": "tigercards:15674327367865",
-     "title": "Sobre Dominio Delta Pokémon Español | 10 cartas TCG Coleccionables",
-     "price": 5.79,
-     "available": true,
-     "url": "https://www.tigercards.es/products/sobre-dominio-delta-pokemon-espanol-10-cartas-tcg-coleccionables",
-     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/sobre-dominio-delta-espanol-pokemon-tcg-tiger-cards.png?v=1796387320"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15397658853699:54759192854851",
-     "title": "Sobre Dominio Delta | Delta Reign – Español",
-     "price": 5.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobres-dominio-delta-delta-reign?variant=54759192854851",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/caja-36-sobres-dominio-delta-delta-reign-2.webp?v=1788134377"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16690881429853",
-     "title": "BOOSTER PACK - DOMINIO DELTA [ES]",
-     "price": 5.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-pack-dominio-delta-es",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/deltareigpack.webp?v=1794265737"
     }
    ]
   },
@@ -4344,53 +4224,53 @@
    ]
   },
   {
-   "title": "BOOSTER POKEMON SUPER ELECTRIC BREAKER SV8 - SOBRE COREANO",
-   "saving": 1.9,
+   "title": "Sobre The Glory of Team Rocket | POKÉMON | Japonés",
+   "saving": 2.1,
    "offers": [
     {
-     "store": "sunnystore",
-     "id": "sunnystore:14928524968322",
-     "title": "BOOSTER POKEMON SUPER ELECTRIC BREAKER SV8 - SOBRE COREANO",
-     "price": 2.5,
-     "available": true,
-     "url": "https://sunnystore.es/products/booster-pokemon-super-electric-breaker-sv8-sobre-coreano",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/s-l400.png?v=1741691298"
-    },
-    {
      "store": "todohits",
-     "id": "todohits:10759979106641",
-     "title": "Sobre Super Electric Breaker | POKÉMON | Coreano",
-     "price": 2.99,
+     "id": "todohits:10411148214609",
+     "title": "Sobre The Glory of Team Rocket | POKÉMON | Japonés",
+     "price": 5.99,
      "available": true,
-     "url": "https://todohits.com/products/sobre-super-electric-breaker-pokemon-coreano",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Super_Electric_Breaker_POK_MON_Coreano.avif?v=1776781854"
+     "url": "https://todohits.com/products/sobre-the-glory-of-team-rocket-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_The_Glory_of_Team_Rocket_POK_MON_Japon_s.webp?v=1760099569"
     },
     {
-     "store": "pokemillon",
-     "id": "pokemillon:15349974663491:54549263647043",
-     "title": "Sobres Super Electric Breaker – Coreano",
-     "price": 2.1,
+     "store": "candycards",
+     "id": "candycards:31052",
+     "title": "Pokémon TCG: Glory of Team Rocket Booster Pack (SV10) – Japanese",
+     "price": 6.87,
+     "available": true,
+     "url": "https://candycards.eu/product/pokemon-tcg-glory-of-team-rocket-booster-pack-sv10-japanese/",
+     "image": "https://candycards.eu/wp-content/uploads/2025/09/product_629198.webp"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:14967467934082",
+     "title": "BOOSTER POKEMON SV10 THE GLORY OF THE TEAM ROCKET - SOBRE JAPONÉS",
+     "price": 7.0,
+     "available": true,
+     "url": "https://sunnystore.es/products/booster-pokemon-sv10-the-glory-of-the-team-rocket-japones-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/Pokemon_Japanese_TCG_Glory_of_Team_Rocket_SV10__JP_f9a21ce7-6a5f-49b6-be3e-5ca55d96abcc.webp?v=1745052248"
+    },
+    {
+     "store": "universecards",
+     "id": "universecards:15320823169354",
+     "title": "Booster Pokémon Japonais – Glory of the Team Rocket SV10",
+     "price": 4.9,
      "available": false,
-     "url": "https://www.pokemillon.com/products/sobres-super-electric-breaker?variant=54549263647043",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-06-14003229.png?v=1781567476"
+     "url": "https://universecards00.com/products/booster-glory-of-the-team-rocket",
+     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_35.png?v=1764892832"
     },
     {
      "store": "unsobremas",
-     "id": "unsobremas:15690345021789",
-     "title": "BOOSTER PACK - SUPER ELECTRIC BREAKER [KR]",
-     "price": 2.95,
+     "id": "unsobremas:15720377123165",
+     "title": "BOOSTER PACK - THE GLORY OF TEAM ROCKET [JP]",
+     "price": 5.95,
      "available": false,
-     "url": "https://unsobremas.com/products/booster-pack-super-electric-breaker",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/5_bdfd09c3-54ed-4f58-ac2f-602852a561f8.webp?v=1762702475"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10483995017549",
-     "title": "Pokemon TCG - Super Electric Breaker Booster - Korean",
-     "price": 4.0,
-     "available": false,
-     "url": "https://templarsarena.com/products/pokemon-tcg-surging-sparks-korean",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Design-sem-nome-13.png?v=1767976933"
+     "url": "https://unsobremas.com/products/booster-pack-glory-of-team-rocket-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/rocket.webp?v=1761827754"
     }
    ]
   },
@@ -4544,6 +4424,57 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-pack-oscuridad-absoluta-es",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/pitchpack.webp?v=1784198405"
+    }
+   ]
+  },
+  {
+   "title": "Sobre Dominio Delta | POKÉMON | Español",
+   "saving": 0.56,
+   "offers": [
+    {
+     "store": "todohits",
+     "id": "todohits:11248464298321",
+     "title": "Sobre Dominio Delta | POKÉMON | Español",
+     "price": 5.39,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-dominio-delta-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Blister_Dominio_Delta_POKEMON_Espa_ol.png?v=1795083403"
+    },
+    {
+     "store": "reinodecartas",
+     "id": "reinodecartas:5377",
+     "title": "Sobre Dominio Delta en español | Pokémon Sleeved",
+     "price": 5.49,
+     "available": true,
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/sobre-dominio-delta-en-espanol-pokemon-sleeved/",
+     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/195849_A.JPG.jpg"
+    },
+    {
+     "store": "tigercards",
+     "id": "tigercards:15674327367865",
+     "title": "Sobre Dominio Delta Pokémon Español | 10 cartas TCG Coleccionables",
+     "price": 5.79,
+     "available": true,
+     "url": "https://www.tigercards.es/products/sobre-dominio-delta-pokemon-espanol-10-cartas-tcg-coleccionables",
+     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/sobre-dominio-delta-espanol-pokemon-tcg-tiger-cards.png?v=1796387320"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15397658853699:54759192854851",
+     "title": "Sobre Dominio Delta | Delta Reign – Español",
+     "price": 5.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobres-dominio-delta-delta-reign?variant=54759192854851",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/caja-36-sobres-dominio-delta-delta-reign-2.webp?v=1788134377"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16690881429853",
+     "title": "BOOSTER PACK - DOMINIO DELTA [ES]",
+     "price": 5.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-pack-dominio-delta-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/deltareigpack.webp?v=1794265737"
     }
    ]
   },
@@ -5258,6 +5189,48 @@
      "available": false,
      "url": "https://kadoplay.com/products/pokemon-tcg-30th-celebration-tin-sylveon-ingles",
      "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-30th-celebration-tin-sylveon-ingles.jpg?v=1790263509"
+    }
+   ]
+  },
+  {
+   "title": "Pokémon TCG Iono’s Bellibolt ex Premium Collection – Inglés",
+   "saving": 15.96,
+   "offers": [
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:10536085848328",
+     "title": "Pokémon TCG Iono’s Bellibolt ex Premium Collection – Inglés",
+     "price": 59.9,
+     "available": true,
+     "url": "https://kadoplay.com/products/ionos-bellibolt-ex-premium-collection-pokemon-tcg-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-ionos-bellibolt-ex-premium-collection-box-ingles_30ee70b9-50f5-40b3-a99f-5529747b0340.png?v=1768859887"
+    },
+    {
+     "store": "candycards",
+     "id": "candycards:29097",
+     "title": "Pokémon TCG: Iono’s Bellibolt ex Premium Collection – English",
+     "price": 59.95,
+     "available": true,
+     "url": "https://candycards.eu/product/pokemon-tcg-ionos-bellibolt-ex-premium-collection-english/",
+     "image": "https://candycards.eu/wp-content/uploads/2026/05/ionos-bell-Photoroom.png"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10320890233169",
+     "title": "Iono´s Bellibolt Premium Collection | POKÉMON | Inglés",
+     "price": 43.99,
+     "available": false,
+     "url": "https://todohits.com/products/premium-collection-iono-s-bellibolt-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Colecci_n_Premium_Bellibolt_EX_de_e-Nigma_POK_MON_Espa_ol.webp?v=1756573738"
+    },
+    {
+     "store": "thepokeshop",
+     "id": "thepokeshop:1154",
+     "title": "Pokemon Iono’s Bellibolt EX – Premium Collection inglés",
+     "price": 54.99,
+     "available": false,
+     "url": "https://thepoke.shop/comprar/pokemon-ionos-bellibolt-ex-premium-collection/",
+     "image": "https://thepoke.shop/wp-content/uploads/2025/04/348172-0-0000-pokemon-tcg-iono-s-bellibolt-ex-premium-collection.webp"
     }
    ]
   }
