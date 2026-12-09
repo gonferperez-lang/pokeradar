@@ -136,7 +136,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 8,
+   "matched": 9,
    "products": 165,
    "score": 93
   },
@@ -335,8 +335,8 @@
    "country": "ES",
    "city": "",
    "reliability": 84,
-   "price_index": 1.204,
-   "matched": 3,
+   "price_index": 1.131,
+   "matched": 4,
    "products": 25,
    "score": 84
   },
@@ -356,7 +356,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.076,
-   "matched": 315,
+   "matched": 316,
    "products": 862,
    "score": 82
   },
@@ -601,6 +601,26 @@
    "score": 66
   },
   {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.224,
+   "matched": 34,
+   "products": 72,
+   "score": 64
+  },
+  {
    "id": "pokegeek",
    "name": "Poke-Geek",
    "url": "https://www.poke-geek.fr",
@@ -619,26 +639,6 @@
    "matched": 9,
    "products": 300,
    "score": 63
-  },
-  {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.266,
-   "matched": 34,
-   "products": 72,
-   "score": 60
   },
   {
    "id": "candycards",
@@ -2322,9 +2322,18 @@
    ]
   },
   {
-   "title": "Booster Box 20 Sobres Pokémon 30th Celebration m6a – Japonés",
+   "title": "Pokémon TCG: 30th Celebration - Booster Box - Japanese",
    "saving": 91.71,
    "offers": [
+    {
+     "store": "pikamon",
+     "id": "pikamon:10546104533321",
+     "title": "Pokémon TCG: 30th Celebration - Booster Box - Japanese",
+     "price": 138.28,
+     "available": true,
+     "url": "https://pikamon.eu/products/pokemon-tcg-30th-celebration-booster-box-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/0001-6227875081239757182.png?v=1795116821"
+    },
     {
      "store": "pokemillon",
      "id": "pokemillon:15265703297347:54195959857475",
@@ -2360,15 +2369,6 @@
      "available": true,
      "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/30-aniversario/caja-pokemon-30th-celebration-m6a-jp-20-sobres/",
      "image": "https://reinodecartas.com/wp-content/uploads/2026/11/30th-celebration-booster-box-m6a-japanisch-LTi3XG-P.webp"
-    },
-    {
-     "store": "pikamon",
-     "id": "pikamon:10546104533321",
-     "title": "Pokémon TCG: 30th Celebration - Booster Box - Japanese",
-     "price": 138.28,
-     "available": false,
-     "url": "https://pikamon.eu/products/pokemon-tcg-30th-celebration-booster-box-japanese",
-     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/0001-6227875081239757182.png?v=1795116821"
     },
     {
      "store": "jjcollection",
@@ -3158,66 +3158,6 @@
      "available": false,
      "url": "https://kadoplay.com/products/pokemon-tcg-rivales-predestinados-sleeved-booster-pack-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-rivales-predestinados-sleeved-booster-pack-espanol.png?v=1768865261"
-    }
-   ]
-  },
-  {
-   "title": "Sobre Dominio Delta | POKÉMON | Español",
-   "saving": 0.56,
-   "offers": [
-    {
-     "store": "todohits",
-     "id": "todohits:11248464298321",
-     "title": "Sobre Dominio Delta | POKÉMON | Español",
-     "price": 5.39,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-dominio-delta-pokemon-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Blister_Dominio_Delta_POKEMON_Espa_ol.png?v=1795083403"
-    },
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:5377",
-     "title": "Sobre Dominio Delta en español | Pokémon Sleeved",
-     "price": 5.49,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/sobre-dominio-delta-en-espanol-pokemon-sleeved/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/195849_A.JPG.jpg"
-    },
-    {
-     "store": "jjcollection",
-     "id": "jjcollection:10550817685833",
-     "title": "Pokémon TCG - Sobre emblistado Dominio Delta (Español)",
-     "price": 5.5,
-     "available": true,
-     "url": "https://www.jjcollection.es/products/pokemon-tcg-sobre-emblistado-dominio-delta-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/41233123-Photoroom.webp?v=1795278993"
-    },
-    {
-     "store": "tigercards",
-     "id": "tigercards:15674327367865",
-     "title": "Sobre Dominio Delta Pokémon Español | 10 cartas TCG Coleccionables",
-     "price": 5.79,
-     "available": true,
-     "url": "https://www.tigercards.es/products/sobre-dominio-delta-pokemon-espanol-10-cartas-tcg-coleccionables",
-     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/sobre-dominio-delta-espanol-pokemon-tcg-tiger-cards.png?v=1796387320"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15397658853699:54759192854851",
-     "title": "Sobre Dominio Delta | Delta Reign – Español",
-     "price": 5.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobres-dominio-delta-delta-reign?variant=54759192854851",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/caja-36-sobres-dominio-delta-delta-reign-2.webp?v=1788134377"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16690881429853",
-     "title": "BOOSTER PACK - DOMINIO DELTA [ES]",
-     "price": 5.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-pack-dominio-delta-es",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/deltareigpack.webp?v=1794265737"
     }
    ]
   },
@@ -4493,6 +4433,57 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-pack-oscuridad-absoluta-es",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/pitchpack.webp?v=1784198405"
+    }
+   ]
+  },
+  {
+   "title": "Sobre Dominio Delta | POKÉMON | Español",
+   "saving": 0.56,
+   "offers": [
+    {
+     "store": "todohits",
+     "id": "todohits:11248464298321",
+     "title": "Sobre Dominio Delta | POKÉMON | Español",
+     "price": 5.39,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-dominio-delta-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Blister_Dominio_Delta_POKEMON_Espa_ol.png?v=1795083403"
+    },
+    {
+     "store": "reinodecartas",
+     "id": "reinodecartas:5377",
+     "title": "Sobre Dominio Delta en español | Pokémon Sleeved",
+     "price": 5.49,
+     "available": true,
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/sobre-dominio-delta-en-espanol-pokemon-sleeved/",
+     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/195849_A.JPG.jpg"
+    },
+    {
+     "store": "tigercards",
+     "id": "tigercards:15674327367865",
+     "title": "Sobre Dominio Delta Pokémon Español | 10 cartas TCG Coleccionables",
+     "price": 5.79,
+     "available": true,
+     "url": "https://www.tigercards.es/products/sobre-dominio-delta-pokemon-espanol-10-cartas-tcg-coleccionables",
+     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/sobre-dominio-delta-espanol-pokemon-tcg-tiger-cards.png?v=1796387320"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15397658853699:54759192854851",
+     "title": "Sobre Dominio Delta | Delta Reign – Español",
+     "price": 5.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobres-dominio-delta-delta-reign?variant=54759192854851",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/caja-36-sobres-dominio-delta-delta-reign-2.webp?v=1788134377"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16690881429853",
+     "title": "BOOSTER PACK - DOMINIO DELTA [ES]",
+     "price": 5.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-pack-dominio-delta-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/deltareigpack.webp?v=1794265737"
     }
    ]
   },
