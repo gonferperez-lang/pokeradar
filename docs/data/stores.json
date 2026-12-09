@@ -355,9 +355,9 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.076,
-   "matched": 316,
-   "products": 862,
+   "price_index": 1.075,
+   "matched": 318,
+   "products": 863,
    "score": 82
   },
   {
@@ -381,26 +381,6 @@
    "score": 82
   },
   {
-   "id": "pokemillon",
-   "name": "Pokemillon",
-   "url": "https://www.pokemillon.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Algunas reseñas mencionan precios altos en preventas: compara antes de reservar.",
-   "trustpilot": {
-    "score": 4.3,
-    "reviews": 1070,
-    "url": "https://es.trustpilot.com/review/pokemillon.com"
-   },
-   "country": "ES",
-   "city": "Salou (Tarragona)",
-   "reliability": 86,
-   "price_index": 1.116,
-   "matched": 52,
-   "products": 639,
-   "score": 80
-  },
-  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -419,6 +399,26 @@
    "matched": 41,
    "products": 432,
    "score": 80
+  },
+  {
+   "id": "pokemillon",
+   "name": "Pokemillon",
+   "url": "https://www.pokemillon.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Algunas reseñas mencionan precios altos en preventas: compara antes de reservar.",
+   "trustpilot": {
+    "score": 4.3,
+    "reviews": 1070,
+    "url": "https://es.trustpilot.com/review/pokemillon.com"
+   },
+   "country": "ES",
+   "city": "Salou (Tarragona)",
+   "reliability": 86,
+   "price_index": 1.141,
+   "matched": 53,
+   "products": 639,
+   "score": 78
   },
   {
    "id": "monsterscollectors",
@@ -595,10 +595,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.225,
-   "matched": 101,
+   "price_index": 1.218,
+   "matched": 102,
    "products": 273,
-   "score": 66
+   "score": 67
   },
   {
    "id": "reinodecartas",
@@ -615,10 +615,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.224,
+   "price_index": 1.266,
    "matched": 34,
    "products": 72,
-   "score": 64
+   "score": 60
   },
   {
    "id": "pokegeek",
@@ -635,10 +635,10 @@
    "country": "FR",
    "city": "",
    "reliability": 84,
-   "price_index": 1.276,
+   "price_index": 1.301,
    "matched": 9,
    "products": 300,
-   "score": 63
+   "score": 60
   },
   {
    "id": "candycards",
