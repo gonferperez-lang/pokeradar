@@ -56,7 +56,7 @@
    "city": "Valladolid",
    "reliability": 94,
    "price_index": 1.001,
-   "matched": 17,
+   "matched": 18,
    "products": 189,
    "score": 96
   },
@@ -256,7 +256,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.081,
-   "matched": 253,
+   "matched": 254,
    "products": 700,
    "score": 87
   },
@@ -375,10 +375,10 @@
    "country": "FR",
    "city": "",
    "reliability": 96,
-   "price_index": 1.166,
-   "matched": 93,
+   "price_index": 1.174,
+   "matched": 92,
    "products": 940,
-   "score": 81
+   "score": 80
   },
   {
    "id": "pokestock",
@@ -415,8 +415,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.134,
-   "matched": 255,
+   "price_index": 1.137,
+   "matched": 254,
    "products": 1666,
    "score": 78
   },
@@ -436,7 +436,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.114,
-   "matched": 391,
+   "matched": 392,
    "products": 860,
    "score": 78
   },
@@ -581,6 +581,26 @@
    "score": 62
   },
   {
+   "id": "godofcards",
+   "name": "God of Cards",
+   "url": "https://godofcards.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1370,
+    "url": "https://es.trustpilot.com/review/godofcards.com"
+   },
+   "country": "DE",
+   "city": "",
+   "reliability": 96,
+   "price_index": 1.387,
+   "matched": 56,
+   "products": 300,
+   "score": 59
+  },
+  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -601,26 +621,6 @@
    "score": 58
   },
   {
-   "id": "godofcards",
-   "name": "God of Cards",
-   "url": "https://godofcards.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1370,
-    "url": "https://es.trustpilot.com/review/godofcards.com"
-   },
-   "country": "DE",
-   "city": "",
-   "reliability": 96,
-   "price_index": 1.4,
-   "matched": 55,
-   "products": 300,
-   "score": 58
-  },
-  {
    "id": "dracaugames",
    "name": "Dracau Games",
    "url": "https://www.dracaugames.com",
@@ -635,8 +635,8 @@
    "country": "FR",
    "city": "",
    "reliability": 87,
-   "price_index": 1.351,
-   "matched": 21,
+   "price_index": 1.352,
+   "matched": 20,
    "products": 457,
    "score": 57
   },
@@ -655,8 +655,8 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.436,
-   "matched": 192,
+   "price_index": 1.433,
+   "matched": 194,
    "products": 615,
    "score": 53
   },
@@ -675,9 +675,9 @@
    "country": "PT",
    "city": "",
    "reliability": 76,
-   "price_index": 1.461,
+   "price_index": 1.455,
    "matched": 173,
-   "products": 418,
+   "products": 419,
    "score": 46
   },
   {
