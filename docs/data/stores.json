@@ -16,7 +16,7 @@
    "city": "",
    "reliability": 98,
    "price_index": 1.002,
-   "matched": 228,
+   "matched": 227,
    "products": 860,
    "score": 99
   },
@@ -56,7 +56,7 @@
    "city": "Valladolid",
    "reliability": 94,
    "price_index": 1.002,
-   "matched": 15,
+   "matched": 16,
    "products": 185,
    "score": 96
   },
@@ -181,6 +181,26 @@
    "score": 89
   },
   {
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
+   },
+   "country": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.028,
+   "matched": 193,
+   "products": 776,
+   "score": 88
+  },
+  {
    "id": "jjcollection",
    "name": "JJCOLLECTION",
    "url": "https://www.jjcollection.es",
@@ -235,29 +255,9 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.082,
-   "matched": 256,
+   "price_index": 1.081,
+   "matched": 254,
    "products": 700,
-   "score": 87
-  },
-  {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
-   },
-   "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.03,
-   "matched": 192,
-   "products": 776,
    "score": 87
   },
   {
@@ -301,26 +301,6 @@
    "score": 85
   },
   {
-   "id": "flashstore",
-   "name": "Flash Store",
-   "url": "https://flashstore.es",
-   "platform": "woo_rss",
-   "tier": "especializada",
-   "note": "Publica pocas fichas en su feed: aquí verás sus últimas novedades, no todo su catálogo.",
-   "trustpilot": {
-    "score": 4.3,
-    "reviews": 669,
-    "url": "https://es.trustpilot.com/review/flashstore.es"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 84,
-   "price_index": null,
-   "matched": 2,
-   "products": 22,
-   "score": 84
-  },
-  {
    "id": "unsobremas",
    "name": "UNSOBREMAS",
    "url": "https://unsobremas.com",
@@ -335,10 +315,30 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.058,
+   "price_index": 1.054,
    "matched": 132,
    "products": 276,
-   "score": 83
+   "score": 84
+  },
+  {
+   "id": "flashstore",
+   "name": "Flash Store",
+   "url": "https://flashstore.es",
+   "platform": "woo_rss",
+   "tier": "especializada",
+   "note": "Publica pocas fichas en su feed: aquí verás sus últimas novedades, no todo su catálogo.",
+   "trustpilot": {
+    "score": 4.3,
+    "reviews": 669,
+    "url": "https://es.trustpilot.com/review/flashstore.es"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 84,
+   "price_index": 1.204,
+   "matched": 3,
+   "products": 22,
+   "score": 84
   },
   {
    "id": "cartadia",
@@ -381,6 +381,26 @@
    "score": 80
   },
   {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "reliability": 96,
+   "price_index": 1.183,
+   "matched": 93,
+   "products": 925,
+   "score": 79
+  },
+  {
    "id": "pokemillon",
    "name": "Pokemillon",
    "url": "https://www.pokemillon.com",
@@ -395,8 +415,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.134,
-   "matched": 255,
+   "price_index": 1.137,
+   "matched": 254,
    "products": 1666,
    "score": 78
   },
@@ -419,26 +439,6 @@
    "matched": 392,
    "products": 860,
    "score": 78
-  },
-  {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "reliability": 96,
-   "price_index": 1.203,
-   "matched": 92,
-   "products": 925,
-   "score": 77
   },
   {
    "id": "elbazartcg",
@@ -481,26 +481,6 @@
    "score": 75
   },
   {
-   "id": "pokegeek",
-   "name": "Poke-Geek",
-   "url": "https://www.poke-geek.fr",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 184,
-    "url": "https://es.trustpilot.com/review/poke-geek.fr"
-   },
-   "country": "FR",
-   "city": "",
-   "reliability": 84,
-   "price_index": 1.183,
-   "matched": 82,
-   "products": 903,
-   "score": 72
-  },
-  {
    "id": "universecards",
    "name": "Universe Cards",
    "url": "https://universecards00.com",
@@ -521,6 +501,26 @@
    "score": 71
   },
   {
+   "id": "pokegeek",
+   "name": "Poke-Geek",
+   "url": "https://www.poke-geek.fr",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 184,
+    "url": "https://es.trustpilot.com/review/poke-geek.fr"
+   },
+   "country": "FR",
+   "city": "",
+   "reliability": 84,
+   "price_index": 1.2,
+   "matched": 81,
+   "products": 903,
+   "score": 70
+  },
+  {
    "id": "kadoplay",
    "name": "Kadoplay",
    "url": "https://kadoplay.com",
@@ -535,10 +535,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.236,
+   "price_index": 1.213,
    "matched": 116,
    "products": 273,
-   "score": 65
+   "score": 67
   },
   {
    "id": "thepokeshop",
@@ -555,10 +555,10 @@
    "country": "ES",
    "city": "",
    "reliability": 68,
-   "price_index": 1.167,
-   "matched": 89,
+   "price_index": 1.18,
+   "matched": 90,
    "products": 172,
-   "score": 64
+   "score": 63
   },
   {
    "id": "reinodecartas",
@@ -635,7 +635,7 @@
    "country": "FR",
    "city": "",
    "reliability": 87,
-   "price_index": 1.352,
+   "price_index": 1.351,
    "matched": 21,
    "products": 457,
    "score": 57
@@ -655,7 +655,7 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.438,
+   "price_index": 1.433,
    "matched": 193,
    "products": 615,
    "score": 53
