@@ -16,7 +16,7 @@
    "city": "",
    "reliability": 98,
    "price_index": 1.002,
-   "matched": 227,
+   "matched": 228,
    "products": 860,
    "score": 99
   },
@@ -195,7 +195,7 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.028,
+   "price_index": 1.029,
    "matched": 193,
    "products": 776,
    "score": 88
@@ -255,8 +255,8 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.081,
-   "matched": 254,
+   "price_index": 1.082,
+   "matched": 253,
    "products": 700,
    "score": 87
   },
@@ -301,26 +301,6 @@
    "score": 85
   },
   {
-   "id": "unsobremas",
-   "name": "UNSOBREMAS",
-   "url": "https://unsobremas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 122,
-    "url": "https://es.trustpilot.com/review/unsobremas.com"
-   },
-   "country": "ES",
-   "city": "Barcelona",
-   "reliability": 82,
-   "price_index": 1.054,
-   "matched": 132,
-   "products": 276,
-   "score": 84
-  },
-  {
    "id": "flashstore",
    "name": "Flash Store",
    "url": "https://flashstore.es",
@@ -339,6 +319,26 @@
    "matched": 2,
    "products": 22,
    "score": 84
+  },
+  {
+   "id": "unsobremas",
+   "name": "UNSOBREMAS",
+   "url": "https://unsobremas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 122,
+    "url": "https://es.trustpilot.com/review/unsobremas.com"
+   },
+   "country": "ES",
+   "city": "Barcelona",
+   "reliability": 82,
+   "price_index": 1.058,
+   "matched": 132,
+   "products": 276,
+   "score": 83
   },
   {
    "id": "cartadia",
@@ -416,7 +416,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.114,
-   "matched": 392,
+   "matched": 391,
    "products": 860,
    "score": 78
   },
@@ -535,10 +535,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.213,
+   "price_index": 1.236,
    "matched": 116,
    "products": 273,
-   "score": 67
+   "score": 65
   },
   {
    "id": "thepokeshop",
@@ -556,7 +556,7 @@
    "city": "",
    "reliability": 68,
    "price_index": 1.18,
-   "matched": 90,
+   "matched": 91,
    "products": 172,
    "score": 63
   },
@@ -596,7 +596,7 @@
    "city": "",
    "reliability": 80,
    "price_index": 1.304,
-   "matched": 192,
+   "matched": 193,
    "products": 1050,
    "score": 58
   },
@@ -655,7 +655,7 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.433,
+   "price_index": 1.438,
    "matched": 193,
    "products": 615,
    "score": 53
