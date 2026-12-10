@@ -56,8 +56,8 @@
    "city": "Valladolid",
    "reliability": 94,
    "price_index": 1.001,
-   "matched": 18,
-   "products": 185,
+   "matched": 17,
+   "products": 187,
    "score": 96
   },
   {
@@ -96,7 +96,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 11,
+   "matched": 12,
    "products": 198,
    "score": 93
   },
@@ -256,7 +256,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.081,
-   "matched": 254,
+   "matched": 253,
    "products": 700,
    "score": 87
   },
@@ -335,8 +335,8 @@
    "country": "ES",
    "city": "",
    "reliability": 84,
-   "price_index": 1.204,
-   "matched": 3,
+   "price_index": null,
+   "matched": 2,
    "products": 22,
    "score": 84
   },
@@ -359,6 +359,26 @@
    "matched": 30,
    "products": 41,
    "score": 81
+  },
+  {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "reliability": 96,
+   "price_index": 1.174,
+   "matched": 92,
+   "products": 940,
+   "score": 80
   },
   {
    "id": "pokestock",
@@ -395,8 +415,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.141,
-   "matched": 252,
+   "price_index": 1.137,
+   "matched": 254,
    "products": 1666,
    "score": 78
   },
@@ -416,29 +436,9 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.114,
-   "matched": 392,
+   "matched": 391,
    "products": 860,
    "score": 78
-  },
-  {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "reliability": 96,
-   "price_index": 1.203,
-   "matched": 92,
-   "products": 940,
-   "score": 77
   },
   {
    "id": "elbazartcg",
@@ -481,6 +481,26 @@
    "score": 75
   },
   {
+   "id": "pokegeek",
+   "name": "Poke-Geek",
+   "url": "https://www.poke-geek.fr",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 184,
+    "url": "https://es.trustpilot.com/review/poke-geek.fr"
+   },
+   "country": "FR",
+   "city": "",
+   "reliability": 84,
+   "price_index": 1.183,
+   "matched": 82,
+   "products": 903,
+   "score": 72
+  },
+  {
    "id": "universecards",
    "name": "Universe Cards",
    "url": "https://universecards00.com",
@@ -501,26 +521,6 @@
    "score": 71
   },
   {
-   "id": "pokegeek",
-   "name": "Poke-Geek",
-   "url": "https://www.poke-geek.fr",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 184,
-    "url": "https://es.trustpilot.com/review/poke-geek.fr"
-   },
-   "country": "FR",
-   "city": "",
-   "reliability": 84,
-   "price_index": 1.2,
-   "matched": 81,
-   "products": 903,
-   "score": 70
-  },
-  {
    "id": "kadoplay",
    "name": "Kadoplay",
    "url": "https://kadoplay.com",
@@ -535,10 +535,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.213,
-   "matched": 116,
-   "products": 273,
-   "score": 67
+   "price_index": 1.225,
+   "matched": 117,
+   "products": 277,
+   "score": 66
   },
   {
    "id": "thepokeshop",
@@ -581,26 +581,6 @@
    "score": 62
   },
   {
-   "id": "godofcards",
-   "name": "God of Cards",
-   "url": "https://godofcards.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1370,
-    "url": "https://es.trustpilot.com/review/godofcards.com"
-   },
-   "country": "DE",
-   "city": "",
-   "reliability": 96,
-   "price_index": 1.387,
-   "matched": 56,
-   "products": 300,
-   "score": 59
-  },
-  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -616,8 +596,28 @@
    "city": "",
    "reliability": 80,
    "price_index": 1.304,
-   "matched": 192,
+   "matched": 191,
    "products": 1050,
+   "score": 58
+  },
+  {
+   "id": "godofcards",
+   "name": "God of Cards",
+   "url": "https://godofcards.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1370,
+    "url": "https://es.trustpilot.com/review/godofcards.com"
+   },
+   "country": "DE",
+   "city": "",
+   "reliability": 96,
+   "price_index": 1.4,
+   "matched": 55,
+   "products": 300,
    "score": 58
   },
   {
@@ -636,7 +636,7 @@
    "city": "",
    "reliability": 87,
    "price_index": 1.352,
-   "matched": 20,
+   "matched": 21,
    "products": 457,
    "score": 57
   },
@@ -655,8 +655,8 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.433,
-   "matched": 194,
+   "price_index": 1.432,
+   "matched": 193,
    "products": 615,
    "score": 53
   },
@@ -695,8 +695,8 @@
    "country": "ES",
    "city": "Mollet del Vallès",
    "reliability": 50,
-   "price_index": 1.46,
-   "matched": 27,
+   "price_index": 1.446,
+   "matched": 26,
    "products": 111,
    "score": 30
   },
@@ -1601,93 +1601,6 @@
      "available": false,
      "url": "https://templarsarena.com/products/pokemon-tcg-heat-wave-arena-booster-box-japanese",
      "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Heat-Wave-Arena-Booster-Box.png?v=1780050819"
-    }
-   ]
-  },
-  {
-   "title": "Pokemon Black Bolt Elite Trainer Box",
-   "saving": 85.09,
-   "offers": [
-    {
-     "store": "bescards",
-     "id": "bescards:16272437641560",
-     "title": "Pokemon Black Bolt Elite Trainer Box",
-     "price": 149.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-black-bolt-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16272437641560-c8d097926bfedba55da9b0d798f369de336a676b.webp?v=1795641522"
-    },
-    {
-     "store": "otakura",
-     "id": "otakura:10745821233486",
-     "title": "Black Bolt - Elite Trainer Box - Pokémon (ENG)",
-     "price": 64.9,
-     "available": false,
-     "url": "https://otakura.com/products/black-bolt-elite-trainer-box-pokemon-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/BlackBolt-EliteTrainerBox-Pokemon_ENG.webp?v=1755166964"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:15580504195417",
-     "title": "Pokémon Scarlet & Violet – Black Bolt Elite Trainer Box Zekrom",
-     "price": 64.99,
-     "available": false,
-     "url": "https://beamcardshop.com/products/pokemon-scarlet-violet-black-bolt-elite-trainer-box-zekrom",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/POC1162_1.png?v=1751979796"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:10490478723336",
-     "title": "Pokémon TCG Black Bolt Elite Trainer Box – Inglés",
-     "price": 74.9,
-     "available": false,
-     "url": "https://kadoplay.com/products/pokemon-tcg-black-bolt-elite-trainer-box-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-black-bolt-zekrom-elite-trainer-box-etb-ingles.png?v=1768859881"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10507668685137",
-     "title": "ETB Black Bolt | Elite Trainer Box | POKÉMON | Inglés",
-     "price": 74.99,
-     "available": false,
-     "url": "https://todohits.com/products/etb-black-bolt-elite-trainer-box-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Black_Bolt_Elite_Trainer_Box_POK_MON_Ingl_s.jpg?v=1764585043"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15269922275651",
-     "title": "Pokémon Black Bolt Elite Trainer Box Zekrom",
-     "price": 79.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-black-bolt-elite-trainer-box-zekrom",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/nsn3x65uxt54milqykq6ii4q32jvdyyd.png?v=1771686024"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15247877505368",
-     "title": "ETB Caja de Entrenador Elite Black Bolt - Ingles",
-     "price": 84.95,
-     "available": false,
-     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-black-bolt-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/siguemeeninstagram_1920x1920px_-2025-08-13T110644.823.png?v=1755076219"
-    },
-    {
-     "store": "thepokeshop",
-     "id": "thepokeshop:1442",
-     "title": "ETB Black Bolt Elite Trainer Box – Inglés – Pokémon",
-     "price": 89.95,
-     "available": false,
-     "url": "https://thepoke.shop/comprar/etb-black-bolt-elite-trainer-box/",
-     "image": "https://thepoke.shop/wp-content/uploads/2025/08/blackboltetb.jpg"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10103014359383",
-     "title": "Pokémon - Scarlet & Violet: Black Bolt Elite Trainer Box - EN",
-     "price": 94.99,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-black-bolt-elite-top-trainer-box-en",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_Black_Bolt_Elite_Trainer_Box_-_EN_aeedc006cc124544.webp?v=1795022905"
     }
    ]
   },
@@ -6063,6 +5976,66 @@
    ]
   },
   {
+   "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
+   "saving": 204.99,
+   "offers": [
+    {
+     "store": "hikaru",
+     "id": "hikaru:9704948957517:53964564824397",
+     "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
+     "price": 379.9,
+     "available": true,
+     "url": "https://hikarudistribution.com/products/display-pokemon-151-sv2a-japonais?variant=53964564824397",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/display-pokemon-151-sv2A.png?v=1729122336"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:8626302583116",
+     "title": "Display Pokémon 151 SV2a – Japonais",
+     "price": 455.9,
+     "available": true,
+     "url": "https://www.poke-geek.fr/products/display-pokemon-151-sv2a-booster-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/display-pokemon-151-sv2a-japonais-414.webp?v=1774525208"
+    },
+    {
+     "store": "universecards",
+     "id": "universecards:15216850993482",
+     "title": "Display Pokémon Japonais – Pokémon 151 SV2a",
+     "price": 265.0,
+     "available": false,
+     "url": "https://universecards00.com/products/display-pokemon-151-sv2a",
+     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_8.png?v=1764545893"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:11394722922839",
+     "title": "Pokémon - SV2A 151 20er Display - JPN",
+     "price": 379.9,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-sv2a-151-20er-display-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_151_20er_Display_-_JPN_11685b28edf210ec.webp?v=1795018227"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831758045528",
+     "title": "Pokemon 151 Booster BOX [sv2a-JP]",
+     "price": 459.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-151-booster-box-sv2a-jap",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831758045528-ff2aef62607230f7b762cb7aa9d4297c5101d61a.jpg?v=1782435043"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:8658472665411:53406859460931",
+     "title": "Caja 20 Sobres Pokémon 151 sv2a – Japonés",
+     "price": 469.99,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/caja-pokemon-151?variant=53406859460931",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_151_Pokemon_Sin_Fondo_Pokemillon.png?v=1759863544"
+    }
+   ]
+  },
+  {
    "title": "Pokémon TCG: Team Rocket’s Moltres ex Ultra Premium Collection - Inglés",
    "saving": 121.95,
    "offers": [
@@ -6593,12 +6566,12 @@
     },
     {
      "store": "universetcg",
-     "id": "universetcg:11463765262677:55786861298005",
-     "title": "Pokémon TCG: 30th Celebration Battle Deck – Umbreon ex (Zeraora) / English",
+     "id": "universetcg:11463765262677:55616479101269",
+     "title": "Pokémon TCG: 30th Celebration Battle Deck – Espeon ex (Victini) / English",
      "price": 60.0,
      "available": false,
-     "url": "https://www.universetcg.com/products/pokemon-tcg-30th-anniversary-battle-deck-spanish?variant=55786861298005",
-     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/f11463765262677_1.jpg?v=1794575430"
+     "url": "https://www.universetcg.com/products/pokemon-tcg-30th-anniversary-battle-deck-spanish?variant=55616479101269",
+     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/f11463765262677_0.jpg?v=1794575425"
     }
    ]
   },
