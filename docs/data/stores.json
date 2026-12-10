@@ -55,8 +55,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.002,
-   "matched": 15,
+   "price_index": 1.001,
+   "matched": 18,
    "products": 185,
    "score": 96
   },
@@ -256,7 +256,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.081,
-   "matched": 254,
+   "matched": 253,
    "products": 700,
    "score": 87
   },
@@ -395,8 +395,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.137,
-   "matched": 254,
+   "price_index": 1.141,
+   "matched": 252,
    "products": 1666,
    "score": 78
   },
@@ -416,7 +416,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.114,
-   "matched": 392,
+   "matched": 391,
    "products": 860,
    "score": 78
   },
@@ -535,10 +535,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.213,
+   "price_index": 1.248,
    "matched": 116,
    "products": 273,
-   "score": 67
+   "score": 64
   },
   {
    "id": "thepokeshop",
@@ -581,26 +581,6 @@
    "score": 62
   },
   {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "reliability": 80,
-   "price_index": 1.304,
-   "matched": 192,
-   "products": 1050,
-   "score": 58
-  },
-  {
    "id": "godofcards",
    "name": "God of Cards",
    "url": "https://godofcards.com",
@@ -638,6 +618,26 @@
    "price_index": 1.352,
    "matched": 20,
    "products": 457,
+   "score": 57
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "reliability": 80,
+   "price_index": 1.308,
+   "matched": 191,
+   "products": 1050,
    "score": 57
   },
   {
