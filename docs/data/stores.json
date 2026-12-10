@@ -56,7 +56,7 @@
    "city": "Valladolid",
    "reliability": 94,
    "price_index": 1.002,
-   "matched": 15,
+   "matched": 16,
    "products": 185,
    "score": 96
   },
@@ -195,8 +195,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.029,
-   "matched": 192,
+   "price_index": 1.028,
+   "matched": 193,
    "products": 776,
    "score": 88
   },
@@ -335,8 +335,8 @@
    "country": "ES",
    "city": "",
    "reliability": 84,
-   "price_index": 1.204,
-   "matched": 3,
+   "price_index": null,
+   "matched": 2,
    "products": 22,
    "score": 84
   },
@@ -381,6 +381,26 @@
    "score": 80
   },
   {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "reliability": 96,
+   "price_index": 1.183,
+   "matched": 93,
+   "products": 925,
+   "score": 79
+  },
+  {
    "id": "pokemillon",
    "name": "Pokemillon",
    "url": "https://www.pokemillon.com",
@@ -395,8 +415,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.134,
-   "matched": 255,
+   "price_index": 1.137,
+   "matched": 254,
    "products": 1666,
    "score": 78
   },
@@ -419,26 +439,6 @@
    "matched": 391,
    "products": 860,
    "score": 78
-  },
-  {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "reliability": 96,
-   "price_index": 1.203,
-   "matched": 92,
-   "products": 925,
-   "score": 77
   },
   {
    "id": "elbazartcg",
@@ -521,26 +521,6 @@
    "score": 70
   },
   {
-   "id": "kadoplay",
-   "name": "Kadoplay",
-   "url": "https://kadoplay.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 70,
-    "url": "https://es.trustpilot.com/review/kadoplay.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 81,
-   "price_index": 1.213,
-   "matched": 116,
-   "products": 273,
-   "score": 67
-  },
-  {
    "id": "thepokeshop",
    "name": "The Poke Shop",
    "url": "https://thepoke.shop",
@@ -558,6 +538,26 @@
    "price_index": 1.167,
    "matched": 89,
    "products": 172,
+   "score": 64
+  },
+  {
+   "id": "kadoplay",
+   "name": "Kadoplay",
+   "url": "https://kadoplay.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 70,
+    "url": "https://es.trustpilot.com/review/kadoplay.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 81,
+   "price_index": 1.248,
+   "matched": 116,
+   "products": 273,
    "score": 64
   },
   {
@@ -581,6 +581,26 @@
    "score": 62
   },
   {
+   "id": "godofcards",
+   "name": "God of Cards",
+   "url": "https://godofcards.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1370,
+    "url": "https://es.trustpilot.com/review/godofcards.com"
+   },
+   "country": "DE",
+   "city": "",
+   "reliability": 96,
+   "price_index": 1.387,
+   "matched": 56,
+   "products": 300,
+   "score": 59
+  },
+  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -596,28 +616,8 @@
    "city": "",
    "reliability": 80,
    "price_index": 1.304,
-   "matched": 192,
+   "matched": 191,
    "products": 1050,
-   "score": 58
-  },
-  {
-   "id": "godofcards",
-   "name": "God of Cards",
-   "url": "https://godofcards.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1370,
-    "url": "https://es.trustpilot.com/review/godofcards.com"
-   },
-   "country": "DE",
-   "city": "",
-   "reliability": 96,
-   "price_index": 1.4,
-   "matched": 55,
-   "products": 300,
    "score": 58
   },
   {
@@ -635,8 +635,8 @@
    "country": "FR",
    "city": "",
    "reliability": 87,
-   "price_index": 1.352,
-   "matched": 20,
+   "price_index": 1.351,
+   "matched": 21,
    "products": 457,
    "score": 57
   },
@@ -655,8 +655,8 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.433,
-   "matched": 193,
+   "price_index": 1.436,
+   "matched": 194,
    "products": 615,
    "score": 53
   },
