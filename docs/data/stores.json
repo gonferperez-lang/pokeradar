@@ -16,7 +16,7 @@
    "city": "",
    "reliability": 98,
    "price_index": 1.002,
-   "matched": 227,
+   "matched": 228,
    "products": 860,
    "score": 99
   },
@@ -55,8 +55,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.001,
-   "matched": 18,
+   "price_index": 1.002,
+   "matched": 15,
    "products": 185,
    "score": 96
   },
@@ -195,7 +195,7 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.029,
+   "price_index": 1.028,
    "matched": 193,
    "products": 776,
    "score": 88
@@ -255,7 +255,7 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.082,
+   "price_index": 1.081,
    "matched": 254,
    "products": 700,
    "score": 87
@@ -301,6 +301,26 @@
    "score": 85
   },
   {
+   "id": "unsobremas",
+   "name": "UNSOBREMAS",
+   "url": "https://unsobremas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 122,
+    "url": "https://es.trustpilot.com/review/unsobremas.com"
+   },
+   "country": "ES",
+   "city": "Barcelona",
+   "reliability": 82,
+   "price_index": 1.054,
+   "matched": 132,
+   "products": 276,
+   "score": 84
+  },
+  {
    "id": "flashstore",
    "name": "Flash Store",
    "url": "https://flashstore.es",
@@ -319,26 +339,6 @@
    "matched": 3,
    "products": 22,
    "score": 84
-  },
-  {
-   "id": "unsobremas",
-   "name": "UNSOBREMAS",
-   "url": "https://unsobremas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 122,
-    "url": "https://es.trustpilot.com/review/unsobremas.com"
-   },
-   "country": "ES",
-   "city": "Barcelona",
-   "reliability": 82,
-   "price_index": 1.058,
-   "matched": 132,
-   "products": 276,
-   "score": 83
   },
   {
    "id": "cartadia",
@@ -395,8 +395,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.141,
-   "matched": 253,
+   "price_index": 1.134,
+   "matched": 255,
    "products": 1666,
    "score": 78
   },
@@ -481,26 +481,6 @@
    "score": 75
   },
   {
-   "id": "pokegeek",
-   "name": "Poke-Geek",
-   "url": "https://www.poke-geek.fr",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 184,
-    "url": "https://es.trustpilot.com/review/poke-geek.fr"
-   },
-   "country": "FR",
-   "city": "",
-   "reliability": 84,
-   "price_index": 1.183,
-   "matched": 82,
-   "products": 903,
-   "score": 72
-  },
-  {
    "id": "universecards",
    "name": "Universe Cards",
    "url": "https://universecards00.com",
@@ -521,6 +501,26 @@
    "score": 71
   },
   {
+   "id": "pokegeek",
+   "name": "Poke-Geek",
+   "url": "https://www.poke-geek.fr",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 184,
+    "url": "https://es.trustpilot.com/review/poke-geek.fr"
+   },
+   "country": "FR",
+   "city": "",
+   "reliability": 84,
+   "price_index": 1.2,
+   "matched": 81,
+   "products": 903,
+   "score": 70
+  },
+  {
    "id": "kadoplay",
    "name": "Kadoplay",
    "url": "https://kadoplay.com",
@@ -535,10 +535,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.236,
+   "price_index": 1.213,
    "matched": 116,
    "products": 273,
-   "score": 65
+   "score": 67
   },
   {
    "id": "thepokeshop",
@@ -556,7 +556,7 @@
    "city": "",
    "reliability": 68,
    "price_index": 1.18,
-   "matched": 90,
+   "matched": 91,
    "products": 172,
    "score": 63
   },
@@ -581,6 +581,26 @@
    "score": 62
   },
   {
+   "id": "godofcards",
+   "name": "God of Cards",
+   "url": "https://godofcards.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1370,
+    "url": "https://es.trustpilot.com/review/godofcards.com"
+   },
+   "country": "DE",
+   "city": "",
+   "reliability": 96,
+   "price_index": 1.387,
+   "matched": 56,
+   "products": 300,
+   "score": 59
+  },
+  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -596,28 +616,8 @@
    "city": "",
    "reliability": 80,
    "price_index": 1.304,
-   "matched": 192,
+   "matched": 193,
    "products": 1050,
-   "score": 58
-  },
-  {
-   "id": "godofcards",
-   "name": "God of Cards",
-   "url": "https://godofcards.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1370,
-    "url": "https://es.trustpilot.com/review/godofcards.com"
-   },
-   "country": "DE",
-   "city": "",
-   "reliability": 96,
-   "price_index": 1.4,
-   "matched": 55,
-   "products": 300,
    "score": 58
   },
   {
@@ -636,7 +636,7 @@
    "city": "",
    "reliability": 87,
    "price_index": 1.352,
-   "matched": 21,
+   "matched": 20,
    "products": 457,
    "score": 57
   },
@@ -655,8 +655,8 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.438,
-   "matched": 193,
+   "price_index": 1.436,
+   "matched": 194,
    "products": 615,
    "score": 53
   },
