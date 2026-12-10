@@ -135,8 +135,8 @@
    "country": "ES",
    "city": "Burgos",
    "reliability": 88,
-   "price_index": 1.014,
-   "matched": 222,
+   "price_index": 1.016,
+   "matched": 221,
    "products": 432,
    "score": 91
   },
@@ -195,8 +195,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.029,
-   "matched": 192,
+   "price_index": 1.028,
+   "matched": 193,
    "products": 776,
    "score": 88
   },
@@ -256,7 +256,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.081,
-   "matched": 254,
+   "matched": 253,
    "products": 700,
    "score": 87
   },
@@ -337,7 +337,7 @@
    "reliability": 84,
    "price_index": 1.204,
    "matched": 3,
-   "products": 24,
+   "products": 22,
    "score": 84
   },
   {
@@ -396,7 +396,7 @@
    "city": "Salou (Tarragona)",
    "reliability": 86,
    "price_index": 1.141,
-   "matched": 251,
+   "matched": 252,
    "products": 1666,
    "score": 78
   },
@@ -416,29 +416,9 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.114,
-   "matched": 392,
+   "matched": 391,
    "products": 860,
    "score": 78
-  },
-  {
-   "id": "elbazartcg",
-   "name": "El Bazar TCG",
-   "url": "https://elbazartcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 31,
-    "url": "https://es.trustpilot.com/review/elbazartcg.com"
-   },
-   "country": "ES",
-   "city": "Cádiz",
-   "reliability": 77,
-   "price_index": 1.093,
-   "matched": 27,
-   "products": 66,
-   "score": 77
   },
   {
    "id": "hikaru",
@@ -461,6 +441,26 @@
    "score": 77
   },
   {
+   "id": "elbazartcg",
+   "name": "El Bazar TCG",
+   "url": "https://elbazartcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 31,
+    "url": "https://es.trustpilot.com/review/elbazartcg.com"
+   },
+   "country": "ES",
+   "city": "Cádiz",
+   "reliability": 77,
+   "price_index": 1.101,
+   "matched": 26,
+   "products": 65,
+   "score": 76
+  },
+  {
    "id": "tigercards",
    "name": "Tiger Cards",
    "url": "https://www.tigercards.es",
@@ -481,6 +481,26 @@
    "score": 75
   },
   {
+   "id": "pokegeek",
+   "name": "Poke-Geek",
+   "url": "https://www.poke-geek.fr",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 184,
+    "url": "https://es.trustpilot.com/review/poke-geek.fr"
+   },
+   "country": "FR",
+   "city": "",
+   "reliability": 84,
+   "price_index": 1.183,
+   "matched": 82,
+   "products": 903,
+   "score": 72
+  },
+  {
    "id": "universecards",
    "name": "Universe Cards",
    "url": "https://universecards00.com",
@@ -499,26 +519,6 @@
    "matched": 13,
    "products": 66,
    "score": 71
-  },
-  {
-   "id": "pokegeek",
-   "name": "Poke-Geek",
-   "url": "https://www.poke-geek.fr",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 184,
-    "url": "https://es.trustpilot.com/review/poke-geek.fr"
-   },
-   "country": "FR",
-   "city": "",
-   "reliability": 84,
-   "price_index": 1.2,
-   "matched": 81,
-   "products": 903,
-   "score": 70
   },
   {
    "id": "kadoplay",
@@ -581,26 +581,6 @@
    "score": 62
   },
   {
-   "id": "godofcards",
-   "name": "God of Cards",
-   "url": "https://godofcards.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1370,
-    "url": "https://es.trustpilot.com/review/godofcards.com"
-   },
-   "country": "DE",
-   "city": "",
-   "reliability": 96,
-   "price_index": 1.387,
-   "matched": 56,
-   "products": 300,
-   "score": 59
-  },
-  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -617,7 +597,27 @@
    "reliability": 80,
    "price_index": 1.304,
    "matched": 192,
-   "products": 1113,
+   "products": 1050,
+   "score": 58
+  },
+  {
+   "id": "godofcards",
+   "name": "God of Cards",
+   "url": "https://godofcards.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1370,
+    "url": "https://es.trustpilot.com/review/godofcards.com"
+   },
+   "country": "DE",
+   "city": "",
+   "reliability": 96,
+   "price_index": 1.4,
+   "matched": 55,
+   "products": 300,
    "score": 58
   },
   {
@@ -636,7 +636,7 @@
    "city": "",
    "reliability": 87,
    "price_index": 1.352,
-   "matched": 20,
+   "matched": 21,
    "products": 457,
    "score": 57
   },
@@ -655,8 +655,8 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.44,
-   "matched": 193,
+   "price_index": 1.439,
+   "matched": 192,
    "products": 615,
    "score": 53
   },
@@ -5374,15 +5374,15 @@
   },
   {
    "title": "Pokémon - Gem Pack Vol. 6 Booster Box - CHN",
-   "saving": 17.1,
+   "saving": 15.1,
    "offers": [
     {
      "store": "cardcosmos",
-     "id": "cardcosmos:11400312947031",
+     "id": "cardcosmos:11076962812247",
      "title": "Pokémon - Gem Pack Vol. 6 Booster Box - CHN",
-     "price": 22.9,
+     "price": 24.9,
      "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-6-booster-box-chinesisch-presale",
+     "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-6-booster-box-chinesisch",
      "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Gem_Pack_Vol_6_Booster_Box_-_CHN_328af67c5296525d.webp?v=1791205628"
     },
     {
@@ -5576,75 +5576,6 @@
      "available": false,
      "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-twilight-masquerade-booster-pack-englisch",
      "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_Twilight_Masquerade_Booster_Pack_-_EN_1c1c9b3bf6439ea6.webp?v=1791207085"
-    }
-   ]
-  },
-  {
-   "title": "ETB Caja de Entrenador Elite Dominio Delta - Español",
-   "saving": 5.05,
-   "offers": [
-    {
-     "store": "cartadia",
-     "id": "cartadia:15987190432084",
-     "title": "ETB Caja de Entrenador Elite Dominio Delta - Español",
-     "price": 64.9,
-     "available": true,
-     "url": "https://cartadia.com/products/etb-caja-de-entrenador-elite-dominio-delta-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/1007/1077/7172/files/etb-caja-de-entrenador-elite-dominio-delta-reign-rayquaza-cartas-pokemon-tcg-cardzone.webp?v=1794939434"
-    },
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:5157",
-     "title": "ETB Dominio Delta español | Caja de Entrenador Élite",
-     "price": 64.99,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/etb-dominio-delta-espanol/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/Dominio-Delta-ETB-Front-Reino-de-Cartas.jpg"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:11248396599633",
-     "title": "ETB Dominio Delta | Elite Trainer Box | POKÉMON | Español",
-     "price": 64.99,
-     "available": false,
-     "url": "https://todohits.com/products/etb-dominio-delta-elite-trainer-box-pokemon-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Dominio_Delta_Elite_Trainer_Box_POKEMON_Espa_ol.png?v=1796117819"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16685181501789",
-     "title": "ELITE TRAINER BOX - DOMINIO DELTA [ES]",
-     "price": 65.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/elite-trainer-box-dominio-delta-es",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/etbdelta.webp?v=1793891903"
-    },
-    {
-     "store": "elbazartcg",
-     "id": "elbazartcg:15978500292956",
-     "title": "ETB Dominio Delta (ESP)",
-     "price": 66.99,
-     "available": false,
-     "url": "https://elbazartcg.com/products/etb-dominio-delta-esp",
-     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/DominioDeltaETBesp.png?v=1794503032"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15433566028162",
-     "title": "ETB POKEMON DOMINIO DELTA ELITE TRAINER BOX (ESPAÑOL)",
-     "price": 69.9,
-     "available": false,
-     "url": "https://sunnystore.es/products/etb-pokemon-dominio-delta-elite-trainer-box-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/1999990258y00.jpg?v=1794934753"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:16214239314264",
-     "title": "ETB Caja de Entrenador Elite Dominio Delta - Español",
-     "price": 69.95,
-     "available": false,
-     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-dominio-delta-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/etb-caja-de-entrenador-elite-dominio-delta-reign-rayquaza-cartas-pokemon-tcg-cardzone.png?v=1793948311"
     }
    ]
   },
@@ -6132,66 +6063,6 @@
    ]
   },
   {
-   "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
-   "saving": 204.99,
-   "offers": [
-    {
-     "store": "hikaru",
-     "id": "hikaru:9704948957517:53964564824397",
-     "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
-     "price": 379.9,
-     "available": true,
-     "url": "https://hikarudistribution.com/products/display-pokemon-151-sv2a-japonais?variant=53964564824397",
-     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/display-pokemon-151-sv2A.png?v=1729122336"
-    },
-    {
-     "store": "pokegeek",
-     "id": "pokegeek:8626302583116",
-     "title": "Display Pokémon 151 SV2a – Japonais",
-     "price": 455.9,
-     "available": true,
-     "url": "https://www.poke-geek.fr/products/display-pokemon-151-sv2a-booster-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/display-pokemon-151-sv2a-japonais-414.webp?v=1774525208"
-    },
-    {
-     "store": "universecards",
-     "id": "universecards:15216850993482",
-     "title": "Display Pokémon Japonais – Pokémon 151 SV2a",
-     "price": 265.0,
-     "available": false,
-     "url": "https://universecards00.com/products/display-pokemon-151-sv2a",
-     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_8.png?v=1764545893"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:11394722922839",
-     "title": "Pokémon - SV2A 151 20er Display - JPN",
-     "price": 379.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-sv2a-151-20er-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_151_20er_Display_-_JPN_11685b28edf210ec.webp?v=1795018227"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831758045528",
-     "title": "Pokemon 151 Booster BOX [sv2a-JP]",
-     "price": 459.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-151-booster-box-sv2a-jap",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831758045528-ff2aef62607230f7b762cb7aa9d4297c5101d61a.jpg?v=1782435043"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:8658472665411:53406859460931",
-     "title": "Caja 20 Sobres Pokémon 151 sv2a – Japonés",
-     "price": 469.99,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-pokemon-151?variant=53406859460931",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_151_Pokemon_Sin_Fondo_Pokemillon.png?v=1759863544"
-    }
-   ]
-  },
-  {
    "title": "Pokémon TCG: Team Rocket’s Moltres ex Ultra Premium Collection - Inglés",
    "saving": 121.95,
    "offers": [
@@ -6672,66 +6543,6 @@
    ]
   },
   {
-   "title": "Pokémon: 30th Celebration Espeon Ex Deck",
-   "saving": 35.0,
-   "offers": [
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:11002598818125",
-     "title": "Pokémon: 30th Celebration Espeon Ex Deck",
-     "price": 29.9,
-     "available": true,
-     "url": "https://templarsarena.com/products/pokemon-30th-celebration-espeon-ex-deck",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/30th-celebration-espeon-ex-battle-deck-4553299_1.webp?v=1793380182"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:12537147982088",
-     "title": "Pokémon TCG: Battle Deck 30th Celebration Espeon ex - Inglés",
-     "price": 39.9,
-     "available": true,
-     "url": "https://kadoplay.com/products/pokemon-tcg-battle-deck-30th-celebration-espeon-ex-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-battle-deck-30th-celebration-espeon-ex-ingles.png?v=1796643045"
-    },
-    {
-     "store": "otakura",
-     "id": "otakura:16101103403342",
-     "title": "30th Celebration: Battle Deck Espeon ex / Umbreon ex - Pokémon TCG (ENG)",
-     "price": 64.9,
-     "available": true,
-     "url": "https://otakura.com/products/30th-celebration-battle-deck-espeon-umbreon-pokemon-tcg-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/30th-celebration-battle-deck-espeon-umbreon-bundle-eng.webp?v=1794508386"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16704427131229:66485380350301",
-     "title": "BATTLE DECK - 30TH CELEBRATION [EN] – ESPEON EX",
-     "price": 34.15,
-     "available": false,
-     "url": "https://unsobremas.com/products/battle-deck-celebration-30º-en?variant=66485380350301",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/battledeck30e.webp?v=1793781126"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:16454653739353",
-     "title": "Pokémon 30th Celebration Battle Deck EX",
-     "price": 49.95,
-     "available": false,
-     "url": "https://beamcardshop.com/products/30th-celebration-battle-deck-ex",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/EspeonenUmbreonnaastelkaar.png?v=1792679310"
-    },
-    {
-     "store": "universetcg",
-     "id": "universetcg:11463765262677:55616479101269",
-     "title": "Pokémon TCG: 30th Celebration Battle Deck – Espeon ex (Victini) / English",
-     "price": 60.0,
-     "available": false,
-     "url": "https://www.universetcg.com/products/pokemon-tcg-30th-anniversary-battle-deck-spanish?variant=55616479101269",
-     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/f11463765262677_0.jpg?v=1794575425"
-    }
-   ]
-  },
-  {
    "title": "Pokémon Inferno X MEGA M2 | Caja de Sobres (Coreano)",
    "saving": 33.04,
    "offers": [
@@ -6788,6 +6599,186 @@
      "available": false,
      "url": "https://www.tigercards.es/products/booster-box-inferno-x-coreano-caja-sellada-30-sobres-pokemon-tcg-copia",
      "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/etb-pokemon-chaos-rising-ingles-tiger-cards_15.png?v=1787571405"
+    }
+   ]
+  },
+  {
+   "title": "Pokémon TCG: Gem Pack Vol.4 Booster Box (Chinese Exclusive)",
+   "saving": 30.1,
+   "offers": [
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10545035182413",
+     "title": "Pokémon TCG: Gem Pack Vol.4 Booster Box (Chinese Exclusive)",
+     "price": 44.9,
+     "available": true,
+     "url": "https://templarsarena.com/products/pokemon-tcg-gem-pack-vol-4-booster-box-chinese-exclusive",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Pokemon-Gem-Pack-4-Booster-Box-Chinese-TCG.webp?v=1771448899"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10672341516625",
+     "title": "Booster Box Gem Pack Vol. 4 [CBB4C] | POKÉMON | Chino",
+     "price": 54.99,
+     "available": true,
+     "url": "https://todohits.com/products/booster-box-gem-pack-vol-4-cbb3c-pokemon-chino",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Gem_Pack_Vol._4_CBB4C_POKEMON_Chino.png?v=1772544682"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10753294074199",
+     "title": "Pokémon - Gem Pack Vol. 4 Booster Box - CHN",
+     "price": 29.85,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-4-booster-box-chinesisch-sammler-edition",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Gem_Pack_Vol_4_Booster_Box_-_CHN_e14c378653f8f419_0b6296a1-2650-46f6-b9e8-b69a81b30d2b.webp?v=1792069925"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:15289583731011",
+     "title": "Pokémon Gem Pack Vol.4 Booster Box CHN",
+     "price": 39.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-gem-pack-vol-4-booster-box-chn",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/Pokemon-Gem-Pack-4-Booster-Box-Chinese-TCG.webp?v=1773773453"
+    },
+    {
+     "store": "elduelista",
+     "id": "elduelista:15725933592907",
+     "title": "Pokémon Gem Pack Vol. 4 Booster Box [CBB4C]",
+     "price": 40.0,
+     "available": false,
+     "url": "https://www.elduelista.com/products/cbb4c-gem-pack-vol-4-booster-box-gem-pack-vol-4-866295",
+     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/sin-fondo-original-15725933592907.webp?v=1796328280"
+    },
+    {
+     "store": "godofcards",
+     "id": "godofcards:10907717173515",
+     "title": "Pokemon Gem Pack Vol. 4 (CBB4C) 18er Display S-Chinesisch",
+     "price": 59.95,
+     "available": false,
+     "url": "https://godofcards.com/products/pokemon-gem-pack-vol-4-cbb4c-18er-display-s-chinesisch",
+     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/pokemon-gem-pack-vol-4-cbb4c-18er-display-s-chinesisch.jpg?v=1773290451"
+    }
+   ]
+  },
+  {
+   "title": "Pokemon TCG Mega Kangaskhan ex Box",
+   "saving": 30.1,
+   "offers": [
+    {
+     "store": "bescards",
+     "id": "bescards:15831801332056",
+     "title": "Pokemon TCG Mega Kangaskhan ex Box",
+     "price": 43.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-p-en-mega-kangaskhan-ex-box-inglese-box-set-e-collezione",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831801332056-738a1f9316abcfb10a254f0a4b2b27b80b4c914e.jpg?v=1782437326"
+    },
+    {
+     "store": "otakura",
+     "id": "otakura:10831515091278",
+     "title": "Mega Kangaskhan-ex Box (ENG)",
+     "price": 24.9,
+     "available": false,
+     "url": "https://otakura.com/products/mega-kangaskhan-ex-box-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/MegaKangaskhan-exBoxENG.webp?v=1763397883"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:15182780825923",
+     "title": "Pokémon Mega Kangaskhan ex Box",
+     "price": 29.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-mega-kangaskhan-ex-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-mega-kangaskhan-ex-box.png?v=1762941010"
+    },
+    {
+     "store": "beamcardshop",
+     "id": "beamcardshop:15906792571225",
+     "title": "Pokémon Mega Evolution - Mega Kangaskhan ex Box",
+     "price": 34.99,
+     "available": false,
+     "url": "https://beamcardshop.com/products/pokemon-mega-evolution-phantasmal-flames-mega-kangaskhan-ex-box",
+     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/kangaskan2.png?v=1763887639"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15105723433283:53647029207363",
+     "title": "Mega Kangaskhan ex Box – Inglés",
+     "price": 39.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/mega-kangaskhan-ex-box?variant=53647029207363",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Mega_Kangaskhan_ex_Box_Sin_fondo_Pokemillon.png?v=1759413723"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10332537585997",
+     "title": "Pokemon ex Box: Mega Kangaskhan ex - English",
+     "price": 55.0,
+     "available": false,
+     "url": "https://templarsarena.com/products/pokemon-ex-box-mega-kangaskhan-ex-english",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Gamenerdzimage7457__03382.png?v=1770231551"
+    }
+   ]
+  },
+  {
+   "title": "Booster Box Pitch Black - Inglés",
+   "saving": 30.0,
+   "offers": [
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:12557634273544",
+     "title": "Booster Box Pitch Black - Inglés",
+     "price": 199.95,
+     "available": true,
+     "url": "https://latiendadelascartas.com/products/booster-box-pitch-black-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pitch-black-booster-box-ingles-pokemon.webp?v=1796511850"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:12113350361352",
+     "title": "Pokémon TCG Pitch Black - Booster Box - Inglés",
+     "price": 219.9,
+     "available": true,
+     "url": "https://kadoplay.com/products/pokemon-tcg-pitch-black-booster-box-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-pitch-black-booster-box-ingles.png?v=1784474430"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15873293910360",
+     "title": "Pokemon Pitch Black Booster Box",
+     "price": 219.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pitch-black-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15873293910360-68b51df8139c5b505ddabf027fc43c15b320b3c1.webp?v=1788023851"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16395063755101",
+     "title": "BOOSTER BOX - PITCH BLACK [EN]",
+     "price": 209.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-box-oscuridad-absoluta-en",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/PITCHBOX.webp?v=1784198473"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10945534493009",
+     "title": "Booster Box Pitch Black | POKÉMON | Inglés",
+     "price": 224.99,
+     "available": false,
+     "url": "https://todohits.com/products/reserva-booster-box-pitch-black-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Pitch_Black_POKEMON_Ingles.webp?v=1784120644"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:15873973387608",
+     "title": "Caja de 36 Sobres de Pitch Black - Ingles",
+     "price": 229.95,
+     "available": false,
+     "url": "https://cardzone.es/products/caja-de-36-sobres-de-pitch-black-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-box-caja-de-36-sobres-pitch-black-cartas-pokemon-tcg-cardzone.png?v=1784022807"
     }
    ]
   }
