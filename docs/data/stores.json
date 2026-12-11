@@ -15,8 +15,8 @@
    "country": "NL",
    "city": "",
    "reliability": 98,
-   "price_index": 1.003,
-   "matched": 225,
+   "price_index": 1.002,
+   "matched": 226,
    "products": 860,
    "score": 99
   },
@@ -135,8 +135,8 @@
    "country": "ES",
    "city": "Burgos",
    "reliability": 88,
-   "price_index": 1.014,
-   "matched": 222,
+   "price_index": 1.016,
+   "matched": 221,
    "products": 433,
    "score": 91
   },
@@ -159,6 +159,26 @@
    "matched": 58,
    "products": 628,
    "score": 90
+  },
+  {
+   "id": "jjcollection",
+   "name": "JJCOLLECTION",
+   "url": "https://www.jjcollection.es",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 89,
+    "url": "https://es.trustpilot.com/review/jjcollection.es"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 85,
+   "price_index": 1.025,
+   "matched": 52,
+   "products": 177,
+   "score": 89
   },
   {
    "id": "cardverse",
@@ -195,29 +215,9 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.028,
-   "matched": 193,
+   "price_index": 1.027,
+   "matched": 192,
    "products": 776,
-   "score": 88
-  },
-  {
-   "id": "jjcollection",
-   "name": "JJCOLLECTION",
-   "url": "https://www.jjcollection.es",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 89,
-    "url": "https://es.trustpilot.com/review/jjcollection.es"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 85,
-   "price_index": 1.028,
-   "matched": 53,
-   "products": 177,
    "score": 88
   },
   {
@@ -241,6 +241,26 @@
    "score": 88
   },
   {
+   "id": "pikamon",
+   "name": "Pikamon",
+   "url": "https://pikamon.eu",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 330,
+    "url": "https://es.trustpilot.com/review/pikamon.eu"
+   },
+   "country": "NL",
+   "city": "",
+   "reliability": 89,
+   "price_index": 1.051,
+   "matched": 53,
+   "products": 262,
+   "score": 88
+  },
+  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -256,28 +276,8 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.081,
-   "matched": 254,
+   "matched": 253,
    "products": 710,
-   "score": 87
-  },
-  {
-   "id": "pikamon",
-   "name": "Pikamon",
-   "url": "https://pikamon.eu",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 330,
-    "url": "https://es.trustpilot.com/review/pikamon.eu"
-   },
-   "country": "NL",
-   "city": "",
-   "reliability": 89,
-   "price_index": 1.06,
-   "matched": 54,
-   "products": 262,
    "score": 87
   },
   {
@@ -415,8 +415,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.14,
-   "matched": 253,
+   "price_index": 1.141,
+   "matched": 254,
    "products": 1665,
    "score": 78
   },
@@ -436,7 +436,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.114,
-   "matched": 392,
+   "matched": 391,
    "products": 857,
    "score": 78
   },
@@ -481,6 +481,26 @@
    "score": 75
   },
   {
+   "id": "pokegeek",
+   "name": "Poke-Geek",
+   "url": "https://www.poke-geek.fr",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 184,
+    "url": "https://es.trustpilot.com/review/poke-geek.fr"
+   },
+   "country": "FR",
+   "city": "",
+   "reliability": 84,
+   "price_index": 1.183,
+   "matched": 80,
+   "products": 903,
+   "score": 72
+  },
+  {
    "id": "universecards",
    "name": "Universe Cards",
    "url": "https://universecards00.com",
@@ -501,26 +521,6 @@
    "score": 71
   },
   {
-   "id": "pokegeek",
-   "name": "Poke-Geek",
-   "url": "https://www.poke-geek.fr",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 184,
-    "url": "https://es.trustpilot.com/review/poke-geek.fr"
-   },
-   "country": "FR",
-   "city": "",
-   "reliability": 84,
-   "price_index": 1.2,
-   "matched": 81,
-   "products": 903,
-   "score": 70
-  },
-  {
    "id": "kadoplay",
    "name": "Kadoplay",
    "url": "https://kadoplay.com",
@@ -535,8 +535,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.2,
-   "matched": 117,
+   "price_index": 1.199,
+   "matched": 118,
    "products": 277,
    "score": 69
   },
@@ -556,7 +556,7 @@
    "city": "",
    "reliability": 68,
    "price_index": 1.18,
-   "matched": 90,
+   "matched": 91,
    "products": 172,
    "score": 63
   },
@@ -655,8 +655,8 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.433,
-   "matched": 193,
+   "price_index": 1.439,
+   "matched": 192,
    "products": 615,
    "score": 53
   },
@@ -675,7 +675,7 @@
    "country": "PT",
    "city": "",
    "reliability": 76,
-   "price_index": 1.427,
+   "price_index": 1.442,
    "matched": 174,
    "products": 418,
    "score": 46
@@ -4888,7 +4888,7 @@
      "store": "pikamon",
      "id": "pikamon:10525792567625",
      "title": "Pokémon TCG: Black Bolt - Booster Box - Korean",
-     "price": 54.7,
+     "price": 54.38,
      "available": true,
      "url": "https://pikamon.eu/products/pokemon-tcg-black-bolt-booster-box-korean",
      "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/0001-6807713530799227170.png?v=1795116888"
@@ -6472,7 +6472,7 @@
      "store": "pikamon",
      "id": "pikamon:10525792633161",
      "title": "Pokémon TCG: White Flare - Booster Box - Korean",
-     "price": 53.18,
+     "price": 52.9,
      "available": true,
      "url": "https://pikamon.eu/products/pokemon-tcg-white-flare-booster-box-korean",
      "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/0001-7878444341791181337.png?v=1795116846"
