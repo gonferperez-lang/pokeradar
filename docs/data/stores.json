@@ -15,8 +15,8 @@
    "country": "NL",
    "city": "",
    "reliability": 98,
-   "price_index": 1.003,
-   "matched": 225,
+   "price_index": 1.002,
+   "matched": 226,
    "products": 860,
    "score": 99
   },
@@ -375,10 +375,10 @@
    "country": "FR",
    "city": "",
    "reliability": 96,
-   "price_index": 1.174,
-   "matched": 92,
+   "price_index": 1.166,
+   "matched": 93,
    "products": 940,
-   "score": 80
+   "score": 81
   },
   {
    "id": "pokestock",
@@ -416,7 +416,7 @@
    "city": "Salou (Tarragona)",
    "reliability": 86,
    "price_index": 1.141,
-   "matched": 252,
+   "matched": 254,
    "products": 1665,
    "score": 78
   },
@@ -481,26 +481,6 @@
    "score": 75
   },
   {
-   "id": "pokegeek",
-   "name": "Poke-Geek",
-   "url": "https://www.poke-geek.fr",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 184,
-    "url": "https://es.trustpilot.com/review/poke-geek.fr"
-   },
-   "country": "FR",
-   "city": "",
-   "reliability": 84,
-   "price_index": 1.183,
-   "matched": 82,
-   "products": 903,
-   "score": 72
-  },
-  {
    "id": "universecards",
    "name": "Universe Cards",
    "url": "https://universecards00.com",
@@ -519,6 +499,26 @@
    "matched": 13,
    "products": 66,
    "score": 71
+  },
+  {
+   "id": "pokegeek",
+   "name": "Poke-Geek",
+   "url": "https://www.poke-geek.fr",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 184,
+    "url": "https://es.trustpilot.com/review/poke-geek.fr"
+   },
+   "country": "FR",
+   "city": "",
+   "reliability": 84,
+   "price_index": 1.2,
+   "matched": 81,
+   "products": 903,
+   "score": 70
   },
   {
    "id": "kadoplay",
@@ -556,7 +556,7 @@
    "city": "",
    "reliability": 68,
    "price_index": 1.18,
-   "matched": 90,
+   "matched": 91,
    "products": 172,
    "score": 63
   },
@@ -596,7 +596,7 @@
    "city": "",
    "reliability": 80,
    "price_index": 1.304,
-   "matched": 190,
+   "matched": 191,
    "products": 1050,
    "score": 58
   },
@@ -635,7 +635,7 @@
    "country": "FR",
    "city": "",
    "reliability": 87,
-   "price_index": 1.352,
+   "price_index": 1.351,
    "matched": 21,
    "products": 457,
    "score": 57
@@ -655,8 +655,8 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.439,
-   "matched": 192,
+   "price_index": 1.433,
+   "matched": 193,
    "products": 615,
    "score": 53
   },
@@ -675,7 +675,7 @@
    "country": "PT",
    "city": "",
    "reliability": 76,
-   "price_index": 1.442,
+   "price_index": 1.427,
    "matched": 174,
    "products": 418,
    "score": 46
