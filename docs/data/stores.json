@@ -16,7 +16,7 @@
    "city": "",
    "reliability": 98,
    "price_index": 1.003,
-   "matched": 227,
+   "matched": 226,
    "products": 863,
    "score": 99
   },
@@ -96,7 +96,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 12,
+   "matched": 11,
    "products": 199,
    "score": 93
   },
@@ -201,26 +201,6 @@
    "score": 89
   },
   {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
-   },
-   "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.029,
-   "matched": 192,
-   "products": 776,
-   "score": 88
-  },
-  {
    "id": "pokewoke",
    "name": "Pokewoke",
    "url": "https://pokewoke.store",
@@ -276,8 +256,28 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 256,
+   "matched": 254,
    "products": 710,
+   "score": 87
+  },
+  {
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
+   },
+   "country": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.03,
+   "matched": 192,
+   "products": 776,
    "score": 87
   },
   {
@@ -301,26 +301,6 @@
    "score": 85
   },
   {
-   "id": "unsobremas",
-   "name": "UNSOBREMAS",
-   "url": "https://unsobremas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 122,
-    "url": "https://es.trustpilot.com/review/unsobremas.com"
-   },
-   "country": "ES",
-   "city": "Barcelona",
-   "reliability": 82,
-   "price_index": 1.054,
-   "matched": 132,
-   "products": 276,
-   "score": 84
-  },
-  {
    "id": "flashstore",
    "name": "Flash Store",
    "url": "https://flashstore.es",
@@ -335,10 +315,30 @@
    "country": "ES",
    "city": "",
    "reliability": 84,
-   "price_index": null,
-   "matched": 2,
+   "price_index": 1.204,
+   "matched": 3,
    "products": 21,
    "score": 84
+  },
+  {
+   "id": "unsobremas",
+   "name": "UNSOBREMAS",
+   "url": "https://unsobremas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 122,
+    "url": "https://es.trustpilot.com/review/unsobremas.com"
+   },
+   "country": "ES",
+   "city": "Barcelona",
+   "reliability": 82,
+   "price_index": 1.058,
+   "matched": 132,
+   "products": 276,
+   "score": 83
   },
   {
    "id": "cartadia",
@@ -416,7 +416,7 @@
    "city": "Salou (Tarragona)",
    "reliability": 86,
    "price_index": 1.141,
-   "matched": 254,
+   "matched": 255,
    "products": 1665,
    "score": 78
   },
@@ -535,10 +535,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.2,
-   "matched": 117,
+   "price_index": 1.213,
+   "matched": 118,
    "products": 277,
-   "score": 69
+   "score": 67
   },
   {
    "id": "thepokeshop",
@@ -555,10 +555,10 @@
    "country": "ES",
    "city": "",
    "reliability": 68,
-   "price_index": 1.167,
-   "matched": 89,
+   "price_index": 1.18,
+   "matched": 90,
    "products": 172,
-   "score": 64
+   "score": 63
   },
   {
    "id": "reinodecartas",
@@ -596,7 +596,7 @@
    "city": "",
    "reliability": 80,
    "price_index": 1.304,
-   "matched": 191,
+   "matched": 190,
    "products": 1054,
    "score": 58
   },
@@ -655,8 +655,8 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.433,
-   "matched": 193,
+   "price_index": 1.449,
+   "matched": 192,
    "products": 615,
    "score": 53
   },
@@ -675,7 +675,7 @@
    "country": "PT",
    "city": "",
    "reliability": 76,
-   "price_index": 1.424,
+   "price_index": 1.427,
    "matched": 176,
    "products": 419,
    "score": 46
