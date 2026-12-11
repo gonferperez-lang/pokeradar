@@ -16,7 +16,7 @@
    "city": "",
    "reliability": 98,
    "price_index": 1.003,
-   "matched": 227,
+   "matched": 226,
    "products": 863,
    "score": 99
   },
@@ -276,7 +276,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.03,
-   "matched": 191,
+   "matched": 192,
    "products": 776,
    "score": 87
   },
@@ -315,8 +315,8 @@
    "country": "ES",
    "city": "",
    "reliability": 84,
-   "price_index": 1.204,
-   "matched": 3,
+   "price_index": null,
+   "matched": 2,
    "products": 21,
    "score": 84
   },
@@ -416,7 +416,7 @@
    "city": "Salou (Tarragona)",
    "reliability": 86,
    "price_index": 1.141,
-   "matched": 254,
+   "matched": 255,
    "products": 1665,
    "score": 78
   },
@@ -495,10 +495,10 @@
    "country": "FR",
    "city": "",
    "reliability": 84,
-   "price_index": 1.167,
-   "matched": 81,
+   "price_index": 1.157,
+   "matched": 82,
    "products": 906,
-   "score": 74
+   "score": 75
   },
   {
    "id": "universecards",
@@ -556,7 +556,7 @@
    "city": "",
    "reliability": 68,
    "price_index": 1.18,
-   "matched": 91,
+   "matched": 90,
    "products": 172,
    "score": 63
   },
@@ -581,26 +581,6 @@
    "score": 62
   },
   {
-   "id": "godofcards",
-   "name": "God of Cards",
-   "url": "https://godofcards.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1370,
-    "url": "https://es.trustpilot.com/review/godofcards.com"
-   },
-   "country": "DE",
-   "city": "",
-   "reliability": 96,
-   "price_index": 1.387,
-   "matched": 56,
-   "products": 300,
-   "score": 59
-  },
-  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -616,8 +596,28 @@
    "city": "",
    "reliability": 80,
    "price_index": 1.304,
-   "matched": 192,
+   "matched": 191,
    "products": 1053,
+   "score": 58
+  },
+  {
+   "id": "godofcards",
+   "name": "God of Cards",
+   "url": "https://godofcards.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1370,
+    "url": "https://es.trustpilot.com/review/godofcards.com"
+   },
+   "country": "DE",
+   "city": "",
+   "reliability": 96,
+   "price_index": 1.4,
+   "matched": 55,
+   "products": 300,
    "score": 58
   },
   {
@@ -636,7 +636,7 @@
    "city": "",
    "reliability": 87,
    "price_index": 1.352,
-   "matched": 20,
+   "matched": 21,
    "products": 457,
    "score": 57
   },
@@ -655,8 +655,8 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.439,
-   "matched": 194,
+   "price_index": 1.438,
+   "matched": 193,
    "products": 614,
    "score": 53
   },
