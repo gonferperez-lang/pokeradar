@@ -96,7 +96,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 11,
+   "matched": 12,
    "products": 199,
    "score": 93
   },
@@ -195,8 +195,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.028,
-   "matched": 193,
+   "price_index": 1.029,
+   "matched": 192,
    "products": 776,
    "score": 88
   },
@@ -256,7 +256,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.081,
-   "matched": 253,
+   "matched": 254,
    "products": 710,
    "score": 87
   },
@@ -335,8 +335,8 @@
    "country": "ES",
    "city": "",
    "reliability": 84,
-   "price_index": null,
-   "matched": 2,
+   "price_index": 1.204,
+   "matched": 3,
    "products": 21,
    "score": 84
   },
@@ -375,10 +375,10 @@
    "country": "FR",
    "city": "",
    "reliability": 96,
-   "price_index": 1.174,
-   "matched": 92,
+   "price_index": 1.166,
+   "matched": 93,
    "products": 940,
-   "score": 80
+   "score": 81
   },
   {
    "id": "pokestock",
@@ -436,7 +436,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.114,
-   "matched": 391,
+   "matched": 392,
    "products": 857,
    "score": 78
   },
@@ -535,10 +535,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.2,
+   "price_index": 1.247,
    "matched": 117,
    "products": 277,
-   "score": 69
+   "score": 64
   },
   {
    "id": "thepokeshop",
@@ -596,7 +596,7 @@
    "city": "",
    "reliability": 80,
    "price_index": 1.304,
-   "matched": 190,
+   "matched": 189,
    "products": 1050,
    "score": 58
   },
@@ -635,8 +635,8 @@
    "country": "FR",
    "city": "",
    "reliability": 87,
-   "price_index": 1.352,
-   "matched": 20,
+   "price_index": 1.351,
+   "matched": 21,
    "products": 457,
    "score": 57
   },
@@ -655,8 +655,8 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.436,
-   "matched": 192,
+   "price_index": 1.432,
+   "matched": 193,
    "products": 615,
    "score": 53
   },
@@ -675,9 +675,9 @@
    "country": "PT",
    "city": "",
    "reliability": 76,
-   "price_index": 1.442,
+   "price_index": 1.427,
    "matched": 174,
-   "products": 419,
+   "products": 418,
    "score": 46
   },
   {
@@ -5976,6 +5976,66 @@
    ]
   },
   {
+   "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
+   "saving": 204.99,
+   "offers": [
+    {
+     "store": "hikaru",
+     "id": "hikaru:9704948957517:53964564824397",
+     "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
+     "price": 379.9,
+     "available": true,
+     "url": "https://hikarudistribution.com/products/display-pokemon-151-sv2a-japonais?variant=53964564824397",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/display-pokemon-151-sv2A.png?v=1729122336"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:8626302583116",
+     "title": "Display Pokémon 151 SV2a – Japonais",
+     "price": 455.9,
+     "available": true,
+     "url": "https://www.poke-geek.fr/products/display-pokemon-151-sv2a-booster-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/display-pokemon-151-sv2a-japonais-414.webp?v=1774525208"
+    },
+    {
+     "store": "universecards",
+     "id": "universecards:15216850993482",
+     "title": "Display Pokémon Japonais – Pokémon 151 SV2a",
+     "price": 265.0,
+     "available": false,
+     "url": "https://universecards00.com/products/display-pokemon-151-sv2a",
+     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_8.png?v=1764545893"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:11394722922839",
+     "title": "Pokémon - SV2A 151 20er Display - JPN",
+     "price": 379.9,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-sv2a-151-20er-display-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_151_20er_Display_-_JPN_11685b28edf210ec.webp?v=1795018227"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831758045528",
+     "title": "Pokemon 151 Booster BOX [sv2a-JP]",
+     "price": 459.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-151-booster-box-sv2a-jap",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831758045528-ff2aef62607230f7b762cb7aa9d4297c5101d61a.jpg?v=1782435043"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:8658472665411:53406859460931",
+     "title": "Caja 20 Sobres Pokémon 151 sv2a – Japonés",
+     "price": 469.99,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/caja-pokemon-151?variant=53406859460931",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_151_Pokemon_Sin_Fondo_Pokemillon.png?v=1759863544"
+    }
+   ]
+  },
+  {
    "title": "Pokémon TCG: Team Rocket’s Moltres ex Ultra Premium Collection - Inglés",
    "saving": 121.95,
    "offers": [
@@ -6512,66 +6572,6 @@
      "available": false,
      "url": "https://todohits.com/products/etb-30-aniversario-pokemon-elite-trainer-box-pokemon-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_30_Aniversario_Pokemon_Elite_Trainer_Box_POKEMON_Espa_ol.png?v=1787744192"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon: 30th Celebration Espeon Ex Deck",
-   "saving": 35.0,
-   "offers": [
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:11002598818125",
-     "title": "Pokémon: 30th Celebration Espeon Ex Deck",
-     "price": 29.9,
-     "available": true,
-     "url": "https://templarsarena.com/products/pokemon-30th-celebration-espeon-ex-deck",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/30th-celebration-espeon-ex-battle-deck-4553299_1.webp?v=1793380182"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:12537147982088",
-     "title": "Pokémon TCG: Battle Deck 30th Celebration Espeon ex - Inglés",
-     "price": 39.9,
-     "available": true,
-     "url": "https://kadoplay.com/products/pokemon-tcg-battle-deck-30th-celebration-espeon-ex-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-battle-deck-30th-celebration-espeon-ex-ingles.png?v=1796643045"
-    },
-    {
-     "store": "otakura",
-     "id": "otakura:16101103403342",
-     "title": "30th Celebration: Battle Deck Espeon ex / Umbreon ex - Pokémon TCG (ENG)",
-     "price": 64.9,
-     "available": true,
-     "url": "https://otakura.com/products/30th-celebration-battle-deck-espeon-umbreon-pokemon-tcg-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/30th-celebration-battle-deck-espeon-umbreon-bundle-eng.webp?v=1794508386"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16704427131229:66485380350301",
-     "title": "BATTLE DECK - 30TH CELEBRATION [EN] – ESPEON EX",
-     "price": 34.15,
-     "available": false,
-     "url": "https://unsobremas.com/products/battle-deck-celebration-30º-en?variant=66485380350301",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/battledeck30e.webp?v=1793781126"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:16454653739353",
-     "title": "Pokémon 30th Celebration Battle Deck EX",
-     "price": 49.95,
-     "available": false,
-     "url": "https://beamcardshop.com/products/30th-celebration-battle-deck-ex",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/EspeonenUmbreonnaastelkaar.png?v=1792679310"
-    },
-    {
-     "store": "universetcg",
-     "id": "universetcg:11463765262677:55786861298005",
-     "title": "Pokémon TCG: 30th Celebration Battle Deck – Umbreon ex (Zeraora) / English",
-     "price": 60.0,
-     "available": false,
-     "url": "https://www.universetcg.com/products/pokemon-tcg-30th-anniversary-battle-deck-spanish?variant=55786861298005",
-     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/f11463765262677_1.jpg?v=1794575430"
     }
    ]
   },
