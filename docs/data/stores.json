@@ -16,7 +16,7 @@
    "city": "",
    "reliability": 98,
    "price_index": 1.003,
-   "matched": 226,
+   "matched": 227,
    "products": 863,
    "score": 99
   },
@@ -276,7 +276,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.081,
-   "matched": 253,
+   "matched": 254,
    "products": 710,
    "score": 87
   },
@@ -341,6 +341,26 @@
    "score": 84
   },
   {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "reliability": 96,
+   "price_index": 1.155,
+   "matched": 94,
+   "products": 917,
+   "score": 82
+  },
+  {
    "id": "cartadia",
    "name": "Cartadia",
    "url": "https://cartadia.com",
@@ -358,26 +378,6 @@
    "price_index": 1.056,
    "matched": 30,
    "products": 41,
-   "score": 81
-  },
-  {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "reliability": 96,
-   "price_index": 1.166,
-   "matched": 93,
-   "products": 917,
    "score": 81
   },
   {
@@ -436,7 +436,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.114,
-   "matched": 392,
+   "matched": 393,
    "products": 858,
    "score": 78
   },
@@ -556,7 +556,7 @@
    "city": "",
    "reliability": 68,
    "price_index": 1.18,
-   "matched": 90,
+   "matched": 91,
    "products": 172,
    "score": 63
   },
@@ -596,7 +596,7 @@
    "city": "",
    "reliability": 80,
    "price_index": 1.304,
-   "matched": 192,
+   "matched": 193,
    "products": 1053,
    "score": 58
   },
@@ -635,8 +635,8 @@
    "country": "FR",
    "city": "",
    "reliability": 87,
-   "price_index": 1.352,
-   "matched": 20,
+   "price_index": 1.351,
+   "matched": 21,
    "products": 457,
    "score": 57
   },
@@ -655,8 +655,8 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.433,
-   "matched": 193,
+   "price_index": 1.439,
+   "matched": 192,
    "products": 615,
    "score": 53
   },
@@ -675,7 +675,7 @@
    "country": "PT",
    "city": "",
    "reliability": 76,
-   "price_index": 1.424,
+   "price_index": 1.427,
    "matched": 176,
    "products": 419,
    "score": 46
@@ -695,8 +695,8 @@
    "country": "ES",
    "city": "Mollet del Vallès",
    "reliability": 50,
-   "price_index": 1.48,
-   "matched": 26,
+   "price_index": 1.501,
+   "matched": 27,
    "products": 111,
    "score": 30
   },
@@ -5985,6 +5985,66 @@
    ]
   },
   {
+   "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
+   "saving": 204.99,
+   "offers": [
+    {
+     "store": "hikaru",
+     "id": "hikaru:9704948957517:53964564824397",
+     "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
+     "price": 379.9,
+     "available": true,
+     "url": "https://hikarudistribution.com/products/display-pokemon-151-sv2a-japonais?variant=53964564824397",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/display-pokemon-151-sv2A.png?v=1729122336"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:8626302583116",
+     "title": "Display Pokémon 151 SV2a – Japonais",
+     "price": 455.9,
+     "available": true,
+     "url": "https://www.poke-geek.fr/products/display-pokemon-151-sv2a-booster-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/display-pokemon-151-sv2a-japonais-414.webp?v=1774525208"
+    },
+    {
+     "store": "universecards",
+     "id": "universecards:15216850993482",
+     "title": "Display Pokémon Japonais – Pokémon 151 SV2a",
+     "price": 265.0,
+     "available": false,
+     "url": "https://universecards00.com/products/display-pokemon-151-sv2a",
+     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_8.png?v=1764545893"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:11394722922839",
+     "title": "Pokémon - SV2A 151 20er Display - JPN",
+     "price": 379.9,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-sv2a-151-20er-display-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_151_20er_Display_-_JPN_11685b28edf210ec.webp?v=1795018227"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831758045528",
+     "title": "Pokemon 151 Booster BOX [sv2a-JP]",
+     "price": 459.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-151-booster-box-sv2a-jap",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831758045528-ff2aef62607230f7b762cb7aa9d4297c5101d61a.jpg?v=1782435043"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:8658472665411:53406859460931",
+     "title": "Caja 20 Sobres Pokémon 151 sv2a – Japonés",
+     "price": 469.99,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/caja-pokemon-151?variant=53406859460931",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_151_Pokemon_Sin_Fondo_Pokemillon.png?v=1759863544"
+    }
+   ]
+  },
+  {
    "title": "Pokémon TCG: Team Rocket’s Moltres ex Ultra Premium Collection - Inglés",
    "saving": 121.95,
    "offers": [
@@ -6635,12 +6695,12 @@
     },
     {
      "store": "universetcg",
-     "id": "universetcg:11463765262677:55616479101269",
-     "title": "Pokémon TCG: 30th Celebration Battle Deck – Espeon ex (Victini) / English",
+     "id": "universetcg:11463765262677:55786861298005",
+     "title": "Pokémon TCG: 30th Celebration Battle Deck – Umbreon ex (Zeraora) / English",
      "price": 60.0,
      "available": false,
-     "url": "https://www.universetcg.com/products/pokemon-tcg-30th-anniversary-battle-deck-spanish?variant=55616479101269",
-     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/f11463765262677_0.jpg?v=1794575425"
+     "url": "https://www.universetcg.com/products/pokemon-tcg-30th-anniversary-battle-deck-spanish?variant=55786861298005",
+     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/f11463765262677_1.jpg?v=1794575430"
     }
    ]
   },
@@ -6701,66 +6761,6 @@
      "available": false,
      "url": "https://www.tigercards.es/products/booster-box-inferno-x-coreano-caja-sellada-30-sobres-pokemon-tcg-copia",
      "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/etb-pokemon-chaos-rising-ingles-tiger-cards_15.png?v=1787571405"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon TCG: Gem Pack Vol.4 Booster Box (Chinese Exclusive)",
-   "saving": 30.1,
-   "offers": [
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10545035182413",
-     "title": "Pokémon TCG: Gem Pack Vol.4 Booster Box (Chinese Exclusive)",
-     "price": 44.9,
-     "available": true,
-     "url": "https://templarsarena.com/products/pokemon-tcg-gem-pack-vol-4-booster-box-chinese-exclusive",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Pokemon-Gem-Pack-4-Booster-Box-Chinese-TCG.webp?v=1771448899"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10672341516625",
-     "title": "Booster Box Gem Pack Vol. 4 [CBB4C] | POKÉMON | Chino",
-     "price": 54.99,
-     "available": true,
-     "url": "https://todohits.com/products/booster-box-gem-pack-vol-4-cbb3c-pokemon-chino",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Gem_Pack_Vol._4_CBB4C_POKEMON_Chino.png?v=1772544682"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10753294074199",
-     "title": "Pokémon - Gem Pack Vol. 4 Booster Box - CHN",
-     "price": 29.85,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-4-booster-box-chinesisch-sammler-edition",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Gem_Pack_Vol_4_Booster_Box_-_CHN_e14c378653f8f419_0b6296a1-2650-46f6-b9e8-b69a81b30d2b.webp?v=1792069925"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15289583731011",
-     "title": "Pokémon Gem Pack Vol.4 Booster Box CHN",
-     "price": 39.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-gem-pack-vol-4-booster-box-chn",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/Pokemon-Gem-Pack-4-Booster-Box-Chinese-TCG.webp?v=1773773453"
-    },
-    {
-     "store": "elduelista",
-     "id": "elduelista:15725933592907",
-     "title": "Pokémon Gem Pack Vol. 4 Booster Box [CBB4C]",
-     "price": 40.0,
-     "available": false,
-     "url": "https://www.elduelista.com/products/cbb4c-gem-pack-vol-4-booster-box-gem-pack-vol-4-866295",
-     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/sin-fondo-original-15725933592907.webp?v=1796328280"
-    },
-    {
-     "store": "godofcards",
-     "id": "godofcards:10907717173515",
-     "title": "Pokemon Gem Pack Vol. 4 (CBB4C) 18er Display S-Chinesisch",
-     "price": 59.95,
-     "available": false,
-     "url": "https://godofcards.com/products/pokemon-gem-pack-vol-4-cbb4c-18er-display-s-chinesisch",
-     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/pokemon-gem-pack-vol-4-cbb4c-18er-display-s-chinesisch.jpg?v=1773290451"
     }
    ]
   }
