@@ -16,7 +16,7 @@
    "city": "",
    "reliability": 98,
    "price_index": 1.003,
-   "matched": 227,
+   "matched": 226,
    "products": 863,
    "score": 99
   },
@@ -96,7 +96,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 12,
+   "matched": 11,
    "products": 199,
    "score": 93
   },
@@ -275,8 +275,8 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.082,
-   "matched": 255,
+   "price_index": 1.081,
+   "matched": 253,
    "products": 710,
    "score": 87
   },
@@ -341,6 +341,26 @@
    "score": 84
   },
   {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "reliability": 96,
+   "price_index": 1.155,
+   "matched": 94,
+   "products": 917,
+   "score": 82
+  },
+  {
    "id": "cartadia",
    "name": "Cartadia",
    "url": "https://cartadia.com",
@@ -358,26 +378,6 @@
    "price_index": 1.056,
    "matched": 30,
    "products": 41,
-   "score": 81
-  },
-  {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "reliability": 96,
-   "price_index": 1.166,
-   "matched": 93,
-   "products": 917,
    "score": 81
   },
   {
@@ -416,7 +416,7 @@
    "city": "Salou (Tarragona)",
    "reliability": 86,
    "price_index": 1.141,
-   "matched": 254,
+   "matched": 253,
    "products": 1666,
    "score": 78
   },
@@ -555,10 +555,10 @@
    "country": "ES",
    "city": "",
    "reliability": 68,
-   "price_index": 1.167,
-   "matched": 89,
+   "price_index": 1.18,
+   "matched": 90,
    "products": 172,
-   "score": 64
+   "score": 63
   },
   {
    "id": "reinodecartas",
@@ -596,7 +596,7 @@
    "city": "",
    "reliability": 80,
    "price_index": 1.304,
-   "matched": 191,
+   "matched": 190,
    "products": 1052,
    "score": 58
   },
@@ -635,8 +635,8 @@
    "country": "FR",
    "city": "",
    "reliability": 87,
-   "price_index": 1.352,
-   "matched": 20,
+   "price_index": 1.351,
+   "matched": 21,
    "products": 457,
    "score": 57
   },
@@ -655,8 +655,8 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.439,
-   "matched": 192,
+   "price_index": 1.433,
+   "matched": 193,
    "products": 614,
    "score": 53
   },
@@ -675,7 +675,7 @@
    "country": "PT",
    "city": "",
    "reliability": 76,
-   "price_index": 1.427,
+   "price_index": 1.424,
    "matched": 176,
    "products": 418,
    "score": 46
