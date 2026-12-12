@@ -55,8 +55,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.001,
-   "matched": 18,
+   "price_index": 1.0,
+   "matched": 19,
    "products": 189,
    "score": 96
   },
@@ -201,26 +201,6 @@
    "score": 89
   },
   {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
-   },
-   "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.029,
-   "matched": 192,
-   "products": 776,
-   "score": 88
-  },
-  {
    "id": "pokewoke",
    "name": "Pokewoke",
    "url": "https://pokewoke.store",
@@ -275,9 +255,29 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.081,
-   "matched": 253,
+   "price_index": 1.082,
+   "matched": 254,
    "products": 710,
+   "score": 87
+  },
+  {
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
+   },
+   "country": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.03,
+   "matched": 191,
+   "products": 776,
    "score": 87
   },
   {
@@ -321,26 +321,6 @@
    "score": 85
   },
   {
-   "id": "unsobremas",
-   "name": "UNSOBREMAS",
-   "url": "https://unsobremas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 122,
-    "url": "https://es.trustpilot.com/review/unsobremas.com"
-   },
-   "country": "ES",
-   "city": "Barcelona",
-   "reliability": 82,
-   "price_index": 1.054,
-   "matched": 132,
-   "products": 277,
-   "score": 84
-  },
-  {
    "id": "flashstore",
    "name": "Flash Store",
    "url": "https://flashstore.es",
@@ -359,6 +339,26 @@
    "matched": 2,
    "products": 17,
    "score": 84
+  },
+  {
+   "id": "unsobremas",
+   "name": "UNSOBREMAS",
+   "url": "https://unsobremas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 122,
+    "url": "https://es.trustpilot.com/review/unsobremas.com"
+   },
+   "country": "ES",
+   "city": "Barcelona",
+   "reliability": 82,
+   "price_index": 1.058,
+   "matched": 132,
+   "products": 277,
+   "score": 83
   },
   {
    "id": "hikaru",
@@ -416,7 +416,7 @@
    "city": "Salou (Tarragona)",
    "reliability": 86,
    "price_index": 1.141,
-   "matched": 255,
+   "matched": 254,
    "products": 1666,
    "score": 78
   },
@@ -436,7 +436,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.114,
-   "matched": 392,
+   "matched": 393,
    "products": 858,
    "score": 78
   },
@@ -456,8 +456,8 @@
    "city": "Cádiz",
    "reliability": 77,
    "price_index": 1.101,
-   "matched": 26,
-   "products": 67,
+   "matched": 28,
+   "products": 71,
    "score": 76
   },
   {
@@ -535,10 +535,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.247,
+   "price_index": 1.225,
    "matched": 117,
    "products": 277,
-   "score": 64
+   "score": 66
   },
   {
    "id": "thepokeshop",
@@ -596,7 +596,7 @@
    "city": "",
    "reliability": 80,
    "price_index": 1.304,
-   "matched": 189,
+   "matched": 193,
    "products": 1052,
    "score": 58
   },
@@ -655,7 +655,7 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.433,
+   "price_index": 1.438,
    "matched": 193,
    "products": 614,
    "score": 53
@@ -4605,16 +4605,16 @@
    ]
   },
   {
-   "title": "Caja de 36 Sobres Evoluciones en Paldea (ESP) – CAJA",
+   "title": "Caja de 36 Sobres Evoluciones en Paldea (ESP)",
    "saving": 50.1,
    "offers": [
     {
      "store": "elbazartcg",
-     "id": "elbazartcg:15968351486300:60285705584988",
-     "title": "Caja de 36 Sobres Evoluciones en Paldea (ESP) – CAJA",
+     "id": "elbazartcg:15968351486300",
+     "title": "Caja de 36 Sobres Evoluciones en Paldea (ESP)",
      "price": 199.99,
      "available": true,
-     "url": "https://elbazartcg.com/products/caja-de-36-sobres-evoluciones-en-paldea-esp?variant=60285705584988",
+     "url": "https://elbazartcg.com/products/caja-de-36-sobres-evoluciones-en-paldea-esp",
      "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/paldeacajaesp.png?v=1794329982"
     },
     {
@@ -5916,13 +5916,13 @@
    ]
   },
   {
-   "title": "Sobre Rivales Predestinados",
+   "title": "Sobre Rivales Predestinados (ESP)",
    "saving": 0.91,
    "offers": [
     {
      "store": "elbazartcg",
      "id": "elbazartcg:15020527944028",
-     "title": "Sobre Rivales Predestinados",
+     "title": "Sobre Rivales Predestinados (ESP)",
      "price": 5.59,
      "available": true,
      "url": "https://elbazartcg.com/products/sobre-rivales-predestinados",
@@ -5981,6 +5981,66 @@
      "available": false,
      "url": "https://kadoplay.com/products/pokemon-tcg-rivales-predestinados-sleeved-booster-pack-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-rivales-predestinados-sleeved-booster-pack-espanol.png?v=1768865261"
+    }
+   ]
+  },
+  {
+   "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
+   "saving": 204.99,
+   "offers": [
+    {
+     "store": "hikaru",
+     "id": "hikaru:9704948957517:53964564824397",
+     "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
+     "price": 379.9,
+     "available": true,
+     "url": "https://hikarudistribution.com/products/display-pokemon-151-sv2a-japonais?variant=53964564824397",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/display-pokemon-151-sv2A.png?v=1729122336"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:8626302583116",
+     "title": "Display Pokémon 151 SV2a – Japonais",
+     "price": 455.9,
+     "available": true,
+     "url": "https://www.poke-geek.fr/products/display-pokemon-151-sv2a-booster-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/display-pokemon-151-sv2a-japonais-414.webp?v=1774525208"
+    },
+    {
+     "store": "universecards",
+     "id": "universecards:15216850993482",
+     "title": "Display Pokémon Japonais – Pokémon 151 SV2a",
+     "price": 265.0,
+     "available": false,
+     "url": "https://universecards00.com/products/display-pokemon-151-sv2a",
+     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_8.png?v=1764545893"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:11394722922839",
+     "title": "Pokémon - SV2A 151 20er Display - JPN",
+     "price": 379.9,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-sv2a-151-20er-display-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_151_20er_Display_-_JPN_11685b28edf210ec.webp?v=1795018227"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831758045528",
+     "title": "Pokemon 151 Booster BOX [sv2a-JP]",
+     "price": 459.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-151-booster-box-sv2a-jap",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831758045528-ff2aef62607230f7b762cb7aa9d4297c5101d61a.jpg?v=1782435043"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:8658472665411:53406859460931",
+     "title": "Caja 20 Sobres Pokémon 151 sv2a – Japonés",
+     "price": 469.99,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/caja-pokemon-151?variant=53406859460931",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_151_Pokemon_Sin_Fondo_Pokemillon.png?v=1759863544"
     }
    ]
   },
@@ -6701,66 +6761,6 @@
      "available": false,
      "url": "https://templarsarena.com/products/pokemon-ex-box-mega-kangaskhan-ex-english",
      "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Gamenerdzimage7457__03382.png?v=1770231551"
-    }
-   ]
-  },
-  {
-   "title": "Booster Box Pitch Black - Inglés",
-   "saving": 30.0,
-   "offers": [
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:12557634273544",
-     "title": "Booster Box Pitch Black - Inglés",
-     "price": 199.95,
-     "available": true,
-     "url": "https://latiendadelascartas.com/products/booster-box-pitch-black-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pitch-black-booster-box-ingles-pokemon.webp?v=1796511850"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:12113350361352",
-     "title": "Pokémon TCG Pitch Black - Booster Box - Inglés",
-     "price": 219.9,
-     "available": true,
-     "url": "https://kadoplay.com/products/pokemon-tcg-pitch-black-booster-box-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-pitch-black-booster-box-ingles.png?v=1784474430"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15873293910360",
-     "title": "Pokemon Pitch Black Booster Box",
-     "price": 219.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pitch-black-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15873293910360-68b51df8139c5b505ddabf027fc43c15b320b3c1.webp?v=1788023851"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16395063755101",
-     "title": "BOOSTER BOX - PITCH BLACK [EN]",
-     "price": 209.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-box-oscuridad-absoluta-en",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/PITCHBOX.webp?v=1784198473"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10945534493009",
-     "title": "Booster Box Pitch Black | POKÉMON | Inglés",
-     "price": 224.99,
-     "available": false,
-     "url": "https://todohits.com/products/reserva-booster-box-pitch-black-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Pitch_Black_POKEMON_Ingles.webp?v=1784120644"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15873973387608",
-     "title": "Caja de 36 Sobres de Pitch Black - Ingles",
-     "price": 229.95,
-     "available": false,
-     "url": "https://cardzone.es/products/caja-de-36-sobres-de-pitch-black-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-box-caja-de-36-sobres-pitch-black-cartas-pokemon-tcg-cardzone.png?v=1784022807"
     }
    ]
   }
