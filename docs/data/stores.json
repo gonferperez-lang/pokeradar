@@ -55,8 +55,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.0,
-   "matched": 19,
+   "price_index": 1.002,
+   "matched": 16,
    "products": 189,
    "score": 96
   },
@@ -96,7 +96,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 12,
+   "matched": 11,
    "products": 199,
    "score": 93
   },
@@ -201,6 +201,26 @@
    "score": 89
   },
   {
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
+   },
+   "country": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.029,
+   "matched": 192,
+   "products": 776,
+   "score": 88
+  },
+  {
    "id": "pokewoke",
    "name": "Pokewoke",
    "url": "https://pokewoke.store",
@@ -255,29 +275,9 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.082,
-   "matched": 256,
+   "price_index": 1.081,
+   "matched": 254,
    "products": 710,
-   "score": 87
-  },
-  {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
-   },
-   "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.03,
-   "matched": 192,
-   "products": 776,
    "score": 87
   },
   {
@@ -321,6 +321,26 @@
    "score": 85
   },
   {
+   "id": "unsobremas",
+   "name": "UNSOBREMAS",
+   "url": "https://unsobremas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 122,
+    "url": "https://es.trustpilot.com/review/unsobremas.com"
+   },
+   "country": "ES",
+   "city": "Barcelona",
+   "reliability": 82,
+   "price_index": 1.054,
+   "matched": 132,
+   "products": 277,
+   "score": 84
+  },
+  {
    "id": "flashstore",
    "name": "Flash Store",
    "url": "https://flashstore.es",
@@ -341,26 +361,6 @@
    "score": 84
   },
   {
-   "id": "unsobremas",
-   "name": "UNSOBREMAS",
-   "url": "https://unsobremas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 122,
-    "url": "https://es.trustpilot.com/review/unsobremas.com"
-   },
-   "country": "ES",
-   "city": "Barcelona",
-   "reliability": 82,
-   "price_index": 1.058,
-   "matched": 132,
-   "products": 277,
-   "score": 83
-  },
-  {
    "id": "hikaru",
    "name": "Hikaru Distribution",
    "url": "https://hikarudistribution.com",
@@ -375,10 +375,10 @@
    "country": "FR",
    "city": "",
    "reliability": 96,
-   "price_index": 1.166,
-   "matched": 93,
+   "price_index": 1.155,
+   "matched": 94,
    "products": 917,
-   "score": 81
+   "score": 82
   },
   {
    "id": "pokestock",
@@ -415,8 +415,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.141,
-   "matched": 254,
+   "price_index": 1.14,
+   "matched": 258,
    "products": 1666,
    "score": 78
   },
@@ -535,10 +535,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.225,
+   "price_index": 1.247,
    "matched": 117,
    "products": 277,
-   "score": 66
+   "score": 64
   },
   {
    "id": "thepokeshop",
@@ -555,10 +555,10 @@
    "country": "ES",
    "city": "",
    "reliability": 68,
-   "price_index": 1.167,
-   "matched": 89,
+   "price_index": 1.18,
+   "matched": 91,
    "products": 172,
-   "score": 64
+   "score": 63
   },
   {
    "id": "reinodecartas",
@@ -596,7 +596,7 @@
    "city": "",
    "reliability": 80,
    "price_index": 1.304,
-   "matched": 191,
+   "matched": 189,
    "products": 1052,
    "score": 58
   },
@@ -635,8 +635,8 @@
    "country": "FR",
    "city": "",
    "reliability": 87,
-   "price_index": 1.352,
-   "matched": 20,
+   "price_index": 1.351,
+   "matched": 21,
    "products": 457,
    "score": 57
   },
@@ -655,7 +655,7 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.438,
+   "price_index": 1.433,
    "matched": 193,
    "products": 614,
    "score": 53
@@ -6585,66 +6585,6 @@
    ]
   },
   {
-   "title": "Pokémon: 30th Celebration Espeon Ex Deck",
-   "saving": 35.0,
-   "offers": [
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:11002598818125",
-     "title": "Pokémon: 30th Celebration Espeon Ex Deck",
-     "price": 29.9,
-     "available": true,
-     "url": "https://templarsarena.com/products/pokemon-30th-celebration-espeon-ex-deck",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/30th-celebration-espeon-ex-battle-deck-4553299_1.webp?v=1793380182"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:12537147982088",
-     "title": "Pokémon TCG: Battle Deck 30th Celebration Espeon ex - Inglés",
-     "price": 39.9,
-     "available": true,
-     "url": "https://kadoplay.com/products/pokemon-tcg-battle-deck-30th-celebration-espeon-ex-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-battle-deck-30th-celebration-espeon-ex-ingles.png?v=1796643045"
-    },
-    {
-     "store": "otakura",
-     "id": "otakura:16101103403342",
-     "title": "30th Celebration: Battle Deck Espeon ex / Umbreon ex - Pokémon TCG (ENG)",
-     "price": 64.9,
-     "available": true,
-     "url": "https://otakura.com/products/30th-celebration-battle-deck-espeon-umbreon-pokemon-tcg-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/30th-celebration-battle-deck-espeon-umbreon-bundle-eng.webp?v=1794508386"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16704427131229:66485380350301",
-     "title": "BATTLE DECK - 30TH CELEBRATION [EN] – ESPEON EX",
-     "price": 34.15,
-     "available": false,
-     "url": "https://unsobremas.com/products/battle-deck-celebration-30º-en?variant=66485380350301",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/battledeck30e.webp?v=1793781126"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:16454653739353",
-     "title": "Pokémon 30th Celebration Battle Deck EX",
-     "price": 49.95,
-     "available": false,
-     "url": "https://beamcardshop.com/products/30th-celebration-battle-deck-ex",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/EspeonenUmbreonnaastelkaar.png?v=1792679310"
-    },
-    {
-     "store": "universetcg",
-     "id": "universetcg:11463765262677:55786861298005",
-     "title": "Pokémon TCG: 30th Celebration Battle Deck – Umbreon ex (Zeraora) / English",
-     "price": 60.0,
-     "available": false,
-     "url": "https://www.universetcg.com/products/pokemon-tcg-30th-anniversary-battle-deck-spanish?variant=55786861298005",
-     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/f11463765262677_1.jpg?v=1794575430"
-    }
-   ]
-  },
-  {
    "title": "Pokémon Inferno X MEGA M2 | Caja de Sobres (Coreano)",
    "saving": 33.04,
    "offers": [
@@ -6761,6 +6701,66 @@
      "available": false,
      "url": "https://godofcards.com/products/pokemon-gem-pack-vol-4-cbb4c-18er-display-s-chinesisch",
      "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/pokemon-gem-pack-vol-4-cbb4c-18er-display-s-chinesisch.jpg?v=1773290451"
+    }
+   ]
+  },
+  {
+   "title": "Pokemon TCG Mega Kangaskhan ex Box",
+   "saving": 30.1,
+   "offers": [
+    {
+     "store": "bescards",
+     "id": "bescards:15831801332056",
+     "title": "Pokemon TCG Mega Kangaskhan ex Box",
+     "price": 43.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-p-en-mega-kangaskhan-ex-box-inglese-box-set-e-collezione",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831801332056-738a1f9316abcfb10a254f0a4b2b27b80b4c914e.jpg?v=1782437326"
+    },
+    {
+     "store": "otakura",
+     "id": "otakura:10831515091278",
+     "title": "Mega Kangaskhan-ex Box (ENG)",
+     "price": 24.9,
+     "available": false,
+     "url": "https://otakura.com/products/mega-kangaskhan-ex-box-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/MegaKangaskhan-exBoxENG.webp?v=1763397883"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:15182780825923",
+     "title": "Pokémon Mega Kangaskhan ex Box",
+     "price": 29.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-mega-kangaskhan-ex-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-mega-kangaskhan-ex-box.png?v=1762941010"
+    },
+    {
+     "store": "beamcardshop",
+     "id": "beamcardshop:15906792571225",
+     "title": "Pokémon Mega Evolution - Mega Kangaskhan ex Box",
+     "price": 34.99,
+     "available": false,
+     "url": "https://beamcardshop.com/products/pokemon-mega-evolution-phantasmal-flames-mega-kangaskhan-ex-box",
+     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/kangaskan2.png?v=1763887639"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15105723433283:53647029207363",
+     "title": "Mega Kangaskhan ex Box – Inglés",
+     "price": 39.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/mega-kangaskhan-ex-box?variant=53647029207363",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Mega_Kangaskhan_ex_Box_Sin_fondo_Pokemillon.png?v=1759413723"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10332537585997",
+     "title": "Pokemon ex Box: Mega Kangaskhan ex - English",
+     "price": 55.0,
+     "available": false,
+     "url": "https://templarsarena.com/products/pokemon-ex-box-mega-kangaskhan-ex-english",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Gamenerdzimage7457__03382.png?v=1770231551"
     }
    ]
   }
