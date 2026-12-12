@@ -55,8 +55,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.002,
-   "matched": 16,
+   "price_index": 1.0,
+   "matched": 19,
    "products": 189,
    "score": 96
   },
@@ -96,7 +96,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 11,
+   "matched": 12,
    "products": 199,
    "score": 93
   },
@@ -201,6 +201,26 @@
    "score": 89
   },
   {
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
+   },
+   "country": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.029,
+   "matched": 192,
+   "products": 776,
+   "score": 88
+  },
+  {
    "id": "pokewoke",
    "name": "Pokewoke",
    "url": "https://pokewoke.store",
@@ -256,28 +276,8 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 254,
+   "matched": 255,
    "products": 710,
-   "score": 87
-  },
-  {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
-   },
-   "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.03,
-   "matched": 192,
-   "products": 776,
    "score": 87
   },
   {
@@ -301,6 +301,26 @@
    "score": 85
   },
   {
+   "id": "unsobremas",
+   "name": "UNSOBREMAS",
+   "url": "https://unsobremas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 122,
+    "url": "https://es.trustpilot.com/review/unsobremas.com"
+   },
+   "country": "ES",
+   "city": "Barcelona",
+   "reliability": 82,
+   "price_index": 1.054,
+   "matched": 132,
+   "products": 277,
+   "score": 84
+  },
+  {
    "id": "flashstore",
    "name": "Flash Store",
    "url": "https://flashstore.es",
@@ -319,26 +339,6 @@
    "matched": 2,
    "products": 17,
    "score": 84
-  },
-  {
-   "id": "unsobremas",
-   "name": "UNSOBREMAS",
-   "url": "https://unsobremas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 122,
-    "url": "https://es.trustpilot.com/review/unsobremas.com"
-   },
-   "country": "ES",
-   "city": "Barcelona",
-   "reliability": 82,
-   "price_index": 1.058,
-   "matched": 132,
-   "products": 277,
-   "score": 83
   },
   {
    "id": "cartadia",
@@ -415,8 +415,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.14,
-   "matched": 256,
+   "price_index": 1.141,
+   "matched": 254,
    "products": 1666,
    "score": 78
   },
@@ -436,7 +436,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.114,
-   "matched": 393,
+   "matched": 392,
    "products": 858,
    "score": 78
   },
@@ -535,10 +535,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.225,
+   "price_index": 1.2,
    "matched": 117,
    "products": 277,
-   "score": 66
+   "score": 69
   },
   {
    "id": "thepokeshop",
@@ -555,10 +555,10 @@
    "country": "ES",
    "city": "",
    "reliability": 68,
-   "price_index": 1.18,
-   "matched": 91,
+   "price_index": 1.167,
+   "matched": 89,
    "products": 172,
-   "score": 63
+   "score": 64
   },
   {
    "id": "reinodecartas",
@@ -596,7 +596,7 @@
    "city": "",
    "reliability": 80,
    "price_index": 1.304,
-   "matched": 190,
+   "matched": 191,
    "products": 1052,
    "score": 58
   },
@@ -655,8 +655,8 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.438,
-   "matched": 193,
+   "price_index": 1.439,
+   "matched": 192,
    "products": 614,
    "score": 53
   },
@@ -675,7 +675,7 @@
    "country": "PT",
    "city": "",
    "reliability": 76,
-   "price_index": 1.424,
+   "price_index": 1.427,
    "matched": 176,
    "products": 418,
    "score": 46
@@ -6585,66 +6585,6 @@
    ]
   },
   {
-   "title": "Pokémon Inferno X MEGA M2 | Caja de Sobres (Coreano)",
-   "saving": 33.04,
-   "offers": [
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:4281",
-     "title": "Pokémon Inferno X MEGA M2 | Caja de Sobres (Coreano)",
-     "price": 75.99,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/pokemon-inferno-x-mega-m2-caja-de-sobres-coreano/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/04/S57ea1a65a13c4cf3b159d2a8f893aed17.jpg"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15210198729027",
-     "title": "Pokémon Inferno X Koreaans Booster Box",
-     "price": 79.99,
-     "available": true,
-     "url": "https://pokeca.nl/products/pokemon-inferno-x-koreaans-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/35862122672059777_1533710787_700x700_bdcdf278-b554-4e48-b08c-e683f0b6265a.webp?v=1765304380"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10493948428625",
-     "title": "Booster Box Inferno X | POKÉMON | Coreano",
-     "price": 87.99,
-     "available": true,
-     "url": "https://todohits.com/products/booster-box-inferno-x-pokemon-coreano",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booste_Box_InfernoX_POK_MON_Coreano.jpg?v=1776498573"
-    },
-    {
-     "store": "elduelista",
-     "id": "elduelista:15476106035531",
-     "title": "Pokémon Inferno X Booster Box [M2]",
-     "price": 54.95,
-     "available": false,
-     "url": "https://www.elduelista.com/products/inferno-x-booster-box-inferno-x-845910",
-     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/sin-fondo-original-15476106035531.webp?v=1796327302"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15097990152515:53622428696899",
-     "title": "Caja 30 Sobres Inferno X m2 – Coreano",
-     "price": 57.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-inferno-x?variant=53622428696899",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Ilustracion_sin_titulo_3aa8e084-ace3-43d4-91fa-a5720d749c21.png?v=1767181560"
-    },
-    {
-     "store": "tigercards",
-     "id": "tigercards:8662457876665",
-     "title": "Booster Box Inferno X M2 Coreano | Caja sellada 30 sobres Pokémon TCG",
-     "price": 69.95,
-     "available": false,
-     "url": "https://www.tigercards.es/products/booster-box-inferno-x-coreano-caja-sellada-30-sobres-pokemon-tcg-copia",
-     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/etb-pokemon-chaos-rising-ingles-tiger-cards_15.png?v=1787571405"
-    }
-   ]
-  },
-  {
    "title": "Pokémon TCG: Gem Pack Vol.4 Booster Box (Chinese Exclusive)",
    "saving": 30.1,
    "offers": [
@@ -6761,6 +6701,66 @@
      "available": false,
      "url": "https://templarsarena.com/products/pokemon-ex-box-mega-kangaskhan-ex-english",
      "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Gamenerdzimage7457__03382.png?v=1770231551"
+    }
+   ]
+  },
+  {
+   "title": "Booster Box Pitch Black - Inglés",
+   "saving": 30.0,
+   "offers": [
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:12557634273544",
+     "title": "Booster Box Pitch Black - Inglés",
+     "price": 199.95,
+     "available": true,
+     "url": "https://latiendadelascartas.com/products/booster-box-pitch-black-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pitch-black-booster-box-ingles-pokemon.webp?v=1796511850"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:12113350361352",
+     "title": "Pokémon TCG Pitch Black - Booster Box - Inglés",
+     "price": 219.9,
+     "available": true,
+     "url": "https://kadoplay.com/products/pokemon-tcg-pitch-black-booster-box-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-pitch-black-booster-box-ingles.png?v=1784474430"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15873293910360",
+     "title": "Pokemon Pitch Black Booster Box",
+     "price": 219.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pitch-black-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15873293910360-68b51df8139c5b505ddabf027fc43c15b320b3c1.webp?v=1788023851"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16395063755101",
+     "title": "BOOSTER BOX - PITCH BLACK [EN]",
+     "price": 209.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-box-oscuridad-absoluta-en",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/PITCHBOX.webp?v=1784198473"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10945534493009",
+     "title": "Booster Box Pitch Black | POKÉMON | Inglés",
+     "price": 224.99,
+     "available": false,
+     "url": "https://todohits.com/products/reserva-booster-box-pitch-black-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Pitch_Black_POKEMON_Ingles.webp?v=1784120644"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:15873973387608",
+     "title": "Caja de 36 Sobres de Pitch Black - Ingles",
+     "price": 229.95,
+     "available": false,
+     "url": "https://cardzone.es/products/caja-de-36-sobres-de-pitch-black-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-box-caja-de-36-sobres-pitch-black-cartas-pokemon-tcg-cardzone.png?v=1784022807"
     }
    ]
   }
