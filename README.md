@@ -14,7 +14,7 @@ Vigila las tiendas de **Pokémon TCG** más baratas y fiables, te enseña dónde
 
 ## ¿Qué tiendas vigila?
 
-**36 fuentes**: Amazon y Pokémon Center (principales), **18 tiendas especializadas en España**, **15 tiendas de la UE que envían a España** y noticias de lanzamientos.
+**42 fuentes**: Amazon y Pokémon Center (principales), **20 tiendas especializadas en España**, **19 tiendas de la UE que envían a España** y noticias de lanzamientos.
 
 Criterios para que una tienda entre (revisados en noviembre de 2026 sobre más de 170 tiendas de los directorios StockTCG y PokeOfertaTCG, y en diciembre de 2026 sobre otras 50):
 1. **Vende Pokémon TCG y envía a España.** En las tiendas Shopify se comprueba en la configuración pública de envíos de la propia tienda.
@@ -26,8 +26,8 @@ Criterios para que una tienda entre (revisados en noviembre de 2026 sobre más d
 
 | | Tiendas |
 |---|---|
-| 🇪🇸 **España** | Universe TCG · El Duelista · SunnyStore · Graciano Cards · Pokewoke · TodoHits · JJCOLLECTION · Kadoplay · Tiger Cards · El Bazar TCG · Reino de Cartas · CardZone · Pokemillon · UNSOBREMAS · La Tienda de las Cartas · Cartadia · Flash Store · The Poke Shop |
-| 🇪🇺 **UE** | BaruzCard 🇮🇹 · Beam Card Shop 🇳🇱 · Hikaru Distribution 🇫🇷 · Pikamon 🇳🇱 · Otakura 🇮🇹 · Dracau Games 🇫🇷 · Poke-Geek 🇫🇷 · Bescards 🇳🇱 · CardCosmos 🇩🇪 · Cardverse 🇮🇹 · Universe Cards 🇫🇷 · Templars Arena 🇵🇹 · God of Cards 🇩🇪 · Pokeca 🇳🇱 · Pokestock 🇳🇱 |
+| 🇪🇸 **España** | Universe TCG · El Duelista · SunnyStore · Graciano Cards · Pokewoke · TodoHits · JJCOLLECTION · Kadoplay · Tiger Cards · El Bazar TCG · Reino de Cartas · CardZone · Pokemillon · UNSOBREMAS · La Tienda de las Cartas · Cartadia · Flash Store · The Poke Shop · SuperCollectors · Asturcards |
+| 🇪🇺 **UE** | BaruzCard 🇮🇹 · Beam Card Shop 🇳🇱 · Hikaru Distribution 🇫🇷 · Pikamon 🇳🇱 · Otakura 🇮🇹 · Dracau Games 🇫🇷 · Poke-Geek 🇫🇷 · Bescards 🇳🇱 · CardCosmos 🇩🇪 · Cardverse 🇮🇹 · Universe Cards 🇫🇷 · Templars Arena 🇵🇹 · God of Cards 🇩🇪 · Pokeca 🇳🇱 · Pokestock 🇳🇱 · Nox Collectibles 🇮🇹 · Wolfcards 🇳🇱 · BatCards 🇮🇹 · King Cards 🇳🇱 |
 | ⭐ **Principales** | Amazon.es (API oficial, opcional) · Pokémon Center (vía noticias) |
 | 📰 **Noticias** | PokéBeach (portada): nuevas colecciones, cajas y preventas |
 
