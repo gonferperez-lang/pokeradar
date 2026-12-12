@@ -96,7 +96,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 12,
+   "matched": 11,
    "products": 199,
    "score": 93
   },
@@ -416,7 +416,7 @@
    "city": "Salou (Tarragona)",
    "reliability": 86,
    "price_index": 1.141,
-   "matched": 254,
+   "matched": 253,
    "products": 1666,
    "score": 78
   },
@@ -581,26 +581,6 @@
    "score": 62
   },
   {
-   "id": "godofcards",
-   "name": "God of Cards",
-   "url": "https://godofcards.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1370,
-    "url": "https://es.trustpilot.com/review/godofcards.com"
-   },
-   "country": "DE",
-   "city": "",
-   "reliability": 96,
-   "price_index": 1.387,
-   "matched": 56,
-   "products": 300,
-   "score": 59
-  },
-  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -616,8 +596,28 @@
    "city": "",
    "reliability": 80,
    "price_index": 1.304,
-   "matched": 192,
+   "matched": 191,
    "products": 1052,
+   "score": 58
+  },
+  {
+   "id": "godofcards",
+   "name": "God of Cards",
+   "url": "https://godofcards.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1370,
+    "url": "https://es.trustpilot.com/review/godofcards.com"
+   },
+   "country": "DE",
+   "city": "",
+   "reliability": 96,
+   "price_index": 1.4,
+   "matched": 55,
+   "products": 300,
    "score": 58
   },
   {
@@ -655,8 +655,8 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.436,
-   "matched": 194,
+   "price_index": 1.439,
+   "matched": 192,
    "products": 614,
    "score": 53
   },
@@ -675,7 +675,7 @@
    "country": "PT",
    "city": "",
    "reliability": 76,
-   "price_index": 1.424,
+   "price_index": 1.427,
    "matched": 176,
    "products": 418,
    "score": 46
