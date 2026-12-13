@@ -16,7 +16,7 @@
    "city": "",
    "reliability": 98,
    "price_index": 1.003,
-   "matched": 227,
+   "matched": 226,
    "products": 867,
    "score": 99
   },
@@ -96,7 +96,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 11,
+   "matched": 12,
    "products": 199,
    "score": 93
   },
@@ -201,26 +201,6 @@
    "score": 89
   },
   {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
-   },
-   "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.029,
-   "matched": 192,
-   "products": 776,
-   "score": 88
-  },
-  {
    "id": "pokewoke",
    "name": "Pokewoke",
    "url": "https://pokewoke.store",
@@ -276,8 +256,28 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 255,
+   "matched": 253,
    "products": 710,
+   "score": 87
+  },
+  {
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
+   },
+   "country": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.03,
+   "matched": 192,
+   "products": 776,
    "score": 87
   },
   {
@@ -355,7 +355,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.058,
+   "price_index": 1.063,
    "matched": 132,
    "products": 277,
    "score": 83
@@ -375,10 +375,10 @@
    "country": "FR",
    "city": "",
    "reliability": 96,
-   "price_index": 1.166,
-   "matched": 93,
+   "price_index": 1.155,
+   "matched": 94,
    "products": 916,
-   "score": 81
+   "score": 82
   },
   {
    "id": "pokestock",
@@ -415,8 +415,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.137,
-   "matched": 256,
+   "price_index": 1.134,
+   "matched": 253,
    "products": 1667,
    "score": 78
   },
@@ -495,10 +495,10 @@
    "country": "FR",
    "city": "",
    "reliability": 84,
-   "price_index": 1.157,
-   "matched": 82,
+   "price_index": 1.167,
+   "matched": 81,
    "products": 903,
-   "score": 75
+   "score": 74
   },
   {
    "id": "universecards",
@@ -535,10 +535,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.199,
-   "matched": 118,
+   "price_index": 1.225,
+   "matched": 117,
    "products": 277,
-   "score": 69
+   "score": 66
   },
   {
    "id": "thepokeshop",
@@ -555,10 +555,10 @@
    "country": "ES",
    "city": "",
    "reliability": 68,
-   "price_index": 1.167,
-   "matched": 89,
+   "price_index": 1.18,
+   "matched": 90,
    "products": 172,
-   "score": 64
+   "score": 63
   },
   {
    "id": "reinodecartas",
@@ -596,7 +596,7 @@
    "city": "",
    "reliability": 80,
    "price_index": 1.304,
-   "matched": 192,
+   "matched": 191,
    "products": 996,
    "score": 58
   },
@@ -635,7 +635,7 @@
    "country": "FR",
    "city": "",
    "reliability": 87,
-   "price_index": 1.352,
+   "price_index": 1.351,
    "matched": 21,
    "products": 457,
    "score": 57
@@ -655,8 +655,8 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.457,
-   "matched": 193,
+   "price_index": 1.489,
+   "matched": 192,
    "products": 615,
    "score": 53
   },
@@ -675,7 +675,7 @@
    "country": "PT",
    "city": "",
    "reliability": 76,
-   "price_index": 1.427,
+   "price_index": 1.442,
    "matched": 176,
    "products": 418,
    "score": 46
@@ -6695,12 +6695,12 @@
     },
     {
      "store": "universetcg",
-     "id": "universetcg:11463765262677:55616479101269",
-     "title": "Pokémon TCG: 30th Celebration Battle Deck – Espeon ex (Victini) / English",
+     "id": "universetcg:11463765262677:55786861298005",
+     "title": "Pokémon TCG: 30th Celebration Battle Deck – Umbreon ex (Zeraora) / English",
      "price": 60.0,
      "available": false,
-     "url": "https://www.universetcg.com/products/pokemon-tcg-30th-anniversary-battle-deck-spanish?variant=55616479101269",
-     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/f11463765262677_0.jpg?v=1794575425"
+     "url": "https://www.universetcg.com/products/pokemon-tcg-30th-anniversary-battle-deck-spanish?variant=55786861298005",
+     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/f11463765262677_1.jpg?v=1794575430"
     }
    ]
   },
