@@ -16,7 +16,7 @@
    "city": "",
    "reliability": 98,
    "price_index": 1.003,
-   "matched": 226,
+   "matched": 227,
    "products": 867,
    "score": 99
   },
@@ -96,7 +96,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 12,
+   "matched": 11,
    "products": 199,
    "score": 93
   },
@@ -201,26 +201,6 @@
    "score": 89
   },
   {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
-   },
-   "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.029,
-   "matched": 192,
-   "products": 776,
-   "score": 88
-  },
-  {
    "id": "pokewoke",
    "name": "Pokewoke",
    "url": "https://pokewoke.store",
@@ -276,8 +256,28 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 253,
+   "matched": 254,
    "products": 710,
+   "score": 87
+  },
+  {
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
+   },
+   "country": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.03,
+   "matched": 192,
+   "products": 776,
    "score": 87
   },
   {
@@ -355,7 +355,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.058,
+   "price_index": 1.063,
    "matched": 132,
    "products": 277,
    "score": 83
@@ -375,10 +375,10 @@
    "country": "FR",
    "city": "",
    "reliability": 96,
-   "price_index": 1.155,
-   "matched": 94,
+   "price_index": 1.166,
+   "matched": 93,
    "products": 916,
-   "score": 82
+   "score": 81
   },
   {
    "id": "pokestock",
@@ -416,7 +416,7 @@
    "city": "Salou (Tarragona)",
    "reliability": 86,
    "price_index": 1.134,
-   "matched": 253,
+   "matched": 254,
    "products": 1667,
    "score": 78
   },
@@ -436,7 +436,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.114,
-   "matched": 392,
+   "matched": 393,
    "products": 858,
    "score": 78
   },
@@ -535,10 +535,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.247,
+   "price_index": 1.225,
    "matched": 117,
    "products": 277,
-   "score": 64
+   "score": 66
   },
   {
    "id": "thepokeshop",
@@ -556,7 +556,7 @@
    "city": "",
    "reliability": 68,
    "price_index": 1.18,
-   "matched": 90,
+   "matched": 91,
    "products": 172,
    "score": 63
   },
@@ -596,7 +596,7 @@
    "city": "",
    "reliability": 80,
    "price_index": 1.304,
-   "matched": 188,
+   "matched": 192,
    "products": 996,
    "score": 58
   },
@@ -635,8 +635,8 @@
    "country": "FR",
    "city": "",
    "reliability": 87,
-   "price_index": 1.351,
-   "matched": 21,
+   "price_index": 1.352,
+   "matched": 20,
    "products": 457,
    "score": 57
   },
@@ -655,7 +655,7 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.457,
+   "price_index": 1.463,
    "matched": 193,
    "products": 615,
    "score": 53
