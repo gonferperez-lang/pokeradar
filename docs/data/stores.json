@@ -16,7 +16,7 @@
    "city": "Valladolid",
    "reliability": 94,
    "price_index": 1.001,
-   "matched": 28,
+   "matched": 29,
    "products": 230,
    "score": 96
   },
@@ -260,8 +260,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.033,
-   "matched": 196,
+   "price_index": 1.036,
+   "matched": 195,
    "products": 776,
    "score": 87
   },
@@ -424,7 +424,7 @@
    "city": "Salou (Tarragona)",
    "reliability": 86,
    "price_index": 1.134,
-   "matched": 266,
+   "matched": 265,
    "products": 1669,
    "score": 78
   },
@@ -3421,6 +3421,15 @@
      "image": "https://gracianocards.com/wp-content/uploads/2026/04/ETB-PO.jpg"
     },
     {
+     "store": "elbazartcg",
+     "id": "elbazartcg:15538621251932",
+     "title": "ETB Equilibrio Perfecto (ESP)",
+     "price": 59.99,
+     "available": true,
+     "url": "https://elbazartcg.com/products/etb-equilibrio-perfecto",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/etbperfectorderespa.png?v=1776185560"
+    },
+    {
      "store": "thepokeshop",
      "id": "thepokeshop:1792",
      "title": "ETB Equilibrio Perfecto – Pokémon TCG español",
@@ -3455,15 +3464,6 @@
      "available": false,
      "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-equilibrio-perfecto-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/etb-caja-de-entrenador-elite-equilibrio-perfecto-perfect-order-cartas-pokemon-tcg-cardzone.png?v=1775812482"
-    },
-    {
-     "store": "elbazartcg",
-     "id": "elbazartcg:15538621251932",
-     "title": "ETB Equilibrio Perfecto (ESP)",
-     "price": 59.99,
-     "available": false,
-     "url": "https://elbazartcg.com/products/etb-equilibrio-perfecto",
-     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/etbperfectorderespa.png?v=1776185560"
     },
     {
      "store": "kadoplay",
