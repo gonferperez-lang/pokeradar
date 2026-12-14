@@ -17,7 +17,7 @@
    "lang": "en",
    "reliability": 98,
    "price_index": 1.002,
-   "matched": 221,
+   "matched": 222,
    "products": 867,
    "score": 99
   },
@@ -165,27 +165,6 @@
    "score": 92
   },
   {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.0,
-   "matched": 123,
-   "products": 442,
-   "score": 89
-  },
-  {
    "id": "latiendadelascartas",
    "name": "La Tienda de las Cartas",
    "url": "https://latiendadelascartas.com",
@@ -264,6 +243,27 @@
    "price_index": 1.054,
    "matched": 53,
    "products": 262,
+   "score": 88
+  },
+  {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.017,
+   "matched": 123,
+   "products": 442,
    "score": 88
   },
   {
@@ -424,7 +424,7 @@
    "city": "Salou (Tarragona)",
    "reliability": 86,
    "price_index": 1.137,
-   "matched": 254,
+   "matched": 256,
    "products": 1669,
    "score": 78
   },
@@ -545,8 +545,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.197,
-   "matched": 120,
+   "price_index": 1.196,
+   "matched": 121,
    "products": 277,
    "score": 69
   },
@@ -566,7 +566,7 @@
    "city": "",
    "reliability": 68,
    "price_index": 1.18,
-   "matched": 94,
+   "matched": 95,
    "products": 172,
    "score": 63
   },
@@ -585,10 +585,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.251,
-   "matched": 33,
+   "price_index": 1.266,
+   "matched": 32,
    "products": 73,
-   "score": 62
+   "score": 60
   },
   {
    "id": "godofcards",
@@ -627,8 +627,8 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.316,
-   "matched": 187,
+   "price_index": 1.319,
+   "matched": 188,
    "products": 999,
    "score": 56
   },
