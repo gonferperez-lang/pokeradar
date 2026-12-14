@@ -43,6 +43,26 @@
    "score": 97
   },
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.002,
+   "matched": 19,
+   "products": 232,
+   "score": 96
+  },
+  {
    "id": "pokemoncenter",
    "name": "Pokémon Center",
    "url": "https://www.pokemoncenter.com/en-gb",
@@ -78,7 +98,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 11,
+   "matched": 12,
    "products": 199,
    "score": 93
   },
@@ -143,26 +163,6 @@
    "matched": 94,
    "products": 313,
    "score": 92
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.068,
-   "matched": 16,
-   "products": 232,
-   "score": 90
   },
   {
    "id": "cardverse",
@@ -262,7 +262,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 261,
+   "matched": 260,
    "products": 709,
    "score": 87
   },
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.134,
-   "matched": 258,
+   "price_index": 1.137,
+   "matched": 254,
    "products": 1669,
    "score": 78
   },
@@ -565,8 +565,8 @@
    "country": "ES",
    "city": "",
    "reliability": 68,
-   "price_index": 1.179,
-   "matched": 93,
+   "price_index": 1.18,
+   "matched": 94,
    "products": 172,
    "score": 63
   },
@@ -606,8 +606,8 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.389,
-   "matched": 53,
+   "price_index": 1.382,
+   "matched": 54,
    "products": 299,
    "score": 59
   },
@@ -627,8 +627,8 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.319,
-   "matched": 188,
+   "price_index": 1.316,
+   "matched": 187,
    "products": 999,
    "score": 56
   },
@@ -670,7 +670,7 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 195,
+   "matched": 197,
    "products": 616,
    "score": 53
   },
@@ -690,9 +690,9 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.455,
+   "price_index": 1.429,
    "matched": 173,
-   "products": 416,
+   "products": 417,
    "score": 46
   },
   {
@@ -4099,15 +4099,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-inferno-x_d9105820-8359-424a-a00b-055773936897.jpg?v=1757862140"
     },
     {
-     "store": "pokegeek",
-     "id": "pokegeek:15134905860428",
-     "title": "Booster Pokémon m2 Inferno X – Méga-Dracaufeu X – Japonais",
-     "price": 6.9,
-     "available": true,
-     "url": "https://www.poke-geek.fr/products/1-booster-pokemon-m2-inferno-x-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-m2-inferno-x-mega-dracaufeu-japonais-973.webp?v=1778666587"
-    },
-    {
      "store": "latiendadelascartas",
      "id": "latiendadelascartas:10548172652808",
      "title": "Sobre Pokémon Inferno X M2 - Japonés",
@@ -4151,6 +4142,15 @@
      "available": false,
      "url": "https://sunnystore.es/products/booster-pokemon-mega-inferno-x-m2-sobre-japones",
      "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/mega-expansion-pack-inferno-x-booster-m2-mega-expansion-pack-inferno-x_56ea470c-6048-4cc3-b5fc-8d07b5357670.jpg?v=1759420890"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:15134905860428",
+     "title": "Booster Pokémon m2 Inferno X – Méga-Dracaufeu X – Japonais",
+     "price": 6.9,
+     "available": false,
+     "url": "https://www.poke-geek.fr/products/1-booster-pokemon-m2-inferno-x-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-m2-inferno-x-mega-dracaufeu-japonais-973.webp?v=1778666587"
     },
     {
      "store": "cardcosmos",
