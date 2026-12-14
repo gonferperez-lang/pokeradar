@@ -47,14 +47,18 @@ const EVENT = {
 };
 // idioma de la edición (las tiendas de la UE que no lo indican venden la de su `default_lang`, si no la inglesa)
 const LANGS = [['todos', 'Todos los idiomas'], ['es', '🇪🇸 Español'], ['en', '🇬🇧 Inglés'], ['asia', '🇯🇵 Japonés y Asia']];
-const RX_ASIA = /japon|japan|giappon|jpn\b|\bjp\b|[(\[]ch[)\]]|corean|korean|koreaan|\bkor\b|\bkr\b|chin[oaei]|chinese|cinese|\bchn\b|\bschn\b|simplified|\btc\b|\bsc\b/;
+const RX_ASIA = /japon|japan|giappon|jpn\b|\bjp\b|\bjap\b|[(\[]ch[)\]]|corean|\bcorea\b|korean|koreaan|\bkor\b|\bkr\b|chin[oaei]|chinese|cinese|\bchn\b|\bschn\b|\btchn\b|simplified|\btc\b|\bsc\b|\bthai\b|indonesi/;
 const RX_ES = /espanol|spanish|castellano|[(\[]esp?[)\]]|[-–]\s*esp?\s*$/;
 const RX_EN = /ingles|english|\bengelse?\b|\beng\b|[(\[]en[)\]]|[-–]\s*en\s*$|anglais|inglese|englisch/;
 // otras ediciones europeas (italiana, francesa, alemana, portuguesa)
 const RX_OTHER = /\bita\b|[(\[]ita?\b|italian|buste|collezione|mazzo|[(\[]fr[)\]]|\bfr\b|\bvf\b|francais|french|coffret|[(\[]de[)\]]|[-–]\s*de\s*$|\bdeu\b|deutsch|\bgerman|portugu|[(\[]pt[)\]]/;
 // en una tienda española, un título en español sin idioma indicado suele ser la edición española
 const RX_ES_WORDS = /\b(lata|caja|sobres?|coleccion|celebracion|entrenador|mazo|aniversario|cartas)\b/;
+// idioma de la edición que deduce el monitor (título, código de expansión, nombre de la colección o enlace)
+const LANG_APP = { en: 'en', es: 'es', jp: 'asia', kr: 'asia', cn: 'asia', th: 'asia', id: 'asia' };
 function langOf(p) {
+  const known = p.extra && p.extra.lang;
+  if (known) return LANG_APP[known] || 'otro';
   const t = fold(p.title);
   if (RX_ASIA.test(t)) return 'asia';
   if (RX_ES.test(t)) return 'es';

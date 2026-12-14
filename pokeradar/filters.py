@@ -102,19 +102,26 @@ _SYNONYMS: list[tuple[re.Pattern[str], str]] = [(re.compile(p), r) for p, r in [
     (r"\bespanol\b|\bspanish\b|\bcastellano\b|[(\[]esp?[)\]]|[-–]\s*esp?\s*$", " l_es "),
     (r"\bingles\b|\benglish\b|\bengelse?\b|\bengels\b|\banglais(e)?\b|\binglese\b|\benglisch(e|en)?\b|\beng\b|[(\[]en[)\]]|[-–]\s*en\s*$", " l_en "),
     (r"\bjapones(a)?\b|\bjapanese\b|\bjapanse?\b|\bjaponais(e)?\b|\bjap\b|\bgiapponese\b|\bjapanisch\b|\bjpn?\b|[(\[]jp[)\]]", " l_jp "),
-    (r"\bcoreano\b|\bkorean\b|\bkoreaanse?\b|\bcoreen(ne)?\b|\bcoreano\b|\bkoreanisch\b|\bkor\b|[(\[]kr[)\]]", " l_kr "),
-    (r"\bchino\b|\bchinese\b|\bchinees\b|\bchinois(e)?\b|\bcinese\b|\bchinesisch\b|\bsimplified\b|\bchn\b|\bschn\b|[(\[](cn|sc|tc|chi)[)\]]", " l_cn "),
+    (r"\b[ck]oreano\b|\bcorea\b|\bkorean\b|\bkoreaanse?\b|\bcoreen(ne)?\b|\bkoreanisch\b|\bkor\b|\bkr\b"
+     r"|[(\[]kr[)\]]", " l_kr "),
+    (r"\bchino\b|\bchinese\b|\bchinees\b|\bchinois(e)?\b|\bcinese\b|\bchinesisch\b|\bsimplified\b|\bchn\b|\bschn\b|\btchn\b"
+     r"|[(\[](cn|sc|tc|chi|ch)[)\]]|\bch\s*$", " l_cn "),
+    (r"\bthai\b|\btailandes(a)?\b|\bthailandais(e)?\b|\bthailandisch(e|en)?\b|\bthailandese\b", " l_th "),
+    (r"\bindonesi(an|o|a|en|sch)\b", " l_id "),
     # ediciones europeas: no cotizan como la inglesa (ni se comparan con ella)
     (r"\bfrancais(e)?\b|\bfrench\b|\bfrances(a)?\b|\bfrancese\b|\bfranzosisch(e|en)?\b|\bfranse?\b|\bvf\b|\bfr\b|[(\[]fra[)\]]", " l_fr "),
     (r"\bdeutsch(e|en)?\b|\bgerman\b|\baleman(a)?\b|\btedesc[oa]\b|\ballemand(e)?\b|\bduitse?\b|\bger\b|\bdeu\b"
      r"|[(\[]de[)\]]|[-–]\s*de\s*$", " l_de "),
     (r"\bitalian[oa]?\b|\bitalien(ne)?\b|\bitalienisch(e|en)?\b|\bitaliaanse?\b|\bita\b|[(\[]it[)\]]|[-–]\s*it\s*$", " l_it "),
+    # portugués (Brasil): «Delta Reign Booster Display – Portuguese (Brazil)»
+    (r"\bportugues[ae]?\b|\bportuguese\b|\bportugais(e)?\b|\bportoghese\b|\bportugiesisch(e|en)?\b|[(\[]pt(-br)?[)\]]",
+     " l_pt "),
 ]]
 # media caja (18 sobres) frente a la caja normal de 36: «18er Display», «Demi Display», «Booster Box Half»,
 # «(18 Boosters)», «Box 18 buste»… Las cajas asiáticas tienen otros formatos (20, 30…) y no se separan.
 HALF_BOX = re.compile(r"\b18 ?er\b|\bdemi\b|\bhalb(e|es)?\b|\bhalf\b|\bmedia\b"
                       r"|\b18 (sobres|boosters?|packs?|buste|bustine)\b")
-_ASIAN = {"l_jp", "l_kr", "l_cn"}
+ASIAN = frozenset({"l_jp", "l_kr", "l_cn", "l_th", "l_id"})   # ediciones asiáticas: otros formatos y precios
 _STOP = set("""
 pokemon tcg juego juegos cartas carta coleccionables coleccionable trading card cards game de del la el los las
 en the of y and con with a para version edicion edition escarlata purpura scarlet violet sv
@@ -131,8 +138,14 @@ def match_tokens(title: str) -> frozenset[str]:
     # los números sueltos cuentan ("Gem Pack Vol. 6" ≠ "Vol. 2")
     tok = {w for w in t.split() if w not in _STOP and (len(w) > 1 or w.isdigit())}
     # una media caja es otro producto: no se agrupa con las cajas de 36 sobres
-    if "t_display" in tok and not tok & _ASIAN and HALF_BOX.search(folded):
+    if "t_display" in tok and not tok & ASIAN and HALF_BOX.search(folded):
         tok.add("t_half")
+    # ni la ETB de Pokémon Center con la normal, ni una caja de varias unidades («Booster Box Case»,
+    # «Mini Tin – Case») con una sola
+    if "t_etb" in tok and re.search(r"pokemon center|\bpc\b", folded):
+        tok.add("t_pc")
+    if re.search(r"\bcase\b", folded) and tok & {"t_display", "t_etb", "t_bundle", "t_tin", "t_blister3"}:
+        tok.add("t_case")
     return frozenset(tok)
 
 

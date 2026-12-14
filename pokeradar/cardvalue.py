@@ -25,8 +25,9 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import quote
 
-from .filters import HALF_BOX, fold, match_tokens
+from .filters import ASIAN, HALF_BOX, fold, match_tokens
 from .http import PoliteClient
+from .lang import JP_SHARED, Edition, asian_hint, resolve
 
 TCGDEX = "https://api.tcgdex.net/v2"
 CARDMARKET = "https://downloads.s3.cardmarket.com/productCatalog"
@@ -58,7 +59,6 @@ EXTRA_ALIASES = {  # cómo lo escriben las tiendas cuando difiere del nombre ofi
     "30th": ["30th celebration", "celebracion 30", "30 aniversario", "30th anniversary",
              "30e anniversaire", "30 anniversario", "30o aniversario"],
 }
-ASIAN = {"l_jp", "l_kr", "l_cn"}
 
 
 def _norm(s: str) -> str:
@@ -189,8 +189,10 @@ class CardValue:
     # ── nombres de colección → id ──────────────────────────────────────────
     def _aliases(self) -> dict[str, str]:
         upd = self.cache.get("aliases_updated")
-        if not upd or _now() - datetime.fromisoformat(upd) > timedelta(days=7) or "names_es" not in self.cache:
+        if (not upd or _now() - datetime.fromisoformat(upd) > timedelta(days=7)
+                or "names_es" not in self.cache or "alias_langs" not in self.cache):
             aliases: dict[str, str] = {}
+            alias_langs: dict[str, list[str]] = {}   # idiomas en que se llama así (idioma de la edición)
             names_en: dict[str, str] = {}
             names_es: dict[str, str] = {}   # para mostrar las colecciones en español en la app
             try:
@@ -203,30 +205,64 @@ class CardValue:
                             names_es[s["id"]] = s["name"]
                         if a and (len(a) >= 5 or a.isdigit()) and "promo" not in a:
                             aliases.setdefault(a, s["id"])
+                            if lang not in alias_langs.setdefault(a, []):
+                                alias_langs[a].append(lang)
                 for sid, names in EXTRA_ALIASES.items():
                     for n in names:
                         aliases[_norm(n)] = sid
-                self.cache.update(aliases=aliases, names_en=names_en, names_es=names_es,
+                self.cache.update(aliases=aliases, alias_langs=alias_langs, names_en=names_en, names_es=names_es,
                                   aliases_updated=_now().replace(microsecond=0).isoformat())
             except Exception as e:  # sin conexión: se usa lo guardado
                 self.errors.append(f"TCGdex (colecciones): {e}")
         return self.cache.get("aliases", {})
 
+    def _found(self, title: str) -> list[str]:
+        """Nombres de colección que aparecen en el título."""
+        aliases = self._aliases()
+        if not aliases:
+            return []
+        if self._rx is None:  # una sola expresión con todos los nombres (los largos primero)
+            alts = "|".join(re.escape(a) for a in sorted(aliases, key=len, reverse=True))
+            self._rx = re.compile(rf"(?<![a-z0-9])(?:{alts})(?![a-z0-9])")
+        return [m.group(0) for m in self._rx.finditer(_norm(title))]
+
     def match_set(self, title: str) -> str | None:
         if title in self._memo:
             return self._memo[title]
         result = None
-        aliases = self._aliases()
-        if aliases and not (match_tokens(title) & ASIAN):  # ediciones asiáticas: sin datos fiables
-            if self._rx is None:  # una sola expresión con todos los nombres (los largos primero)
-                alts = "|".join(re.escape(a) for a in sorted(aliases, key=len, reverse=True))
-                self._rx = re.compile(rf"(?<![a-z0-9])(?:{alts})(?![a-z0-9])")
-            found = [m.group(0) for m in self._rx.finditer(_norm(title))]
+        # ediciones asiáticas: sin datos fiables
+        if not (match_tokens(title) & ASIAN) and not asian_hint(title):
+            found = self._found(title)
             specific = [a for a in found if a not in GENERIC] or found
             if specific:
-                result = aliases[max(specific, key=len)]
+                result = self.cache.get("aliases", {})[max(specific, key=len)]
         self._memo[title] = result
         return result
+
+    def name_lang(self, title: str) -> tuple[str | None, bool]:
+        """Idioma de la edición según el nombre de la colección: («l_de», False) para «Nebel der Sagen».
+
+        Solo cuenta un nombre que existe en un único idioma. El segundo valor dice si la colección se llama
+        igual en Japón («Forbidden Light», «151»…, o el nombre de la serie, «Sword & Shield»): en inglés no
+        prueba nada, porque las tiendas venden con ese nombre también la edición japonesa."""
+        found = self._found(title)
+        langs_of = self.cache.get("alias_langs") or {}
+        evidence: set[str] = set()
+        shared = False
+        for a in found:
+            langs = langs_of.get(a) or []
+            if a in JP_SHARED or (a in GENERIC | {"base set"} and langs == ["en"]):
+                shared = True
+                continue
+            # un nombre de una sola palabra puede ser un Pokémon o una palabra corriente («Deoxys», «Dragon»,
+            # «Evolution»): solo cuentan los compuestos largos de otros idiomas («Paradoxrift», «Cronoforze»)
+            telling = " " in a or (len(a) >= 10 and langs != ["en"])
+            if len(langs) == 1 and telling:
+                evidence.add(langs[0])
+        return ("l_" + evidence.pop() if len(evidence) == 1 else None), shared
+
+    def edition(self, title: str, url: str = "", default_lang: str | None = None) -> Edition:
+        return resolve(title, url, default_lang, self.name_lang)
 
     # ── datos de Cardmarket (una descarga para todas las colecciones) ─────
     def _cardmarket(self) -> dict[str, Any] | None:
@@ -349,8 +385,10 @@ class CardValue:
         return new
 
     # ── evaluación de un producto ──────────────────────────────────────────
-    def evaluate(self, title: str, price: float | None, default_lang: str | None = None) -> dict[str, Any] | None:
-        set_id = self.match_set(title)
+    def evaluate(self, title: str, price: float | None, default_lang: str | None = None,
+                 url: str = "") -> dict[str, Any] | None:
+        edition = self.edition(title, url, default_lang)
+        set_id = None if edition.asian else self.match_set(title)
         if not set_id:
             return None
         info = self.set_info(set_id)
@@ -365,10 +403,9 @@ class CardValue:
             out.update(packs=packs, ev=ev, ratio=round(ratio, 2),
                        verdict="rentable" if ratio >= 1 else "a_la_par" if ratio >= 0.8 else "no_rentable")
         # el precio de los sellados en Cardmarket es sobre todo de la edición en inglés:
-        # solo se compara con productos en inglés (los de otros idiomas cotizan distinto)
-        langs = {w for w in match_tokens(title) if w.startswith("l_")} or ({default_lang} if default_lang else set())
-        kind = _product_kind(title) if langs == {"l_en"} else None
-        market = (info.get("sealed") or {}).get(kind) if kind else None
+        # solo se compara con productos en inglés (los de otros idiomas cotizan distinto, ver lang.py)
+        kind = _product_kind(title)
+        market = (info.get("sealed") or {}).get(kind) if kind and edition.cardmarket(kind) else None
         if market and price:
             out.update(market=market, vs_market=round((price - market) / market, 3))
         return out
