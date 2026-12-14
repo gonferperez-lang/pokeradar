@@ -45,13 +45,13 @@ const EVENT = {
   new: ['🆕', 'Nuevo'], restock: ['🔁', 'Vuelve a stock'], price_drop: ['💸', 'Baja de precio'], news: ['📰', 'Noticia'],
   preorder: ['📅', 'Preventa'], preorder_open: ['🔓', 'Ya se puede reservar'], chollo: ['🔥', 'Chollo'],
 };
-// idioma de la edición (las tiendas de la UE que no lo indican venden la inglesa)
+// idioma de la edición (las tiendas de la UE que no lo indican venden la de su `default_lang`, si no la inglesa)
 const LANGS = [['todos', 'Todos los idiomas'], ['es', '🇪🇸 Español'], ['en', '🇬🇧 Inglés'], ['asia', '🇯🇵 Japonés y Asia']];
 const RX_ASIA = /japon|japan|giappon|jpn\b|\bjp\b|[(\[]ch[)\]]|corean|korean|koreaan|\bkor\b|\bkr\b|chin[oaei]|chinese|cinese|\bchn\b|\bschn\b|simplified|\btc\b|\bsc\b/;
 const RX_ES = /espanol|spanish|castellano|[(\[]esp?[)\]]|[-–]\s*esp?\s*$/;
 const RX_EN = /ingles|english|\bengelse?\b|\beng\b|[(\[]en[)\]]|[-–]\s*en\s*$|anglais|inglese|englisch/;
 // otras ediciones europeas (italiana, francesa, alemana, portuguesa)
-const RX_OTHER = /\bita\b|[(\[]ita?\b|italian|buste|collezione|mazzo|[(\[]fr[)\]]|francais|french|coffret|[(\[]de[)\]]|\bdeu\b|deutsch|\bgerman|portugu|[(\[]pt[)\]]/;
+const RX_OTHER = /\bita\b|[(\[]ita?\b|italian|buste|collezione|mazzo|[(\[]fr[)\]]|\bfr\b|\bvf\b|francais|french|coffret|[(\[]de[)\]]|[-–]\s*de\s*$|\bdeu\b|deutsch|\bgerman|portugu|[(\[]pt[)\]]/;
 // en una tienda española, un título en español sin idioma indicado suele ser la edición española
 const RX_ES_WORDS = /\b(lata|caja|sobres?|coleccion|celebracion|entrenador|mazo|aniversario|cartas)\b/;
 function langOf(p) {
@@ -61,7 +61,9 @@ function langOf(p) {
   if (RX_EN.test(t)) return 'en';
   if (RX_OTHER.test(t)) return 'otro';
   if (countryOf(p.store) === 'ES') return RX_ES_WORDS.test(t) ? 'es' : '';
-  return 'en';
+  // tiendas de la UE: el idioma de lo que venden sin indicarlo (`default_lang` en config.toml; inglés si no)
+  const dl = S.data.meta[p.store]?.lang || 'en';
+  return dl === 'en' ? 'en' : 'otro';
 }
 const langOk = (p) => S.lang === 'todos' || langOf(p) === S.lang;
 const MESES = ['', 'ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];

@@ -72,9 +72,15 @@ def group_offers(products: list[Product], default_lang: dict[str, str] | None = 
     return [g for _, g, _ in groups if len({p.store for p in g}) >= 2]
 
 
+def store_lang(store: dict[str, Any]) -> str:
+    """Idioma de lo que vende una tienda de fuera de España cuando el título no lo dice: `default_lang`
+    en config.toml («fr», «it», «de»…; inglés si no se indica)."""
+    return str(store.get("default_lang") or "en").lower().removeprefix("l_")
+
+
 def default_langs(stores: list[dict[str, Any]]) -> dict[str, str]:
-    """Tiendas de fuera de España: si el título no indica idioma, se asume inglés."""
-    return {s["id"]: s.get("default_lang", "l_en") for s in stores if s.get("country", "ES") != "ES"}
+    """Tiendas de fuera de España: si el título no indica idioma, se asume el de la tienda (inglés por defecto)."""
+    return {s["id"]: "l_" + store_lang(s) for s in stores if s.get("country", "ES") != "ES"}
 
 
 def analyse(products: list[Product], stores: list[dict[str, Any]],
@@ -124,6 +130,7 @@ def analyse(products: list[Product], stores: list[dict[str, Any]],
             "id": s["id"], "name": s["name"], "url": s["url"], "platform": s["platform"],
             "tier": s.get("tier", ""), "note": s.get("note", ""), "trustpilot": s.get("trustpilot", {}),
             "country": s.get("country", "ES"), "city": s.get("city", ""),
+            **({"lang": store_lang(s)} if s.get("country", "ES") != "ES" else {}),
             "reliability": rel, "price_index": idx, "matched": len(ratios[s["id"]]),
             "products": counts[s["id"]], "score": rank,
         })

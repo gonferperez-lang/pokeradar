@@ -3,14 +3,14 @@ from __future__ import annotations
 
 import os
 import re
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from typing import Any
 
 from .cardvalue import verdict_text
 from .deals import describe as describe_deal
 from .focus import names as focus_names
 from .filters import matches_any
-from .http import PoliteClient
+from .http import PoliteClient, RateLimited
 
 ICON = {"new": "🆕", "restock": "🔁", "price_drop": "💸", "news": "📰", "preorder": "📅", "preorder_open": "🔓",
         "chollo": "🔥", "objetivo": "🎯"}
@@ -38,6 +38,8 @@ class Message:
     image: str | None = None
     priority: int = 3
     tags: list[str] = field(default_factory=list)
+    retries: int = 0          # pasadas en las que ntfy lo rechazó por exceso de avisos (HTTP 429)
+    ntfy_only: bool = False   # reintento de un aviso que Telegram ya recibió
 
 
 def _price(e: dict[str, Any]) -> str:
@@ -144,9 +146,15 @@ def digest(events: list[dict[str, Any]], products: list[Any], day: str, store_na
                    url=(os.environ.get("APP_URL") or "").strip(), priority=3, tags=["newspaper"])
 
 
-def send(messages: list[Message], client: PoliteClient) -> list[str]:
-    """Envía por los canales configurados. Devuelve la lista de errores (vacía si todo ok)."""
+def send(messages: list[Message], client: PoliteClient,
+         retry_later: list[Message] | None = None) -> list[str]:
+    """Envía por los canales configurados. Devuelve la lista de errores (vacía si todo ok).
+
+    `retry_later`: aquí se guardan los avisos que ntfy rechaza por exceso de avisos (HTTP 429), para
+    reintentarlos en la pasada siguiente en vez de perderlos. Tras el primer 429 no se insiste con los
+    demás avisos de la pasada: se guardan también."""
     errors: list[str] = []
+    ntfy_limited = False
     # GitHub pasa los secrets inexistentes como texto vacío: se tratan como "no definido"
     env = lambda k: (os.environ.get(k) or "").strip()  # noqa: E731
     topic = env("NTFY_TOPIC")
@@ -164,7 +172,9 @@ def send(messages: list[Message], client: PoliteClient) -> list[str]:
     if env("NTFY_TOKEN"):
         headers["Authorization"] = f"Bearer {env('NTFY_TOKEN')}"
     for m in messages:
-        if topic:
+        if topic and ntfy_limited and retry_later is not None:
+            retry_later.append(replace(m, ntfy_only=True))   # ntfy ya ha pedido esperar en esta pasada
+        elif topic:
             payload: dict[str, Any] = {"topic": topic, "title": m.title, "message": m.body,
                                        "priority": m.priority, "tags": m.tags}
             if m.url:
@@ -174,9 +184,15 @@ def send(messages: list[Message], client: PoliteClient) -> list[str]:
                 payload["attach"] = m.image
             try:
                 client.post_json(server + "/", payload, headers=headers, check_robots=False)
+            except RateLimited as e:
+                if retry_later is None:
+                    errors.append(f"ntfy: {e}")
+                else:
+                    ntfy_limited = True
+                    retry_later.append(replace(m, ntfy_only=True))
             except Exception as e:
                 errors.append(f"ntfy: {e}")
-        if tg_token and tg_chat:
+        if tg_token and tg_chat and not m.ntfy_only:
             text = f"<b>{_esc(m.title)}</b>\n{_esc(m.body)}"
             if m.url:
                 text += f'\n<a href="{_esc(m.url)}">Abrir</a>'
