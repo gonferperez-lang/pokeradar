@@ -205,6 +205,27 @@
    "score": 88
   },
   {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.017,
+   "matched": 125,
+   "products": 442,
+   "score": 88
+  },
+  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -220,7 +241,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 260,
+   "matched": 259,
    "products": 709,
    "score": 87
   },
@@ -243,48 +264,6 @@
    "matched": 196,
    "products": 776,
    "score": 87
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.026,
-   "matched": 125,
-   "products": 442,
-   "score": 87
-  },
-  {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 96,
-   "price_index": 1.121,
-   "matched": 116,
-   "products": 915,
-   "score": 86
   },
   {
    "id": "pikamon",
@@ -345,6 +324,27 @@
    "price_index": 1.014,
    "matched": 30,
    "products": 41,
+   "score": 85
+  },
+  {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 96,
+   "price_index": 1.13,
+   "matched": 115,
+   "products": 915,
    "score": 85
   },
   {
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.116,
-   "matched": 397,
+   "price_index": 1.117,
+   "matched": 396,
    "products": 856,
    "score": 78
   },
@@ -484,10 +484,10 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.139,
-   "matched": 92,
+   "price_index": 1.138,
+   "matched": 93,
    "products": 899,
-   "score": 76
+   "score": 77
   },
   {
    "id": "tigercards",
@@ -564,10 +564,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.281,
-   "matched": 35,
+   "price_index": 1.266,
+   "matched": 36,
    "products": 73,
-   "score": 59
+   "score": 60
   },
   {
    "id": "universecards",
@@ -627,10 +627,10 @@
    "city": "",
    "lang": "fr",
    "reliability": 87,
-   "price_index": 1.352,
+   "price_index": 1.37,
    "matched": 26,
    "products": 448,
-   "score": 57
+   "score": 55
   },
   {
    "id": "cardcosmos",
@@ -669,8 +669,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.501,
-   "matched": 197,
+   "price_index": 1.5,
+   "matched": 198,
    "products": 616,
    "score": 53
   },
@@ -690,7 +690,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.484,
+   "price_index": 1.461,
    "matched": 175,
    "products": 417,
    "score": 46
@@ -710,8 +710,8 @@
    "country": "ES",
    "city": "Mollet del Vallès",
    "reliability": 50,
-   "price_index": 1.482,
-   "matched": 28,
+   "price_index": 1.46,
+   "matched": 27,
    "products": 111,
    "score": 30
   },
@@ -5334,6 +5334,84 @@
    ]
   },
   {
+   "title": "Pokemon Paldea Evolved Booster Pack",
+   "saving": 5.11,
+   "offers": [
+    {
+     "store": "bescards",
+     "id": "bescards:15831784685912",
+     "title": "Pokemon Paldea Evolved Booster Pack",
+     "price": 9.5,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-paldea-evolved-booster-pack",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831784685912-af101e10b69009cb3011eabb8bff97eb5f1fcdf8.webp?v=1782436554"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10320903438673",
+     "title": "Sobre Paldea Evolved | POKÉMON | Inglés",
+     "price": 4.39,
+     "available": false,
+     "url": "https://todohits.com/products/sobre-paldea-evolved-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/display-sobres-cartas-pokemon-escarlata-y-violeta-evolved_1195a26b-d224-44b0-bbb2-5c7e93bda0dd.jpg?v=1756574162"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:9579782209800",
+     "title": "Pokémon TCG Scarlet & Violet Paldea Evolved Booster – Inglés",
+     "price": 5.9,
+     "available": false,
+     "url": "https://kadoplay.com/products/pokemon-tcg-scarlet-violet-paldea-evolved-booster-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/paldea-evolved-sobre-booster-pack-cartas-pokemon.png?v=1768859988"
+    },
+    {
+     "store": "thepokeshop",
+     "id": "thepokeshop:1143",
+     "title": "Pokemon Sleeved Booster Paldea Evolved",
+     "price": 5.99,
+     "available": false,
+     "url": "https://thepoke.shop/comprar/pokemon-sleeved-booster-paldea-evolved/",
+     "image": "https://thepoke.shop/wp-content/uploads/2025/04/paldea-evolved-paldea-evolved.jpg"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:8634781073731",
+     "title": "Pokémon Paldea Evolved Booster Pack",
+     "price": 5.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/paldea-evolved-booster-pack",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-paldea-evolved-booster-pack-6968219.jpg?v=1755460644"
+    },
+    {
+     "store": "beamcardshop",
+     "id": "beamcardshop:16065157726553",
+     "title": "Paldea Evolved Booster Pack",
+     "price": 6.06,
+     "available": false,
+     "url": "https://beamcardshop.com/products/paldea-evolved-booster-pack",
+     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/paldea-evolved-booster-pack.webp?v=1778156148"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15297378058563:54308405084483",
+     "title": "Sobre Evoluciones de Paldea | Paldea Evolved Booster – Inglés",
+     "price": 8.12,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/paldea-evolved-sobre?variant=54308405084483",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/products/Pokemon_TCG_Scarlet_Violet_Paldea_Evolved_Booster_Wrap_Skeledirge_pokemillon.png?v=1775561980"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10268160557389",
+     "title": "Paldea Evolved Booster - English",
+     "price": 9.0,
+     "available": false,
+     "url": "https://templarsarena.com/products/paldea-evolved-booster-english",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/s-l1600_2_99ff8546-30c0-47fc-af93-9582efcfc464.webp?v=1757697545"
+    }
+   ]
+  },
+  {
    "title": "Booster Inferno X - M2 - Japonais",
    "saving": 3.9,
    "offers": [
@@ -7247,75 +7325,6 @@
      "available": false,
      "url": "https://www.poke-geek.fr/products/booster-s12-paradigm-trigger-jpn",
      "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-s12-paradigm-trigger-x1-japonais-760.webp?v=1782834426"
-    }
-   ]
-  },
-  {
-   "title": "BOOSTER POKEMON SUPER ELECTRIC BREAKER SV8 - SOBRE COREANO",
-   "saving": 2.89,
-   "offers": [
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:14928524968322",
-     "title": "BOOSTER POKEMON SUPER ELECTRIC BREAKER SV8 - SOBRE COREANO",
-     "price": 2.5,
-     "available": true,
-     "url": "https://sunnystore.es/products/booster-pokemon-super-electric-breaker-sv8-sobre-coreano",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/s-l400.png?v=1741691298"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10759979106641",
-     "title": "Sobre Super Electric Breaker | POKÉMON | Coreano",
-     "price": 2.99,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-super-electric-breaker-pokemon-coreano",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Super_Electric_Breaker_POK_MON_Coreano.avif?v=1776781854"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15349974663491:54549263647043",
-     "title": "Sobres Super Electric Breaker – Coreano",
-     "price": 2.1,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobres-super-electric-breaker?variant=54549263647043",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Capturadepantalla2026-06-14003229.png?v=1781567476"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15690345021789",
-     "title": "BOOSTER PACK - SUPER ELECTRIC BREAKER [KR]",
-     "price": 2.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-pack-super-electric-breaker",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/5_bdfd09c3-54ed-4f58-ac2f-602852a561f8.webp?v=1762702475"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10483995017549",
-     "title": "Pokemon TCG - Super Electric Breaker Booster - Korean",
-     "price": 4.0,
-     "available": false,
-     "url": "https://templarsarena.com/products/pokemon-tcg-surging-sparks-korean",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Design-sem-nome-13.png?v=1767976933"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:11124503773527",
-     "title": "Pokémon - Super Electric Breaker Booster Pack - KOR",
-     "price": 4.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-super-electric-breaker-booster-pack-kor",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Super_Electric_Breaker_Booster_Display_-_KOR_e8b38e515a203b30.webp?v=1791207182"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831799759192",
-     "title": "Pokemon Super Electric Breaker Booster Pack [KR]",
-     "price": 4.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-super-electric-breaker-booster-pack-kr",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831799759192-8480b27c4dcd48c48f6f423eaab3e627814f8bec.webp?v=1782437254"
     }
    ]
   }
