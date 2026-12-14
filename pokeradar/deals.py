@@ -53,24 +53,30 @@ def usable_groups(groups: list[list[Product]]) -> list[list[Product]]:
     return out
 
 
-def find(products: list[Product], groups: list[list[Product]]) -> dict[str, dict[str, Any]]:
+def find(products: list[Product], groups: list[list[Product]],
+         paused: set[str] | None = None) -> dict[str, dict[str, Any]]:
     """Chollos: {id: {"pct": 0.23, "ref": 77.0, "vs": "cm" | "tiendas", "n": nº de tiendas}}."""
-    return scan(products, groups)[0]
+    return scan(products, groups, paused)[0]
 
 
-def scan(products: list[Product], groups: list[list[Product]]
+def scan(products: list[Product], groups: list[list[Product]], paused: set[str] | None = None
          ) -> tuple[dict[str, dict[str, Any]], dict[str, dict[str, Any]]]:
     """(chollos, por debajo de la media) de los productos sellados con stock confirmado.
 
     «Por debajo de la media»: más barato que el precio medio de las demás tiendas (≥3 %) o que
     Cardmarket (≥5 %), sin llegar a chollo.
+
+    `paused`: tiendas en pausa (limitan el acceso automático). Su precio y su stock son de antes de
+    la pausa, así que no cuentan ni como chollo ni como precio de referencia de las demás.
     """
+    paused = paused or set()
     group_of = {p.id: g for g in usable_groups(groups) for p in g}
     deals: dict[str, dict[str, Any]] = {}
     low: dict[str, dict[str, Any]] = {}
     for p in products:
         if (p.kind != "product" or p.category != "sellado" or p.available is not True or not p.price
-                or (p.extra or {}).get("unseen")):   # sin confirmar en la última revisión
+                or (p.extra or {}).get("unseen")   # sin confirmar en la última revisión
+                or p.store in paused):
             continue
         v = (p.extra or {}).get("valor") or {}
         market = None
@@ -83,7 +89,7 @@ def scan(products: list[Product], groups: list[list[Product]]
         if g and not pricier_than_market:
             per_store: dict[str, float] = {}
             for q in g:
-                if q.store != p.store and q.price:
+                if q.store != p.store and q.price and q.store not in paused:
                     per_store[q.store] = min(per_store.get(q.store, q.price), q.price)
             if len(per_store) >= 2:
                 ref = median(per_store.values())

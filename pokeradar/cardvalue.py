@@ -25,7 +25,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import quote
 
-from .filters import fold, match_tokens
+from .filters import HALF_BOX, fold, match_tokens
 from .http import PoliteClient
 
 TCGDEX = "https://api.tcgdex.net/v2"
@@ -74,8 +74,34 @@ def _now() -> datetime:
     return datetime.now(timezone.utc)
 
 
+# nº de sobres escrito en el título de una caja: «36er Display», «Box 36 Buste», «(18 Boosters)», «display x36»
+_BOX_COUNT = re.compile(r"\b(18|20|24|30|36) ?(?:er\b|sobres|boosters?|packs?|buste|bustine)\b|\bx ?(18|20|24|30|36)\b")
+_PACK_WORDS = {"sobre", "booster", "pack", "bustina", "busta"}
+_NOT_ONE = {"box", "caja", "display", "bundle", "etb", "elite", "blister", "tin", "lata", "case", "lote", "set",
+            "premium", "collection", "coleccion", "collezione", "coffret", "tripack", "duopack", "kit", "deck", "mazo",
+            "sobres", "boosters", "packs", "buste", "bustine"}
+
+
+def _single_pack_variant(title: str) -> bool:
+    """Versión «sobre» de una caja en Shopify («Caja de 36 Sobres Llamas Obsidianas – SOBRE»): es un sobre
+    suelto aunque el título de la caja diga 36 sobres. La versión va al final, tras « – » (ver shopify.py)."""
+    head, sep, tail = title.rpartition(" – ")
+    if not sep:
+        return False
+    for part in tail.split("/"):   # «Español / Sobre»
+        words = re.sub(r"[^a-z0-9 ]+", " ", fold(part)).split()
+        if words and words[0] in ("1", "un", "una"):
+            words = words[1:]
+        if (words and words[0] in _PACK_WORDS and not set(words) & _NOT_ONE
+                and not any(w.isdigit() for w in words)):
+            return True
+    return False
+
+
 def packs_in(title: str) -> int | None:
     """Sobres que trae un producto sellado (None si no se puede saber con seguridad)."""
+    if _single_pack_variant(title):
+        return 1
     t = fold(title)
     if re.search(r"\bcase\b|\bpremium\b|\bposter\b|\bbinder\b|\bcolecci|\bcollection\b|checklane"
                  r"|\bevento\b|\btorneo\b|fun pack|\b3 cartas\b|\b3 cards\b|mini sobre", t):
@@ -91,7 +117,10 @@ def packs_in(title: str) -> int | None:
     if "t_bundle" in tok:
         return 6
     if "t_display" in tok:
-        return 18 if re.search(r"\bhalf\b|\b18 sobres\b|\bmedia\b", t) else 36
+        m = _BOX_COUNT.search(t)
+        if m:
+            return int(m.group(1) or m.group(2))
+        return 18 if HALF_BOX.search(t) else 36   # «18er Display», «Demi Display», «Booster Box Half»…
     if "t_blister3" in tok:
         return 3
     if "t_blister2" in tok:
@@ -118,15 +147,19 @@ def _sealed_kind(name: str, set_name: str) -> str | None:
 
 
 def _product_kind(title: str) -> str | None:
-    if packs_in(title) is None:
+    packs = packs_in(title)
+    if packs is None:
         return None  # mismo criterio: si no está claro qué es, no se compara
+    if _single_pack_variant(title):
+        return "sobre"
     tok = match_tokens(title)
     if "t_etb" in tok:
         return "etb"
     if "t_bundle" in tok:
         return "bundle"
     if "t_display" in tok:
-        return "display"
+        # la «Booster Box» de Cardmarket es la caja de 36: una media caja (18) u otro formato no se compara
+        return "display" if packs == 36 else None
     if "t_blister3" in tok:
         return "blister3"
     if "t_sobre" in tok and "t_blister" not in tok and not any(w.startswith("t_q") for w in tok):

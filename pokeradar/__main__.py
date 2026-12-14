@@ -8,6 +8,7 @@
 from __future__ import annotations
 
 import argparse
+import dataclasses
 import inspect
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -29,7 +30,9 @@ from .sources import PLATFORMS
 from .state import State
 
 ROOT = Path(__file__).resolve().parent.parent
-DETECTORS_VERSION = "colecciones-pokemon-1"   # cámbialo al mejorar la detección para re-sembrar sin avisos
+NTFY_MAX_RETRIES = 4    # pasadas (~1 h) en las que se reintenta un aviso que ntfy rechazó por exceso (HTTP 429)
+NTFY_MAX_PENDING = 20
+DETECTORS_VERSION = "medias-cajas-idiomas-1"   # cámbialo al mejorar la detección para re-sembrar sin avisos
 # opciones de una tienda que cambian QUÉ productos se leen: si cambian, esa tienda se re-siembra sin avisos
 FETCH_KEYS = ("platform", "url", "collection", "collections", "max_pages", "collection_pages", "per_page",
               "feeds", "pokemon_only", "must_include", "must_include_any", "exclude")
@@ -238,7 +241,8 @@ def run(args: argparse.Namespace) -> int:
     if gen.get("card_values", True):
         cv = CardValue(gen.get("user_agent", "PokeRadar"), data_dir,
                        max_refresh=int(gen.get("card_sets_per_run", 8)))
-        eu_lang = {s["id"]: "l_en" for s in cfg["stores"] if s.get("country", "ES") != "ES"}
+        # idioma de lo que vende cada tienda de fuera de España cuando el título no lo dice (`default_lang`)
+        eu_lang = analysis.default_langs(cfg["stores"])
         for e in all_events:  # primero lo que se va a avisar ahora
             if e["type"] != "news" and e.get("category") == "sellado":
                 e["valor"] = cv.evaluate(e["title"], e.get("price"), eu_lang.get(e["store"]))
@@ -273,7 +277,7 @@ def run(args: argparse.Namespace) -> int:
         for err in cv_errors[:3]:
             annotate("warning", err)
 
-    eu_lang = {s["id"]: "l_en" for s in cfg["stores"] if s.get("country", "ES") != "ES"}
+    eu_lang = analysis.default_langs(cfg["stores"])
     for e in mark_deals(state, groups, all_events, silent, quiet_stores):
         if cv:
             e["valor"] = cv.evaluate(e["title"], e.get("price"), eu_lang.get(e["store"]))
@@ -306,14 +310,21 @@ def run(args: argparse.Namespace) -> int:
 
     messages = notify.build(all_events, cfg, store_names)
     notify_errors: list[str] = []
-    if messages:
-        if args.dry_run:
-            for m in messages:
-                print(f"  ✉ {m.title} — {m.body.splitlines()[0]}")
-        else:
-            notify_errors = notify.send(messages, client)
-            for err in notify_errors:
-                annotate("warning", err)
+    notify_sent = 0
+    # avisos que ntfy rechazó en la pasada anterior por exceso de avisos (HTTP 429): se envían primero
+    fields = notify.Message.__dataclass_fields__
+    pending = [notify.Message(**{k: v for k, v in m.items() if k in fields})
+               for m in state.ntfy_pending if isinstance(m, dict) and m.get("title")]
+    retry_later: list[notify.Message] = []
+    if args.dry_run:
+        for m in messages:
+            print(f"  ✉ {m.title} — {m.body.splitlines()[0]}")
+    elif messages or pending:
+        batch = pending + messages
+        notify_errors = notify.send(batch, client, retry_later=retry_later)
+        notify_sent = max(0, len(batch) - len(retry_later) - len(notify_errors))
+        for err in notify_errors:
+            annotate("warning", err)
 
     # 📋 resumen del día: en la primera pasada a partir de la hora configurada (hora de España)
     n = cfg.get("notifications", {})
@@ -329,18 +340,28 @@ def run(args: argparse.Namespace) -> int:
                 if args.dry_run:
                     print(f"  ✉ {msg.title} — {msg.body.splitlines()[0]}")
                 else:
-                    errs = notify.send([msg], client)
+                    errs = notify.send([msg], client, retry_later=retry_later)
                     notify_errors += errs
                 state.digest_date = day
         except Exception as e:  # el resumen nunca debe tumbar la pasada
             annotate("warning", f"Resumen diario: {type(e).__name__}: {e}")
+
+    if not args.dry_run:
+        keep = [m for m in retry_later if m.retries < NTFY_MAX_RETRIES][:NTFY_MAX_PENDING]
+        state.ntfy_pending = [dataclasses.asdict(dataclasses.replace(m, retries=m.retries + 1)) for m in keep]
+        if retry_later:
+            lost = len(retry_later) - len(keep)
+            msg = (f"ntfy pidió esperar (HTTP 429): {len(keep)} avisos se reintentan en la próxima pasada"
+                   + (f" y {lost} se descartan tras varios intentos" if lost else "") + ".")
+            notify_errors.append(msg)
+            annotate("warning", msg)
 
     status = {
         "version": __version__,
         "generated": now_iso(),
         "stores": results,
         "events_this_run": len(all_events),
-        "notifications_sent": 0 if args.dry_run else len(messages) - len(notify_errors),
+        "notifications_sent": 0 if args.dry_run else notify_sent,
         "notify_errors": notify_errors,
         "watchlist": n.get("watchlist", []),
         "categories": n.get("categories", []),
@@ -365,7 +386,11 @@ def mark_deals(state: State, groups: list, events: list[dict[str, Any]], silent:
     Un chollo se avisa una vez: vuelve a avisar solo si baja otro 3 % o si se agota y regresa.
     Si el producto ya tiene otro aviso en esta pasada (nuevo, repuesto…), se le añade el chollo.
     """
-    found, low = deals.scan(state.products(), groups)
+    # tiendas en pausa (limitan el acceso automático): sus precios son de antes de la pausa
+    now_dt = datetime.now(timezone.utc)
+    paused = {sid for sid, st in state.store_state.items()
+              if "fails" in st and (parse_iso(st.get("retry_after")) or now_dt) > now_dt}
+    found, low = deals.scan(state.products(), groups, paused)
     # la app agrupa las ofertas del mismo producto con esta clave
     for p in state.products():
         p.extra.pop("g", None)

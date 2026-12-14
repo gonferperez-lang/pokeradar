@@ -56,6 +56,7 @@ class State:
         self.filters_hash: str | None = raw_state.get("filters_hash")
         self.follows: list[dict[str, Any]] = raw_state.get("follows", [])   # productos seguidos desde la app
         self.digest_date: str | None = raw_state.get("digest_date")        # último resumen diario enviado
+        self.ntfy_pending: list[dict[str, Any]] = raw_state.get("ntfy_pending", [])  # avisos que ntfy rechazó (429)
 
     # ── fusión de resultados de una tienda ──────────────────────────────────
     def merge(self, store_id: str, fetched: list[Product], cfg: dict[str, Any],
@@ -201,7 +202,8 @@ class State:
             "news.json": {"items": newest(self.news())},
             "events.json": {"items": self.events},
             "state.json": {"stores": self.store_state, "filters_hash": self.filters_hash,
-                           "follows": self.follows, "digest_date": self.digest_date},
+                           "follows": self.follows, "digest_date": self.digest_date,
+                           **({"ntfy_pending": self.ntfy_pending} if self.ntfy_pending else {})},
             **extra_files,
         }
         return [name for name, data in files.items() if _write(self.dir / name, data)]

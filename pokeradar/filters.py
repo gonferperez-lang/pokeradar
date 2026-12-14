@@ -63,13 +63,17 @@ _ACCESSORY_STRONG = re.compile(
     r"\bframe\b|\bmarco\b|\bprotector(es)?\b|\bacryli|\bacrili|\bmagnetic|\bmagnetico|\bheimdall\b"
     r"|\bdeck ?box\b|\bsleeves?\b|\bfundas?\b|\bplaymat\b|\btapete\b|\btoploader|\bstorage\b"
 )
+# folletos, fichas y separadores sueltos («Guides des joueurs ETB» a 1 €, «Jetons de dégâts»…), salvo que
+# traigan sobres («Poké Ball Tin (3 boosters + 1 jeton)») o sean una caja («Victory Star Guide 20er Display»)
+_LEAFLET = re.compile(r"\bguides?\b|\bcarnets?\b|\bjetons?\b|\bseparateurs?\b|\bmarqueurs?\b|\bcartes? codes?\b")
+_WITH_PACKS = re.compile(r"\bboosters?\b|\bsobres?\b|\bbuste\b|\bbustine\b|\bdisplay\b|\bbooster box\b")
 
 
 def categorize(title: str, product_type: str = "") -> str:
     t = fold(f"{title} {product_type}")
     if _SINGLE.search(t):
         return "carta suelta"
-    if _ACCESSORY_STRONG.search(t):
+    if _ACCESSORY_STRONG.search(t) or (_LEAFLET.search(t) and not _WITH_PACKS.search(t)):
         return "accesorio"
     if _SEALED_STRONG.search(t):
         return "sellado"
@@ -86,7 +90,7 @@ def categorize(title: str, product_type: str = "") -> str:
 _SYNONYMS: list[tuple[re.Pattern[str], str]] = [(re.compile(p), r) for p, r in [
     (r"caja de entrenador (de )?elite|elite trainer box|caja elite( de entrenador)?|entrenador elite|\betb\b", " t_etb "),
     (r"booster bundle|lote de sobres|paquete de sobres", " t_bundle "),
-    (r"booster box|\bdisplay\b|caja (de )?(\d{2} )?sobres|\b(18|20|24|30|36) sobres\b", " t_display "),
+    (r"booster box|\bdisplay\b|caja (de )?(\d{2} )?sobres|\b(18|20|24|30|36) (sobres|buste|bustine)\b", " t_display "),
     (r"\b3 ?pack\b|\b3 sobres\b", " t_blister3 "),
     (r"\b2 ?pack\b|\b2 sobres\b", " t_blister2 "),
     (r"\b([2-9]|1[0-6]) (sobres|boosters|packs)\b", r" t_q\1 "),   # "Pack 5 sobres" ≠ 1 sobre
@@ -96,11 +100,21 @@ _SYNONYMS: list[tuple[re.Pattern[str], str]] = [(re.compile(p), r) for p, r in [
     (r"\bblister\b", " t_blister "),
     (r"\bcoleccion\b|\bcollection\b", " collection "),
     (r"\bespanol\b|\bspanish\b|\bcastellano\b|[(\[]esp?[)\]]|[-–]\s*esp?\s*$", " l_es "),
-    (r"\bingles\b|\benglish\b|\bengelse?\b|\beng\b|[(\[]en[)\]]|[-–]\s*en\s*$", " l_en "),
-    (r"\bjapones(a)?\b|\bjapanese\b|\bjapanse?\b|\bjaponais\b|\bgiapponese\b|\bjapanisch\b|\bjpn?\b|[(\[]jp[)\]]", " l_jp "),
-    (r"\bcoreano\b|\bkorean\b|\bkoreaanse?\b|\bcoreen\b|\bcoreano\b|\bkoreanisch\b|\bkor\b|[(\[]kr[)\]]", " l_kr "),
-    (r"\bchino\b|\bchinese\b|\bchinees\b|\bchinois\b|\bcinese\b|\bchinesisch\b|\bsimplified\b|\bchn\b|\bschn\b|[(\[](cn|sc|tc|chi)[)\]]", " l_cn "),
+    (r"\bingles\b|\benglish\b|\bengelse?\b|\bengels\b|\banglais(e)?\b|\binglese\b|\benglisch(e|en)?\b|\beng\b|[(\[]en[)\]]|[-–]\s*en\s*$", " l_en "),
+    (r"\bjapones(a)?\b|\bjapanese\b|\bjapanse?\b|\bjaponais(e)?\b|\bjap\b|\bgiapponese\b|\bjapanisch\b|\bjpn?\b|[(\[]jp[)\]]", " l_jp "),
+    (r"\bcoreano\b|\bkorean\b|\bkoreaanse?\b|\bcoreen(ne)?\b|\bcoreano\b|\bkoreanisch\b|\bkor\b|[(\[]kr[)\]]", " l_kr "),
+    (r"\bchino\b|\bchinese\b|\bchinees\b|\bchinois(e)?\b|\bcinese\b|\bchinesisch\b|\bsimplified\b|\bchn\b|\bschn\b|[(\[](cn|sc|tc|chi)[)\]]", " l_cn "),
+    # ediciones europeas: no cotizan como la inglesa (ni se comparan con ella)
+    (r"\bfrancais(e)?\b|\bfrench\b|\bfrances(a)?\b|\bfrancese\b|\bfranzosisch(e|en)?\b|\bfranse?\b|\bvf\b|\bfr\b|[(\[]fra[)\]]", " l_fr "),
+    (r"\bdeutsch(e|en)?\b|\bgerman\b|\baleman(a)?\b|\btedesc[oa]\b|\ballemand(e)?\b|\bduitse?\b|\bger\b|\bdeu\b"
+     r"|[(\[]de[)\]]|[-–]\s*de\s*$", " l_de "),
+    (r"\bitalian[oa]?\b|\bitalien(ne)?\b|\bitalienisch(e|en)?\b|\bitaliaanse?\b|\bita\b|[(\[]it[)\]]|[-–]\s*it\s*$", " l_it "),
 ]]
+# media caja (18 sobres) frente a la caja normal de 36: «18er Display», «Demi Display», «Booster Box Half»,
+# «(18 Boosters)», «Box 18 buste»… Las cajas asiáticas tienen otros formatos (20, 30…) y no se separan.
+HALF_BOX = re.compile(r"\b18 ?er\b|\bdemi\b|\bhalb(e|es)?\b|\bhalf\b|\bmedia\b"
+                      r"|\b18 (sobres|boosters?|packs?|buste|bustine)\b")
+_ASIAN = {"l_jp", "l_kr", "l_cn"}
 _STOP = set("""
 pokemon tcg juego juegos cartas carta coleccionables coleccionable trading card cards game de del la el los las
 en the of y and con with a para version edicion edition escarlata purpura scarlet violet sv
@@ -110,12 +124,16 @@ TYPE_PREFIX, LANG_PREFIX = "t_", "l_"
 
 
 def match_tokens(title: str) -> frozenset[str]:
-    t = fold(title)
+    t = folded = fold(title)
     for pat, rep in _SYNONYMS:
         t = pat.sub(rep, t)
     t = re.sub(r"[^a-z0-9_ ]+", " ", t)
     # los números sueltos cuentan ("Gem Pack Vol. 6" ≠ "Vol. 2")
-    return frozenset(w for w in t.split() if w not in _STOP and (len(w) > 1 or w.isdigit()))
+    tok = {w for w in t.split() if w not in _STOP and (len(w) > 1 or w.isdigit())}
+    # una media caja es otro producto: no se agrupa con las cajas de 36 sobres
+    if "t_display" in tok and not tok & _ASIAN and HALF_BOX.search(folded):
+        tok.add("t_half")
+    return frozenset(tok)
 
 
 def similarity(a: frozenset[str], b: frozenset[str]) -> float:

@@ -120,7 +120,10 @@ Un **chollo** es un producto sellado **con stock** claramente por debajo de su p
 - un **15 % o más por debajo de Cardmarket** (solo ediciones en inglés, que es lo que cotiza ahí), o
 - un **10 % o más por debajo de lo que piden las demás tiendas vigiladas** por ese mismo producto (mediana de al menos 2 tiendas más), siempre que no sea claramente más caro que en Cardmarket.
 
-Para evitar falsos chollos, se descartan los descuentos de más del 70 % (suelen ser emparejamientos erróneos o webs dudosas) y los ahorros de menos de 3 €.
+Para evitar falsos chollos, se descartan los descuentos de más del 70 % (suelen ser emparejamientos erróneos o webs dudosas) y los ahorros de menos de 3 €. Además:
+- una **media caja** (18 sobres: «18er Display», «Demi Display», «Booster Box Half»…) solo se compara con otras medias cajas, nunca con la caja de 36 ni con la «Booster Box» de Cardmarket;
+- las ediciones en **francés, alemán o italiano** solo se comparan con la misma edición (las tiendas de Francia e Italia que no indican el idioma tienen `default_lang` en `config.toml`);
+- las tiendas **en pausa** no cuentan, ni como chollo ni como precio de referencia, porque sus precios son de antes de la pausa.
 
 Cada chollo nuevo te llega como **aviso prioritario** («🔥 Chollo · Tienda»). No se repite cada 15 minutos: solo vuelve a avisar si el precio baja otro 3 % o si se agota y vuelve. En la app los tienes todos en **Novedades → 🔥 Ofertas → Chollos**. Se desactivan con `notify_chollos = false` en `config.toml`.
 
@@ -215,7 +218,9 @@ El programador de GitHub queda como **respaldo**: si el reloj acaba de revisar, 
 
 El radar revisa todas las tiendas cada 15 minutos, día y noche. Algunas tiendas tienen protecciones que **limitan el acceso automático** cuando reciben muchas peticiones (sobre todo desde los servidores de GitHub). El radar **las respeta y no intenta saltárselas**: se identifica siempre como PokeRadar, cumple su `robots.txt` y, si una tienda le corta el paso:
 - hace una **pausa progresiva** (1 h, 2 h, 4 h… hasta 12 h; 1 h, 2 h… hasta 3 h si pide bajar el ritmo) y vuelve a intentarlo solo; al reconectar, el contador vuelve a cero;
-- las tiendas más sensibles se consultan con menos frecuencia (`every_minutes`): Flash Store y Graciano Cards cada 30 min.
+- las tiendas más sensibles se consultan con menos frecuencia (`every_minutes`): Flash Store y Graciano Cards cada 30 min;
+- si su `robots.txt` no se puede leer (error del servidor o de red), no se toma como un bloqueo: esa pasada no se consulta la tienda y en la siguiente se vuelve a probar, sin pausa;
+- si ntfy rechaza avisos por exceso (HTTP 429), se guardan y se reenvían en las pasadas siguientes (durante una hora como máximo) en vez de perderse.
 
 En la app, **Avisos → Tiendas conectadas** muestra cuántas fuentes están conectadas y, si alguna está en pausa, hasta qué hora. Si una tienda bloquea siempre, lo correcto es pedirle permiso (por ejemplo, que acepte el agente `PokeRadar/1.0`).
 
@@ -228,6 +233,9 @@ Puedes editarlo desde la propia web de GitHub, también en el móvil. Al guardar
   - `watchlist`: palabras que siempre avisan con prioridad alta (ETB, Booster Bundle, preventa…).
   - `notify_price_drop_pct`: pon `15`, por ejemplo, para que te avise de bajadas de precio del 15 % o más.
 - **`[filters]`**: palabras para incluir o excluir productos.
+- **Opciones de una tienda** (`[[stores]]`):
+  - `default_lang`: idioma de lo que vende una tienda de fuera de España cuando el título no lo dice (`"fr"`, `"it"`, `"de"`…; inglés si no se pone).
+  - `focus_search = false` (WooCommerce): no buscar aparte las colecciones vigiladas cuando ya se lee todo su catálogo con `max_pages` (menos peticiones).
 - **Añadir una tienda**: muchas tiendas usan Shopify o WooCommerce. Para comprobarlo:
   - Shopify: abre `https://latienda.com/products.json`. Si ves texto con `"products"`, añádela con `platform = "shopify"`.
   - WooCommerce: abre `https://latienda.com/wp-json/wc/store/v1/products`. Si ves una lista de productos, añádela con `platform = "woocommerce"`.

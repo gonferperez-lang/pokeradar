@@ -32,6 +32,11 @@ class SourceSkipped(Exception):
     """El conector no puede ejecutarse (p. ej. faltan credenciales). No es un error."""
 
 
+class RobotsUnavailable(FetchError):
+    """robots.txt no se ha podido leer (error del servidor o de red). No es un bloqueo: esa pasada
+    no se consulta la tienda y en la siguiente se vuelve a probar."""
+
+
 class PoliteClient:
     def __init__(self, user_agent: str, delay: float = 2.0, timeout: float = 25.0,
                  respect_robots: bool = True):
@@ -56,24 +61,32 @@ class PoliteClient:
         origin = f"{parts.scheme}://{parts.netloc}"
         with self._lock("robots:" + origin):
             if origin not in self._robots:
+                # si no se puede leer, RobotsUnavailable sube y no se guarda nada: se vuelve a pedir
                 self._robots[origin] = self._load_robots(origin)
             return self._robots[origin]
 
     def _load_robots(self, origin: str) -> urllib.robotparser.RobotFileParser | None:
-        rp: urllib.robotparser.RobotFileParser | None = urllib.robotparser.RobotFileParser()
-        try:
-            body = self._raw("GET", origin + "/robots.txt")[1]
-            rp.parse(body.decode("utf-8", "replace").splitlines())
-        except urllib.error.HTTPError as e:
-            if 400 <= e.code < 500:
-                rp = None  # RFC 9309: robots.txt inexistente → acceso permitido
+        """robots.txt de la web. Un error del servidor o de red no se toma como «todo prohibido»
+        (eso dejaba la tienda 1 h en pausa como si fuera un bloqueo): se reintenta una vez, como el
+        resto de peticiones, y si sigue fallando no se accede a la web en esta pasada."""
+        err = ""
+        for attempt in (1, 2):
+            try:
+                body = self._raw("GET", origin + "/robots.txt")[1]
+            except urllib.error.HTTPError as e:
+                if 400 <= e.code < 500:
+                    return None  # RFC 9309: robots.txt inexistente → acceso permitido
+                err = f"HTTP {e.code}"
+            except Exception as e:  # tiempo agotado, conexión cortada…
+                err = f"{type(e).__name__}: {e}"
             else:
                 rp = urllib.robotparser.RobotFileParser()
-                rp.disallow_all = True  # error de servidor → por prudencia, no acceder
-        except Exception:
-            rp = urllib.robotparser.RobotFileParser()
-            rp.disallow_all = True
-        return rp
+                rp.parse(body.decode("utf-8", "replace").splitlines())
+                return rp
+            if attempt == 1:
+                time.sleep(5)
+        raise RobotsUnavailable(f"robots.txt no disponible ({err}) en {origin}: "
+                                "no se consulta en esta pasada y se reintenta en la siguiente")
 
     def allowed(self, url: str) -> bool:
         if not self.respect_robots:

@@ -803,3 +803,222 @@ class CatalogCoverageTest(unittest.TestCase):
         self.assertIn("l_jp", match_tokens("Pokémon 30th Celebration Booster Box JAPANS"))
         self.assertIn("l_cn", match_tokens("Pokemon Collect 151 Coin Set S-Chinesisch"))
         self.assertIn("l_en", match_tokens("Pokémon Booster Box Engelse versie"))
+
+
+class WeeklyReviewFixesTest(unittest.TestCase):
+    """Arreglos de la revisión semanal del 14 dic 2026."""
+
+    # 1 · un robots.txt que no se puede leer no es un bloqueo
+    def _client(self, answers):
+        import urllib.error
+        from pokeradar.http import PoliteClient
+        client = PoliteClient("PokeRadar/test", delay=0)
+        calls = []
+
+        def raw(method, url, data=None, headers=None):
+            calls.append(url)
+            a = answers.pop(0)
+            if isinstance(a, int):
+                raise urllib.error.HTTPError(url, a, "x", {}, None)
+            if isinstance(a, Exception):
+                raise a
+            return 200, a
+        client._raw = raw
+        return client, calls
+
+    def test_robots_unavailable_is_temporary(self):
+        from pokeradar.http import Blocked, FetchError, RobotsUnavailable
+        with mock.patch("time.sleep"):
+            client, calls = self._client([503, TimeoutError("timed out")])
+            with self.assertRaises(RobotsUnavailable) as ctx:
+                client.get("https://shop.test/wp-json/x")
+            self.assertIsInstance(ctx.exception, FetchError)
+            self.assertNotIsInstance(ctx.exception, Blocked)        # no es un bloqueo: no hay pausa de 1 h
+            self.assertEqual(calls, ["https://shop.test/robots.txt"] * 2)   # se reintenta una vez
+            # en la siguiente consulta se vuelve a pedir (no se queda guardado «todo prohibido»)
+            client, calls = self._client([503, b"User-agent: *\nDisallow:\n", b'{"ok": 1}'])
+            self.assertEqual(client.get_json("https://shop.test/wp-json/x"), {"ok": 1})
+            # un robots.txt que sí prohíbe sigue siendo un bloqueo
+            client, _ = self._client([b"User-agent: *\nDisallow: /wp-json/\n"])
+            with self.assertRaises(Blocked):
+                client.get("https://shop.test/wp-json/x")
+            client, _ = self._client([404, b"ok"])                    # sin robots.txt: se permite
+            self.assertEqual(client.get("https://shop.test/x"), b"ok")
+
+    def test_robots_error_does_not_pause_store(self):
+        from pokeradar.http import RobotsUnavailable
+        from pokeradar.sources import PLATFORMS
+
+        def fake(client, store, cfg):
+            raise RobotsUnavailable("robots.txt no disponible (HTTP 503) en https://x.test")
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.dict(PLATFORMS, {"fake": fake}):
+            t = ConnectivityTest()
+            t._run(tmp, t._cfg(tmp))
+            st = json.loads((Path(tmp) / "state.json").read_text(encoding="utf-8"))["stores"].get("x", {})
+            self.assertNotIn("retry_after", st)
+            status = json.loads((Path(tmp) / "status.json").read_text(encoding="utf-8"))
+            self.assertEqual(status["stores"][0]["status"], "error")
+
+    # 3 · Graciano Cards y Pokewoke: sin búsquedas repetidas
+    def test_full_catalog_woo_stores_skip_focus_searches(self):
+        import tomllib
+        cfg = tomllib.loads((Path(__file__).parent.parent / "config.toml").read_text(encoding="utf-8"))
+        stores = {s["id"]: s for s in cfg["stores"]}
+        for sid in ("gracianocards", "pokewoke"):
+            self.assertIs(stores[sid].get("focus_search"), False, sid)
+            client = FakeClient([[{"id": i, "name": f"Pokémon ETB {i}"} for i in range(5)]])
+            woocommerce.fetch(client, {**stores[sid], "max_pages": 3}, cfg)
+            self.assertEqual(len(client.urls), 1)        # 1 página corta y ninguna búsqueda
+
+    # 4 · medias cajas (18 sobres) frente a cajas de 36
+    def test_half_boxes(self):
+        from pokeradar.cardvalue import _product_kind, packs_in
+        halves = ["Pokemon Gewalten der Zeit 18er Display", "Demi Display – Forces Temporelles – EV05 – Français",
+                  "Pokemon Fusion Strike Booster Box Half (18 pack)", "Caja Dominio Delta español | 18 sobres",
+                  "Pokemon Stellar Crown Booster Box (18 Boosters)", "Pokémon - Box 18 Buste Rivali Predestinati (ITA)"]
+        for t in halves:
+            self.assertEqual(packs_in(t), 18, t)
+            self.assertIsNone(_product_kind(t), t)       # no se compara con la caja de 36 de Cardmarket
+            self.assertIn("t_half", match_tokens(t), t)
+        self.assertEqual(packs_in("Pokémon - Booster Box 36 Buste Rivali Predestinati (IT)"), 36)
+        self.assertEqual(packs_in("Pokemon Journey Together 36er Display"), 36)
+        self.assertEqual(_product_kind("Booster Box Destined Rivals (Inglés)"), "display")
+        half = match_tokens("Caja Dominio Delta español | 18 sobres")
+        full = match_tokens("Caja de sobres Dominio Delta español")
+        self.assertEqual(similarity(half, full), 0.0)    # no se agrupan entre tiendas
+        self.assertGreater(similarity(half, match_tokens("Dominio Delta Caja 18 sobres - Español")), 0.72)
+        # las cajas asiáticas tienen otros formatos: no se separan
+        self.assertNotIn("t_half", match_tokens("Gem Pack Vol. 6 Booster Box en Chino Simplificado – 18 Sobres"))
+
+    # 5 · ediciones en francés, alemán e italiano
+    def test_european_languages(self):
+        cases = {"Display Pokémon – Lumière Interdite – SL06 – Français": "l_fr",
+                 "Pokemon Evolution Celeste Display – EB07 FR": "l_fr",
+                 "Pokémon - Booster Box 36 Buste Rivali Predestinati (IT)": "l_it",
+                 "Pokèmon Lucentezza Siderale Box da 36 Bustine Italiano": "l_it",
+                 "Pokémon - Fatale Flammen 18er Booster Box - DE": "l_de",
+                 "Pokémon TCG Celebrations Elite Trainer Box – Anglais": "l_en",
+                 "Display Pokémon Alter Genesis SM12 – Booster Box Japonaise 30 Boosters": "l_jp",
+                 "Pokemon Paradise Dragona sv7a Display Box 30 Buste JAP": "l_jp"}
+        for title, lang in cases.items():
+            self.assertEqual({w for w in match_tokens(title) if w.startswith("l_")}, {lang}, title)
+        # «de» suelto es una preposición, no alemán
+        self.assertNotIn("l_de", match_tokens("Caja de 36 sobres Destined Rivals"))
+        stores = [{"id": "fr", "country": "FR", "default_lang": "fr"}, {"id": "nl", "country": "NL"},
+                  {"id": "es", "country": "ES"}]
+        self.assertEqual(analysis.default_langs(stores), {"fr": "l_fr", "nl": "l_en"})
+        a = prod(1, "Coffret Dresseur d'Élite Héros Transcendants", 50, store="fr")
+        b = prod(2, "Coffret Dresseur d'Élite Héros Transcendants", 70, store="nl")
+        self.assertEqual(analysis.group_offers([a, b], analysis.default_langs(stores)), [])
+
+    def test_european_editions_not_compared_with_cardmarket(self):
+        from pokeradar.cardvalue import CardValue
+        with tempfile.TemporaryDirectory() as d:
+            cv = CardValue("t", d, client=CardValueTest().fake_client())
+            self.assertIn("market", cv.evaluate("Elite Trainer Box Pitch Black", 60.0, "l_en"))
+            self.assertNotIn("market", cv.evaluate("Elite Trainer Box Pitch Black", 60.0, "l_fr"))
+            self.assertNotIn("market", cv.evaluate("Elite Trainer Box Pitch Black FR", 60.0, "l_en"))
+
+    # 6 · folletos y fichas como accesorios
+    def test_leaflets_are_accessories(self):
+        for t in ("Guides des joueurs ETB EV10 Rivalités Destinées", "Carnet de collection Pokémon",
+                  "Jetons de dégâts Pokémon ETB", "Séparateurs ETB Pokémon Prismatiques", "Marqueurs ETB Pokémon",
+                  "Cartes codes ETB Pokémon Évolutions Prismatiques"):
+            self.assertEqual(categorize(t), "accesorio", t)
+        self.assertEqual(categorize("Coffret Dresseur d'Élite Évolutions Prismatiques"), "sellado")
+        self.assertEqual(categorize("Pokébox - Poké Ball Tin (3 boosters + 1 jeton)"), "sellado")   # trae sobres
+        self.assertEqual(categorize("Pokemon Victory Star Guide (CS6.5C) 20er Display S-Chinesisch"), "sellado")
+
+    # 7 · tiendas en pausa fuera de los chollos
+    def test_paused_stores_are_not_deals_nor_reference(self):
+        from pokeradar import deals
+        mk = lambda pid, store, price: Product(id=pid, store=store, title="ETB Destined Rivals Inglés", url="u",
+                                               price=price, available=True, category="sellado")
+        a, b, c, d = mk("a", "s1", 50.0), mk("b", "s2", 60.0), mk("c", "s3", 62.0), mk("d", "s4", 61.0)
+        self.assertIn("a", deals.find([a, b, c, d], [[a, b, c, d]]))
+        self.assertNotIn("a", deals.find([a, b, c, d], [[a, b, c, d]], paused={"s1"}))
+        found = deals.find([a, b, c, d], [[a, b, c, d]], paused={"s2"})
+        self.assertEqual(found["a"]["n"], 2)                          # s2 no cuenta como referencia
+        from pokeradar.__main__ import mark_deals
+        with tempfile.TemporaryDirectory() as tmp:
+            state = State(Path(tmp))
+            state.items = {p.id: p for p in (a, b, c, d)}
+            state.store_state = {s: {"seeded": True} for s in ("s1", "s2", "s3", "s4")}
+            state.store_state["s1"].update(fails=1, retry_after=(datetime.now(timezone.utc)
+                                                                 + timedelta(hours=1)).isoformat())
+            self.assertEqual(mark_deals(state, [[a, b, c, d]], [], silent=False), [])
+            self.assertNotIn("chollo", a.extra)
+
+    # 8 · variante «sobre» de una caja en Shopify
+    def test_single_pack_variant_of_a_box(self):
+        from pokeradar.cardvalue import _product_kind, packs_in
+        v = lambda i, t, price: {"id": i, "title": t, "price": price, "available": True}
+        data = {"products": [{"id": 1, "title": "Caja de 36 Sobres Pokémon Llamas Obsidianas", "handle": "caja",
+                              "variants": [v(11, "CAJA", "179.95"), v(12, "SOBRE", "5.49")]}]}
+        items = {p.id: p for p in shopify.fetch(FakeClient([data]), {"id": "s", "url": "https://s.test",
+                                                                     "max_pages": 1}, CFG)}
+        sobre, caja = items["s:1:12"], items["s:1:11"]
+        self.assertEqual(packs_in(sobre.title), 1)
+        self.assertEqual(_product_kind(sobre.title), "sobre")
+        self.assertEqual(packs_in(caja.title), 36)
+        self.assertEqual(packs_in("Caja de 36 Sobres Llamas Obsidianas – Español / Sobre"), 1)
+        self.assertEqual(packs_in("Pokémon Llamas Obsidianas – Pack 3 sobres"), 3)
+        self.assertEqual(packs_in("Pokémon Llamas Obsidianas – Booster Bundle"), 6)
+
+    # 9 · avisos rechazados por ntfy (HTTP 429)
+    def test_ntfy_429_is_retried_next_run(self):
+        from pokeradar.http import RateLimited
+        tried, tg = [], []
+
+        def post(url, payload, **kw):
+            if "telegram" in url:
+                tg.append(payload)
+                return {}
+            tried.append(payload["title"])
+            raise RateLimited("HTTP 429 (demasiadas peticiones) en https://ntfy.sh/")
+        client = mock.Mock()
+        client.post_json.side_effect = post
+        later = []
+        env = {"NTFY_TOPIC": "tema", "TELEGRAM_BOT_TOKEN": "x", "TELEGRAM_CHAT_ID": "1"}
+        with mock.patch.dict(os.environ, env):
+            errs = notify.send([notify.Message("a", "b"), notify.Message("c", "d")], client, retry_later=later)
+        self.assertEqual(errs, [])
+        self.assertEqual(tried, ["a"])                       # tras el 429 no se insiste en esta pasada
+        self.assertEqual([m.title for m in later], ["a", "c"])
+        self.assertEqual(len(tg), 2)                          # Telegram sí los recibe…
+        with mock.patch.dict(os.environ, env):
+            notify.send(later, client)
+        self.assertEqual(len(tg), 2)                          # …y no se le repiten al reintentar
+
+    def test_ntfy_pending_survives_between_runs(self):
+        from pokeradar.http import RateLimited, PoliteClient
+        from pokeradar.sources import PLATFORMS
+        n = {"i": 0}
+        def fake(client, store, cfg):
+            n["i"] += 1
+            return [Product(id=f"x:{i}", store="x", title=f"Pokémon ETB {i}", url="u", price=50.0,
+                            available=True, category="sellado") for i in range(n["i"])]
+        sent, mode = [], {"limit": True}
+        def post(self, url, payload, **kw):
+            if mode["limit"]:
+                raise RateLimited("HTTP 429")
+            sent.append(payload["title"])
+            return {}
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.dict(PLATFORMS, {"fake": fake}), \
+                mock.patch.object(PoliteClient, "post_json", post), \
+                mock.patch.dict(os.environ, {"NTFY_TOPIC": "tema", "TELEGRAM_BOT_TOKEN": ""}):
+            t = ConnectivityTest()
+            cfg = t._cfg(tmp)
+            from pokeradar import __main__ as m
+            m.main(["--config", cfg, "--data-dir", tmp])             # 1.ª pasada: catálogo sin avisos
+            m.main(["--config", cfg, "--data-dir", tmp])             # producto nuevo → ntfy dice 429
+            raw = json.loads((Path(tmp) / "state.json").read_text(encoding="utf-8"))
+            self.assertEqual(len(raw["ntfy_pending"]), 1)
+            status = json.loads((Path(tmp) / "status.json").read_text(encoding="utf-8"))
+            self.assertIn("se reintentan en la próxima pasada", status["notify_errors"][-1])
+            self.assertEqual(status["notifications_sent"], 0)
+            mode["limit"] = False
+            m.main(["--config", cfg, "--data-dir", tmp])             # se reenvía el pendiente + el nuevo
+            self.assertEqual(len(sent), 2)
+            raw = json.loads((Path(tmp) / "state.json").read_text(encoding="utf-8"))
+            self.assertNotIn("ntfy_pending", raw)
