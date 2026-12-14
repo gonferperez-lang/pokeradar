@@ -16,7 +16,7 @@
    "city": "",
    "reliability": 98,
    "price_index": 1.003,
-   "matched": 227,
+   "matched": 226,
    "products": 867,
    "score": 99
   },
@@ -41,26 +41,6 @@
    "score": 97
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.001,
-   "matched": 19,
-   "products": 185,
-   "score": 96
-  },
-  {
    "id": "pokemoncenter",
    "name": "Pokémon Center",
    "url": "https://www.pokemoncenter.com/en-gb",
@@ -79,6 +59,26 @@
    "matched": 0,
    "products": 0,
    "score": 95
+  },
+  {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.037,
+   "matched": 16,
+   "products": 185,
+   "score": 93
   },
   {
    "id": "gracianocards",
@@ -276,7 +276,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 256,
+   "matched": 254,
    "products": 709,
    "score": 87
   },
@@ -415,8 +415,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.137,
-   "matched": 254,
+   "price_index": 1.134,
+   "matched": 258,
    "products": 1668,
    "score": 78
   },
@@ -436,7 +436,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.114,
-   "matched": 393,
+   "matched": 392,
    "products": 858,
    "score": 78
   },
@@ -535,8 +535,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.199,
-   "matched": 118,
+   "price_index": 1.2,
+   "matched": 117,
    "products": 277,
    "score": 69
   },
@@ -555,10 +555,10 @@
    "country": "ES",
    "city": "",
    "reliability": 68,
-   "price_index": 1.167,
+   "price_index": 1.18,
    "matched": 89,
    "products": 172,
-   "score": 64
+   "score": 63
   },
   {
    "id": "reinodecartas",
@@ -596,7 +596,7 @@
    "city": "",
    "reliability": 80,
    "price_index": 1.304,
-   "matched": 190,
+   "matched": 191,
    "products": 996,
    "score": 58
   },
@@ -6635,12 +6635,12 @@
     },
     {
      "store": "universetcg",
-     "id": "universetcg:11463765262677:55616479101269",
-     "title": "Pokémon TCG: 30th Celebration Battle Deck – Espeon ex (Victini) / English",
+     "id": "universetcg:11463765262677:55786861298005",
+     "title": "Pokémon TCG: 30th Celebration Battle Deck – Umbreon ex (Zeraora) / English",
      "price": 60.0,
      "available": false,
-     "url": "https://www.universetcg.com/products/pokemon-tcg-30th-anniversary-battle-deck-spanish?variant=55616479101269",
-     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/f11463765262677_0.jpg?v=1794575425"
+     "url": "https://www.universetcg.com/products/pokemon-tcg-30th-anniversary-battle-deck-spanish?variant=55786861298005",
+     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/f11463765262677_1.jpg?v=1794575430"
     }
    ]
   },
