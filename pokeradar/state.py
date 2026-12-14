@@ -40,6 +40,7 @@ def _write(path: Path, data: Any) -> bool:
 # datos de `extra` que se conservan aunque la tienda devuelva el producto de nuevo
 CARRY_EXTRA = ("chollo_at", "avail_since", "agotado")
 FOLLOW_DROP = 3.0   # % de bajada que avisa en un producto seguido
+ANNOUNCED = ("new", "preorder", "news")   # avisos de «es nuevo»: uno por producto
 
 
 class State:
@@ -75,6 +76,8 @@ class State:
 
         fetched_ids = {p.id for p in fetched}
         follow_ids = {f.get("id") for f in self.follows}
+        # lo que ya se anunció como nuevo no se vuelve a anunciar aunque salga del catálogo y regrese
+        announced = {e.get("id") for e in self.events if e.get("type") in ANNOUNCED}
         for p in fetched:
             # un producto que ahora llega separado por versiones (idioma, estado…) sustituye al anterior
             parts = p.id.split(":")
@@ -119,7 +122,7 @@ class State:
                 created = parse_iso(p.created)
                 # de una colección vigilada interesa aunque sea antiguo (p. ej. una tienda lo vuelve a subir)
                 fresh = created is None or now_dt - created <= max_age or bool(fid)
-                if seeded and fresh:
+                if seeded and fresh and p.id not in announced:
                     kind = "news" if p.kind == "news" else ("preorder" if (p.extra or {}).get("preventa") else "new")
                     events.append(self._event(kind, p, now))
                     if p.kind == "product" and p.available is True:

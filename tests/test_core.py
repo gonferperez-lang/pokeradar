@@ -1022,3 +1022,64 @@ class WeeklyReviewFixesTest(unittest.TestCase):
             self.assertEqual(len(sent), 2)
             raw = json.loads((Path(tmp) / "state.json").read_text(encoding="utf-8"))
             self.assertNotIn("ntfy_pending", raw)
+
+
+class RepeatedAlertTest(unittest.TestCase):
+    """Un producto excluido (p. ej. la versión «Solo Figura» de una caja) no puede avisar en cada pasada."""
+
+    def test_shopify_drops_excluded_versions(self):
+        v = lambda i, t, price, ok: {"id": i, "title": t, "price": price, "available": ok}
+        data = {"products": [
+            {"id": 1, "title": "Reshiram & Charizard-GX Premium Collection", "handle": "rc", "tags": ["Pokémon"],
+             "variants": [v(11, "Inglés", "569.90", False), v(12, "Solo Figura", "29.90", False)]},
+            {"id": 2, "title": "Pokémon Fundas Pikachu", "handle": "fundas",
+             "variants": [v(21, "65 fundas", "8.90", True), v(22, "Figura", "4.90", True)]},
+            {"id": 3, "title": "Pokémon Premium Collection Mew", "handle": "mew",
+             "variants": [v(31, "Solo Figura", "19.90", True), v(32, "Figura y caja", "29.90", True)]},
+        ]}
+        cfg = {**CFG, "filters": {**CFG["filters"], "exclude": [*CFG["filters"]["exclude"], "figura"]}}
+        items = shopify.fetch(FakeClient([data]), {"id": "s", "url": "https://s.test", "max_pages": 1}, cfg)
+        got = {p.id: (p.title, p.price) for p in items}
+        # la versión en inglés conserva su id (no parece un producto nuevo); la figura no entra
+        self.assertEqual(got["s:1:11"], ("Reshiram & Charizard-GX Premium Collection – Inglés", 569.9))
+        self.assertNotIn("s:1:12", got)
+        # sin versiones separadas: el precio es el de las fundas, no el de la figura suelta
+        self.assertEqual(got["s:2"][1], 8.9)
+        self.assertFalse(any(i.startswith("s:3") for i in got))   # todas sus versiones son figuras
+
+    def test_excluded_product_never_alerts_and_old_alerts_are_cleaned(self):
+        from pokeradar.sources import PLATFORMS
+        def fake(client, store, cfg):
+            mk = lambda pid, title: Product(id=pid, store="x", title=title, url="u", price=29.9, available=False,
+                                            created=iso(5), category="sellado")
+            return [mk("x:1:11", "Reshiram & Charizard-GX Premium Collection – Inglés"),
+                    mk("x:1:12", "Reshiram & Charizard-GX Premium Collection – Solo Figura")]
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.dict(PLATFORMS, {"fake": fake}):
+            t = ConnectivityTest()
+            cfg = t._cfg(tmp)
+            Path(cfg).write_text(Path(cfg).read_text(encoding="utf-8").replace(
+                'exclude = []', 'exclude = ["figura"]').replace('include = ["pokemon"]', 'include = ["charizard"]'),
+                encoding="utf-8")
+            from pokeradar import __main__ as m
+            m.main(["--config", cfg, "--data-dir", tmp, "--dry-run"])   # 1.ª pasada: catálogo sin avisos
+            # avisos repetidos que dejó la versión anterior en la lista de la app
+            ev = Path(tmp) / "events.json"
+            old = {"type": "new", "at": iso(0), "id": "x:1:12", "store": "x",
+                   "title": "Reshiram & Charizard-GX Premium Collection – Solo Figura"}
+            ev.write_text(json.dumps({"items": [old, old]}), encoding="utf-8")
+            for _ in range(3):
+                m.main(["--config", cfg, "--data-dir", tmp, "--dry-run"])
+                status = json.loads((Path(tmp) / "status.json").read_text(encoding="utf-8"))
+                self.assertEqual(status["events_this_run"], 0)
+            self.assertEqual(json.loads(ev.read_text(encoding="utf-8"))["items"], [])
+            products = json.loads((Path(tmp) / "products.json").read_text(encoding="utf-8"))["items"]
+            self.assertEqual([p["id"] for p in products], ["x:1:11"])
+
+    def test_new_is_announced_once_even_if_it_leaves_the_catalog(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            st = State(Path(tmp))
+            st.merge("t", [prod("1")], CFG)                       # siembra
+            self.assertEqual([e["type"] for e in st.merge("t", [prod("1"), prod("2")], CFG)], ["new"])
+            st.items.pop("t:2")                                   # sale del catálogo por lo que sea…
+            self.assertEqual(st.merge("t", [prod("1"), prod("2")], CFG), [])   # …y al volver no repite
+            self.assertEqual([e["type"] for e in st.merge("t", [prod("1"), prod("2"), prod("3")], CFG)], ["new"])

@@ -185,6 +185,7 @@ def run(args: argparse.Namespace) -> int:
     with ThreadPoolExecutor(max_workers=int(gen.get("parallel_stores", 6))) as pool:
         fetched = list(pool.map(fetch_store, stores))
 
+    excl = cfg.get("filters", {}).get("exclude", [])
     quiet_stores: set[str] = set()
     for store, (res, items) in zip(stores, fetched):  # fusión en orden, sin hilos
         st = state.store_state.setdefault(store["id"], {})
@@ -214,6 +215,9 @@ def run(args: argparse.Namespace) -> int:
             st["cfg"] = h
             if quiet:
                 quiet_stores.add(store["id"])
+            # lo excluido por los filtros no entra ni avisa: si entrara, la limpieza de abajo lo sacaría del
+            # catálogo y en la pasada siguiente volvería a parecer nuevo (un aviso repetido en cada pasada)
+            items = [p for p in items if p.kind != "product" or not matches_any(p.title, excl)]
             events = state.merge(store["id"], items, cfg, silent=quiet)
             all_events += events
             res["events"] = len(events)
@@ -229,9 +233,10 @@ def run(args: argparse.Namespace) -> int:
 
     state.prune(int(gen.get("forget_after_days", 21)), {s["id"] for s in cfg["stores"]},
                 int(gen.get("forget_unseen_days", 3)))
-    # lo que ahora está excluido por los filtros sale del catálogo ya (no esperar 21 días)
-    excl = cfg.get("filters", {}).get("exclude", [])
+    # lo que ahora está excluido por los filtros sale del catálogo ya (no esperar 21 días), y sus avisos
+    # pasados de la lista de la app
     state.items = {k: p for k, p in state.items.items() if p.kind != "product" or not matches_any(p.title, excl)}
+    state.events = [e for e in state.events if e.get("type") == "news" or not matches_any(e.get("title") or "", excl)]
     groups = analysis.group_offers(state.products(), analysis.default_langs(cfg["stores"]))
     report = analysis.analyse(state.products(), cfg["stores"], groups)
 

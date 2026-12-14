@@ -72,7 +72,16 @@ def _parse(items: list[dict[str, Any]], store: dict[str, Any], cfg: dict[str, An
         common = dict(store=store["id"], currency=currency, created=p.get("created_at") or p.get("published_at"))
         preorder = detect_preorder(text, re.sub(r"<[^>]+>", " ", p.get("body_html") or "")[:4000])
         named = [v for v in variants if (v.get("title") or "Default Title").strip() != "Default Title"]
+        # Versiones que no son cartas («Solo Figura», «Caja vacía»…): fuera, igual que un producto excluido.
+        # Antes entraban como «Producto – Solo Figura», la limpieza de excluidos las borraba del catálogo
+        # y en la pasada siguiente volvían a ser «nuevas»: el mismo aviso cada 15 minutos.
+        excl = flt.get("exclude", [])
+        wanted = [v for v in variants if not matches_any(str(v.get("title") or ""), excl)]
+        if variants and not wanted:
+            continue   # todas sus versiones están excluidas
         if category == "sellado" and len(named) > 1:
+            # (se decide con todas las versiones, para que los ids de las que quedan no cambien)
+            named = [v for v in named if v in wanted]
             # Varias versiones (idioma, estado de la caja…) con stock y precio distintos: cada una es una
             # oferta propia y el enlace abre la ficha con esa versión ya elegida. Si no, la app diría
             # «En stock» porque hay inglés aunque la ficha se abra en español agotado.
@@ -91,8 +100,9 @@ def _parse(items: list[dict[str, Any]], store: dict[str, Any], cfg: dict[str, An
                     **common,
                 ))
             continue
-        prices = [float(v["price"]) for v in variants if v.get("price") not in (None, "")]
-        avail = [bool(v.get("available")) for v in variants if "available" in v]
+        # precio y stock solo de las versiones que cuentan (no el de una figura suelta más barata)
+        prices = [float(v["price"]) for v in wanted if v.get("price") not in (None, "")]
+        avail = [bool(v.get("available")) for v in wanted if "available" in v]
         price = min(prices) if prices else None
         out.append(Product(
             id=f"{store['id']}:{p['id']}",
