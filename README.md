@@ -123,6 +123,8 @@ Un **chollo** es un producto sellado **con stock** claramente por debajo de su p
 Para evitar falsos chollos, se descartan los descuentos de más del 70 % (suelen ser emparejamientos erróneos o webs dudosas) y los ahorros de menos de 3 €. Además:
 - una **media caja** (18 sobres: «18er Display», «Demi Display», «Booster Box Half»…) solo se compara con otras medias cajas, nunca con la caja de 36 ni con la «Booster Box» de Cardmarket;
 - las ediciones en **francés, alemán o italiano** solo se comparan con la misma edición (las tiendas de Francia e Italia que no indican el idioma tienen `default_lang` en `config.toml`);
+- si el título no dice el **idioma de la edición**, se deduce del propio producto antes de suponer el de la tienda: un código de expansión asiático («SV2a», «S1W», «M1L», «CSV7C»…), una colección que solo existe en Japón («Clay Burst», «Eevee Heroes», «Mega Brave»…), el nombre de la colección en un solo idioma («Nebel der Sagen» es alemán, «Caos Creciente» español, «Destined Rivals» inglés; nombres de TCGdex) o el enlace del producto («…-booster-box-japans»). La app usa ese mismo idioma en su filtro;
+- con las colecciones que se llaman igual en inglés y en japonés («Forbidden Light», «151», «Black Bolt»…) o con el nombre de la serie («Sword & Shield»), si nada dice el idioma, la caja o el sobre suelto no se comparan con Cardmarket (podrían ser los japoneses); los formatos solo occidentales (ETB, Booster Bundle, blísteres) sí;
 - las tiendas **en pausa** no cuentan, ni como chollo ni como precio de referencia, porque sus precios son de antes de la pausa.
 
 Cada chollo nuevo te llega como **aviso prioritario** («🔥 Chollo · Tienda»). No se repite cada 15 minutos: solo vuelve a avisar si el precio baja otro 3 % o si se agota y vuelve. En la app los tienes todos en **Novedades → 🔥 Ofertas → Chollos**. Se desactivan con `notify_chollos = false` en `config.toml`.
@@ -234,7 +236,7 @@ Puedes editarlo desde la propia web de GitHub, también en el móvil. Al guardar
   - `notify_price_drop_pct`: pon `15`, por ejemplo, para que te avise de bajadas de precio del 15 % o más.
 - **`[filters]`**: palabras para incluir o excluir productos. Las exclusiones también valen para las versiones de un producto (p. ej. la opción «Solo Figura» de una Premium Collection): esa versión no entra en el catálogo ni avisa, y la caja sí.
 - **Opciones de una tienda** (`[[stores]]`):
-  - `default_lang`: idioma de lo que vende una tienda de fuera de España cuando el título no lo dice (`"fr"`, `"it"`, `"de"`…; inglés si no se pone).
+  - `default_lang`: idioma de lo que vende una tienda de fuera de España cuando ni el título ni el producto lo dicen (`"fr"`, `"it"`, `"de"`…; inglés si no se pone). Antes cuenta lo que se deduce del producto: código de expansión, colección o enlace (ver «Chollos»).
   - `focus_search = false` (WooCommerce): no buscar aparte las colecciones vigiladas cuando ya se lee todo su catálogo con `max_pages` (menos peticiones).
 - **Añadir una tienda**: muchas tiendas usan Shopify o WooCommerce. Para comprobarlo:
   - Shopify: abre `https://latienda.com/products.json`. Si ves texto con `"products"`, añádela con `platform = "shopify"`.

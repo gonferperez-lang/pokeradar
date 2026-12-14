@@ -229,10 +229,17 @@ class PreorderTest(unittest.TestCase):
 class CardValueTest(unittest.TestCase):
     def fake_client(self):
         sets = [{"id": "me05", "name": "Pitch Black"}, {"id": "sv10", "name": "Destined Rivals"},
-                {"id": "me01", "name": "Mega Evolution"}]
-        sets_es = [{"id": "me05", "name": "Oscuridad Absoluta"}, {"id": "sv10", "name": "Rivales Predestinados"}]
+                {"id": "me01", "name": "Mega Evolution"}, {"id": "sm6", "name": "Forbidden Light"},
+                {"id": "sv01", "name": "Scarlet & Violet"}]
+        sets_es = [{"id": "me05", "name": "Oscuridad Absoluta"}, {"id": "sv10", "name": "Rivales Predestinados"},
+                   {"id": "sm6", "name": "Luz Prohibida"}]
+        sets_fr = [{"id": "me05", "name": "Nuit Noire"}, {"id": "sv10", "name": "Rivalités Destinées"},
+                   {"id": "me01", "name": "Méga-Évolution"}]
+        sets_de = [{"id": "sv10", "name": "Ewige Rivalen"}, {"id": "sv01", "name": "Karmesin & Purpur"},
+                   {"id": "xy12", "name": "Evolution"}]
         cm_pg = {"priceGuides": [{"idProduct": i, "trend": t} for i, t in
-                                 [(1, 168.0), (2, 128.0), (3, 47.0), (4, 2.0), (5, 1.0), (10, 68.85), (11, 5.0), (12, 0.31)]]}
+                                 [(1, 168.0), (2, 128.0), (3, 47.0), (4, 2.0), (5, 1.0), (10, 68.85), (11, 5.0), (12, 0.31),
+                                  (20, 2137.5), (21, 837.0)]]}
         singles = {"products": [{"idProduct": 1, "name": "Mega Darkrai ex [Dusk Raid | Abyss Eye]", "idExpansion": 77},
                                 {"idProduct": 2, "name": "Mega Darkrai ex [Dusk Raid | Abyss Eye]", "idExpansion": 77},
                                 {"idProduct": 3, "name": "Morpeko ex [Wheely Draw]", "idExpansion": 77},
@@ -240,7 +247,9 @@ class CardValueTest(unittest.TestCase):
                                 {"idProduct": 5, "name": "Morpeko ex [Wheely Draw]", "idExpansion": 77}]}
         sealed = {"products": [{"idProduct": 10, "name": "Pitch Black Elite Trainer Box", "idExpansion": 77},
                                {"idProduct": 11, "name": "Pitch Black Booster", "idExpansion": 77},
-                               {"idProduct": 12, "name": "Pitch Black: Elite Trainer Box Coin", "idExpansion": 77}]}
+                               {"idProduct": 12, "name": "Pitch Black: Elite Trainer Box Coin", "idExpansion": 77},
+                               {"idProduct": 20, "name": "Forbidden Light Booster Box", "idExpansion": 88},
+                               {"idProduct": 21, "name": "Forbidden Light Elite Trainer Box", "idExpansion": 88}]}
         rar = {"Special illustration rare": [{"name": "Mega Darkrai ex"}, {"name": "Morpeko ex"}],
                "Mega Hyper Rare": [{"name": "Mega Darkrai ex"}],
                "Double rare": [{"name": "Mega Darkrai ex"}, {"name": "Morpeko ex"}]}
@@ -250,7 +259,11 @@ class CardValueTest(unittest.TestCase):
                 return sets
             if url.endswith("/es/sets"):
                 return sets_es
-            if url.endswith(("/fr/sets", "/it/sets", "/de/sets")):
+            if url.endswith("/fr/sets"):
+                return sets_fr
+            if url.endswith("/de/sets"):
+                return sets_de
+            if url.endswith("/it/sets"):
                 return []
             if "price_guide" in url:
                 return cm_pg
@@ -916,8 +929,12 @@ class WeeklyReviewFixesTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             cv = CardValue("t", d, client=CardValueTest().fake_client())
             self.assertIn("market", cv.evaluate("Elite Trainer Box Pitch Black", 60.0, "l_en"))
-            self.assertNotIn("market", cv.evaluate("Elite Trainer Box Pitch Black", 60.0, "l_fr"))
+            self.assertNotIn("market", cv.evaluate("Elite Trainer Box Nuit Noire", 60.0, "l_fr"))
             self.assertNotIn("market", cv.evaluate("Elite Trainer Box Pitch Black FR", 60.0, "l_en"))
+            # el nombre de la colección dice la edición aunque la tienda sea de otro país (ver lang.py):
+            # «Nuit Noire» es la francesa en una tienda neerlandesa; «Pitch Black», la inglesa en una francesa
+            self.assertNotIn("market", cv.evaluate("Elite Trainer Box Nuit Noire", 60.0, "l_en"))
+            self.assertIn("market", cv.evaluate("Elite Trainer Box Pitch Black", 60.0, "l_fr"))
 
     # 6 · folletos y fichas como accesorios
     def test_leaflets_are_accessories(self):
@@ -1083,3 +1100,116 @@ class RepeatedAlertTest(unittest.TestCase):
             st.items.pop("t:2")                                   # sale del catálogo por lo que sea…
             self.assertEqual(st.merge("t", [prod("1"), prod("2")], CFG), [])   # …y al volver no repite
             self.assertEqual([e["type"] for e in st.merge("t", [prod("1"), prod("2"), prod("3")], CFG)], ["new"])
+
+
+class EditionLanguageTest(unittest.TestCase):
+    """Idioma de la edición cuando el título no lo dice (lang.py)."""
+
+    def cv(self, d):
+        from pokeradar.cardvalue import CardValue
+        return CardValue("t", d, client=CardValueTest().fake_client())
+
+    def test_asian_set_codes_and_japan_only_sets(self):
+        from pokeradar.lang import resolve
+        cases = {"Pokémon 151 sv2a Booster Box": "l_jp",                       # Pokeca, sin «japonés»
+                 "Pokemon Scarlet Ex Box 30 buste": "l_jp",                     # tienda italiana
+                 "Pokémon Clay Burst Booster Box": "l_jp",
+                 "DISPLAY POKÉMON TAG BOLT (SM9)": "l_jp",
+                 "Pokémon Black Bolt Booster Box [SV11B]": "l_jp",
+                 "Caja 10 Sobres Terastal Gathering CSV9.5C": "l_cn",
+                 "Pokémon Blade Awakening Booster Box [CSV7C]": "l_cn",
+                 "Blister 1 Sobre Nine Colors Gathering S4aC Friends": "l_cn",
+                 "Pokémon - 30th Anniversary Celebration Booster Pack - TCHN": "l_cn",   # chino tradicional
+                 "Long Card Box — 30th Celebration - Thaï": "l_th",
+                 "Caja Pokémon Heat Wave Arena KR – 30 sobres": "l_kr",                 # no es japonesa
+                 "Booster Box Sellada – Abyss Eye – Koreano – Cartas Pokemon": "l_kr",
+                 "Caja Shiny Treasure EX - Corea": "l_kr",
+                 "Booster Box Nihil Zero (CH)": "l_cn",
+                 "Pokémon TCG: Delta Reign Booster Display (36 packs) – Portuguese (Brazil)": "l_pt"}
+        for title, lang in cases.items():
+            self.assertEqual(resolve(title, default="l_en").lang, lang, title)
+        # los códigos ingleses no llevan letra al final
+        for title in ("SV10 Destined Rivals - Elite Trainer Box", "SV10.5 White Flare - Elite Trainer Box",
+                      "Pokemon ME2.5 - Ascended Heroes Elite Trainer Box", "Pokémon Crown Zenith SS12.5 V Box",
+                      "Pokémon Shrouded Fable Elite Trainer Box"):
+            self.assertEqual(resolve(title, default="l_en").lang, "l_en", title)
+            self.assertEqual(resolve(title, default="l_en").source, "tienda", title)
+
+    def test_language_from_product_link(self):
+        from pokeradar.lang import resolve
+        jp = resolve("Pokémon Sword & Shield Booster Box", "https://pokeca.nl/products/pokemon-sword-shield-s1w-booster-box",
+                     "l_en")
+        self.assertEqual((jp.lang, jp.source), ("l_jp", "enlace"))
+        self.assertEqual(resolve("Pokémon Black Bolt Booster Box",
+                                 "https://e.test/products/black-bolt-booster-box-black-bolt-jp-823792").lang, "l_jp")
+        self.assertEqual(resolve("Blister de 3 Sobres Journey Together",
+                                 "https://p.test/products/blister-3-sobres-journey-together-en?variant=1").lang, "l_en")
+        self.assertEqual(resolve("Pokémon 151 Booster Pack",
+                                 "https://p.test/products/pokemon-151-sv2a-booster-packs-japans").lang, "l_jp")
+        # el título manda sobre el enlace
+        self.assertEqual(resolve("Booster Box Destined Rivals (Inglés)", "https://p.test/products/caja-japones").lang,
+                         "l_en")
+        self.assertEqual(resolve("Pokemon Destined Rivals Booster Box", "https://p.test/products/123", "l_en").source,
+                         "tienda")
+
+    def test_collection_name_language(self):
+        with tempfile.TemporaryDirectory() as d:
+            cv = self.cv(d)
+            self.assertEqual(cv.name_lang("Pokemon Ewige Rivalen 36er Display"), ("l_de", False))
+            self.assertEqual(cv.name_lang("Booster 36 Rivales Predestinados | Cartas Pokémon"), ("l_es", False))
+            self.assertEqual(cv.name_lang("Pokémon Destined Rivals Elite Trainer Box"), ("l_en", False))
+            self.assertEqual(cv.name_lang("Pokemon Karmesin & Purpur 36er Display"), ("l_de", False))
+            # mismo nombre en inglés y francés: no dice nada
+            self.assertEqual(cv.name_lang("Booster Pokémon - Méga-Évolution - ME01"), (None, False))
+            # una sola palabra corriente («Evolution» es el nombre alemán de XY Evolutions) tampoco
+            self.assertEqual(cv.name_lang("Pokemon XY Evolution Booster Pack"), (None, False))
+            # se llama igual en Japón, o es el nombre de la serie: tampoco prueba que sea la inglesa
+            self.assertEqual(cv.name_lang("Pokémon Forbidden Light Booster Box"), (None, True))
+            self.assertEqual(cv.name_lang("Pokémon Scarlet & Violet Booster Box"), (None, True))
+            # tienda alemana que asume el inglés: la caja con el nombre alemán no se compara con Cardmarket
+            ed = cv.edition("Pokemon Ewige Rivalen 36er Display", "", "l_en")
+            self.assertEqual((ed.lang, ed.source), ("l_de", "coleccion"))
+            self.assertIsNone(cv.evaluate("Pokemon Destined Rivals 36er Display Japanisch", 100.0, "l_en"))
+
+    def test_japanese_named_like_english_is_not_a_cardmarket_deal(self):
+        # Pokeca vendía a 699,99 € una «Forbidden Light Booster Box» sin idioma: −67 % frente a la caja inglesa
+        # de Cardmarket (2.137,50 €). Con ese nombre también hay una caja japonesa: no se compara.
+        with tempfile.TemporaryDirectory() as d:
+            cv = self.cv(d)
+            v = cv.evaluate("Pokémon Forbidden Light Booster Box", 699.99, "l_en",
+                            "https://pokeca.nl/products/pokemon-forbidden-light-booster-box")
+            self.assertEqual(v["set"], "sm6")
+            self.assertNotIn("market", v)
+            # el ETB es un formato solo occidental: ese sí es el inglés
+            self.assertEqual(cv.evaluate("Pokémon Forbidden Light Elite Trainer Box", 500.0, "l_en")["market"], 837.0)
+            # si el título dice inglés, se compara
+            self.assertIn("market", cv.evaluate("Forbidden Light Booster Box (EN)", 1900.0, "l_en"))
+            # japonesa por el enlace: ni colección ni Cardmarket
+            self.assertIsNone(cv.evaluate("Pokémon Forbidden Light Booster Box", 699.99, "l_en",
+                                          "https://x.test/products/forbidden-light-sm6-booster-box-japans"))
+
+    def test_grouping_uses_the_edition_language(self):
+        from pokeradar.__main__ import mark_langs
+        stores = [{"id": "nl", "country": "NL"}, {"id": "de", "country": "DE"}, {"id": "es", "country": "ES"},
+                  {"id": "es2", "country": "ES"}]
+        defaults = analysis.default_langs(stores)
+        jp = [prod(1, "Pokémon 151 sv2a Booster Box", 90, store="nl"),
+              prod(2, "Pokémon 151 Booster Box (JP)", 110, store="es"),
+              prod(3, "Pokémon 151 Booster Box Japonés", 120, store="es2")]
+        en = [prod(4, "Pokémon Clay Burst Booster Box", 70, store="nl"),
+              prod(5, "Pokémon Clay Burst Booster Box - English", 100, store="es")]
+        with tempfile.TemporaryDirectory() as d:
+            mark_langs(jp + en, defaults, self.cv(d))
+        self.assertEqual(jp[0].extra["lang"], "jp")
+        self.assertEqual(en[0].extra["lang"], "jp")
+        self.assertEqual(en[1].extra["lang"], "en")
+        groups = analysis.group_offers(jp + en, defaults)
+        self.assertEqual([sorted(p.id for p in g) for g in groups], [["es2:3", "es:2", "nl:1"]])
+
+    def test_pokemon_center_etb_and_cases_are_other_products(self):
+        etb = match_tokens("Pokémon Destined Rivals Elite Trainer Box - EN")
+        self.assertEqual(similarity(etb, match_tokens("ETB Destined Rivals Pokémon Center - Inglés")), 0.0)
+        self.assertEqual(similarity(match_tokens("Pokémon Inferno X Booster Box (JP)"),
+                                    match_tokens("Pokémon Inferno X Booster Box Case (JP)")), 0.0)
+        self.assertNotIn("t_case", match_tokens("Pokémon TCG: Ultra Premium Case – Terapagos ex – Español"))
+        self.assertNotIn("t_case", match_tokens("Pokémon Back To School Pencil Case 2024"))

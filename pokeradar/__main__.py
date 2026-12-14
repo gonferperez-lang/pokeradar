@@ -19,20 +19,20 @@ import tomllib
 from pathlib import Path
 from typing import Any
 
-from . import __version__, analysis, deals, notify
-from .cardvalue import ASIAN, CardValue, packs_in
-from .filters import match_tokens
+from . import __version__, analysis, deals, lang, notify
+from .cardvalue import CardValue, packs_in
+from .filters import ASIAN, match_tokens
 from .history import History
 from .http import Blocked, PoliteClient, RateLimited, SourceSkipped
 from .filters import matches_any
-from .models import now_iso, parse_iso
+from .models import Product, now_iso, parse_iso
 from .sources import PLATFORMS
 from .state import State
 
 ROOT = Path(__file__).resolve().parent.parent
 NTFY_MAX_RETRIES = 4    # pasadas (~1 h) en las que se reintenta un aviso que ntfy rechazó por exceso (HTTP 429)
 NTFY_MAX_PENDING = 20
-DETECTORS_VERSION = "medias-cajas-idiomas-1"   # cámbialo al mejorar la detección para re-sembrar sin avisos
+DETECTORS_VERSION = "idioma-edicion-1"   # cámbialo al mejorar la detección para re-sembrar sin avisos
 # opciones de una tienda que cambian QUÉ productos se leen: si cambian, esa tienda se re-siembra sin avisos
 FETCH_KEYS = ("platform", "url", "collection", "collections", "max_pages", "collection_pages", "per_page",
               "feeds", "pokemon_only", "must_include", "must_include_any", "exclude")
@@ -237,20 +237,22 @@ def run(args: argparse.Namespace) -> int:
     # pasados de la lista de la app
     state.items = {k: p for k, p in state.items.items() if p.kind != "product" or not matches_any(p.title, excl)}
     state.events = [e for e in state.events if e.get("type") == "news" or not matches_any(e.get("title") or "", excl)]
-    groups = analysis.group_offers(state.products(), analysis.default_langs(cfg["stores"]))
-    report = analysis.analyse(state.products(), cfg["stores"], groups)
-
     # Cartas más caras de cada colección y si compensa abrir el producto (precios de Cardmarket vía TCGdex)
     cv_errors: list[str] = []
     cv = None
     if gen.get("card_values", True):
         cv = CardValue(gen.get("user_agent", "PokeRadar"), data_dir,
                        max_refresh=int(gen.get("card_sets_per_run", 8)))
-        # idioma de lo que vende cada tienda de fuera de España cuando el título no lo dice (`default_lang`)
-        eu_lang = analysis.default_langs(cfg["stores"])
+    # idioma de lo que vende cada tienda de fuera de España cuando el título no lo dice (`default_lang`)
+    eu_lang = analysis.default_langs(cfg["stores"])
+    mark_langs(state.products(), eu_lang, cv)
+    groups = analysis.group_offers(state.products(), eu_lang)
+    report = analysis.analyse(state.products(), cfg["stores"], groups)
+
+    if cv:
         for e in all_events:  # primero lo que se va a avisar ahora
             if e["type"] != "news" and e.get("category") == "sellado":
-                e["valor"] = cv.evaluate(e["title"], e.get("price"), eu_lang.get(e["store"]))
+                e["valor"] = cv.evaluate(e["title"], e.get("price"), eu_lang.get(e["store"]), e.get("url") or "")
         demand: dict[str, int] = {}
         # colección de cada producto (para el filtro de la app); en las ediciones asiáticas, que no
         # se valoran, se toma la de la colección vigilada (p. ej. 151 japonés → 151)
@@ -258,7 +260,8 @@ def run(args: argparse.Namespace) -> int:
         for p in state.products():
             if p.kind != "product":
                 continue
-            sid = cv.match_set(p.title) or focus_set.get(p.extra.get("focus"))
+            asian = "l_" + p.extra.get("lang", "") in ASIAN
+            sid = (None if asian else cv.match_set(p.title)) or focus_set.get(p.extra.get("focus"))
             if sid:
                 p.extra["set"] = sid
                 if p.category == "sellado":   # solo lo sellado pide cartas y valor esperado
@@ -269,23 +272,22 @@ def run(args: argparse.Namespace) -> int:
             cv.set_info(sid)
             cv.set_meta(sid)   # logo y fecha de salida para la página de la colección
         for p in state.products():  # resumen compacto para la app: ¿buen precio? ¿compensa abrirlo?
-            if p.category != "sellado":
+            v = (cv.evaluate(p.title, p.price, eu_lang.get(p.store), p.url) or {}) \
+                if p.category == "sellado" and p.extra.get("set") else {}
+            small = {k2: v[k1] for k1, k2 in (("ev", "ev"), ("packs", "n"), ("verdict", "v"),
+                                              ("market", "m"), ("vs_market", "vm")) if v.get(k1) is not None}
+            if small:
+                p.extra["valor"] = small
+            else:   # sin valoración (p. ej. ya se sabe que es otra edición): fuera la de pasadas anteriores
                 p.extra.pop("valor", None)
-            elif p.extra.get("set"):
-                v = cv.evaluate(p.title, p.price, eu_lang.get(p.store)) or {}
-                small = {k2: v[k1] for k1, k2 in (("ev", "ev"), ("packs", "n"), ("verdict", "v"),
-                                                  ("market", "m"), ("vs_market", "vm")) if v.get(k1) is not None}
-                if small:
-                    p.extra["valor"] = small
         cv.save()
         cv_errors = cv.errors
         for err in cv_errors[:3]:
             annotate("warning", err)
 
-    eu_lang = analysis.default_langs(cfg["stores"])
     for e in mark_deals(state, groups, all_events, silent, quiet_stores):
         if cv:
-            e["valor"] = cv.evaluate(e["title"], e.get("price"), eu_lang.get(e["store"]))
+            e["valor"] = cv.evaluate(e["title"], e.get("price"), eu_lang.get(e["store"]), e.get("url") or "")
         all_events.append(e)
 
     # historial de precio y stock (gráfica de la ficha) · bajadas de la semana · precio por sobre
@@ -302,7 +304,8 @@ def run(args: argparse.Namespace) -> int:
         else:
             p.extra.pop("baja7", None)
         # sobres que trae (para comparar €/sobre); las ediciones asiáticas tienen otro formato
-        n_packs = None if match_tokens(p.title) & ASIAN else packs_in(p.title)
+        n_packs = None if "l_" + p.extra.get("lang", "") in ASIAN or match_tokens(p.title) & ASIAN \
+            else packs_in(p.title)
         if n_packs:
             p.extra["packs"] = n_packs
         else:
@@ -382,6 +385,23 @@ def run(args: argparse.Namespace) -> int:
     print(f"{len(all_events)} novedades · {len(messages)} avisos · archivos actualizados: "
           f"{', '.join(changed) or 'ninguno'}")
     return 0
+
+
+def mark_langs(products: list[Product], default_lang: dict[str, str], cv: CardValue | None) -> None:
+    """Idioma de la edición de cada producto sellado (`extra["lang"]`: «en», «jp», «de»…) cuando sale del
+    propio producto: título, código de expansión, nombre de la colección o enlace (ver lang.py). Lo usan
+    las comparativas, los chollos y el filtro de idioma de la app; si solo se sabe el idioma por defecto de
+    la tienda, no se guarda (la app ya lo conoce)."""
+    names = cv.name_lang if cv else None
+    for p in products:
+        if p.kind != "product" or p.category != "sellado":
+            p.extra.pop("lang", None)
+            continue
+        ed = lang.resolve(p.title, p.url, default_lang.get(p.store), names)
+        if ed.known and ed.lang:
+            p.extra["lang"] = ed.lang.removeprefix("l_")
+        else:
+            p.extra.pop("lang", None)
 
 
 def mark_deals(state: State, groups: list, events: list[dict[str, Any]], silent: bool,

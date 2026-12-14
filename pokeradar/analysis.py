@@ -36,7 +36,8 @@ def group_offers(products: list[Product], default_lang: dict[str, str] | None = 
     """Agrupa el mismo producto en distintas tiendas (coincidencia aproximada por título).
 
     `default_lang`: idioma que se asume cuando el título no lo dice (p. ej. tiendas de la UE → inglés),
-    para no comparar una edición en español con una en inglés.
+    para no comparar una edición en español con una en inglés. Antes que él cuenta el idioma que el
+    monitor deduce del propio producto (`extra["lang"]`, ver lang.py).
     """
     default_lang = default_lang or {}
     candidates = [p for p in products if p.category == "sellado" and p.price]
@@ -45,9 +46,12 @@ def group_offers(products: list[Product], default_lang: dict[str, str] | None = 
     for p in sorted(candidates, key=lambda x: x.title):
         tok = match_tokens(p.title)
         langs = {w for w in tok if w.startswith("l_")}
-        if not langs and default_lang.get(p.store):
-            langs = {default_lang[p.store]}
-            tok = tok | langs
+        if not langs:
+            known = (p.extra or {}).get("lang")
+            guess = "l_" + known if known else default_lang.get(p.store)
+            if guess:
+                langs = {guess}
+                tok = tok | langs
         words = [w for w in tok if not w.startswith(("t_", "l_"))]
         seen: set[int] = set()
         best, best_sim = None, MATCH_THRESHOLD
