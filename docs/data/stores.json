@@ -41,6 +41,26 @@
    "score": 97
   },
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.001,
+   "matched": 19,
+   "products": 185,
+   "score": 96
+  },
+  {
    "id": "pokemoncenter",
    "name": "Pokémon Center",
    "url": "https://www.pokemoncenter.com/en-gb",
@@ -61,26 +81,6 @@
    "score": 95
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.033,
-   "matched": 16,
-   "products": 185,
-   "score": 93
-  },
-  {
    "id": "gracianocards",
    "name": "Graciano Cards",
    "url": "https://gracianocards.com",
@@ -96,7 +96,7 @@
    "city": "Madrid",
    "reliability": 89,
    "price_index": 1.0,
-   "matched": 12,
+   "matched": 11,
    "products": 199,
    "score": 93
   },
@@ -201,6 +201,26 @@
    "score": 89
   },
   {
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
+   },
+   "country": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.029,
+   "matched": 192,
+   "products": 776,
+   "score": 88
+  },
+  {
    "id": "pokewoke",
    "name": "Pokewoke",
    "url": "https://pokewoke.store",
@@ -256,28 +276,8 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 255,
+   "matched": 254,
    "products": 709,
-   "score": 87
-  },
-  {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
-   },
-   "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.03,
-   "matched": 192,
-   "products": 776,
    "score": 87
   },
   {
@@ -355,7 +355,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.063,
+   "price_index": 1.058,
    "matched": 132,
    "products": 277,
    "score": 83
@@ -416,7 +416,7 @@
    "city": "Salou (Tarragona)",
    "reliability": 86,
    "price_index": 1.134,
-   "matched": 258,
+   "matched": 254,
    "products": 1668,
    "score": 78
   },
@@ -436,7 +436,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.114,
-   "matched": 392,
+   "matched": 393,
    "products": 858,
    "score": 78
   },
@@ -535,10 +535,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.225,
+   "price_index": 1.2,
    "matched": 117,
    "products": 277,
-   "score": 66
+   "score": 69
   },
   {
    "id": "thepokeshop",
@@ -555,10 +555,10 @@
    "country": "ES",
    "city": "",
    "reliability": 68,
-   "price_index": 1.167,
-   "matched": 89,
+   "price_index": 1.18,
+   "matched": 91,
    "products": 172,
-   "score": 64
+   "score": 63
   },
   {
    "id": "reinodecartas",
@@ -581,6 +581,26 @@
    "score": 59
   },
   {
+   "id": "godofcards",
+   "name": "God of Cards",
+   "url": "https://godofcards.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1370,
+    "url": "https://es.trustpilot.com/review/godofcards.com"
+   },
+   "country": "DE",
+   "city": "",
+   "reliability": 96,
+   "price_index": 1.387,
+   "matched": 56,
+   "products": 299,
+   "score": 59
+  },
+  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -598,26 +618,6 @@
    "price_index": 1.304,
    "matched": 191,
    "products": 996,
-   "score": 58
-  },
-  {
-   "id": "godofcards",
-   "name": "God of Cards",
-   "url": "https://godofcards.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1370,
-    "url": "https://es.trustpilot.com/review/godofcards.com"
-   },
-   "country": "DE",
-   "city": "",
-   "reliability": 96,
-   "price_index": 1.4,
-   "matched": 55,
-   "products": 299,
    "score": 58
   },
   {
@@ -655,8 +655,8 @@
    "country": "NL",
    "city": "",
    "reliability": 88,
-   "price_index": 1.463,
-   "matched": 193,
+   "price_index": 1.46,
+   "matched": 194,
    "products": 615,
    "score": 53
   },
