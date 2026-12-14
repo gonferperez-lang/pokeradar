@@ -17,7 +17,7 @@
    "lang": "en",
    "reliability": 98,
    "price_index": 1.002,
-   "matched": 222,
+   "matched": 221,
    "products": 867,
    "score": 99
   },
@@ -41,6 +41,26 @@
    "matched": 110,
    "products": 331,
    "score": 97
+  },
+  {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.002,
+   "matched": 19,
+   "products": 232,
+   "score": 96
   },
   {
    "id": "pokemoncenter",
@@ -143,26 +163,6 @@
    "matched": 94,
    "products": 313,
    "score": 92
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.072,
-   "matched": 17,
-   "products": 232,
-   "score": 89
   },
   {
    "id": "latiendadelascartas",
@@ -302,8 +302,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 96,
-   "price_index": 1.111,
-   "matched": 103,
+   "price_index": 1.112,
+   "matched": 102,
    "products": 915,
    "score": 86
   },
@@ -424,7 +424,7 @@
    "city": "Salou (Tarragona)",
    "reliability": 86,
    "price_index": 1.134,
-   "matched": 255,
+   "matched": 254,
    "products": 1669,
    "score": 78
   },
@@ -484,10 +484,10 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.139,
-   "matched": 92,
+   "price_index": 1.138,
+   "matched": 93,
    "products": 900,
-   "score": 76
+   "score": 77
   },
   {
    "id": "tigercards",
@@ -566,7 +566,7 @@
    "city": "",
    "reliability": 68,
    "price_index": 1.18,
-   "matched": 95,
+   "matched": 94,
    "products": 172,
    "score": 63
   },
@@ -612,27 +612,6 @@
    "score": 59
   },
   {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.352,
-   "matched": 26,
-   "products": 457,
-   "score": 57
-  },
-  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -648,10 +627,31 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.319,
-   "matched": 188,
+   "price_index": 1.323,
+   "matched": 189,
    "products": 999,
    "score": 56
+  },
+  {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.37,
+   "matched": 26,
+   "products": 457,
+   "score": 55
   },
   {
    "id": "bescards",
