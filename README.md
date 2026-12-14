@@ -232,7 +232,7 @@ Puedes editarlo desde la propia web de GitHub, también en el móvil. Al guardar
   - `categories`: qué te avisa (`sellado`, `accesorio`, `carta suelta`).
   - `watchlist`: palabras que siempre avisan con prioridad alta (ETB, Booster Bundle, preventa…).
   - `notify_price_drop_pct`: pon `15`, por ejemplo, para que te avise de bajadas de precio del 15 % o más.
-- **`[filters]`**: palabras para incluir o excluir productos.
+- **`[filters]`**: palabras para incluir o excluir productos. Las exclusiones también valen para las versiones de un producto (p. ej. la opción «Solo Figura» de una Premium Collection): esa versión no entra en el catálogo ni avisa, y la caja sí.
 - **Opciones de una tienda** (`[[stores]]`):
   - `default_lang`: idioma de lo que vende una tienda de fuera de España cuando el título no lo dice (`"fr"`, `"it"`, `"de"`…; inglés si no se pone).
   - `focus_search = false` (WooCommerce): no buscar aparte las colecciones vigiladas cuando ya se lee todo su catálogo con `max_pages` (menos peticiones).
