@@ -83,6 +83,27 @@
    "score": 93
   },
   {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.062,
+   "matched": 319,
+   "products": 867,
+   "score": 93
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -101,27 +122,6 @@
    "price_index": 1.079,
    "matched": 78,
    "products": 628,
-   "score": 92
-  },
-  {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.064,
-   "matched": 320,
-   "products": 867,
    "score": 92
   },
   {
@@ -205,27 +205,6 @@
    "score": 88
   },
   {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.017,
-   "matched": 125,
-   "products": 442,
-   "score": 88
-  },
-  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -241,7 +220,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 259,
+   "matched": 260,
    "products": 708,
    "score": 87
   },
@@ -263,6 +242,27 @@
    "price_index": 1.033,
    "matched": 196,
    "products": 776,
+   "score": 87
+  },
+  {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.026,
+   "matched": 125,
+   "products": 442,
    "score": 87
   },
   {
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.137,
-   "matched": 266,
+   "price_index": 1.14,
+   "matched": 267,
    "products": 1672,
    "score": 78
   },
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.117,
-   "matched": 396,
+   "price_index": 1.116,
+   "matched": 397,
    "products": 856,
    "score": 78
   },
@@ -524,8 +524,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.199,
-   "matched": 118,
+   "price_index": 1.198,
+   "matched": 119,
    "products": 277,
    "score": 69
   },
@@ -564,10 +564,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.266,
-   "matched": 36,
+   "price_index": 1.281,
+   "matched": 35,
    "products": 72,
-   "score": 60
+   "score": 59
   },
   {
    "id": "universecards",
@@ -606,8 +606,8 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.4,
-   "matched": 61,
+   "price_index": 1.395,
+   "matched": 62,
    "products": 299,
    "score": 58
   },
@@ -650,7 +650,7 @@
    "reliability": 80,
    "price_index": 1.342,
    "matched": 192,
-   "products": 993,
+   "products": 994,
    "score": 54
   },
   {
@@ -669,8 +669,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 197,
+   "price_index": 1.501,
+   "matched": 198,
    "products": 620,
    "score": 53
   },
@@ -690,7 +690,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.461,
+   "price_index": 1.484,
    "matched": 175,
    "products": 418,
    "score": 46
@@ -4086,84 +4086,6 @@
    ]
   },
   {
-   "title": "Pokemon 30th Anniversary Celebration Elite Trainer Box",
-   "saving": 99.9,
-   "offers": [
-    {
-     "store": "bescards",
-     "id": "bescards:16025895141720",
-     "title": "Pokemon 30th Anniversary Celebration Elite Trainer Box",
-     "price": 139.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-30th-anniversary-celebration-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16025895141720-491426e99430d2d65df9284a7b8d5b02b17ab6c4.webp?v=1790004902"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10805508309325",
-     "title": "30th Celebration Elite Trainer Box",
-     "price": 140.0,
-     "available": true,
-     "url": "https://templarsarena.com/products/30th-celebration-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/30th-Celebration-Elite-Trainer-Box.png?v=1786627715"
-    },
-    {
-     "store": "otakura",
-     "id": "otakura:16355168518478",
-     "title": "30th Celebration: Elite Trainer Box (DAMAGED) - Pokémon TCG (ENG)",
-     "price": 80.0,
-     "available": false,
-     "url": "https://otakura.com/products/30th-celebration-elite-trainer-box-damaged-pokemon-tcg-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/30th-celebration-elite-trainer-box-eng_2d86dd68-6cef-4ac3-a38f-bc2321f9050d.webp?v=1797071199"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16581427233117",
-     "title": "ELITE TRAINER BOX - 30TH CELEBRATION [EN]",
-     "price": 99.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/elite-trainer-box-30th-celebration-en",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/etb30.webp?v=1789569107"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:16454617497945",
-     "title": "Pokémon 30th Celebration Elite Trainer Box",
-     "price": 109.95,
-     "available": false,
-     "url": "https://beamcardshop.com/products/30th-celebration-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/POC1269_1.png?v=1789027179"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:11346347524433",
-     "title": "ETB 30th Celebration | Elite Trainer Box | POKÉMON | Inglés",
-     "price": 129.99,
-     "available": false,
-     "url": "https://todohits.com/products/etb-30-aniversario-pokemon-elite-trainer-box-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_30th_Celebration_Elite_Trainer_Box_POK_MON_Ingl_s.webp?v=1794220680"
-    },
-    {
-     "store": "universetcg",
-     "id": "universetcg:11463745536341:55616478576981",
-     "title": "Pokémon TCG: 30th Celebration Elite Trainer Box – English",
-     "price": 150.0,
-     "available": false,
-     "url": "https://www.universetcg.com/products/pokemon-tcg-30th-anniversary-elite-trainer-box-spanish?variant=55616478576981",
-     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/c30_etb_en.jpg?v=1793610277"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:11226825228631",
-     "title": "Pokémon - 30th Celebration Elite Trainer Box - EN",
-     "price": 179.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-30th-celebration-elite-trainer-box-englisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_30th_Celebration_Elite_Trainer_Box_-_EN_f66a7cadda024319.webp?v=1795021242"
-    }
-   ]
-  },
-  {
    "title": "CAJA POKEMON 36 SOBRES DELTA REIGN (INGLÉS)",
    "saving": 95.04,
    "offers": [
@@ -4316,6 +4238,84 @@
      "available": false,
      "url": "https://todohits.com/products/etb-fuegos-fantasmales-elite-trainer-box-pokemon-ingles",
      "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Phatasmal_Flames_ETB_POK_MON_Ingl_s.jpg?v=1762521802"
+    }
+   ]
+  },
+  {
+   "title": "Pokemon 30th Anniversary Celebration Elite Trainer Box",
+   "saving": 70.0,
+   "offers": [
+    {
+     "store": "bescards",
+     "id": "bescards:16025895141720",
+     "title": "Pokemon 30th Anniversary Celebration Elite Trainer Box",
+     "price": 139.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-30th-anniversary-celebration-elite-trainer-box",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16025895141720-491426e99430d2d65df9284a7b8d5b02b17ab6c4.webp?v=1790004902"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10805508309325",
+     "title": "30th Celebration Elite Trainer Box",
+     "price": 140.0,
+     "available": true,
+     "url": "https://templarsarena.com/products/30th-celebration-elite-trainer-box",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/30th-Celebration-Elite-Trainer-Box.png?v=1786627715"
+    },
+    {
+     "store": "otakura",
+     "id": "otakura:16355168518478",
+     "title": "30th Celebration: Elite Trainer Box (DAMAGED) - Pokémon TCG (ENG)",
+     "price": 80.0,
+     "available": false,
+     "url": "https://otakura.com/products/30th-celebration-elite-trainer-box-damaged-pokemon-tcg-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/30th-celebration-elite-trainer-box-eng_2d86dd68-6cef-4ac3-a38f-bc2321f9050d.webp?v=1797071199"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16581427233117",
+     "title": "ELITE TRAINER BOX - 30TH CELEBRATION [EN]",
+     "price": 99.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/elite-trainer-box-30th-celebration-en",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/etb30.webp?v=1789569107"
+    },
+    {
+     "store": "beamcardshop",
+     "id": "beamcardshop:16454617497945",
+     "title": "Pokémon 30th Celebration Elite Trainer Box",
+     "price": 109.95,
+     "available": false,
+     "url": "https://beamcardshop.com/products/30th-celebration-elite-trainer-box",
+     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/POC1269_1.png?v=1789027179"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:11346347524433",
+     "title": "ETB 30th Celebration | Elite Trainer Box | POKÉMON | Inglés",
+     "price": 129.99,
+     "available": false,
+     "url": "https://todohits.com/products/etb-30-aniversario-pokemon-elite-trainer-box-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_30th_Celebration_Elite_Trainer_Box_POK_MON_Ingl_s.webp?v=1794220680"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:16068756635991",
+     "title": "Pokémon - Pokémon 30th Celebration Elite Trainer Box - EN",
+     "price": 139.9,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-pokemon-30th-celebration-elite-trainer-box-englisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_30th_Celebration_Elite_Trainer_Box_-_EN_f66a7cadda024319.webp?v=1795021242"
+    },
+    {
+     "store": "universetcg",
+     "id": "universetcg:11463745536341:55616478576981",
+     "title": "Pokémon TCG: 30th Celebration Elite Trainer Box – English",
+     "price": 150.0,
+     "available": false,
+     "url": "https://www.universetcg.com/products/pokemon-tcg-30th-anniversary-elite-trainer-box-spanish?variant=55616478576981",
+     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/c30_etb_en.jpg?v=1793610277"
     }
    ]
   },
