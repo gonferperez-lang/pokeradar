@@ -83,6 +83,27 @@
    "score": 93
   },
   {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.062,
+   "matched": 321,
+   "products": 867,
+   "score": 93
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -101,27 +122,6 @@
    "price_index": 1.079,
    "matched": 78,
    "products": 628,
-   "score": 92
-  },
-  {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.064,
-   "matched": 321,
-   "products": 867,
    "score": 92
   },
   {
@@ -221,7 +221,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 259,
+   "matched": 260,
    "products": 708,
    "score": 87
   },
@@ -444,7 +444,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.116,
-   "matched": 395,
+   "matched": 396,
    "products": 856,
    "score": 78
   },
@@ -606,8 +606,8 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.395,
-   "matched": 62,
+   "price_index": 1.4,
+   "matched": 61,
    "products": 299,
    "score": 58
   },
@@ -670,7 +670,7 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.501,
-   "matched": 199,
+   "matched": 198,
    "products": 622,
    "score": 53
   },
@@ -690,7 +690,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.461,
+   "price_index": 1.484,
    "matched": 175,
    "products": 419,
    "score": 46
@@ -5287,15 +5287,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-s12a-vstar-universe-japonais-509.webp?v=1778716807"
     },
     {
-     "store": "hikaru",
-     "id": "hikaru:9976670486861",
-     "title": "Booster VSTAR Universe - S12A - Japonais",
-     "price": 31.9,
-     "available": true,
-     "url": "https://hikarudistribution.com/products/booster-vstar-universe-s12a-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-sv12a.png?v=1740413701"
-    },
-    {
      "store": "latiendadelascartas",
      "id": "latiendadelascartas:10273815396616",
      "title": "Sobre Pokémon VSTAR Universe S12A - Japonés",
@@ -5348,6 +5339,15 @@
      "available": false,
      "url": "https://cardcosmos.de/products/pokemon-vstar-universe-s12a-booster-pack-jpn",
      "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_VStar_Universe_S12a_Booster_Pack_-_JPN_5ec4f0c5d1260693.webp?v=1795018493"
+    },
+    {
+     "store": "hikaru",
+     "id": "hikaru:9976670486861",
+     "title": "Booster VSTAR Universe - S12A - Japonais",
+     "price": 31.9,
+     "available": false,
+     "url": "https://hikarudistribution.com/products/booster-vstar-universe-s12a-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-sv12a.png?v=1740413701"
     }
    ]
   },
