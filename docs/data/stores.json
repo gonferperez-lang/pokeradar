@@ -83,27 +83,6 @@
    "score": 93
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.062,
-   "matched": 319,
-   "products": 867,
-   "score": 93
-  },
-  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -122,6 +101,27 @@
    "price_index": 1.079,
    "matched": 78,
    "products": 628,
+   "score": 92
+  },
+  {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.064,
+   "matched": 319,
+   "products": 867,
    "score": 92
   },
   {
@@ -179,7 +179,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.057,
+   "price_index": 1.052,
    "matched": 31,
    "products": 200,
    "score": 88
@@ -241,7 +241,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 259,
+   "matched": 260,
    "products": 708,
    "score": 87
   },
@@ -260,7 +260,7 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.033,
+   "price_index": 1.036,
    "matched": 196,
    "products": 776,
    "score": 87
@@ -382,10 +382,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.074,
+   "price_index": 1.083,
    "matched": 130,
    "products": 277,
-   "score": 82
+   "score": 81
   },
   {
    "id": "pokestock",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.117,
-   "matched": 396,
+   "price_index": 1.116,
+   "matched": 397,
    "products": 856,
    "score": 78
   },
@@ -524,10 +524,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.2,
-   "matched": 119,
+   "price_index": 1.248,
+   "matched": 118,
    "products": 277,
-   "score": 69
+   "score": 64
   },
   {
    "id": "thepokeshop",
@@ -544,10 +544,10 @@
    "country": "ES",
    "city": "",
    "reliability": 68,
-   "price_index": 1.196,
-   "matched": 105,
-   "products": 172,
-   "score": 61
+   "price_index": 1.188,
+   "matched": 106,
+   "products": 174,
+   "score": 62
   },
   {
    "id": "reinodecartas",
@@ -606,8 +606,8 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.395,
-   "matched": 62,
+   "price_index": 1.4,
+   "matched": 61,
    "products": 299,
    "score": 58
   },
@@ -648,7 +648,7 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.501,
+   "price_index": 1.5,
    "matched": 198,
    "products": 620,
    "score": 53
@@ -669,10 +669,10 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.353,
-   "matched": 191,
+   "price_index": 1.355,
+   "matched": 190,
    "products": 993,
-   "score": 53
+   "score": 52
   },
   {
    "id": "templarsarena",
@@ -690,7 +690,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.484,
+   "price_index": 1.461,
    "matched": 175,
    "products": 418,
    "score": 46
