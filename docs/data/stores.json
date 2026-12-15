@@ -16,7 +16,7 @@
    "city": "Valladolid",
    "reliability": 94,
    "price_index": 1.001,
-   "matched": 27,
+   "matched": 29,
    "products": 230,
    "score": 96
   },
@@ -83,6 +83,27 @@
    "score": 93
   },
   {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.062,
+   "matched": 319,
+   "products": 867,
+   "score": 93
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -101,27 +122,6 @@
    "price_index": 1.079,
    "matched": 78,
    "products": 628,
-   "score": 92
-  },
-  {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.063,
-   "matched": 320,
-   "products": 867,
    "score": 92
   },
   {
@@ -241,7 +241,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 259,
+   "matched": 260,
    "products": 708,
    "score": 87
   },
@@ -264,27 +264,6 @@
    "matched": 196,
    "products": 776,
    "score": 87
-  },
-  {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 96,
-   "price_index": 1.121,
-   "matched": 116,
-   "products": 915,
-   "score": 86
   },
   {
    "id": "pikamon",
@@ -345,6 +324,27 @@
    "price_index": 1.014,
    "matched": 30,
    "products": 41,
+   "score": 85
+  },
+  {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 96,
+   "price_index": 1.13,
+   "matched": 115,
+   "products": 915,
    "score": 85
   },
   {
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.134,
-   "matched": 267,
+   "price_index": 1.137,
+   "matched": 266,
    "products": 1672,
    "score": 78
   },
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.117,
-   "matched": 396,
+   "price_index": 1.116,
+   "matched": 397,
    "products": 856,
    "score": 78
   },
@@ -484,10 +484,10 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.139,
-   "matched": 92,
+   "price_index": 1.138,
+   "matched": 93,
    "products": 899,
-   "score": 76
+   "score": 77
   },
   {
    "id": "tigercards",
@@ -524,10 +524,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.236,
-   "matched": 118,
+   "price_index": 1.198,
+   "matched": 119,
    "products": 277,
-   "score": 65
+   "score": 69
   },
   {
    "id": "thepokeshop",
@@ -627,31 +627,10 @@
    "city": "",
    "lang": "fr",
    "reliability": 87,
-   "price_index": 1.352,
+   "price_index": 1.37,
    "matched": 26,
    "products": 448,
-   "score": 57
-  },
-  {
-   "id": "bescards",
-   "name": "Bescards",
-   "url": "https://www.bescards.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 6125,
-    "url": "https://es.trustpilot.com/review/bescards.com"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 88,
-   "price_index": 1.501,
-   "matched": 197,
-   "products": 620,
-   "score": 53
+   "score": 55
   },
   {
    "id": "cardcosmos",
@@ -669,10 +648,31 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.355,
-   "matched": 190,
+   "price_index": 1.33,
+   "matched": 191,
    "products": 993,
-   "score": 52
+   "score": 55
+  },
+  {
+   "id": "bescards",
+   "name": "Bescards",
+   "url": "https://www.bescards.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 6125,
+    "url": "https://es.trustpilot.com/review/bescards.com"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 88,
+   "price_index": 1.5,
+   "matched": 198,
+   "products": 620,
+   "score": 53
   },
   {
    "id": "templarsarena",
@@ -690,7 +690,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.484,
+   "price_index": 1.461,
    "matched": 175,
    "products": 418,
    "score": 46
@@ -5880,75 +5880,6 @@
    ]
   },
   {
-   "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
-   "saving": 220.0,
-   "offers": [
-    {
-     "store": "hikaru",
-     "id": "hikaru:9704948957517:53964564824397",
-     "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
-     "price": 379.9,
-     "available": true,
-     "url": "https://hikarudistribution.com/products/display-pokemon-151-sv2a-japonais?variant=53964564824397",
-     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/display-pokemon-151-sv2A.png?v=1729122336"
-    },
-    {
-     "store": "pokegeek",
-     "id": "pokegeek:8626302583116",
-     "title": "Display Pokémon 151 SV2a – Japonais",
-     "price": 455.9,
-     "available": true,
-     "url": "https://www.poke-geek.fr/products/display-pokemon-151-sv2a-booster-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/display-pokemon-151-sv2a-japonais-414.webp?v=1774525208"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:8588045222211",
-     "title": "Pokémon 151 sv2a Booster Box",
-     "price": 249.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-151-sv2a-booster-box-japans",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-151-sv2a-booster-box-4304531.webp?v=1755461158"
-    },
-    {
-     "store": "universecards",
-     "id": "universecards:15216850993482",
-     "title": "Display Pokémon Japonais – Pokémon 151 SV2a",
-     "price": 265.0,
-     "available": false,
-     "url": "https://universecards00.com/products/display-pokemon-151-sv2a",
-     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_8.png?v=1764545893"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:11394722922839",
-     "title": "Pokémon - SV2A 151 20er Display - JPN",
-     "price": 379.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-sv2a-151-20er-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_151_20er_Display_-_JPN_11685b28edf210ec.webp?v=1795018227"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831758045528",
-     "title": "Pokemon 151 Booster BOX [sv2a-JP]",
-     "price": 459.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-151-booster-box-sv2a-jap",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831758045528-ff2aef62607230f7b762cb7aa9d4297c5101d61a.jpg?v=1782435043"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:8658472665411:53406859460931",
-     "title": "Caja 20 Sobres Pokémon 151 sv2a – Japonés",
-     "price": 469.99,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-pokemon-151?variant=53406859460931",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_151_Pokemon_Sin_Fondo_Pokemillon.png?v=1759863544"
-    }
-   ]
-  },
-  {
    "title": "Pokemon Paradox Rift Booster Box",
    "saving": 170.0,
    "offers": [
@@ -7325,6 +7256,75 @@
      "available": false,
      "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-twilight-masquerade-booster-pack-englisch",
      "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_Twilight_Masquerade_Booster_Pack_-_EN_1c1c9b3bf6439ea6.webp?v=1791207085"
+    }
+   ]
+  },
+  {
+   "title": "Sobre Paradigm Trigger S12 - Japonés",
+   "saving": 4.25,
+   "offers": [
+    {
+     "store": "cardzone",
+     "id": "cardzone:15903874974040",
+     "title": "Sobre Paradigm Trigger S12 - Japonés",
+     "price": 5.95,
+     "available": true,
+     "url": "https://cardzone.es/products/sobre-paradigm-trigger-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/IMAGENESPRODUCTOS_1920x1920px_10_f60c1f48-7990-4e4c-b93c-473e9622093e.png?v=1785398984"
+    },
+    {
+     "store": "hikaru",
+     "id": "hikaru:9976666161485",
+     "title": "Booster Paradigm Trigger - S12 - Japonais",
+     "price": 7.9,
+     "available": true,
+     "url": "https://hikarudistribution.com/products/booster-paradigm-trigger-s12-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-sv12.png?v=1740413557"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:8640590414121",
+     "title": "SOBRE POKEMON S12 PARADIGM TRIGGER JAPONÉS",
+     "price": 3.65,
+     "available": false,
+     "url": "https://sunnystore.es/products/sobre-pokemon-s12-paradigm-trigger-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/sobrepokemons12paradigmtriggerjapones.jpg?v=1695061982"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:7923749322976",
+     "title": "Pokémon Paradigm Trigger Booster Pack",
+     "price": 3.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/paradigm-trigger-booster-pack",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/products/pokemon-paradigm-trigger-booster-pack-4506813.jpg?v=1755460985"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831786324312",
+     "title": "Pokemon Paradigm Trigger Booster (JP)",
+     "price": 4.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-paradigm-trigger-booster-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831786324312-50f0344bf00930a36a7bd129c0af7c8bf4e9776d.webp?v=1782436577"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:9915905114455",
+     "title": "Pokémon - Paradigm Trigger (S12) Booster Pack - JPN",
+     "price": 5.59,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-paradigm-trigger-s12-booster-pack-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Paradigm_Trigger_S12_Booster_Pack_-_JPN_6108ed8b1b94d346.webp?v=1791208163"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:9347427205452",
+     "title": "Booster Pokémon S12 Paradigm Trigger (x1) – Japonais",
+     "price": 6.5,
+     "available": false,
+     "url": "https://www.poke-geek.fr/products/booster-s12-paradigm-trigger-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-s12-paradigm-trigger-x1-japonais-760.webp?v=1782834426"
     }
    ]
   }
