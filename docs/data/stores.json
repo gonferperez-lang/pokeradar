@@ -119,8 +119,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.064,
-   "matched": 319,
+   "price_index": 1.065,
+   "matched": 320,
    "products": 867,
    "score": 92
   },
@@ -205,6 +205,27 @@
    "score": 88
   },
   {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.017,
+   "matched": 125,
+   "products": 442,
+   "score": 88
+  },
+  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -240,29 +261,8 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.036,
-   "matched": 195,
+   "matched": 196,
    "products": 776,
-   "score": 87
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.026,
-   "matched": 125,
-   "products": 442,
    "score": 87
   },
   {
@@ -564,10 +564,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.281,
-   "matched": 35,
+   "price_index": 1.266,
+   "matched": 36,
    "products": 72,
-   "score": 59
+   "score": 60
   },
   {
    "id": "universecards",
@@ -606,8 +606,8 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.4,
-   "matched": 61,
+   "price_index": 1.395,
+   "matched": 62,
    "products": 299,
    "score": 58
   },
@@ -669,8 +669,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 198,
+   "price_index": 1.525,
+   "matched": 197,
    "products": 620,
    "score": 53
   },
@@ -690,7 +690,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.461,
+   "price_index": 1.484,
    "matched": 175,
    "products": 418,
    "score": 46
@@ -2098,15 +2098,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pokemon-Glory-of-tem-rocket-sv10-booster-sobre.jpg?v=1749830139"
     },
     {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10179473080663",
-     "title": "Pokémon - The Glory of Team Rocket (SV10) Booster Pack - JPN",
-     "price": 9.9,
-     "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-the-glory-of-team-rocket-booster-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_The_Glory_of_Team_Rocket_Display_-_JPN_7df38e54ce8c52e7.webp?v=1791208013"
-    },
-    {
      "store": "pokeca",
      "id": "pokeca:15185851089219",
      "title": "Pokémon The Glory of Team Rocket Booster Pack",
@@ -2150,6 +2141,15 @@
      "available": false,
      "url": "https://hikarudistribution.com/products/booster-glory-of-team-rocket-sv10-japonais",
      "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-glory-of-team-rocket-sv10.jpg?v=1742817465"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10179473080663",
+     "title": "Pokémon - The Glory of Team Rocket (SV10) Booster Pack - JPN",
+     "price": 9.9,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-the-glory-of-team-rocket-booster-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_The_Glory_of_Team_Rocket_Display_-_JPN_7df38e54ce8c52e7.webp?v=1791208013"
     }
    ]
   },
