@@ -15,8 +15,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.002,
-   "matched": 26,
+   "price_index": 1.001,
+   "matched": 27,
    "products": 229,
    "score": 96
   },
@@ -83,6 +83,27 @@
    "score": 93
   },
   {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.06,
+   "matched": 320,
+   "products": 867,
+   "score": 93
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -101,27 +122,6 @@
    "price_index": 1.079,
    "matched": 78,
    "products": 628,
-   "score": 92
-  },
-  {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.064,
-   "matched": 321,
-   "products": 867,
    "score": 92
   },
   {
@@ -241,7 +241,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 259,
+   "matched": 260,
    "products": 706,
    "score": 87
   },
@@ -264,27 +264,6 @@
    "matched": 30,
    "products": 201,
    "score": 87
-  },
-  {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 96,
-   "price_index": 1.121,
-   "matched": 116,
-   "products": 935,
-   "score": 86
   },
   {
    "id": "pikamon",
@@ -345,6 +324,27 @@
    "price_index": 1.014,
    "matched": 30,
    "products": 41,
+   "score": 85
+  },
+  {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 96,
+   "price_index": 1.13,
+   "matched": 115,
+   "products": 935,
    "score": 85
   },
   {
@@ -424,7 +424,7 @@
    "city": "Salou (Tarragona)",
    "reliability": 86,
    "price_index": 1.134,
-   "matched": 271,
+   "matched": 270,
    "products": 1671,
    "score": 78
   },
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.116,
-   "matched": 395,
+   "price_index": 1.117,
+   "matched": 396,
    "products": 856,
    "score": 78
   },
@@ -484,8 +484,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.138,
-   "matched": 93,
+   "price_index": 1.136,
+   "matched": 94,
    "products": 904,
    "score": 77
   },
@@ -524,10 +524,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.213,
+   "price_index": 1.199,
    "matched": 118,
    "products": 277,
-   "score": 67
+   "score": 69
   },
   {
    "id": "thepokeshop",
@@ -627,10 +627,31 @@
    "city": "",
    "lang": "fr",
    "reliability": 87,
-   "price_index": 1.351,
+   "price_index": 1.352,
    "matched": 27,
    "products": 444,
    "score": 57
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.33,
+   "matched": 191,
+   "products": 996,
+   "score": 55
   },
   {
    "id": "bescards",
@@ -649,29 +670,8 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 198,
+   "matched": 199,
    "products": 622,
-   "score": 53
-  },
-  {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.353,
-   "matched": 191,
-   "products": 996,
    "score": 53
   },
   {
@@ -5889,75 +5889,6 @@
    ]
   },
   {
-   "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
-   "saving": 220.0,
-   "offers": [
-    {
-     "store": "hikaru",
-     "id": "hikaru:9704948957517:53964564824397",
-     "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
-     "price": 379.9,
-     "available": true,
-     "url": "https://hikarudistribution.com/products/display-pokemon-151-sv2a-japonais?variant=53964564824397",
-     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/display-pokemon-151-sv2A.png?v=1729122336"
-    },
-    {
-     "store": "pokegeek",
-     "id": "pokegeek:8626302583116",
-     "title": "Display Pokémon 151 SV2a – Japonais",
-     "price": 455.9,
-     "available": true,
-     "url": "https://www.poke-geek.fr/products/display-pokemon-151-sv2a-booster-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/display-pokemon-151-sv2a-japonais-414.webp?v=1774525208"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:8588045222211",
-     "title": "Pokémon 151 sv2a Booster Box",
-     "price": 249.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-151-sv2a-booster-box-japans",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-151-sv2a-booster-box-4304531.webp?v=1755461158"
-    },
-    {
-     "store": "universecards",
-     "id": "universecards:15216850993482",
-     "title": "Display Pokémon Japonais – Pokémon 151 SV2a",
-     "price": 265.0,
-     "available": false,
-     "url": "https://universecards00.com/products/display-pokemon-151-sv2a",
-     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_8.png?v=1764545893"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:11394722922839",
-     "title": "Pokémon - SV2A 151 20er Display - JPN",
-     "price": 379.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-sv2a-151-20er-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_151_20er_Display_-_JPN_11685b28edf210ec.webp?v=1795018227"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831758045528",
-     "title": "Pokemon 151 Booster BOX [sv2a-JP]",
-     "price": 459.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-151-booster-box-sv2a-jap",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831758045528-ff2aef62607230f7b762cb7aa9d4297c5101d61a.jpg?v=1782435043"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:8658472665411:53406859460931",
-     "title": "Caja 20 Sobres Pokémon 151 sv2a – Japonés",
-     "price": 469.99,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-pokemon-151?variant=53406859460931",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_151_Pokemon_Sin_Fondo_Pokemillon.png?v=1759863544"
-    }
-   ]
-  },
-  {
    "title": "Pokemon Paradox Rift Booster Box",
    "saving": 170.0,
    "offers": [
@@ -7334,6 +7265,75 @@
      "available": false,
      "url": "https://cardzone.es/products/booster-bundle-pitch-black-ingles",
      "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-bundle-oscuridad-absoluta-pitch-black-ingles-cartas-pokemon-tcg-cardzone.png?v=1784021669"
+    }
+   ]
+  },
+  {
+   "title": "Pokémon - Gem Pack Vol. 5 Booster Box - CHN",
+   "saving": 8.09,
+   "offers": [
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10753310753111",
+     "title": "Pokémon - Gem Pack Vol. 5 Booster Box - CHN",
+     "price": 44.9,
+     "available": true,
+     "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-5-booster-box-chinesisch-sammler-edition",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Gem_Pack_Vol_5_Booster_Box_-_CHN_553bdecd1e08ae12.webp?v=1795020573"
+    },
+    {
+     "store": "elbazartcg",
+     "id": "elbazartcg:15574288859484",
+     "title": "Booster Box Gem Pack Vol.5 (CH)",
+     "price": 44.99,
+     "available": true,
+     "url": "https://elbazartcg.com/products/booster-box-gem-pack-vol-5-ch",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/BoxGemPackVOL.5chinocaja.png?v=1778168638"
+    },
+    {
+     "store": "godofcards",
+     "id": "godofcards:10947943563531",
+     "title": "Pokemon Gem Pack Vol. 5 (CBB5C) 18er Display S-Chinesisch",
+     "price": 46.95,
+     "available": true,
+     "url": "https://godofcards.com/products/pokemon-gem-pack-vol-5-cbb5c-18er-display-s-chinesisch",
+     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/pokemon-gem-pack-vol-5-cbb5c-18er-display-s-chinesisch.jpg?v=1777371185"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:15339135992131",
+     "title": "Pokémon Gem Pack Vol.5 Booster Box CHN",
+     "price": 49.99,
+     "available": true,
+     "url": "https://pokeca.nl/products/pokemon-gem-pack-vol-5-booster-box-chn",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/rn-image_picker_lib_temp_5104df45-fdc2-4ef3-8bc5-80ff25f4852e.jpg?v=1779812183"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10789663539537",
+     "title": "Booster Box Gem Pack Vol. 5 [CBB5C] | POKÉMON | Chino",
+     "price": 52.99,
+     "available": true,
+     "url": "https://todohits.com/products/booster-box-gem-pack-vol-5-cbb5c-pokemon-chino",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Gem_Pack_Vol._5_CBB5C_POKeMON_Chino.webp?v=1778133960"
+    },
+    {
+     "store": "cardverse",
+     "id": "cardverse:10347801936214",
+     "title": "Pokémon - Gem Pack Vol. 5 Booster Box (CN)",
+     "price": 49.9,
+     "available": false,
+     "url": "https://cardverse.it/products/pokemon-gem-pack-vol-5-booster-box-cn",
+     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/POK-BBX-GM5-CN-00001.png?v=1776685647"
+    },
+    {
+     "store": "elduelista",
+     "id": "elduelista:15925597307211",
+     "title": "Pokémon Gem Pack Vol. 5 Booster Box [CBB5C]",
+     "price": 50.0,
+     "available": false,
+     "url": "https://www.elduelista.com/products/cbb5c-gem-pack-vol-5-booster-box-gem-pack-vol-5-880331",
+     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/sin-fondo-original-15925597307211.webp?v=1796329282"
     }
    ]
   }
