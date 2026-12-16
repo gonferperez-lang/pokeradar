@@ -83,6 +83,27 @@
    "score": 93
   },
   {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.06,
+   "matched": 320,
+   "products": 867,
+   "score": 93
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -101,27 +122,6 @@
    "price_index": 1.079,
    "matched": 78,
    "products": 628,
-   "score": 92
-  },
-  {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.064,
-   "matched": 321,
-   "products": 867,
    "score": 92
   },
   {
@@ -205,27 +205,6 @@
    "score": 88
   },
   {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.008,
-   "matched": 124,
-   "products": 442,
-   "score": 88
-  },
-  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -241,7 +220,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 259,
+   "matched": 260,
    "products": 706,
    "score": 87
   },
@@ -263,6 +242,27 @@
    "price_index": 1.066,
    "matched": 30,
    "products": 201,
+   "score": 87
+  },
+  {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.021,
+   "matched": 124,
+   "products": 442,
    "score": 87
   },
   {
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.14,
-   "matched": 267,
+   "price_index": 1.134,
+   "matched": 268,
    "products": 1670,
    "score": 78
   },
@@ -444,7 +444,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.116,
-   "matched": 395,
+   "matched": 396,
    "products": 856,
    "score": 78
   },
@@ -524,8 +524,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.198,
-   "matched": 119,
+   "price_index": 1.199,
+   "matched": 118,
    "products": 277,
    "score": 69
   },
@@ -564,10 +564,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.266,
-   "matched": 36,
+   "price_index": 1.281,
+   "matched": 35,
    "products": 72,
-   "score": 60
+   "score": 59
   },
   {
    "id": "universecards",
@@ -606,8 +606,8 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.4,
-   "matched": 61,
+   "price_index": 1.395,
+   "matched": 62,
    "products": 299,
    "score": 58
   },
@@ -648,10 +648,10 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.342,
-   "matched": 192,
+   "price_index": 1.33,
+   "matched": 191,
    "products": 996,
-   "score": 54
+   "score": 55
   },
   {
    "id": "bescards",
@@ -670,7 +670,7 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 198,
+   "matched": 200,
    "products": 622,
    "score": 53
   },
@@ -710,9 +710,9 @@
    "country": "ES",
    "city": "Mollet del Vallès",
    "reliability": 50,
-   "price_index": 1.482,
-   "matched": 28,
-   "products": 125,
+   "price_index": 1.504,
+   "matched": 31,
+   "products": 129,
    "score": 30
   },
   {
@@ -5976,75 +5976,6 @@
    ]
   },
   {
-   "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
-   "saving": 220.0,
-   "offers": [
-    {
-     "store": "hikaru",
-     "id": "hikaru:9704948957517:53964564824397",
-     "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
-     "price": 379.9,
-     "available": true,
-     "url": "https://hikarudistribution.com/products/display-pokemon-151-sv2a-japonais?variant=53964564824397",
-     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/display-pokemon-151-sv2A.png?v=1729122336"
-    },
-    {
-     "store": "pokegeek",
-     "id": "pokegeek:8626302583116",
-     "title": "Display Pokémon 151 SV2a – Japonais",
-     "price": 455.9,
-     "available": true,
-     "url": "https://www.poke-geek.fr/products/display-pokemon-151-sv2a-booster-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/display-pokemon-151-sv2a-japonais-414.webp?v=1774525208"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:8588045222211",
-     "title": "Pokémon 151 sv2a Booster Box",
-     "price": 249.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-151-sv2a-booster-box-japans",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-151-sv2a-booster-box-4304531.webp?v=1755461158"
-    },
-    {
-     "store": "universecards",
-     "id": "universecards:15216850993482",
-     "title": "Display Pokémon Japonais – Pokémon 151 SV2a",
-     "price": 265.0,
-     "available": false,
-     "url": "https://universecards00.com/products/display-pokemon-151-sv2a",
-     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_8.png?v=1764545893"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:11394722922839",
-     "title": "Pokémon - SV2A 151 20er Display - JPN",
-     "price": 379.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-sv2a-151-20er-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_151_20er_Display_-_JPN_11685b28edf210ec.webp?v=1795018227"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831758045528",
-     "title": "Pokemon 151 Booster BOX [sv2a-JP]",
-     "price": 459.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-151-booster-box-sv2a-jap",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831758045528-ff2aef62607230f7b762cb7aa9d4297c5101d61a.jpg?v=1782435043"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:8658472665411:53406859460931",
-     "title": "Caja 20 Sobres Pokémon 151 sv2a – Japonés",
-     "price": 469.99,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-pokemon-151?variant=53406859460931",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_151_Pokemon_Sin_Fondo_Pokemillon.png?v=1759863544"
-    }
-   ]
-  },
-  {
    "title": "Pokemon Paradox Rift Booster Box",
    "saving": 170.0,
    "offers": [
@@ -6386,6 +6317,75 @@
      "available": false,
      "url": "https://godofcards.com/products/pokemon-gem-pack-vol-2-display-s-chinesisch",
      "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/PokemonGemPackVol.2DisplayS-ChinesischKomprimiert.jpg?v=1748874952"
+    }
+   ]
+  },
+  {
+   "title": "Pokémon Aura Seeker Booster Box",
+   "saving": 55.01,
+   "offers": [
+    {
+     "store": "pokeca",
+     "id": "pokeca:15479993434435",
+     "title": "Pokémon Aura Seeker Booster Box",
+     "price": 64.99,
+     "available": true,
+     "url": "https://pokeca.nl/products/pokemon-aura-seeker-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/1000032300.jpg?v=1794077503"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:11390880383313",
+     "title": "Booster Box Aura Seeker | POKÉMON | Japonés",
+     "price": 72.99,
+     "available": true,
+     "url": "https://todohits.com/products/booster-box-aura-seeke-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Aura_Seeke_POKEMON_Japones.webp?v=1795599594"
+    },
+    {
+     "store": "reinodecartas",
+     "id": "reinodecartas:5582",
+     "title": "Aura Seeker japonés | Caja Pokémon M7 de 30 sobres",
+     "price": 89.99,
+     "available": true,
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/aura-seeker-japones-caja-pokemon-m7-de-30-sobres/",
+     "image": "https://reinodecartas.com/wp-content/uploads/2026/12/pokemon_m7_aura_seeker_japones_caja.jpg"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15464528642371:54968349393219",
+     "title": "Caja 30 Sobres Aura Seeker m7 – Japonés",
+     "price": 69.91,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/caja-30-sobres-aura-seeker-m7?variant=54968349393219",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20261027_113045_X.jpg?v=1793233162"
+    },
+    {
+     "store": "elduelista",
+     "id": "elduelista:16275427033419",
+     "title": "Pokémon Aura Seeker Booster Box [M7]",
+     "price": 75.0,
+     "available": false,
+     "url": "https://www.elduelista.com/products/aura-seeker-booster-box-aura-seeker-918805",
+     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/catalogo-original-16275427033419.webp?v=1796933982"
+    },
+    {
+     "store": "cardverse",
+     "id": "cardverse:11441391141206",
+     "title": "Pokémon - Aura Seeker Booster Box 30 Buste (JP)",
+     "price": 89.9,
+     "available": false,
+     "url": "https://cardverse.it/products/pokemon-aura-seeker-booster-box-30-buste-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/POK-BBX-ASR-JP-00001.png?v=1793726527"
+    },
+    {
+     "store": "universetcg",
+     "id": "universetcg:11913876177237:56377479463253",
+     "title": "Pokémon TCG Aura Seeker (M7) Booster Box – Japanese",
+     "price": 120.0,
+     "available": false,
+     "url": "https://www.universetcg.com/products/pokemon-tcg-aura-seeker-m7-booster-box?variant=56377479463253",
+     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/pokemon-tcg-aura-seeker-m7-booster-box-japanese-open.jpg?v=1797411859"
     }
    ]
   },
