@@ -15,8 +15,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.001,
-   "matched": 29,
+   "price_index": 1.002,
+   "matched": 26,
    "products": 229,
    "score": 96
   },
@@ -139,8 +139,8 @@
    "country": "ES",
    "city": "Burgos",
    "reliability": 88,
-   "price_index": 1.03,
-   "matched": 224,
+   "price_index": 1.028,
+   "matched": 223,
    "products": 436,
    "score": 90
   },
@@ -159,8 +159,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.027,
-   "matched": 196,
+   "price_index": 1.028,
+   "matched": 195,
    "products": 776,
    "score": 88
   },
@@ -205,6 +205,27 @@
    "score": 88
   },
   {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.008,
+   "matched": 124,
+   "products": 442,
+   "score": 88
+  },
+  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -245,25 +266,25 @@
    "score": 87
   },
   {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
    "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
    },
-   "country": "IT",
+   "country": "FR",
    "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.021,
-   "matched": 124,
-   "products": 442,
-   "score": 87
+   "lang": "fr",
+   "reliability": 96,
+   "price_index": 1.121,
+   "matched": 116,
+   "products": 935,
+   "score": 86
   },
   {
    "id": "pikamon",
@@ -327,27 +348,6 @@
    "score": 85
   },
   {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 96,
-   "price_index": 1.13,
-   "matched": 115,
-   "products": 935,
-   "score": 85
-  },
-  {
    "id": "flashstore",
    "name": "Flash Store",
    "url": "https://flashstore.es",
@@ -382,10 +382,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.074,
-   "matched": 130,
+   "price_index": 1.083,
+   "matched": 128,
    "products": 277,
-   "score": 82
+   "score": 81
   },
   {
    "id": "pokestock",
@@ -424,7 +424,7 @@
    "city": "Salou (Tarragona)",
    "reliability": 86,
    "price_index": 1.134,
-   "matched": 272,
+   "matched": 271,
    "products": 1671,
    "score": 78
   },
@@ -484,9 +484,9 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.136,
-   "matched": 94,
-   "products": 902,
+   "price_index": 1.138,
+   "matched": 93,
+   "products": 904,
    "score": 77
   },
   {
@@ -524,10 +524,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.199,
+   "price_index": 1.236,
    "matched": 118,
    "products": 277,
-   "score": 69
+   "score": 65
   },
   {
    "id": "thepokeshop",
@@ -564,10 +564,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.281,
-   "matched": 35,
+   "price_index": 1.266,
+   "matched": 36,
    "products": 72,
-   "score": 59
+   "score": 60
   },
   {
    "id": "universecards",
@@ -627,31 +627,10 @@
    "city": "",
    "lang": "fr",
    "reliability": 87,
-   "price_index": 1.352,
+   "price_index": 1.351,
    "matched": 27,
    "products": 444,
    "score": 57
-  },
-  {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.33,
-   "matched": 191,
-   "products": 996,
-   "score": 55
   },
   {
    "id": "bescards",
@@ -672,6 +651,27 @@
    "price_index": 1.5,
    "matched": 199,
    "products": 622,
+   "score": 53
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.353,
+   "matched": 189,
+   "products": 996,
    "score": 53
   },
   {
@@ -853,13 +853,13 @@
   },
   {
    "title": "Pokémon - Mega Symphonia 30er Display - JPN",
-   "saving": 51.09,
+   "saving": 56.09,
    "offers": [
     {
      "store": "cardcosmos",
      "id": "cardcosmos:10200859017559",
      "title": "Pokémon - Mega Symphonia 30er Display - JPN",
-     "price": 59.9,
+     "price": 54.9,
      "available": true,
      "url": "https://cardcosmos.de/products/pokemon-mega-symphonia-30er-display-japanisch",
      "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Mega_Symphonia_30er_Display_-_JPN_c9fc05134bafe5f1.webp?v=1791207722"
@@ -2699,93 +2699,6 @@
      "available": false,
      "url": "https://templarsarena.com/products/charizard-ex-super-premium-collection",
      "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Charizard1__38050.webp?v=1750927521"
-    }
-   ]
-  },
-  {
-   "title": "Pokemon Ascended Heroes Booster Bundle",
-   "saving": 50.0,
-   "offers": [
-    {
-     "store": "bescards",
-     "id": "bescards:15831760798040",
-     "title": "Pokemon Ascended Heroes Booster Bundle",
-     "price": 99.95,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-ascended-heroes-booster-bundle",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831760798040-3ade1c0e05d72a3827fa875c7aec332b71e54532.webp?v=1782435161"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15333909463426",
-     "title": "BOOSTER BUNDLE POKEMON MEGA ASCENDED HEROES (INGLÉS)",
-     "price": 79.9,
-     "available": false,
-     "url": "https://sunnystore.es/products/booster-bundle-pokemon-mega-ascended-heroes-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/406_298bfc6f-c913-4255-b8ef-d3a5eb218e5b.jpg?v=1778665812"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:10758442385672",
-     "title": "Booster Bundle Pokémon Ascended Heroes - Inglés",
-     "price": 79.9,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/booster-bundle-pokemon-ascended-heroes-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pokemon-booster-bundle-ascended-heroes-ingles.jpg?v=1771288445"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10773495316817",
-     "title": "Booster Bundle Ascended Heroes | POKÉMON | Inglés",
-     "price": 79.99,
-     "available": false,
-     "url": "https://todohits.com/products/booster-bundle-heroes-ascendentes-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Bundle_Ascended_Heroes_POKeMON_Ingles.webp?v=1777324280"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15734529982808",
-     "title": "Booster Bundle Ascended Heroes - Ingles",
-     "price": 84.95,
-     "available": false,
-     "url": "https://cardzone.es/products/booster-bundle-ascended-heroes-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-bundle-heroes-ascendentes-ascended-heroes-ingles-cartas-pokemon-tcg-cardzone.png?v=1777454130"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15315395871043",
-     "title": "Pokémon Ascended Heroes Booster Bundle",
-     "price": 84.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-ascended-heroes-booster-bundle",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/Ascended_Heroes_Booster_Bundle_600x600_ba6955d1-20e7-4efd-86ab-33de6364507c.webp?v=1776588630"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:16007102464345",
-     "title": "Pokémon Ascended Heroes - Booster Bundle",
-     "price": 89.95,
-     "available": false,
-     "url": "https://beamcardshop.com/products/ascended-heroes-booster-bundle",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/PokemonTCG-AscendedHeroesBoosterBundle_ed84096a-c4a3-4e42-839b-5c77f7f0d4d7-Photoroom.png?v=1776858088"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10499640623437",
-     "title": "Pokémon Ascended Heroes Booster Bundle - English",
-     "price": 90.0,
-     "available": false,
-     "url": "https://templarsarena.com/products/pokemon-ascended-heroes-booster-bundle-en",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/pc10311101_5e3888cf-d4c4-49fb-9521-3d97149fe8a6.jpg?v=1768823746"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:11082286694743",
-     "title": "Pokémon - Mega Evolution: Ascended Heroes Booster Bundle - EN",
-     "price": 129.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-mega-evolution-ascended-heroes-booster-bundle-englisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Mega_Evolution_Ascended_Heroes_Booster_Bundle_-_EN_ca9251aae4179759.webp?v=1791205582"
     }
    ]
   },
@@ -5521,6 +5434,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-inferno-x_d9105820-8359-424a-a00b-055773936897.jpg?v=1757862140"
     },
     {
+     "store": "pokegeek",
+     "id": "pokegeek:15134905860428",
+     "title": "Booster Pokémon m2 Inferno X – Méga-Dracaufeu X – Japonais",
+     "price": 6.9,
+     "available": true,
+     "url": "https://www.poke-geek.fr/products/1-booster-pokemon-m2-inferno-x-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-m2-inferno-x-mega-dracaufeu-japonais-973.webp?v=1778666587"
+    },
+    {
      "store": "latiendadelascartas",
      "id": "latiendadelascartas:10548172652808",
      "title": "Sobre Pokémon Inferno X M2 - Japonés",
@@ -5564,15 +5486,6 @@
      "available": false,
      "url": "https://sunnystore.es/products/booster-pokemon-mega-inferno-x-m2-sobre-japones",
      "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/mega-expansion-pack-inferno-x-booster-m2-mega-expansion-pack-inferno-x_56ea470c-6048-4cc3-b5fc-8d07b5357670.jpg?v=1759420890"
-    },
-    {
-     "store": "pokegeek",
-     "id": "pokegeek:15134905860428",
-     "title": "Booster Pokémon m2 Inferno X – Méga-Dracaufeu X – Japonais",
-     "price": 6.9,
-     "available": false,
-     "url": "https://www.poke-geek.fr/products/1-booster-pokemon-m2-inferno-x-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-m2-inferno-x-mega-dracaufeu-japonais-973.webp?v=1778666587"
     },
     {
      "store": "cardcosmos",
@@ -6343,6 +6256,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Aura_Seeke_POKEMON_Japones.webp?v=1795599594"
     },
     {
+     "store": "elduelista",
+     "id": "elduelista:16275427033419",
+     "title": "Pokémon Aura Seeker Booster Box [M7]",
+     "price": 80.0,
+     "available": true,
+     "url": "https://www.elduelista.com/products/aura-seeker-booster-box-aura-seeker-918805",
+     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/catalogo-original-16275427033419.webp?v=1796933982"
+    },
+    {
      "store": "reinodecartas",
      "id": "reinodecartas:5582",
      "title": "Aura Seeker japonés | Caja Pokémon M7 de 30 sobres",
@@ -6359,15 +6281,6 @@
      "available": false,
      "url": "https://www.pokemillon.com/products/caja-30-sobres-aura-seeker-m7?variant=54968349393219",
      "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20261027_113045_X.jpg?v=1793233162"
-    },
-    {
-     "store": "elduelista",
-     "id": "elduelista:16275427033419",
-     "title": "Pokémon Aura Seeker Booster Box [M7]",
-     "price": 75.0,
-     "available": false,
-     "url": "https://www.elduelista.com/products/aura-seeker-booster-box-aura-seeker-918805",
-     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/catalogo-original-16275427033419.webp?v=1796933982"
     },
     {
      "store": "cardverse",
@@ -6731,6 +6644,75 @@
      "available": false,
      "url": "https://www.elduelista.com/products/pitch-black-booster-box-pitch-black-885545",
      "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/sin-fondo-original-15948579635531.webp?v=1796329344"
+    }
+   ]
+  },
+  {
+   "title": "Pokemon Ascended Heroes Booster Bundle",
+   "saving": 40.0,
+   "offers": [
+    {
+     "store": "bescards",
+     "id": "bescards:15831760798040",
+     "title": "Pokemon Ascended Heroes Booster Bundle",
+     "price": 99.95,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-ascended-heroes-booster-bundle",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831760798040-3ade1c0e05d72a3827fa875c7aec332b71e54532.webp?v=1782435161"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:10758442385672",
+     "title": "Booster Bundle Pokémon Ascended Heroes - Inglés",
+     "price": 79.9,
+     "available": false,
+     "url": "https://latiendadelascartas.com/products/booster-bundle-pokemon-ascended-heroes-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pokemon-booster-bundle-ascended-heroes-ingles.jpg?v=1771288445"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10773495316817",
+     "title": "Booster Bundle Ascended Heroes | POKÉMON | Inglés",
+     "price": 79.99,
+     "available": false,
+     "url": "https://todohits.com/products/booster-bundle-heroes-ascendentes-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Bundle_Ascended_Heroes_POKeMON_Ingles.webp?v=1777324280"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:15315395871043",
+     "title": "Pokémon Ascended Heroes Booster Bundle",
+     "price": 84.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-ascended-heroes-booster-bundle",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/Ascended_Heroes_Booster_Bundle_600x600_ba6955d1-20e7-4efd-86ab-33de6364507c.webp?v=1776588630"
+    },
+    {
+     "store": "beamcardshop",
+     "id": "beamcardshop:16007102464345",
+     "title": "Pokémon Ascended Heroes - Booster Bundle",
+     "price": 89.95,
+     "available": false,
+     "url": "https://beamcardshop.com/products/ascended-heroes-booster-bundle",
+     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/PokemonTCG-AscendedHeroesBoosterBundle_ed84096a-c4a3-4e42-839b-5c77f7f0d4d7-Photoroom.png?v=1776858088"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10499640623437",
+     "title": "Pokémon Ascended Heroes Booster Bundle - English",
+     "price": 90.0,
+     "available": false,
+     "url": "https://templarsarena.com/products/pokemon-ascended-heroes-booster-bundle-en",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/pc10311101_5e3888cf-d4c4-49fb-9521-3d97149fe8a6.jpg?v=1768823746"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15190837788995:55018372432195",
+     "title": "Booster Bundle Ascended Heroes | Héroes Ascendentes – Inglés - Dañado",
+     "price": 119.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/booster-bundle-ascended-heroes?variant=55018372432195",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Booster_Bundle_Heroes_Ascendentes_Ascended_Heroes_Sin_Fondo_Pokemillon.png?v=1775418168"
     }
    ]
   },
