@@ -83,6 +83,27 @@
    "score": 93
   },
   {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.058,
+   "matched": 320,
+   "products": 867,
+   "score": 93
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -101,27 +122,6 @@
    "price_index": 1.079,
    "matched": 78,
    "products": 628,
-   "score": 92
-  },
-  {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.064,
-   "matched": 321,
-   "products": 867,
    "score": 92
   },
   {
@@ -159,7 +159,7 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.029,
+   "price_index": 1.027,
    "matched": 196,
    "products": 776,
    "score": 88
@@ -185,26 +185,6 @@
    "score": 88
   },
   {
-   "id": "gracianocards",
-   "name": "Graciano Cards",
-   "url": "https://gracianocards.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 193,
-    "url": "https://es.trustpilot.com/review/gracianocards.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 89,
-   "price_index": 1.055,
-   "matched": 30,
-   "products": 201,
-   "score": 88
-  },
-  {
    "id": "pokewoke",
    "name": "Pokewoke",
    "url": "https://pokewoke.store",
@@ -225,26 +205,6 @@
    "score": 88
   },
   {
-   "id": "cardzone",
-   "name": "CardZone",
-   "url": "https://cardzone.es",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 2599,
-    "url": "https://es.trustpilot.com/review/cardzone.es"
-   },
-   "country": "ES",
-   "city": "Bilbao",
-   "reliability": 92,
-   "price_index": 1.082,
-   "matched": 260,
-   "products": 706,
-   "score": 87
-  },
-  {
    "id": "cardverse",
    "name": "Cardverse",
    "url": "https://cardverse.it",
@@ -260,9 +220,49 @@
    "city": "",
    "lang": "it",
    "reliability": 82,
-   "price_index": 1.021,
+   "price_index": 1.008,
    "matched": 124,
    "products": 442,
+   "score": 88
+  },
+  {
+   "id": "cardzone",
+   "name": "CardZone",
+   "url": "https://cardzone.es",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 2599,
+    "url": "https://es.trustpilot.com/review/cardzone.es"
+   },
+   "country": "ES",
+   "city": "Bilbao",
+   "reliability": 92,
+   "price_index": 1.082,
+   "matched": 259,
+   "products": 706,
+   "score": 87
+  },
+  {
+   "id": "gracianocards",
+   "name": "Graciano Cards",
+   "url": "https://gracianocards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 193,
+    "url": "https://es.trustpilot.com/review/gracianocards.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 89,
+   "price_index": 1.066,
+   "matched": 30,
+   "products": 201,
    "score": 87
   },
   {
@@ -382,7 +382,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.084,
+   "price_index": 1.083,
    "matched": 128,
    "products": 277,
    "score": 81
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.137,
-   "matched": 268,
+   "price_index": 1.14,
+   "matched": 269,
    "products": 1671,
    "score": 78
   },
@@ -444,7 +444,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.117,
-   "matched": 396,
+   "matched": 395,
    "products": 856,
    "score": 78
   },
@@ -524,10 +524,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.248,
+   "price_index": 1.199,
    "matched": 118,
    "products": 277,
-   "score": 64
+   "score": 69
   },
   {
    "id": "thepokeshop",
@@ -564,10 +564,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.281,
-   "matched": 35,
+   "price_index": 1.266,
+   "matched": 36,
    "products": 72,
-   "score": 59
+   "score": 60
   },
   {
    "id": "universecards",
@@ -606,8 +606,8 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.4,
-   "matched": 61,
+   "price_index": 1.395,
+   "matched": 62,
    "products": 299,
    "score": 58
   },
@@ -633,27 +633,6 @@
    "score": 57
   },
   {
-   "id": "bescards",
-   "name": "Bescards",
-   "url": "https://www.bescards.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 6125,
-    "url": "https://es.trustpilot.com/review/bescards.com"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 88,
-   "price_index": 1.525,
-   "matched": 197,
-   "products": 621,
-   "score": 53
-  },
-  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -669,9 +648,30 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.353,
-   "matched": 189,
+   "price_index": 1.33,
+   "matched": 191,
    "products": 996,
+   "score": 55
+  },
+  {
+   "id": "bescards",
+   "name": "Bescards",
+   "url": "https://www.bescards.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 6125,
+    "url": "https://es.trustpilot.com/review/bescards.com"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 88,
+   "price_index": 1.5,
+   "matched": 200,
+   "products": 621,
    "score": 53
   },
   {
@@ -690,7 +690,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.484,
+   "price_index": 1.461,
    "matched": 175,
    "products": 425,
    "score": 46
