@@ -141,7 +141,7 @@
    "reliability": 88,
    "price_index": 1.028,
    "matched": 224,
-   "products": 437,
+   "products": 438,
    "score": 90
   },
   {
@@ -205,27 +205,6 @@
    "score": 88
   },
   {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.008,
-   "matched": 124,
-   "products": 442,
-   "score": 88
-  },
-  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -241,7 +220,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 260,
+   "matched": 259,
    "products": 706,
    "score": 87
   },
@@ -266,25 +245,25 @@
    "score": 87
   },
   {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
    "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
    },
-   "country": "FR",
+   "country": "IT",
    "city": "",
-   "lang": "fr",
-   "reliability": 96,
-   "price_index": 1.121,
-   "matched": 116,
-   "products": 935,
-   "score": 86
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.021,
+   "matched": 124,
+   "products": 442,
+   "score": 87
   },
   {
    "id": "pikamon",
@@ -345,6 +324,27 @@
    "price_index": 1.014,
    "matched": 30,
    "products": 41,
+   "score": 85
+  },
+  {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 96,
+   "price_index": 1.13,
+   "matched": 115,
+   "products": 935,
    "score": 85
   },
   {
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.137,
-   "matched": 268,
+   "price_index": 1.14,
+   "matched": 269,
    "products": 1671,
    "score": 78
   },
@@ -444,7 +444,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.117,
-   "matched": 396,
+   "matched": 395,
    "products": 856,
    "score": 78
   },
@@ -484,8 +484,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.138,
-   "matched": 93,
+   "price_index": 1.136,
+   "matched": 94,
    "products": 904,
    "score": 77
   },
@@ -524,10 +524,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.236,
-   "matched": 118,
+   "price_index": 1.198,
+   "matched": 119,
    "products": 277,
-   "score": 65
+   "score": 69
   },
   {
    "id": "thepokeshop",
@@ -564,10 +564,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.266,
-   "matched": 36,
+   "price_index": 1.281,
+   "matched": 35,
    "products": 72,
-   "score": 60
+   "score": 59
   },
   {
    "id": "universecards",
@@ -627,10 +627,31 @@
    "city": "",
    "lang": "fr",
    "reliability": 87,
-   "price_index": 1.351,
+   "price_index": 1.352,
    "matched": 27,
    "products": 444,
    "score": 57
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.33,
+   "matched": 191,
+   "products": 996,
+   "score": 55
   },
   {
    "id": "bescards",
@@ -652,27 +673,6 @@
    "matched": 199,
    "products": 622,
    "score": 53
-  },
-  {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.355,
-   "matched": 190,
-   "products": 996,
-   "score": 52
   },
   {
    "id": "templarsarena",
@@ -5967,75 +5967,6 @@
    ]
   },
   {
-   "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
-   "saving": 220.0,
-   "offers": [
-    {
-     "store": "hikaru",
-     "id": "hikaru:9704948957517:53964564824397",
-     "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
-     "price": 379.9,
-     "available": true,
-     "url": "https://hikarudistribution.com/products/display-pokemon-151-sv2a-japonais?variant=53964564824397",
-     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/display-pokemon-151-sv2A.png?v=1729122336"
-    },
-    {
-     "store": "pokegeek",
-     "id": "pokegeek:8626302583116",
-     "title": "Display Pokémon 151 SV2a – Japonais",
-     "price": 455.9,
-     "available": true,
-     "url": "https://www.poke-geek.fr/products/display-pokemon-151-sv2a-booster-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/display-pokemon-151-sv2a-japonais-414.webp?v=1774525208"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:8588045222211",
-     "title": "Pokémon 151 sv2a Booster Box",
-     "price": 249.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-151-sv2a-booster-box-japans",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-151-sv2a-booster-box-4304531.webp?v=1755461158"
-    },
-    {
-     "store": "universecards",
-     "id": "universecards:15216850993482",
-     "title": "Display Pokémon Japonais – Pokémon 151 SV2a",
-     "price": 265.0,
-     "available": false,
-     "url": "https://universecards00.com/products/display-pokemon-151-sv2a",
-     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_8.png?v=1764545893"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:11394722922839",
-     "title": "Pokémon - SV2A 151 20er Display - JPN",
-     "price": 379.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-sv2a-151-20er-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_151_20er_Display_-_JPN_11685b28edf210ec.webp?v=1795018227"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831758045528",
-     "title": "Pokemon 151 Booster BOX [sv2a-JP]",
-     "price": 459.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-151-booster-box-sv2a-jap",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831758045528-ff2aef62607230f7b762cb7aa9d4297c5101d61a.jpg?v=1782435043"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:8658472665411:53406859460931",
-     "title": "Caja 20 Sobres Pokémon 151 sv2a – Japonés",
-     "price": 469.99,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-pokemon-151?variant=53406859460931",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_151_Pokemon_Sin_Fondo_Pokemillon.png?v=1759863544"
-    }
-   ]
-  },
-  {
    "title": "Pokemon Paradox Rift Booster Box",
    "saving": 170.0,
    "offers": [
@@ -7343,6 +7274,75 @@
      "available": false,
      "url": "https://www.elduelista.com/products/cbb6c-gem-pack-vol-6-booster-box-gem-pack-vol-6-898585",
      "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/IMG-3351.webp?v=1790765149"
+    }
+   ]
+  },
+  {
+   "title": "Booster Bundle Pokémon Pitch Black - Inglés",
+   "saving": 10.05,
+   "offers": [
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:12557229687048",
+     "title": "Booster Bundle Pokémon Pitch Black - Inglés",
+     "price": 42.9,
+     "available": true,
+     "url": "https://latiendadelascartas.com/products/booster-bundle-pokemon-pitch-black-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pokemon-tcg-pitch-black-booster-bundle-6-sobres-ingles.webp?v=1796501574"
+    },
+    {
+     "store": "jjcollection",
+     "id": "jjcollection:10175441437001",
+     "title": "Pokémon TCG - Booster Bundle Pitch Black (Inglés)",
+     "price": 44.98,
+     "available": true,
+     "url": "https://www.jjcollection.es/products/pokemon-tcg-booster-bundle-pitch-black-ingles-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/1234-Photoroom.png?v=1777571813"
+    },
+    {
+     "store": "cartadia",
+     "id": "cartadia:15626252026196",
+     "title": "Booster Bundle Pitch Black - Ingles",
+     "price": 39.9,
+     "available": false,
+     "url": "https://cartadia.com/products/booster-bundle-oscuridad-absoluta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/1007/1077/7172/files/booster-bundle-oscuridad-absoluta-pitch-black-ingles-cartas-pokemon-tcg-cardzone.webp?v=1784587180"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16395060871517",
+     "title": "BOOSTER BUNDLE - PITCH BLACK [EN]",
+     "price": 39.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-bundle-pitch-black-en",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/pitchbpack.webp?v=1784198656"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10945527218513",
+     "title": "Booster Bundle Pitch Black | POKÉMON | Inglés",
+     "price": 39.99,
+     "available": false,
+     "url": "https://todohits.com/products/reserva-booster-bundle-pitch-black-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Bundle_Pitch_Black_POKEMON_Ingles.png?v=1784120943"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10759857504589",
+     "title": "Pokémon Pitch Black Booster Bundle(English)",
+     "price": 43.0,
+     "available": false,
+     "url": "https://templarsarena.com/products/pokemon-scarlet-violet-white-flare-booster-bundle-english-copy",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/P11220_10-10422-109_01.jpg?v=1784232685"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:15873950548312",
+     "title": "Booster Bundle Pitch Black - Ingles",
+     "price": 49.95,
+     "available": false,
+     "url": "https://cardzone.es/products/booster-bundle-pitch-black-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-bundle-oscuridad-absoluta-pitch-black-ingles-cartas-pokemon-tcg-cardzone.png?v=1784021669"
     }
    ]
   }
