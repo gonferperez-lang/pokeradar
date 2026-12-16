@@ -241,7 +241,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 260,
+   "matched": 259,
    "products": 706,
    "score": 87
   },
@@ -264,27 +264,6 @@
    "matched": 30,
    "products": 201,
    "score": 87
-  },
-  {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 96,
-   "price_index": 1.121,
-   "matched": 116,
-   "products": 935,
-   "score": 86
   },
   {
    "id": "pikamon",
@@ -345,6 +324,27 @@
    "price_index": 1.014,
    "matched": 30,
    "products": 41,
+   "score": 85
+  },
+  {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 96,
+   "price_index": 1.13,
+   "matched": 115,
+   "products": 935,
    "score": 85
   },
   {
@@ -444,7 +444,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.117,
-   "matched": 396,
+   "matched": 395,
    "products": 856,
    "score": 78
   },
@@ -484,8 +484,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.138,
-   "matched": 93,
+   "price_index": 1.136,
+   "matched": 94,
    "products": 904,
    "score": 77
   },
@@ -627,7 +627,7 @@
    "city": "",
    "lang": "fr",
    "reliability": 87,
-   "price_index": 1.351,
+   "price_index": 1.352,
    "matched": 27,
    "products": 444,
    "score": 57
