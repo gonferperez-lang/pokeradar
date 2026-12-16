@@ -16,7 +16,7 @@
    "city": "Valladolid",
    "reliability": 94,
    "price_index": 1.001,
-   "matched": 28,
+   "matched": 29,
    "products": 229,
    "score": 96
   },
@@ -119,8 +119,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.063,
-   "matched": 320,
+   "price_index": 1.064,
+   "matched": 321,
    "products": 867,
    "score": 92
   },
@@ -162,26 +162,6 @@
    "price_index": 1.031,
    "matched": 52,
    "products": 177,
-   "score": 88
-  },
-  {
-   "id": "gracianocards",
-   "name": "Graciano Cards",
-   "url": "https://gracianocards.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 193,
-    "url": "https://es.trustpilot.com/review/gracianocards.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 89,
-   "price_index": 1.055,
-   "matched": 30,
-   "products": 201,
    "score": 88
   },
   {
@@ -239,9 +219,29 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.036,
+   "price_index": 1.033,
    "matched": 196,
    "products": 776,
+   "score": 87
+  },
+  {
+   "id": "gracianocards",
+   "name": "Graciano Cards",
+   "url": "https://gracianocards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 193,
+    "url": "https://es.trustpilot.com/review/gracianocards.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 89,
+   "price_index": 1.066,
+   "matched": 30,
+   "products": 201,
    "score": 87
   },
   {
@@ -264,27 +264,6 @@
    "matched": 124,
    "products": 442,
    "score": 87
-  },
-  {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 96,
-   "price_index": 1.121,
-   "matched": 116,
-   "products": 935,
-   "score": 86
   },
   {
    "id": "pikamon",
@@ -348,6 +327,27 @@
    "score": 85
   },
   {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 96,
+   "price_index": 1.13,
+   "matched": 115,
+   "products": 935,
+   "score": 85
+  },
+  {
    "id": "flashstore",
    "name": "Flash Store",
    "url": "https://flashstore.es",
@@ -382,10 +382,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.083,
+   "price_index": 1.074,
    "matched": 130,
    "products": 277,
-   "score": 81
+   "score": 82
   },
   {
    "id": "pokestock",
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.134,
-   "matched": 267,
+   "price_index": 1.137,
+   "matched": 266,
    "products": 1670,
    "score": 78
   },
@@ -484,8 +484,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.138,
-   "matched": 93,
+   "price_index": 1.136,
+   "matched": 94,
    "products": 902,
    "score": 77
   },
@@ -524,10 +524,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.248,
+   "price_index": 1.199,
    "matched": 118,
    "products": 277,
-   "score": 64
+   "score": 69
   },
   {
    "id": "thepokeshop",
@@ -627,31 +627,10 @@
    "city": "",
    "lang": "fr",
    "reliability": 87,
-   "price_index": 1.351,
+   "price_index": 1.352,
    "matched": 27,
    "products": 444,
    "score": 57
-  },
-  {
-   "id": "bescards",
-   "name": "Bescards",
-   "url": "https://www.bescards.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 6125,
-    "url": "https://es.trustpilot.com/review/bescards.com"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 88,
-   "price_index": 1.501,
-   "matched": 199,
-   "products": 622,
-   "score": 53
   },
   {
    "id": "cardcosmos",
@@ -669,9 +648,30 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.353,
-   "matched": 189,
+   "price_index": 1.33,
+   "matched": 191,
    "products": 994,
+   "score": 55
+  },
+  {
+   "id": "bescards",
+   "name": "Bescards",
+   "url": "https://www.bescards.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 6125,
+    "url": "https://es.trustpilot.com/review/bescards.com"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 88,
+   "price_index": 1.5,
+   "matched": 198,
+   "products": 622,
    "score": 53
   },
   {
