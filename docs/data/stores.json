@@ -16,7 +16,7 @@
    "city": "Valladolid",
    "reliability": 94,
    "price_index": 1.001,
-   "matched": 30,
+   "matched": 31,
    "products": 193,
    "score": 96
   },
@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.058,
-   "matched": 320,
+   "price_index": 1.062,
+   "matched": 321,
    "products": 867,
    "score": 93
   },
@@ -145,26 +145,6 @@
    "score": 90
   },
   {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
-   },
-   "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.029,
-   "matched": 198,
-   "products": 779,
-   "score": 88
-  },
-  {
    "id": "jjcollection",
    "name": "JJCOLLECTION",
    "url": "https://www.jjcollection.es",
@@ -180,8 +160,28 @@
    "city": "Madrid",
    "reliability": 85,
    "price_index": 1.031,
-   "matched": 52,
+   "matched": 53,
    "products": 179,
+   "score": 88
+  },
+  {
+   "id": "gracianocards",
+   "name": "Graciano Cards",
+   "url": "https://gracianocards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 193,
+    "url": "https://es.trustpilot.com/review/gracianocards.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 89,
+   "price_index": 1.052,
+   "matched": 31,
+   "products": 201,
    "score": 88
   },
   {
@@ -205,27 +205,6 @@
    "score": 88
   },
   {
-   "id": "pikamon",
-   "name": "Pikamon",
-   "url": "https://pikamon.eu",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 330,
-    "url": "https://es.trustpilot.com/review/pikamon.eu"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 89,
-   "price_index": 1.054,
-   "matched": 57,
-   "products": 262,
-   "score": 88
-  },
-  {
    "id": "cardverse",
    "name": "Cardverse",
    "url": "https://cardverse.it",
@@ -241,8 +220,8 @@
    "city": "",
    "lang": "it",
    "reliability": 82,
-   "price_index": 1.008,
-   "matched": 124,
+   "price_index": 1.017,
+   "matched": 125,
    "products": 442,
    "score": 88
   },
@@ -267,23 +246,44 @@
    "score": 87
   },
   {
-   "id": "gracianocards",
-   "name": "Graciano Cards",
-   "url": "https://gracianocards.com",
-   "platform": "woocommerce",
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
+   "platform": "shopify",
    "tier": "especializada",
-   "note": "",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
    "trustpilot": {
     "score": 4.9,
-    "reviews": 193,
-    "url": "https://es.trustpilot.com/review/gracianocards.com"
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
    },
    "country": "ES",
-   "city": "Madrid",
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.03,
+   "matched": 198,
+   "products": 779,
+   "score": 87
+  },
+  {
+   "id": "pikamon",
+   "name": "Pikamon",
+   "url": "https://pikamon.eu",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 330,
+    "url": "https://es.trustpilot.com/review/pikamon.eu"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
    "reliability": 89,
-   "price_index": 1.066,
-   "matched": 30,
-   "products": 201,
+   "price_index": 1.061,
+   "matched": 58,
+   "products": 262,
    "score": 87
   },
   {
@@ -382,7 +382,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.083,
+   "price_index": 1.084,
    "matched": 128,
    "products": 277,
    "score": 81
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.137,
-   "matched": 268,
+   "price_index": 1.14,
+   "matched": 269,
    "products": 1675,
    "score": 78
   },
@@ -524,10 +524,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.198,
+   "price_index": 1.247,
    "matched": 119,
    "products": 277,
-   "score": 69
+   "score": 64
   },
   {
    "id": "thepokeshop",
@@ -568,27 +568,6 @@
    "matched": 36,
    "products": 72,
    "score": 60
-  },
-  {
-   "id": "universecards",
-   "name": "Universe Cards",
-   "url": "https://universecards00.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 55,
-    "url": "https://es.trustpilot.com/review/universecards00.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 80,
-   "price_index": 1.296,
-   "matched": 16,
-   "products": 66,
-   "score": 58
   },
   {
    "id": "godofcards",
@@ -633,25 +612,25 @@
    "score": 57
   },
   {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
+   "id": "universecards",
+   "name": "Universe Cards",
+   "url": "https://universecards00.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
    "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+    "score": 4.7,
+    "reviews": 55,
+    "url": "https://es.trustpilot.com/review/universecards00.com"
    },
-   "country": "DE",
+   "country": "FR",
    "city": "",
-   "lang": "en",
+   "lang": "fr",
    "reliability": 80,
-   "price_index": 1.342,
-   "matched": 192,
-   "products": 996,
-   "score": 54
+   "price_index": 1.314,
+   "matched": 17,
+   "products": 66,
+   "score": 57
   },
   {
    "id": "bescards",
@@ -669,9 +648,30 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 199,
+   "price_index": 1.513,
+   "matched": 198,
    "products": 621,
+   "score": 53
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.353,
+   "matched": 189,
+   "products": 996,
    "score": 53
   },
   {
@@ -690,7 +690,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.461,
+   "price_index": 1.484,
    "matched": 175,
    "products": 425,
    "score": 46
@@ -6045,75 +6045,6 @@
    ]
   },
   {
-   "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
-   "saving": 220.0,
-   "offers": [
-    {
-     "store": "hikaru",
-     "id": "hikaru:9704948957517:53964564824397",
-     "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
-     "price": 379.9,
-     "available": true,
-     "url": "https://hikarudistribution.com/products/display-pokemon-151-sv2a-japonais?variant=53964564824397",
-     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/display-pokemon-151-sv2A.png?v=1729122336"
-    },
-    {
-     "store": "pokegeek",
-     "id": "pokegeek:8626302583116",
-     "title": "Display Pokémon 151 SV2a – Japonais",
-     "price": 455.9,
-     "available": true,
-     "url": "https://www.poke-geek.fr/products/display-pokemon-151-sv2a-booster-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/display-pokemon-151-sv2a-japonais-414.webp?v=1774525208"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:8588045222211",
-     "title": "Pokémon 151 sv2a Booster Box",
-     "price": 249.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-151-sv2a-booster-box-japans",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-151-sv2a-booster-box-4304531.webp?v=1755461158"
-    },
-    {
-     "store": "universecards",
-     "id": "universecards:15216850993482",
-     "title": "Display Pokémon Japonais – Pokémon 151 SV2a",
-     "price": 265.0,
-     "available": false,
-     "url": "https://universecards00.com/products/display-pokemon-151-sv2a",
-     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_8.png?v=1764545893"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:11394722922839",
-     "title": "Pokémon - SV2A 151 20er Display - JPN",
-     "price": 379.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-sv2a-151-20er-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_151_20er_Display_-_JPN_11685b28edf210ec.webp?v=1795018227"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831758045528",
-     "title": "Pokemon 151 Booster BOX [sv2a-JP]",
-     "price": 459.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-151-booster-box-sv2a-jap",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831758045528-ff2aef62607230f7b762cb7aa9d4297c5101d61a.jpg?v=1782435043"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:8658472665411:53406859460931",
-     "title": "Caja 20 Sobres Pokémon 151 sv2a – Japonés",
-     "price": 469.99,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-pokemon-151?variant=53406859460931",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_151_Pokemon_Sin_Fondo_Pokemillon.png?v=1759863544"
-    }
-   ]
-  },
-  {
    "title": "Pokemon Paradox Rift Booster Box",
    "saving": 170.0,
    "offers": [
@@ -6248,6 +6179,75 @@
      "available": false,
      "url": "https://godofcards.com/products/pokemon-ultra-premium-collection-mega-charizard-x-ex",
      "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/shopify-image-Photoroom_9.jpg?v=1792421388"
+    }
+   ]
+  },
+  {
+   "title": "30th Celebration JP Booster Box - 30th Celebration JP",
+   "saving": 124.0,
+   "offers": [
+    {
+     "store": "elduelista",
+     "id": "elduelista:16364905759051",
+     "title": "30th Celebration JP Booster Box - 30th Celebration JP",
+     "price": 85.0,
+     "available": true,
+     "url": "https://www.elduelista.com/products/30th-celebration-jp-booster-box-891464",
+     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/891464.jpg?v=1797490880"
+    },
+    {
+     "store": "universecards",
+     "id": "universecards:16043760222538",
+     "title": "Display Pokemon 30th Celebration Japanese",
+     "price": 209.0,
+     "available": true,
+     "url": "https://universecards00.com/products/display-pokemon-30th-celebration-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/1789396791248_3.jpg?v=1789635608"
+    },
+    {
+     "store": "pikamon",
+     "id": "pikamon:10546104533321",
+     "title": "Pokémon TCG: 30th Celebration - Booster Box - Japanese",
+     "price": 138.28,
+     "available": false,
+     "url": "https://pikamon.eu/products/pokemon-tcg-30th-celebration-booster-box-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/0001-6227875081239757182.png?v=1795116821"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15265703297347:54195959857475",
+     "title": "Booster Box 20 Sobres Pokémon 30th Celebration m6a – Japonés",
+     "price": 146.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/pokemon-30th-anniversary?variant=54195959857475",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_20_Sobres_Pokemon_30th_Anniversary_m6a_Pokemillon.png?v=1787861931"
+    },
+    {
+     "store": "jjcollection",
+     "id": "jjcollection:10398841569609",
+     "title": "Pokémon TCG - 30th Celebration booster box (Japonés)",
+     "price": 159.98,
+     "available": false,
+     "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-booster-box-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/13333333333333333333-Photoroom_271051ae-c05f-4340-9da6-8d93970e0977.png?v=1789566151"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:15407235301699",
+     "title": "Pokémon 30th Celebration Booster Box JAPANS",
+     "price": 169.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-30th-anniversary-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/PKM30thAnniversaryCollectionBBJPN.webp?v=1789040159"
+    },
+    {
+     "store": "cardverse",
+     "id": "cardverse:10870085550422",
+     "title": "Pokémon - 30th Celebration Booster Box (JP)",
+     "price": 189.9,
+     "available": false,
+     "url": "https://cardverse.it/products/pokemon-30th-celebration-booster-box-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/PKM-CLB-JP-00001.png?v=1781745116"
     }
    ]
   },
