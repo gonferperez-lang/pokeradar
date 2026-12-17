@@ -16,7 +16,7 @@
    "city": "Valladolid",
    "reliability": 94,
    "price_index": 1.002,
-   "matched": 27,
+   "matched": 28,
    "products": 187,
    "score": 96
   },
@@ -262,7 +262,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 259,
+   "matched": 260,
    "products": 707,
    "score": 87
   },
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.134,
-   "matched": 273,
+   "price_index": 1.137,
+   "matched": 272,
    "products": 1675,
    "score": 78
   },
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.117,
-   "matched": 396,
+   "price_index": 1.116,
+   "matched": 397,
    "products": 858,
    "score": 78
   },
@@ -524,8 +524,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.197,
-   "matched": 120,
+   "price_index": 1.198,
+   "matched": 119,
    "products": 277,
    "score": 69
   },
@@ -671,7 +671,7 @@
    "reliability": 88,
    "price_index": 1.5,
    "matched": 201,
-   "products": 609,
+   "products": 608,
    "score": 53
   },
   {
@@ -5581,15 +5581,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/booster_box_aura_seeker_m7_japones.webp?v=1797437329"
     },
     {
-     "store": "pokeca",
-     "id": "pokeca:15502639104323",
-     "title": "Pokémon Aura Seeker Booster Pack",
-     "price": 2.5,
-     "available": true,
-     "url": "https://pokeca.nl/products/pokemon-aura-seeker-booster-box-kopie",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/Aura-Seeker-booster-pack.webp?v=1796300188"
-    },
-    {
      "store": "todohits",
      "id": "todohits:11390935007569",
      "title": "Sobre Aura Seeker | POKÉMON | Japonés",
@@ -5633,6 +5624,15 @@
      "available": true,
      "url": "https://cardcosmos.de/products/pokemon-aura-seeker-m7-booster-japanisch",
      "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/PKMM7AuraSeekerBBJPN_2.png?v=1795020320"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:15502639104323",
+     "title": "Pokémon Aura Seeker Booster Pack",
+     "price": 2.5,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-aura-seeker-booster-box-kopie",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/Aura-Seeker-booster-pack.webp?v=1796300188"
     },
     {
      "store": "pokemillon",
