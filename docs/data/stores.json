@@ -83,27 +83,6 @@
    "score": 93
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.058,
-   "matched": 320,
-   "products": 867,
-   "score": 93
-  },
-  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -122,6 +101,27 @@
    "price_index": 1.079,
    "matched": 78,
    "products": 628,
+   "score": 92
+  },
+  {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.064,
+   "matched": 321,
+   "products": 867,
    "score": 92
   },
   {
@@ -166,26 +166,6 @@
    "score": 89
   },
   {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
-   },
-   "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.029,
-   "matched": 198,
-   "products": 779,
-   "score": 88
-  },
-  {
    "id": "jjcollection",
    "name": "JJCOLLECTION",
    "url": "https://www.jjcollection.es",
@@ -203,6 +183,26 @@
    "price_index": 1.031,
    "matched": 52,
    "products": 179,
+   "score": 88
+  },
+  {
+   "id": "gracianocards",
+   "name": "Graciano Cards",
+   "url": "https://gracianocards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 193,
+    "url": "https://es.trustpilot.com/review/gracianocards.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 89,
+   "price_index": 1.055,
+   "matched": 30,
+   "products": 201,
    "score": 88
   },
   {
@@ -267,23 +267,23 @@
    "score": 87
   },
   {
-   "id": "gracianocards",
-   "name": "Graciano Cards",
-   "url": "https://gracianocards.com",
-   "platform": "woocommerce",
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
+   "platform": "shopify",
    "tier": "especializada",
-   "note": "",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
    "trustpilot": {
     "score": 4.9,
-    "reviews": 193,
-    "url": "https://es.trustpilot.com/review/gracianocards.com"
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
    },
    "country": "ES",
-   "city": "Madrid",
-   "reliability": 89,
-   "price_index": 1.066,
-   "matched": 30,
-   "products": 201,
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.03,
+   "matched": 198,
+   "products": 779,
    "score": 87
   },
   {
@@ -382,7 +382,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.083,
+   "price_index": 1.084,
    "matched": 128,
    "products": 277,
    "score": 81
@@ -424,7 +424,7 @@
    "city": "Salou (Tarragona)",
    "reliability": 86,
    "price_index": 1.141,
-   "matched": 271,
+   "matched": 270,
    "products": 1675,
    "score": 78
   },
@@ -524,10 +524,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.197,
-   "matched": 120,
+   "price_index": 1.225,
+   "matched": 119,
    "products": 277,
-   "score": 69
+   "score": 66
   },
   {
    "id": "thepokeshop",
@@ -633,27 +633,6 @@
    "score": 57
   },
   {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.342,
-   "matched": 192,
-   "products": 996,
-   "score": 54
-  },
-  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -670,8 +649,29 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 201,
+   "matched": 200,
    "products": 611,
+   "score": 53
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.353,
+   "matched": 191,
+   "products": 996,
    "score": 53
   },
   {
@@ -692,7 +692,7 @@
    "reliability": 76,
    "price_index": 1.461,
    "matched": 175,
-   "products": 427,
+   "products": 426,
    "score": 46
   },
   {
@@ -4099,15 +4099,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16272473194840-9ae7bc78cdcd7d1e30761cbaf9ec7e62e47aa9fe.webp?v=1795642555"
     },
     {
-     "store": "godofcards",
-     "id": "godofcards:11027937198347",
-     "title": "Pokemon Phantasmal Flames Elite Trainer Box",
-     "price": 134.95,
-     "available": true,
-     "url": "https://godofcards.com/products/pokemon-phantasmal-flames-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/shopify-image-Photoroom_15.jpg?v=1792421483"
-    },
-    {
      "store": "elduelista",
      "id": "elduelista:15419953250635",
      "title": "Pokémon Phantasmal Flames Elite Trainer Box [PFL]",
@@ -4160,6 +4151,15 @@
      "available": false,
      "url": "https://todohits.com/products/etb-fuegos-fantasmales-elite-trainer-box-pokemon-ingles",
      "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Phatasmal_Flames_ETB_POK_MON_Ingl_s.jpg?v=1762521802"
+    },
+    {
+     "store": "godofcards",
+     "id": "godofcards:11027937198347",
+     "title": "Pokemon Phantasmal Flames Elite Trainer Box",
+     "price": 134.95,
+     "available": false,
+     "url": "https://godofcards.com/products/pokemon-phantasmal-flames-elite-trainer-box",
+     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/shopify-image-Photoroom_15.jpg?v=1792421483"
     }
    ]
   },
