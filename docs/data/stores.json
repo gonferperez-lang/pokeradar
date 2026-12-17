@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.062,
-   "matched": 321,
+   "price_index": 1.058,
+   "matched": 320,
    "products": 867,
    "score": 93
   },
@@ -262,7 +262,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 260,
+   "matched": 259,
    "products": 707,
    "score": 87
   },
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.116,
-   "matched": 397,
+   "price_index": 1.117,
+   "matched": 396,
    "products": 858,
    "score": 78
   },
@@ -524,10 +524,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.225,
+   "price_index": 1.198,
    "matched": 119,
    "products": 277,
-   "score": 66
+   "score": 69
   },
   {
    "id": "thepokeshop",
@@ -633,6 +633,27 @@
    "score": 57
   },
   {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.342,
+   "matched": 192,
+   "products": 996,
+   "score": 54
+  },
+  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -650,29 +671,8 @@
    "reliability": 88,
    "price_index": 1.5,
    "matched": 200,
-   "products": 620,
+   "products": 618,
    "score": 53
-  },
-  {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.355,
-   "matched": 190,
-   "products": 996,
-   "score": 52
   },
   {
    "id": "templarsarena",
@@ -690,7 +690,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.461,
+   "price_index": 1.484,
    "matched": 175,
    "products": 425,
    "score": 46
