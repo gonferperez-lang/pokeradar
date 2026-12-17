@@ -15,8 +15,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.002,
-   "matched": 26,
+   "price_index": 1.001,
+   "matched": 29,
    "products": 229,
    "score": 96
   },
@@ -98,7 +98,7 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.058,
+   "price_index": 1.06,
    "matched": 320,
    "products": 867,
    "score": 93
@@ -145,26 +145,6 @@
    "score": 90
   },
   {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
-   },
-   "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.029,
-   "matched": 197,
-   "products": 779,
-   "score": 88
-  },
-  {
    "id": "jjcollection",
    "name": "JJCOLLECTION",
    "url": "https://www.jjcollection.es",
@@ -185,6 +165,26 @@
    "score": 88
   },
   {
+   "id": "gracianocards",
+   "name": "Graciano Cards",
+   "url": "https://gracianocards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 193,
+    "url": "https://es.trustpilot.com/review/gracianocards.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 89,
+   "price_index": 1.052,
+   "matched": 31,
+   "products": 201,
+   "score": 88
+  },
+  {
    "id": "pokewoke",
    "name": "Pokewoke",
    "url": "https://pokewoke.store",
@@ -202,6 +202,27 @@
    "price_index": 1.046,
    "matched": 8,
    "products": 66,
+   "score": 88
+  },
+  {
+   "id": "pikamon",
+   "name": "Pikamon",
+   "url": "https://pikamon.eu",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 330,
+    "url": "https://es.trustpilot.com/review/pikamon.eu"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 89,
+   "price_index": 1.054,
+   "matched": 57,
+   "products": 262,
    "score": 88
   },
   {
@@ -241,50 +262,29 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 259,
+   "matched": 260,
    "products": 706,
    "score": 87
   },
   {
-   "id": "gracianocards",
-   "name": "Graciano Cards",
-   "url": "https://gracianocards.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 193,
-    "url": "https://es.trustpilot.com/review/gracianocards.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 89,
-   "price_index": 1.066,
-   "matched": 30,
-   "products": 201,
-   "score": 87
-  },
-  {
-   "id": "pikamon",
-   "name": "Pikamon",
-   "url": "https://pikamon.eu",
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
    "trustpilot": {
-    "score": 4.7,
-    "reviews": 330,
-    "url": "https://es.trustpilot.com/review/pikamon.eu"
+    "score": 4.9,
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
    },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 89,
-   "price_index": 1.069,
-   "matched": 57,
-   "products": 262,
-   "score": 86
+   "country": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.03,
+   "matched": 198,
+   "products": 779,
+   "score": 87
   },
   {
    "id": "amazon",
@@ -382,7 +382,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.083,
+   "price_index": 1.084,
    "matched": 128,
    "products": 277,
    "score": 81
@@ -423,9 +423,9 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.134,
-   "matched": 271,
-   "products": 1671,
+   "price_index": 1.14,
+   "matched": 269,
+   "products": 1675,
    "score": 78
   },
   {
@@ -444,7 +444,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.117,
-   "matched": 395,
+   "matched": 396,
    "products": 856,
    "score": 78
   },
@@ -524,7 +524,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.198,
+   "price_index": 1.2,
    "matched": 119,
    "products": 277,
    "score": 69
@@ -606,9 +606,9 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.395,
-   "matched": 62,
-   "products": 299,
+   "price_index": 1.4,
+   "matched": 61,
+   "products": 297,
    "score": 58
   },
   {
@@ -690,7 +690,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.484,
+   "price_index": 1.461,
    "matched": 175,
    "products": 425,
    "score": 46
@@ -3091,6 +3091,15 @@
      "image": "https://reinodecartas.com/wp-content/uploads/2026/11/dominio-delta-caja-36-sobres-es.jpg"
     },
     {
+     "store": "pokemillon",
+     "id": "pokemillon:15397653938499:54759175717187",
+     "title": "Caja 36 Sobres Dominio Delta | Delta Reign – Español",
+     "price": 209.9,
+     "available": true,
+     "url": "https://www.pokemillon.com/products/caja-36-sobres-dominio-delta-delta-reign?variant=54759175717187",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/caja-36-sobres-dominio-delta-delta-reign.webp?v=1788134375"
+    },
+    {
      "store": "cardzone",
      "id": "cardzone:16214242656600",
      "title": "Caja de 36 Sobres de Dominio Delta - Español",
@@ -3125,15 +3134,6 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-box-dominio-delta-es",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/boosterdelta.webp?v=1793891741"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15397653938499:54759175717187",
-     "title": "Caja 36 Sobres Dominio Delta | Delta Reign – Español",
-     "price": 209.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-36-sobres-dominio-delta-delta-reign?variant=54759175717187",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/caja-36-sobres-dominio-delta-delta-reign.webp?v=1788134375"
     }
    ]
   },
