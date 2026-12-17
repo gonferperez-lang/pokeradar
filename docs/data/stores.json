@@ -98,7 +98,7 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.058,
+   "price_index": 1.06,
    "matched": 320,
    "products": 867,
    "score": 93
@@ -166,26 +166,6 @@
    "score": 89
   },
   {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
-   },
-   "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.029,
-   "matched": 198,
-   "products": 779,
-   "score": 88
-  },
-  {
    "id": "jjcollection",
    "name": "JJCOLLECTION",
    "url": "https://www.jjcollection.es",
@@ -203,6 +183,26 @@
    "price_index": 1.031,
    "matched": 52,
    "products": 179,
+   "score": 88
+  },
+  {
+   "id": "gracianocards",
+   "name": "Graciano Cards",
+   "url": "https://gracianocards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 193,
+    "url": "https://es.trustpilot.com/review/gracianocards.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 89,
+   "price_index": 1.052,
+   "matched": 31,
+   "products": 201,
    "score": 88
   },
   {
@@ -262,28 +262,28 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 260,
+   "matched": 259,
    "products": 707,
    "score": 87
   },
   {
-   "id": "gracianocards",
-   "name": "Graciano Cards",
-   "url": "https://gracianocards.com",
-   "platform": "woocommerce",
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
+   "platform": "shopify",
    "tier": "especializada",
-   "note": "",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
    "trustpilot": {
     "score": 4.9,
-    "reviews": 193,
-    "url": "https://es.trustpilot.com/review/gracianocards.com"
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
    },
    "country": "ES",
-   "city": "Madrid",
-   "reliability": 89,
-   "price_index": 1.066,
-   "matched": 30,
-   "products": 201,
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.03,
+   "matched": 197,
+   "products": 779,
    "score": 87
   },
   {
@@ -382,7 +382,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.083,
+   "price_index": 1.084,
    "matched": 128,
    "products": 277,
    "score": 81
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.14,
-   "matched": 269,
+   "price_index": 1.141,
+   "matched": 270,
    "products": 1675,
    "score": 78
   },
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.116,
-   "matched": 397,
+   "price_index": 1.117,
+   "matched": 396,
    "products": 858,
    "score": 78
   },
@@ -524,7 +524,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.198,
+   "price_index": 1.2,
    "matched": 119,
    "products": 277,
    "score": 69
@@ -669,8 +669,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 201,
+   "price_index": 1.501,
+   "matched": 200,
    "products": 610,
    "score": 53
   },
@@ -690,7 +690,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.461,
+   "price_index": 1.484,
    "matched": 175,
    "products": 425,
    "score": 46
@@ -5334,84 +5334,6 @@
    ]
   },
   {
-   "title": "Pokemon Temporal Forces Booster Pack",
-   "saving": 3.71,
-   "offers": [
-    {
-     "store": "bescards",
-     "id": "bescards:15831802610008",
-     "title": "Pokemon Temporal Forces Booster Pack",
-     "price": 5.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-temporal-forces-booster-pack",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831802610008-2ae67494c2b8343f4b395655f952ea07717295ac.webp?v=1782437373"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320904061265",
-     "title": "Sobre Temporal Forces | POKÉMON | Inglés",
-     "price": 4.29,
-     "available": false,
-     "url": "https://todohits.com/products/sobre-temporal-forces-pokemon-ingles-1",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/TEMPORAAL-FORCES-SOBRES_a85ea2f9-1853-4c85-80fc-a445db674141.jpg?v=1756574185"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:15928555143513",
-     "title": "Temporal Forces Booster Pack",
-     "price": 4.47,
-     "available": false,
-     "url": "https://beamcardshop.com/products/temporal-forces-booster-pack",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/Temporal-Forces-booster-pack_1.webp?v=1778672102"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:9579780276488",
-     "title": "Pokémon TCG Scarlet & Violet Temporal Forces Booster – Inglés",
-     "price": 4.9,
-     "available": false,
-     "url": "https://kadoplay.com/products/pokemon-tcg-scarlet-violet-temporal-forces-booster-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/sobre-temporal-forces-booster-pack-cartas-pokemon.png?v=1768859992"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10002932859223",
-     "title": "Pokémon - Scarlet & Violet: Temporal Forces Booster Pack - EN",
-     "price": 5.49,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-temporal-forces-booster-pack-en",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_Temporal_Forces_Booster_Pack_-_EN_540f1a4c915cbe45.webp?v=1795023490"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:9013948514627",
-     "title": "Pokémon Temporal Forces Booster Pack",
-     "price": 5.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-temporal-forces-booster-pack",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-temporal-forces-booster-pack-7171929.webp?v=1755460884"
-    },
-    {
-     "store": "godofcards",
-     "id": "godofcards:8761107251467",
-     "title": "Pokemon Temporal Forces Booster",
-     "price": 7.95,
-     "available": false,
-     "url": "https://godofcards.com/products/pokemon-temporal-forces-booster",
-     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/PokemonTemporalForcesBoosterKomprimiert.jpg?v=1722909759"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10214343639373",
-     "title": "Temporal Forces Booster (EN)",
-     "price": 8.0,
-     "available": false,
-     "url": "https://templarsarena.com/products/temporal-forces-booster",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/41919590_o_a2.jpg?v=1755005054"
-    }
-   ]
-  },
-  {
    "title": "Sobre de Crimson Haze | POKÉMON | Japonés",
    "saving": 3.0,
    "offers": [
@@ -7325,6 +7247,75 @@
      "available": false,
      "url": "https://www.elduelista.com/products/cbb5c-gem-pack-vol-5-booster-box-gem-pack-vol-5-880331",
      "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/sin-fondo-original-15925597307211.webp?v=1796329282"
+    }
+   ]
+  },
+  {
+   "title": "Pokemon Twilight Masquerade Booster Pack",
+   "saving": 5.56,
+   "offers": [
+    {
+     "store": "bescards",
+     "id": "bescards:15831794614616",
+     "title": "Pokemon Twilight Masquerade Booster Pack",
+     "price": 9.95,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-scarlet-violet-twilight-masquerade-booster-pack",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831794614616-41d855cc0eb4f70e791956ef3fbcd8ca614bca43.webp?v=1782437026"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10320906060113",
+     "title": "Sobre Twilight Masquerade | POKÉMON | Inglés",
+     "price": 4.39,
+     "available": false,
+     "url": "https://todohits.com/products/sobre-scarlet-violet-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/p9505-699-86340-028595_c7481aea-d8f7-460a-9e51-dcfdb1b8bf87.jpg?v=1756574263"
+    },
+    {
+     "store": "beamcardshop",
+     "id": "beamcardshop:16065023869273",
+     "title": "Twilight Masquerade Booster Pack",
+     "price": 4.62,
+     "available": false,
+     "url": "https://beamcardshop.com/products/twilight-masquerade-booster-pack",
+     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/twilight-masquerade-booster-pack_1.webp?v=1778662391"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:9608712651016",
+     "title": "Pokémon TCG Scarlet & Violet Twilight Masquerade Booster – Inglés",
+     "price": 5.9,
+     "available": false,
+     "url": "https://kadoplay.com/products/pokemon-tcg-twilight-masquerade-booster-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/Booster-Pack-Twilight-Masquerade.png?v=1768859989"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:9108932231491",
+     "title": "Pokémon Twilight Masquerade Booster Pack",
+     "price": 6.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-sv6-twilight-masquerade-booster-pack",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-twilight-masquerade-booster-pack-8974986.jpg?v=1755461095"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10009331073357",
+     "title": "Twilight Masquerade Booster",
+     "price": 7.0,
+     "available": false,
+     "url": "https://templarsarena.com/products/twilight-masquerade-booster",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/templars-arena_48.png?v=1748085291"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10449661460823",
+     "title": "Pokémon - Scarlet & Violet: Twilight Masquerade Booster Pack - EN",
+     "price": 7.99,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-twilight-masquerade-booster-pack-englisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_Twilight_Masquerade_Booster_Pack_-_EN_1c1c9b3bf6439ea6.webp?v=1791207085"
     }
    ]
   }
