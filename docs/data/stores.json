@@ -141,7 +141,7 @@
    "reliability": 88,
    "price_index": 1.028,
    "matched": 224,
-   "products": 438,
+   "products": 439,
    "score": 90
   },
   {
@@ -181,7 +181,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.029,
-   "matched": 197,
+   "matched": 198,
    "products": 779,
    "score": 88
   },
@@ -203,6 +203,26 @@
    "price_index": 1.031,
    "matched": 52,
    "products": 179,
+   "score": 88
+  },
+  {
+   "id": "gracianocards",
+   "name": "Graciano Cards",
+   "url": "https://gracianocards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 193,
+    "url": "https://es.trustpilot.com/review/gracianocards.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 89,
+   "price_index": 1.057,
+   "matched": 31,
+   "products": 201,
    "score": 88
   },
   {
@@ -262,28 +282,8 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 260,
+   "matched": 259,
    "products": 707,
-   "score": 87
-  },
-  {
-   "id": "gracianocards",
-   "name": "Graciano Cards",
-   "url": "https://gracianocards.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 193,
-    "url": "https://es.trustpilot.com/review/gracianocards.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 89,
-   "price_index": 1.066,
-   "matched": 30,
-   "products": 201,
    "score": 87
   },
   {
@@ -303,7 +303,7 @@
    "lang": "fr",
    "reliability": 96,
    "price_index": 1.112,
-   "matched": 113,
+   "matched": 114,
    "products": 944,
    "score": 86
   },
@@ -444,7 +444,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.117,
-   "matched": 396,
+   "matched": 395,
    "products": 856,
    "score": 78
   },
@@ -484,8 +484,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.133,
-   "matched": 95,
+   "price_index": 1.136,
+   "matched": 94,
    "products": 904,
    "score": 77
   },
@@ -524,10 +524,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.198,
+   "price_index": 1.225,
    "matched": 119,
    "products": 277,
-   "score": 69
+   "score": 66
   },
   {
    "id": "thepokeshop",
@@ -627,31 +627,10 @@
    "city": "",
    "lang": "fr",
    "reliability": 87,
-   "price_index": 1.352,
+   "price_index": 1.351,
    "matched": 27,
    "products": 444,
    "score": 57
-  },
-  {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.342,
-   "matched": 192,
-   "products": 996,
-   "score": 54
   },
   {
    "id": "bescards",
@@ -673,6 +652,27 @@
    "matched": 201,
    "products": 621,
    "score": 53
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.355,
+   "matched": 190,
+   "products": 996,
+   "score": 52
   },
   {
    "id": "templarsarena",
@@ -5704,6 +5704,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/produto1.avif?v=1796932539"
     },
     {
+     "store": "universetcg",
+     "id": "universetcg:11913876406613:56377481625941",
+     "title": "Pokémon TCG Aura Seeker (M7) Booster Pack – Japanese",
+     "price": 4.0,
+     "available": true,
+     "url": "https://www.universetcg.com/products/pokemon-tcg-aura-seeker-m7-booster-pack?variant=56377481625941",
+     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/pokemon-tcg-aura-seeker-m7-booster-pack-japanese.jpg?v=1797410760"
+    },
+    {
      "store": "cardcosmos",
      "id": "cardcosmos:11329007616343",
      "title": "Pokémon - Aura Seeker M7 Booster - JPN",
@@ -5720,15 +5729,6 @@
      "available": false,
      "url": "https://www.pokemillon.com/products/sobre-aura-seeker-m7?variant=55115026104643",
      "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2026-12-02_225055.png?v=1796782103"
-    },
-    {
-     "store": "universetcg",
-     "id": "universetcg:11913876406613:56377481625941",
-     "title": "Pokémon TCG Aura Seeker (M7) Booster Pack – Japanese",
-     "price": 4.0,
-     "available": false,
-     "url": "https://www.universetcg.com/products/pokemon-tcg-aura-seeker-m7-booster-pack?variant=56377481625941",
-     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/pokemon-tcg-aura-seeker-m7-booster-pack-japanese.jpg?v=1797410760"
     }
    ]
   },
