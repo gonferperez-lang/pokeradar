@@ -98,7 +98,7 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.06,
+   "price_index": 1.058,
    "matched": 320,
    "products": 867,
    "score": 93
@@ -166,6 +166,26 @@
    "score": 89
   },
   {
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
+   },
+   "country": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.029,
+   "matched": 197,
+   "products": 779,
+   "score": 88
+  },
+  {
    "id": "jjcollection",
    "name": "JJCOLLECTION",
    "url": "https://www.jjcollection.es",
@@ -183,26 +203,6 @@
    "price_index": 1.031,
    "matched": 52,
    "products": 179,
-   "score": 88
-  },
-  {
-   "id": "gracianocards",
-   "name": "Graciano Cards",
-   "url": "https://gracianocards.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 193,
-    "url": "https://es.trustpilot.com/review/gracianocards.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 89,
-   "price_index": 1.052,
-   "matched": 31,
-   "products": 201,
    "score": 88
   },
   {
@@ -267,23 +267,23 @@
    "score": 87
   },
   {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
+   "id": "gracianocards",
+   "name": "Graciano Cards",
+   "url": "https://gracianocards.com",
+   "platform": "woocommerce",
    "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
+   "note": "",
    "trustpilot": {
     "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
+    "reviews": 193,
+    "url": "https://es.trustpilot.com/review/gracianocards.com"
    },
    "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.03,
-   "matched": 198,
-   "products": 779,
+   "city": "Madrid",
+   "reliability": 89,
+   "price_index": 1.066,
+   "matched": 30,
+   "products": 201,
    "score": 87
   },
   {
@@ -303,7 +303,7 @@
    "lang": "fr",
    "reliability": 96,
    "price_index": 1.112,
-   "matched": 113,
+   "matched": 114,
    "products": 944,
    "score": 86
   },
@@ -382,7 +382,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.084,
+   "price_index": 1.083,
    "matched": 128,
    "products": 277,
    "score": 81
@@ -484,8 +484,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.13,
-   "matched": 96,
+   "price_index": 1.133,
+   "matched": 95,
    "products": 902,
    "score": 77
   },
@@ -524,10 +524,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.2,
+   "price_index": 1.225,
    "matched": 119,
    "products": 277,
-   "score": 69
+   "score": 66
   },
   {
    "id": "thepokeshop",
@@ -568,6 +568,27 @@
    "matched": 37,
    "products": 72,
    "score": 62
+  },
+  {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.342,
+   "matched": 28,
+   "products": 448,
+   "score": 58
   },
   {
    "id": "universecards",
@@ -612,48 +633,6 @@
    "score": 58
   },
   {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.352,
-   "matched": 28,
-   "products": 448,
-   "score": 57
-  },
-  {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.342,
-   "matched": 192,
-   "products": 996,
-   "score": 54
-  },
-  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -673,6 +652,27 @@
    "matched": 201,
    "products": 612,
    "score": 53
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.355,
+   "matched": 190,
+   "products": 996,
+   "score": 52
   },
   {
    "id": "templarsarena",
@@ -2612,93 +2612,6 @@
      "available": false,
      "url": "https://templarsarena.com/products/pokemon-tcg-wild-force-booster-box-japanese",
      "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/pokemon-cg-sv5k-wild-force-box-30-pack_800x_ae574bf6-a560-4b9b-beec-5f08a42091d2.jpg?v=1780063036"
-    }
-   ]
-  },
-  {
-   "title": "Pokemon Charizard ex Super-Premium Collection",
-   "saving": 52.01,
-   "offers": [
-    {
-     "store": "bescards",
-     "id": "bescards:15831766532440",
-     "title": "Pokemon Charizard ex Super-Premium Collection",
-     "price": 89.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-charizard-ex-super-premium-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831766532440-34e3ee6fd5f57b8dd7a1fbb96e587825079383de.jpg?v=1782435486"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320893772113",
-     "title": "Charizard EX Premium Collection | POKÉMON | Inglés",
-     "price": 46.99,
-     "available": false,
-     "url": "https://todohits.com/products/coleccion-premium-charizard-ex-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/1024-x-1024-tienda-nube-2024-05-09t173409-778-677ec423e05d4e97a017152869824328-640-0.png?v=1756573830"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:15928888197465",
-     "title": "Charizard EX Premium Collection",
-     "price": 47.42,
-     "available": false,
-     "url": "https://beamcardshop.com/products/charizard-ex-premium-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/Charizard-EX-Premium-Collection-Box_1.webp?v=1778670886"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:8706719285571:53935969239363",
-     "title": "Charizard ex Premium Collection – Inglés",
-     "price": 69.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/pokemon-caja-charizard-ex-premium-collection-ingles-2023?variant=53935969239363",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/P8977_3D_Charizard_Premium_Coll_Left_EN-2085x2000-1478e37.jpg?v=1754154282"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:9894418284888",
-     "title": "Caja Charizard EX Super Premium Collection - Ingles",
-     "price": 69.95,
-     "available": false,
-     "url": "https://cardzone.es/products/reserva-caja-charizard-ex-super-premium-collection-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/siguemeeninstagram_1920x1920px_-2024-08-01T155534.911_bfe96751-ea40-436d-8d58-260d0b63e0b3.png?v=1722520730"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:10748145172744",
-     "title": "Pokémon TCG: Charizard ex Super-Premium Collection – Inglés [CAJA DAÑADA]",
-     "price": 76.9,
-     "available": false,
-     "url": "https://kadoplay.com/products/pokemon-tcg-charizard-ex-super-premium-collection-ingles-caja-danada",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/charizard-ex-super-premium-collection-cajas-pokemon.png?v=1771348596"
-    },
-    {
-     "store": "thepokeshop",
-     "id": "thepokeshop:781",
-     "title": "Super-Premium Collection: Charizard EX – Inglés",
-     "price": 82.95,
-     "available": false,
-     "url": "https://thepoke.shop/comprar/super-premium-collection-charizard-ex/",
-     "image": "https://thepoke.shop/wp-content/uploads/2025/01/pokemon-charizard-ex.webp"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:9571376300355",
-     "title": "Pokémon Charizard EX Super Premium Collection",
-     "price": 89.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/charizard-ex-super-premium-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-charizard-ex-super-premium-collection-2102423.webp?v=1755460176"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10139050934605",
-     "title": "Charizard ex Super-Premium Collection",
-     "price": 99.0,
-     "available": false,
-     "url": "https://templarsarena.com/products/charizard-ex-super-premium-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Charizard1__38050.webp?v=1750927521"
     }
    ]
   },
@@ -6265,15 +6178,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Aura_Seeke_POKEMON_Japones.webp?v=1795599594"
     },
     {
-     "store": "elduelista",
-     "id": "elduelista:16275427033419",
-     "title": "Pokémon Aura Seeker Booster Box [M7]",
-     "price": 80.0,
-     "available": true,
-     "url": "https://www.elduelista.com/products/aura-seeker-booster-box-aura-seeker-918805",
-     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/catalogo-original-16275427033419.webp?v=1796933982"
-    },
-    {
      "store": "reinodecartas",
      "id": "reinodecartas:5582",
      "title": "Aura Seeker japonés | Caja Pokémon M7 de 30 sobres",
@@ -6290,6 +6194,15 @@
      "available": false,
      "url": "https://www.pokemillon.com/products/caja-30-sobres-aura-seeker-m7?variant=54968349393219",
      "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20261027_113045_X.jpg?v=1793233162"
+    },
+    {
+     "store": "elduelista",
+     "id": "elduelista:16275427033419",
+     "title": "Pokémon Aura Seeker Booster Box [M7]",
+     "price": 80.0,
+     "available": false,
+     "url": "https://www.elduelista.com/products/aura-seeker-booster-box-aura-seeker-918805",
+     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/catalogo-original-16275427033419.webp?v=1796933982"
     },
     {
      "store": "cardverse",
@@ -7343,6 +7256,75 @@
      "available": false,
      "url": "https://www.elduelista.com/products/cbb6c-gem-pack-vol-6-booster-box-gem-pack-vol-6-898585",
      "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/IMG-3351.webp?v=1790765149"
+    }
+   ]
+  },
+  {
+   "title": "Pokémon - Gem Pack Vol. 5 Booster Box - CHN",
+   "saving": 8.09,
+   "offers": [
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10753310753111",
+     "title": "Pokémon - Gem Pack Vol. 5 Booster Box - CHN",
+     "price": 44.9,
+     "available": true,
+     "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-5-booster-box-chinesisch-sammler-edition",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Gem_Pack_Vol_5_Booster_Box_-_CHN_553bdecd1e08ae12.webp?v=1795020573"
+    },
+    {
+     "store": "elbazartcg",
+     "id": "elbazartcg:15574288859484",
+     "title": "Booster Box Gem Pack Vol.5 (CH)",
+     "price": 44.99,
+     "available": true,
+     "url": "https://elbazartcg.com/products/booster-box-gem-pack-vol-5-ch",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/BoxGemPackVOL.5chinocaja.png?v=1778168638"
+    },
+    {
+     "store": "godofcards",
+     "id": "godofcards:10947943563531",
+     "title": "Pokemon Gem Pack Vol. 5 (CBB5C) 18er Display S-Chinesisch",
+     "price": 46.95,
+     "available": true,
+     "url": "https://godofcards.com/products/pokemon-gem-pack-vol-5-cbb5c-18er-display-s-chinesisch",
+     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/pokemon-gem-pack-vol-5-cbb5c-18er-display-s-chinesisch.jpg?v=1777371185"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:15339135992131",
+     "title": "Pokémon Gem Pack Vol.5 Booster Box CHN",
+     "price": 49.99,
+     "available": true,
+     "url": "https://pokeca.nl/products/pokemon-gem-pack-vol-5-booster-box-chn",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/rn-image_picker_lib_temp_5104df45-fdc2-4ef3-8bc5-80ff25f4852e.jpg?v=1779812183"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10789663539537",
+     "title": "Booster Box Gem Pack Vol. 5 [CBB5C] | POKÉMON | Chino",
+     "price": 52.99,
+     "available": true,
+     "url": "https://todohits.com/products/booster-box-gem-pack-vol-5-cbb5c-pokemon-chino",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Gem_Pack_Vol._5_CBB5C_POKeMON_Chino.webp?v=1778133960"
+    },
+    {
+     "store": "cardverse",
+     "id": "cardverse:10347801936214",
+     "title": "Pokémon - Gem Pack Vol. 5 Booster Box (CN)",
+     "price": 49.9,
+     "available": false,
+     "url": "https://cardverse.it/products/pokemon-gem-pack-vol-5-booster-box-cn",
+     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/POK-BBX-GM5-CN-00001.png?v=1776685647"
+    },
+    {
+     "store": "elduelista",
+     "id": "elduelista:15925597307211",
+     "title": "Pokémon Gem Pack Vol. 5 Booster Box [CBB5C]",
+     "price": 50.0,
+     "available": false,
+     "url": "https://www.elduelista.com/products/cbb5c-gem-pack-vol-5-booster-box-gem-pack-vol-5-880331",
+     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/sin-fondo-original-15925597307211.webp?v=1796329282"
     }
    ]
   }
