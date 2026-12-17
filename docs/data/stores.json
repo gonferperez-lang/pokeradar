@@ -83,6 +83,27 @@
    "score": 93
   },
   {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.058,
+   "matched": 320,
+   "products": 867,
+   "score": 93
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -101,27 +122,6 @@
    "price_index": 1.079,
    "matched": 78,
    "products": 628,
-   "score": 92
-  },
-  {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.064,
-   "matched": 321,
-   "products": 867,
    "score": 92
   },
   {
@@ -166,6 +166,26 @@
    "score": 89
   },
   {
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
+   },
+   "country": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.029,
+   "matched": 198,
+   "products": 779,
+   "score": 88
+  },
+  {
    "id": "jjcollection",
    "name": "JJCOLLECTION",
    "url": "https://www.jjcollection.es",
@@ -183,26 +203,6 @@
    "price_index": 1.031,
    "matched": 52,
    "products": 179,
-   "score": 88
-  },
-  {
-   "id": "gracianocards",
-   "name": "Graciano Cards",
-   "url": "https://gracianocards.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 193,
-    "url": "https://es.trustpilot.com/review/gracianocards.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 89,
-   "price_index": 1.055,
-   "matched": 30,
-   "products": 201,
    "score": 88
   },
   {
@@ -267,23 +267,23 @@
    "score": 87
   },
   {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
+   "id": "gracianocards",
+   "name": "Graciano Cards",
+   "url": "https://gracianocards.com",
+   "platform": "woocommerce",
    "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
+   "note": "",
    "trustpilot": {
     "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
+    "reviews": 193,
+    "url": "https://es.trustpilot.com/review/gracianocards.com"
    },
    "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.03,
-   "matched": 198,
-   "products": 779,
+   "city": "Madrid",
+   "reliability": 89,
+   "price_index": 1.066,
+   "matched": 30,
+   "products": 201,
    "score": 87
   },
   {
@@ -382,7 +382,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.084,
+   "price_index": 1.083,
    "matched": 128,
    "products": 277,
    "score": 81
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.141,
-   "matched": 270,
+   "price_index": 1.14,
+   "matched": 269,
    "products": 1675,
    "score": 78
   },
@@ -524,10 +524,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.225,
+   "price_index": 1.198,
    "matched": 119,
    "products": 277,
-   "score": 66
+   "score": 69
   },
   {
    "id": "thepokeshop",
@@ -633,6 +633,27 @@
    "score": 57
   },
   {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.342,
+   "matched": 192,
+   "products": 996,
+   "score": 54
+  },
+  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -649,29 +670,8 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 200,
-   "products": 611,
-   "score": 53
-  },
-  {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.353,
-   "matched": 191,
-   "products": 996,
+   "matched": 201,
+   "products": 610,
    "score": 53
   },
   {
@@ -712,7 +712,7 @@
    "reliability": 50,
    "price_index": 1.509,
    "matched": 32,
-   "products": 129,
+   "products": 148,
    "score": 30
   },
   {
@@ -5256,84 +5256,6 @@
    ]
   },
   {
-   "title": "Pokemon Paldea Evolved Booster Pack",
-   "saving": 5.11,
-   "offers": [
-    {
-     "store": "bescards",
-     "id": "bescards:15831784685912",
-     "title": "Pokemon Paldea Evolved Booster Pack",
-     "price": 9.5,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-paldea-evolved-booster-pack",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831784685912-af101e10b69009cb3011eabb8bff97eb5f1fcdf8.webp?v=1782436554"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320903438673",
-     "title": "Sobre Paldea Evolved | POKÉMON | Inglés",
-     "price": 4.39,
-     "available": false,
-     "url": "https://todohits.com/products/sobre-paldea-evolved-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/display-sobres-cartas-pokemon-escarlata-y-violeta-evolved_1195a26b-d224-44b0-bbb2-5c7e93bda0dd.jpg?v=1756574162"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:9579782209800",
-     "title": "Pokémon TCG Scarlet & Violet Paldea Evolved Booster – Inglés",
-     "price": 5.9,
-     "available": false,
-     "url": "https://kadoplay.com/products/pokemon-tcg-scarlet-violet-paldea-evolved-booster-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/paldea-evolved-sobre-booster-pack-cartas-pokemon.png?v=1768859988"
-    },
-    {
-     "store": "thepokeshop",
-     "id": "thepokeshop:1143",
-     "title": "Pokemon Sleeved Booster Paldea Evolved",
-     "price": 5.99,
-     "available": false,
-     "url": "https://thepoke.shop/comprar/pokemon-sleeved-booster-paldea-evolved/",
-     "image": "https://thepoke.shop/wp-content/uploads/2025/04/paldea-evolved-paldea-evolved.jpg"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:8634781073731",
-     "title": "Pokémon Paldea Evolved Booster Pack",
-     "price": 5.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/paldea-evolved-booster-pack",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-paldea-evolved-booster-pack-6968219.jpg?v=1755460644"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:16065157726553",
-     "title": "Paldea Evolved Booster Pack",
-     "price": 6.06,
-     "available": false,
-     "url": "https://beamcardshop.com/products/paldea-evolved-booster-pack",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/paldea-evolved-booster-pack.webp?v=1778156148"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15297378058563:54308405084483",
-     "title": "Sobre Evoluciones de Paldea | Paldea Evolved Booster – Inglés",
-     "price": 8.12,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/paldea-evolved-sobre?variant=54308405084483",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/products/Pokemon_TCG_Scarlet_Violet_Paldea_Evolved_Booster_Wrap_Skeledirge_pokemillon.png?v=1775561980"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10268160557389",
-     "title": "Paldea Evolved Booster - English",
-     "price": 9.0,
-     "available": false,
-     "url": "https://templarsarena.com/products/paldea-evolved-booster-english",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/s-l1600_2_99ff8546-30c0-47fc-af93-9582efcfc464.webp?v=1757697545"
-    }
-   ]
-  },
-  {
    "title": "Booster Inferno X - M2 - Japonais",
    "saving": 3.9,
    "offers": [
@@ -5408,6 +5330,84 @@
      "available": false,
      "url": "https://cardcosmos.de/products/pokemon-mega-inferno-x-booster-pack-japanisch",
      "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Mega_Inferno_X_Booster_Pack_-_JPN_ee7f797599ced837.webp?v=1791207496"
+    }
+   ]
+  },
+  {
+   "title": "Pokemon Temporal Forces Booster Pack",
+   "saving": 3.71,
+   "offers": [
+    {
+     "store": "bescards",
+     "id": "bescards:15831802610008",
+     "title": "Pokemon Temporal Forces Booster Pack",
+     "price": 5.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-temporal-forces-booster-pack",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831802610008-2ae67494c2b8343f4b395655f952ea07717295ac.webp?v=1782437373"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10320904061265",
+     "title": "Sobre Temporal Forces | POKÉMON | Inglés",
+     "price": 4.29,
+     "available": false,
+     "url": "https://todohits.com/products/sobre-temporal-forces-pokemon-ingles-1",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/TEMPORAAL-FORCES-SOBRES_a85ea2f9-1853-4c85-80fc-a445db674141.jpg?v=1756574185"
+    },
+    {
+     "store": "beamcardshop",
+     "id": "beamcardshop:15928555143513",
+     "title": "Temporal Forces Booster Pack",
+     "price": 4.47,
+     "available": false,
+     "url": "https://beamcardshop.com/products/temporal-forces-booster-pack",
+     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/Temporal-Forces-booster-pack_1.webp?v=1778672102"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:9579780276488",
+     "title": "Pokémon TCG Scarlet & Violet Temporal Forces Booster – Inglés",
+     "price": 4.9,
+     "available": false,
+     "url": "https://kadoplay.com/products/pokemon-tcg-scarlet-violet-temporal-forces-booster-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/sobre-temporal-forces-booster-pack-cartas-pokemon.png?v=1768859992"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10002932859223",
+     "title": "Pokémon - Scarlet & Violet: Temporal Forces Booster Pack - EN",
+     "price": 5.49,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-temporal-forces-booster-pack-en",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_Temporal_Forces_Booster_Pack_-_EN_540f1a4c915cbe45.webp?v=1795023490"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:9013948514627",
+     "title": "Pokémon Temporal Forces Booster Pack",
+     "price": 5.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-temporal-forces-booster-pack",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-temporal-forces-booster-pack-7171929.webp?v=1755460884"
+    },
+    {
+     "store": "godofcards",
+     "id": "godofcards:8761107251467",
+     "title": "Pokemon Temporal Forces Booster",
+     "price": 7.95,
+     "available": false,
+     "url": "https://godofcards.com/products/pokemon-temporal-forces-booster",
+     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/PokemonTemporalForcesBoosterKomprimiert.jpg?v=1722909759"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10214343639373",
+     "title": "Temporal Forces Booster (EN)",
+     "price": 8.0,
+     "available": false,
+     "url": "https://templarsarena.com/products/temporal-forces-booster",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/41919590_o_a2.jpg?v=1755005054"
     }
    ]
   },
