@@ -141,29 +141,8 @@
    "reliability": 88,
    "price_index": 1.028,
    "matched": 224,
-   "products": 441,
-   "score": 90
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.0,
-   "matched": 125,
    "products": 442,
-   "score": 89
+   "score": 90
   },
   {
    "id": "latiendadelascartas",
@@ -244,6 +223,27 @@
    "price_index": 1.051,
    "matched": 57,
    "products": 262,
+   "score": 88
+  },
+  {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.017,
+   "matched": 125,
+   "products": 442,
    "score": 88
   },
   {
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.14,
-   "matched": 269,
+   "price_index": 1.141,
+   "matched": 271,
    "products": 1675,
    "score": 78
   },
@@ -524,8 +524,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.198,
-   "matched": 119,
+   "price_index": 1.197,
+   "matched": 120,
    "products": 277,
    "score": 69
   },
@@ -564,10 +564,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.251,
-   "matched": 37,
+   "price_index": 1.266,
+   "matched": 36,
    "products": 72,
-   "score": 62
+   "score": 60
   },
   {
    "id": "universecards",
