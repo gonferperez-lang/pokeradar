@@ -15,8 +15,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.001,
-   "matched": 29,
+   "price_index": 1.002,
+   "matched": 27,
    "products": 187,
    "score": 96
   },
@@ -83,27 +83,6 @@
    "score": 93
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.059,
-   "matched": 321,
-   "products": 867,
-   "score": 93
-  },
-  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -122,6 +101,27 @@
    "price_index": 1.079,
    "matched": 78,
    "products": 628,
+   "score": 92
+  },
+  {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.063,
+   "matched": 322,
+   "products": 867,
    "score": 92
   },
   {
@@ -241,7 +241,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 259,
+   "matched": 260,
    "products": 707,
    "score": 87
   },
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.133,
-   "matched": 270,
+   "price_index": 1.131,
+   "matched": 272,
    "products": 1675,
    "score": 78
   },
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.117,
-   "matched": 396,
+   "price_index": 1.116,
+   "matched": 397,
    "products": 856,
    "score": 78
   },
@@ -565,8 +565,8 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.395,
-   "matched": 62,
+   "price_index": 1.4,
+   "matched": 61,
    "products": 297,
    "score": 58
   },
@@ -669,8 +669,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 202,
+   "price_index": 1.501,
+   "matched": 199,
    "products": 607,
    "score": 53
   },
@@ -690,7 +690,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.461,
+   "price_index": 1.484,
    "matched": 175,
    "products": 425,
    "score": 46
