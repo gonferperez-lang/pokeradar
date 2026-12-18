@@ -15,8 +15,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.001,
-   "matched": 30,
+   "price_index": 1.002,
+   "matched": 28,
    "products": 187,
    "score": 96
   },
@@ -83,6 +83,27 @@
    "score": 93
   },
   {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.062,
+   "matched": 321,
+   "products": 867,
+   "score": 93
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -101,27 +122,6 @@
    "price_index": 1.079,
    "matched": 78,
    "products": 628,
-   "score": 92
-  },
-  {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.063,
-   "matched": 322,
-   "products": 867,
    "score": 92
   },
   {
@@ -205,6 +205,27 @@
    "score": 88
   },
   {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.008,
+   "matched": 126,
+   "products": 442,
+   "score": 88
+  },
+  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -220,7 +241,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 260,
+   "matched": 259,
    "products": 707,
    "score": 87
   },
@@ -242,27 +263,6 @@
    "price_index": 1.03,
    "matched": 198,
    "products": 779,
-   "score": 87
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.021,
-   "matched": 126,
-   "products": 442,
    "score": 87
   },
   {
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.134,
-   "matched": 269,
+   "price_index": 1.132,
+   "matched": 271,
    "products": 1675,
    "score": 78
   },
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.116,
-   "matched": 397,
+   "price_index": 1.117,
+   "matched": 396,
    "products": 859,
    "score": 78
   },
@@ -571,6 +571,26 @@
    "score": 58
   },
   {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.294,
+   "matched": 36,
+   "products": 71,
+   "score": 57
+  },
+  {
    "id": "dracaugames",
    "name": "Dracau Games",
    "url": "https://www.dracaugames.com",
@@ -613,47 +633,6 @@
    "score": 57
   },
   {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.342,
-   "matched": 192,
-   "products": 998,
-   "score": 54
-  },
-  {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.336,
-   "matched": 35,
-   "products": 71,
-   "score": 53
-  },
-  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -669,9 +648,30 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.513,
-   "matched": 200,
+   "price_index": 1.501,
+   "matched": 201,
    "products": 607,
+   "score": 53
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.353,
+   "matched": 193,
+   "products": 998,
    "score": 53
   },
   {
@@ -690,7 +690,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.472,
+   "price_index": 1.461,
    "matched": 176,
    "products": 425,
    "score": 46
@@ -6018,6 +6018,75 @@
    ]
   },
   {
+   "title": "Booster Box M6 Storm Emeralda Pokémon Japonés | Caja sellada 30 sobres Pokémon TCG",
+   "saving": 84.0,
+   "offers": [
+    {
+     "store": "tigercards",
+     "id": "tigercards:8667903000761",
+     "title": "Booster Box M6 Storm Emeralda Pokémon Japonés | Caja sellada 30 sobres Pokémon TCG",
+     "price": 99.95,
+     "available": true,
+     "url": "https://www.tigercards.es/products/booster-box-sv11w-white-flare-pokemon-japones-caja-sellada-20-sobres-pokemon-tcg-copia",
+     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/etb-pokemon-chaos-rising-ingles-tiger-cards_26.png?v=1787837758"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15957401665880",
+     "title": "Pokemon Storm Emeralda Booster Box (Japanese)",
+     "price": 109.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-storm-emeralda-booster-box-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15957401665880-bb4946d973732c599c4034a7731f1f52c96357cc.webp?v=1787648099"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:15383747068227",
+     "title": "Pokémon Storm Emeralda Booster Box",
+     "price": 114.99,
+     "available": true,
+     "url": "https://pokeca.nl/products/pokemon-storm-emeralda-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/rn-image_picker_lib_temp_1a980350-6948-4e6d-bf22-8e508ac81c1b.webp?v=1785323085"
+    },
+    {
+     "store": "reinodecartas",
+     "id": "reinodecartas:5154",
+     "title": "Caja Storm Emerald japonés | Storm Emeralda M6 — 30 sobres",
+     "price": 127.99,
+     "available": true,
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/caja-storm-emerald-japones/",
+     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/storm-emerald-japones-caja-30-sobres.png"
+    },
+    {
+     "store": "elduelista",
+     "id": "elduelista:16027370750283:58594438709579",
+     "title": "Pokémon Storm Emeralda Booster Box [M6] – Japanese / Normal",
+     "price": 85.0,
+     "available": false,
+     "url": "https://www.elduelista.com/products/storm-emeralda-booster-box-storm-emeralda-895668?variant=58594438709579",
+     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/sin-fondo-original-16027370750283.webp?v=1796329679"
+    },
+    {
+     "store": "cardverse",
+     "id": "cardverse:10941410476374",
+     "title": "Pokémon - Storm Emeralda Booster Box (JP)",
+     "price": 89.9,
+     "available": false,
+     "url": "https://cardverse.it/products/pokemon-storm-emeralda-booster-box-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/Storm_Emeralda_Booster_Box.webp?v=1783335638"
+    },
+    {
+     "store": "universecards",
+     "id": "universecards:16067094348106",
+     "title": "Display Pokémon Japonais M6 Storm Emeralda",
+     "price": 169.0,
+     "available": false,
+     "url": "https://universecards00.com/products/display-pokemon-japonais-m6-storm-emeralda",
+     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/STORM.webp?v=1790525956"
+    }
+   ]
+  },
+  {
    "title": "Booster Box Terastal Festival | POKÉMON | Japonés",
    "saving": 70.04,
    "offers": [
@@ -7256,75 +7325,6 @@
      "available": false,
      "url": "https://www.elduelista.com/products/cbb6c-gem-pack-vol-6-booster-box-gem-pack-vol-6-898585",
      "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/IMG-3351.webp?v=1790765149"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon - Gem Pack Vol. 5 Booster Box - CHN",
-   "saving": 8.09,
-   "offers": [
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10753310753111",
-     "title": "Pokémon - Gem Pack Vol. 5 Booster Box - CHN",
-     "price": 44.9,
-     "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-5-booster-box-chinesisch-sammler-edition",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Gem_Pack_Vol_5_Booster_Box_-_CHN_553bdecd1e08ae12.webp?v=1795020573"
-    },
-    {
-     "store": "elbazartcg",
-     "id": "elbazartcg:15574288859484",
-     "title": "Booster Box Gem Pack Vol.5 (CH)",
-     "price": 44.99,
-     "available": true,
-     "url": "https://elbazartcg.com/products/booster-box-gem-pack-vol-5-ch",
-     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/BoxGemPackVOL.5chinocaja.png?v=1778168638"
-    },
-    {
-     "store": "godofcards",
-     "id": "godofcards:10947943563531",
-     "title": "Pokemon Gem Pack Vol. 5 (CBB5C) 18er Display S-Chinesisch",
-     "price": 46.95,
-     "available": true,
-     "url": "https://godofcards.com/products/pokemon-gem-pack-vol-5-cbb5c-18er-display-s-chinesisch",
-     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/pokemon-gem-pack-vol-5-cbb5c-18er-display-s-chinesisch.jpg?v=1777371185"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15339135992131",
-     "title": "Pokémon Gem Pack Vol.5 Booster Box CHN",
-     "price": 49.99,
-     "available": true,
-     "url": "https://pokeca.nl/products/pokemon-gem-pack-vol-5-booster-box-chn",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/rn-image_picker_lib_temp_5104df45-fdc2-4ef3-8bc5-80ff25f4852e.jpg?v=1779812183"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10789663539537",
-     "title": "Booster Box Gem Pack Vol. 5 [CBB5C] | POKÉMON | Chino",
-     "price": 52.99,
-     "available": true,
-     "url": "https://todohits.com/products/booster-box-gem-pack-vol-5-cbb5c-pokemon-chino",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Gem_Pack_Vol._5_CBB5C_POKeMON_Chino.webp?v=1778133960"
-    },
-    {
-     "store": "cardverse",
-     "id": "cardverse:10347801936214",
-     "title": "Pokémon - Gem Pack Vol. 5 Booster Box (CN)",
-     "price": 49.9,
-     "available": false,
-     "url": "https://cardverse.it/products/pokemon-gem-pack-vol-5-booster-box-cn",
-     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/POK-BBX-GM5-CN-00001.png?v=1776685647"
-    },
-    {
-     "store": "elduelista",
-     "id": "elduelista:15925597307211",
-     "title": "Pokémon Gem Pack Vol. 5 Booster Box [CBB5C]",
-     "price": 50.0,
-     "available": false,
-     "url": "https://www.elduelista.com/products/cbb5c-gem-pack-vol-5-booster-box-gem-pack-vol-5-880331",
-     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/sin-fondo-original-15925597307211.webp?v=1796329282"
     }
    ]
   }
