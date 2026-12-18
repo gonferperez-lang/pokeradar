@@ -15,8 +15,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.001,
-   "matched": 29,
+   "price_index": 1.002,
+   "matched": 27,
    "products": 187,
    "score": 96
   },
@@ -226,26 +226,6 @@
    "score": 88
   },
   {
-   "id": "gracianocards",
-   "name": "Graciano Cards",
-   "url": "https://gracianocards.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 193,
-    "url": "https://es.trustpilot.com/review/gracianocards.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 89,
-   "price_index": 1.057,
-   "matched": 31,
-   "products": 203,
-   "score": 88
-  },
-  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -263,6 +243,26 @@
    "price_index": 1.082,
    "matched": 260,
    "products": 707,
+   "score": 87
+  },
+  {
+   "id": "gracianocards",
+   "name": "Graciano Cards",
+   "url": "https://gracianocards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 193,
+    "url": "https://es.trustpilot.com/review/gracianocards.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 89,
+   "price_index": 1.066,
+   "matched": 30,
+   "products": 203,
    "score": 87
   },
   {
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.134,
-   "matched": 269,
+   "price_index": 1.132,
+   "matched": 271,
    "products": 1675,
    "score": 78
   },
