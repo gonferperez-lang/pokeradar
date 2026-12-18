@@ -15,8 +15,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.001,
-   "matched": 30,
+   "price_index": 1.002,
+   "matched": 27,
    "products": 187,
    "score": 96
   },
@@ -145,27 +145,6 @@
    "score": 90
   },
   {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.0,
-   "matched": 125,
-   "products": 442,
-   "score": 89
-  },
-  {
    "id": "latiendadelascartas",
    "name": "La Tienda de las Cartas",
    "url": "https://latiendadelascartas.com",
@@ -247,6 +226,27 @@
    "score": 88
   },
   {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.017,
+   "matched": 125,
+   "products": 442,
+   "score": 88
+  },
+  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -303,7 +303,7 @@
    "lang": "fr",
    "reliability": 96,
    "price_index": 1.112,
-   "matched": 114,
+   "matched": 113,
    "products": 944,
    "score": 86
   },
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.14,
-   "matched": 269,
+   "price_index": 1.134,
+   "matched": 273,
    "products": 1675,
    "score": 78
   },
@@ -484,8 +484,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.133,
-   "matched": 95,
+   "price_index": 1.13,
+   "matched": 96,
    "products": 902,
    "score": 77
   },
@@ -524,10 +524,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.225,
-   "matched": 119,
+   "price_index": 1.197,
+   "matched": 120,
    "products": 277,
-   "score": 66
+   "score": 69
   },
   {
    "id": "thepokeshop",
@@ -548,27 +548,6 @@
    "matched": 106,
    "products": 176,
    "score": 62
-  },
-  {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.342,
-   "matched": 28,
-   "products": 448,
-   "score": 58
   },
   {
    "id": "universecards",
@@ -607,10 +586,52 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.395,
-   "matched": 62,
+   "price_index": 1.4,
+   "matched": 61,
    "products": 297,
    "score": 58
+  },
+  {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.352,
+   "matched": 28,
+   "products": 448,
+   "score": 57
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.342,
+   "matched": 192,
+   "products": 995,
+   "score": 54
   },
   {
    "id": "reinodecartas",
@@ -627,10 +648,10 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.294,
-   "matched": 36,
+   "price_index": 1.336,
+   "matched": 35,
    "products": 71,
-   "score": 57
+   "score": 53
   },
   {
    "id": "bescards",
@@ -649,30 +670,9 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 202,
+   "matched": 201,
    "products": 607,
    "score": 53
-  },
-  {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.355,
-   "matched": 190,
-   "products": 995,
-   "score": 52
   },
   {
    "id": "templarsarena",
