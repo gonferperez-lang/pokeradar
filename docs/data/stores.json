@@ -15,8 +15,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.002,
-   "matched": 27,
+   "price_index": 1.001,
+   "matched": 30,
    "products": 187,
    "score": 96
   },
@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.059,
-   "matched": 321,
+   "price_index": 1.058,
+   "matched": 320,
    "products": 867,
    "score": 93
   },
@@ -143,27 +143,6 @@
    "matched": 224,
    "products": 448,
    "score": 90
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.0,
-   "matched": 125,
-   "products": 442,
-   "score": 89
   },
   {
    "id": "latiendadelascartas",
@@ -244,6 +223,27 @@
    "price_index": 1.051,
    "matched": 57,
    "products": 262,
+   "score": 88
+  },
+  {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.017,
+   "matched": 125,
+   "products": 442,
    "score": 88
   },
   {
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.134,
-   "matched": 272,
+   "price_index": 1.14,
+   "matched": 269,
    "products": 1675,
    "score": 78
   },
@@ -524,10 +524,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.225,
+   "price_index": 1.198,
    "matched": 119,
    "products": 277,
-   "score": 66
+   "score": 69
   },
   {
    "id": "thepokeshop",
@@ -586,30 +586,10 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.395,
-   "matched": 62,
+   "price_index": 1.4,
+   "matched": 61,
    "products": 297,
    "score": 58
-  },
-  {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.294,
-   "matched": 36,
-   "products": 71,
-   "score": 57
   },
   {
    "id": "dracaugames",
@@ -633,6 +613,47 @@
    "score": 57
   },
   {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.342,
+   "matched": 192,
+   "products": 995,
+   "score": 54
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.336,
+   "matched": 35,
+   "products": 71,
+   "score": 53
+  },
+  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -649,30 +670,9 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.499,
-   "matched": 202,
+   "matched": 201,
    "products": 607,
    "score": 53
-  },
-  {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.355,
-   "matched": 190,
-   "products": 995,
-   "score": 52
   },
   {
    "id": "templarsarena",
@@ -6156,9 +6156,18 @@
    ]
   },
   {
-   "title": "Pokémon Aura Seeker Booster Box",
-   "saving": 55.01,
+   "title": "Caja 30 Sobres Aura Seeker m7 – Japonés",
+   "saving": 55.09,
    "offers": [
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15464528642371:54968349393219",
+     "title": "Caja 30 Sobres Aura Seeker m7 – Japonés",
+     "price": 64.91,
+     "available": true,
+     "url": "https://www.pokemillon.com/products/caja-30-sobres-aura-seeker-m7?variant=54968349393219",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20261027_113045_X.jpg?v=1793233162"
+    },
     {
      "store": "pokeca",
      "id": "pokeca:15479993434435",
@@ -6167,15 +6176,6 @@
      "available": true,
      "url": "https://pokeca.nl/products/pokemon-aura-seeker-booster-box",
      "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/1000032300.jpg?v=1794077503"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15464528642371:54968349393219",
-     "title": "Caja 30 Sobres Aura Seeker m7 – Japonés",
-     "price": 69.91,
-     "available": true,
-     "url": "https://www.pokemillon.com/products/caja-30-sobres-aura-seeker-m7?variant=54968349393219",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20261027_113045_X.jpg?v=1793233162"
     },
     {
      "store": "todohits",
