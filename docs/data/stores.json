@@ -15,9 +15,9 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.002,
-   "matched": 28,
-   "products": 200,
+   "price_index": 1.001,
+   "matched": 29,
+   "products": 219,
    "score": 96
   },
   {
@@ -118,8 +118,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.062,
-   "matched": 319,
+   "price_index": 1.06,
+   "matched": 320,
    "products": 867,
    "score": 93
   },
@@ -165,25 +165,24 @@
    "score": 89
   },
   {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
    "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
+    "score": 4.9,
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
    },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.0,
-   "matched": 125,
-   "products": 442,
-   "score": 89
+   "country": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.029,
+   "matched": 197,
+   "products": 779,
+   "score": 88
   },
   {
    "id": "jjcollection",
@@ -206,23 +205,24 @@
    "score": 88
   },
   {
-   "id": "gracianocards",
-   "name": "Graciano Cards",
-   "url": "https://gracianocards.com",
-   "platform": "woocommerce",
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
    "tier": "especializada",
-   "note": "",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
    "trustpilot": {
-    "score": 4.9,
-    "reviews": 193,
-    "url": "https://es.trustpilot.com/review/gracianocards.com"
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
    },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 89,
-   "price_index": 1.055,
-   "matched": 30,
-   "products": 203,
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.017,
+   "matched": 125,
+   "products": 442,
    "score": 88
   },
   {
@@ -241,28 +241,28 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 260,
+   "matched": 261,
    "products": 704,
    "score": 87
   },
   {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
+   "id": "gracianocards",
+   "name": "Graciano Cards",
+   "url": "https://gracianocards.com",
+   "platform": "woocommerce",
    "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
+   "note": "",
    "trustpilot": {
     "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
+    "reviews": 193,
+    "url": "https://es.trustpilot.com/review/gracianocards.com"
    },
    "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.03,
-   "matched": 197,
-   "products": 779,
+   "city": "Madrid",
+   "reliability": 89,
+   "price_index": 1.066,
+   "matched": 30,
+   "products": 203,
    "score": 87
   },
   {
@@ -284,27 +284,6 @@
    "price_index": 1.112,
    "matched": 113,
    "products": 914,
-   "score": 86
-  },
-  {
-   "id": "pikamon",
-   "name": "Pikamon",
-   "url": "https://pikamon.eu",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 330,
-    "url": "https://es.trustpilot.com/review/pikamon.eu"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 89,
-   "price_index": 1.069,
-   "matched": 57,
-   "products": 268,
    "score": 86
   },
   {
@@ -348,6 +327,27 @@
    "score": 85
   },
   {
+   "id": "pikamon",
+   "name": "Pikamon",
+   "url": "https://pikamon.eu",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 330,
+    "url": "https://es.trustpilot.com/review/pikamon.eu"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 89,
+   "price_index": 1.082,
+   "matched": 56,
+   "products": 268,
+   "score": 85
+  },
+  {
    "id": "flashstore",
    "name": "Flash Store",
    "url": "https://flashstore.es",
@@ -382,7 +382,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.084,
+   "price_index": 1.083,
    "matched": 128,
    "products": 277,
    "score": 81
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.131,
-   "matched": 270,
+   "price_index": 1.134,
+   "matched": 271,
    "products": 1681,
    "score": 78
   },
@@ -444,7 +444,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.117,
-   "matched": 395,
+   "matched": 396,
    "products": 861,
    "score": 78
   },
@@ -524,8 +524,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.2,
-   "matched": 119,
+   "price_index": 1.197,
+   "matched": 120,
    "products": 277,
    "score": 69
   },
@@ -548,26 +548,6 @@
    "matched": 105,
    "products": 176,
    "score": 63
-  },
-  {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.251,
-   "matched": 35,
-   "products": 71,
-   "score": 62
   },
   {
    "id": "universecards",
@@ -610,6 +590,26 @@
    "matched": 61,
    "products": 297,
    "score": 58
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.294,
+   "matched": 34,
+   "products": 71,
+   "score": 57
   },
   {
    "id": "dracaugames",
@@ -669,7 +669,7 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.501,
+   "price_index": 1.5,
    "matched": 199,
    "products": 605,
    "score": 53
@@ -4242,6 +4242,84 @@
    ]
   },
   {
+   "title": "Pokémon Terastal Festival EX SV8A Booster Box (Japanese)",
+   "saving": 70.04,
+   "offers": [
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:15554925887821",
+     "title": "Pokémon Terastal Festival EX SV8A Booster Box (Japanese)",
+     "price": 149.9,
+     "available": true,
+     "url": "https://templarsarena.com/products/terastal-festival-ex-sv8a-booster-box-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/images_24.jpg?v=1796947685"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10320893935953",
+     "title": "Booster Box Terastal Festival | POKÉMON | Japonés",
+     "price": 179.99,
+     "available": true,
+     "url": "https://todohits.com/products/apertura-en-directo-booster-box-terastal-festival-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Terastal_Festival.jpg?v=1776405825"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:15581350003037",
+     "title": "BOOSTER BOX - TERASTAL FESTIVAL EX [JP]",
+     "price": 109.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-box-terastal-festival-ex",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/6_d1e1f3cc-6562-4b90-95d6-154ffb2c4878.webp?v=1756678186"
+    },
+    {
+     "store": "jjcollection",
+     "id": "jjcollection:9947371176265",
+     "title": "Pokémon TCG - Terastal Festival Booster Box (Japonés)",
+     "price": 109.99,
+     "available": false,
+     "url": "https://www.jjcollection.es/products/pokemon-tcg-terastal-festival-booster-box-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/terastal-1-Photoroom.png?v=1764373837"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831802970456",
+     "title": "Pokemon Terastal Festival Ex Booster BOX (JP)",
+     "price": 149.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-terastal-festival-ex-booster-box-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831802970456-91bd6ec411b6e130409434926aaefd34c753c19f.webp?v=1782437406"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:9670155632963",
+     "title": "Pokémon Terastal Festival ex Booster Box",
+     "price": 149.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-terastal-festival-ex-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-terastal-festival-ex-booster-box-9440931.jpg?v=1755460340"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:9669391581507:53395209224515",
+     "title": "Caja 10 Sobres Terastal Festival ex sv8a – Japonés",
+     "price": 179.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/caja-terastal-festival?variant=53395209224515",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/sobre-terastal-festival-ex-sv8a-3.png?v=1797472211"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:9769020064087",
+     "title": "Pokémon - Terastal Festival ex 10er Display - JPN",
+     "price": 179.99,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-terastal-festival-ex-display-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Terastal_Festival_ex_10er_Display_-_JPN_ded4f7db8246e464.webp?v=1795018619"
+    }
+   ]
+  },
+  {
    "title": "Display Snow Hazard - SV2P - Japonais",
    "saving": 60.01,
    "offers": [
@@ -6014,75 +6092,6 @@
      "available": false,
      "url": "https://godofcards.com/products/pokemon-ultra-premium-collection-mega-charizard-x-ex",
      "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/shopify-image-Photoroom_9.jpg?v=1792421388"
-    }
-   ]
-  },
-  {
-   "title": "Booster Box Terastal Festival | POKÉMON | Japonés",
-   "saving": 70.04,
-   "offers": [
-    {
-     "store": "todohits",
-     "id": "todohits:10320893935953",
-     "title": "Booster Box Terastal Festival | POKÉMON | Japonés",
-     "price": 179.99,
-     "available": true,
-     "url": "https://todohits.com/products/apertura-en-directo-booster-box-terastal-festival-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Terastal_Festival.jpg?v=1776405825"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15581350003037",
-     "title": "BOOSTER BOX - TERASTAL FESTIVAL EX [JP]",
-     "price": 109.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-box-terastal-festival-ex",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/6_d1e1f3cc-6562-4b90-95d6-154ffb2c4878.webp?v=1756678186"
-    },
-    {
-     "store": "jjcollection",
-     "id": "jjcollection:9947371176265",
-     "title": "Pokémon TCG - Terastal Festival Booster Box (Japonés)",
-     "price": 109.99,
-     "available": false,
-     "url": "https://www.jjcollection.es/products/pokemon-tcg-terastal-festival-booster-box-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/terastal-1-Photoroom.png?v=1764373837"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831802970456",
-     "title": "Pokemon Terastal Festival Ex Booster BOX (JP)",
-     "price": 149.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-terastal-festival-ex-booster-box-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831802970456-91bd6ec411b6e130409434926aaefd34c753c19f.webp?v=1782437406"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:9670155632963",
-     "title": "Pokémon Terastal Festival ex Booster Box",
-     "price": 149.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-terastal-festival-ex-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-terastal-festival-ex-booster-box-9440931.jpg?v=1755460340"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:9669391581507:53395209224515",
-     "title": "Caja 10 Sobres Terastal Festival ex sv8a – Japonés",
-     "price": 179.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-terastal-festival?variant=53395209224515",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/sobre-terastal-festival-ex-sv8a-3.png?v=1797472211"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:9769020064087",
-     "title": "Pokémon - Terastal Festival ex 10er Display - JPN",
-     "price": 179.99,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-terastal-festival-ex-display-jpn",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Terastal_Festival_ex_10er_Display_-_JPN_ded4f7db8246e464.webp?v=1795018619"
     }
    ]
   },
