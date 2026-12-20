@@ -15,8 +15,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.002,
-   "matched": 26,
+   "price_index": 1.001,
+   "matched": 29,
    "products": 254,
    "score": 96
   },
@@ -186,26 +186,6 @@
    "score": 89
   },
   {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
-   },
-   "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.029,
-   "matched": 197,
-   "products": 779,
-   "score": 88
-  },
-  {
    "id": "jjcollection",
    "name": "JJCOLLECTION",
    "url": "https://www.jjcollection.es",
@@ -241,8 +221,28 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 261,
+   "matched": 260,
    "products": 704,
+   "score": 87
+  },
+  {
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
+   },
+   "country": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.03,
+   "matched": 196,
+   "products": 779,
    "score": 87
   },
   {
@@ -423,10 +423,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.129,
-   "matched": 272,
+   "price_index": 1.132,
+   "matched": 269,
    "products": 1681,
-   "score": 79
+   "score": 78
   },
   {
    "id": "todohits",
@@ -444,7 +444,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.117,
-   "matched": 396,
+   "matched": 395,
    "products": 861,
    "score": 78
   },
@@ -5646,84 +5646,6 @@
    ]
   },
   {
-   "title": "BOOSTER POKEMON AURA SEEKER M7 - SOBRE JAPONÉS",
-   "saving": 2.4,
-   "offers": [
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15461053235586",
-     "title": "BOOSTER POKEMON AURA SEEKER M7 - SOBRE JAPONÉS",
-     "price": 2.5,
-     "available": true,
-     "url": "https://sunnystore.es/products/booster-pokemon-aura-seeker-m7-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/booster_box_aura_seeker_m7_japones.webp?v=1797437329"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15502639104323",
-     "title": "Pokémon Aura Seeker Booster Pack",
-     "price": 2.5,
-     "available": true,
-     "url": "https://pokeca.nl/products/pokemon-aura-seeker-booster-box-kopie",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/Aura-Seeker-booster-pack.webp?v=1796300188"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:11390935007569",
-     "title": "Sobre Aura Seeker | POKÉMON | Japonés",
-     "price": 2.69,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-aura-seeke-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Aura_Seeke_POKEMON_Japones.png?v=1795599331"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15502301397315:55115026104643",
-     "title": "Sobre Aura Seeker m7 – Japonés",
-     "price": 3.07,
-     "available": true,
-     "url": "https://www.pokemillon.com/products/sobre-aura-seeker-m7?variant=55115026104643",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2026-12-02_225055.png?v=1796782103"
-    },
-    {
-     "store": "pokegeek",
-     "id": "pokegeek:16366847689036",
-     "title": "Booster Pokémon M7 Aura Seeker – Japonais",
-     "price": 3.5,
-     "available": true,
-     "url": "https://www.poke-geek.fr/products/booster-pokemon-m7-aura-seeker-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/pokemon-tcg-mega-expansion-pack-aura-seeker-30packsbox-the-pokemon-company-_1.jpg?v=1796640808"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:15554661089613",
-     "title": "Pokémon TCG MEGA: Aura Seeker (M7) Japanese Booster",
-     "price": 3.5,
-     "available": true,
-     "url": "https://templarsarena.com/products/pokemon-tcg-aura-seeker-m7-booster-pack-japanese",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/produto1.avif?v=1796932539"
-    },
-    {
-     "store": "universetcg",
-     "id": "universetcg:11913876406613:56377481625941",
-     "title": "Pokémon TCG Aura Seeker (M7) Booster Pack – Japanese",
-     "price": 4.0,
-     "available": true,
-     "url": "https://www.universetcg.com/products/pokemon-tcg-aura-seeker-m7-booster-pack?variant=56377481625941",
-     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/pokemon-tcg-aura-seeker-m7-booster-pack-japanese.jpg?v=1797410760"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:11329007616343",
-     "title": "Pokémon - Aura Seeker M7 Booster - JPN",
-     "price": 4.9,
-     "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-aura-seeker-m7-booster-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/PKMM7AuraSeekerBBJPN_2.png?v=1795020320"
-    }
-   ]
-  },
-  {
    "title": "Sobre Ancient Roar | POKÉMON | Japonés",
    "saving": 2.0,
    "offers": [
@@ -5876,6 +5798,84 @@
      "available": false,
      "url": "https://cardcosmos.de/products/pokemon-night-wanderer-sv6a-booster-pack-jpn",
      "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Night_Wanderer_SV6a_Booster_Pack_-_JPN_51a9d2e2c7182deb.webp?v=1795018445"
+    }
+   ]
+  },
+  {
+   "title": "BOOSTER POKEMON AURA SEEKER M7 - SOBRE JAPONÉS",
+   "saving": 1.5,
+   "offers": [
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15461053235586",
+     "title": "BOOSTER POKEMON AURA SEEKER M7 - SOBRE JAPONÉS",
+     "price": 2.5,
+     "available": true,
+     "url": "https://sunnystore.es/products/booster-pokemon-aura-seeker-m7-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/booster_box_aura_seeker_m7_japones.webp?v=1797437329"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:15502639104323",
+     "title": "Pokémon Aura Seeker Booster Pack",
+     "price": 2.5,
+     "available": true,
+     "url": "https://pokeca.nl/products/pokemon-aura-seeker-booster-box-kopie",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/Aura-Seeker-booster-pack.webp?v=1796300188"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:11390935007569",
+     "title": "Sobre Aura Seeker | POKÉMON | Japonés",
+     "price": 2.69,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-aura-seeke-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Aura_Seeke_POKEMON_Japones.png?v=1795599331"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15502301397315:55115026104643",
+     "title": "Sobre Aura Seeker m7 – Japonés",
+     "price": 3.07,
+     "available": true,
+     "url": "https://www.pokemillon.com/products/sobre-aura-seeker-m7?variant=55115026104643",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2026-12-02_225055.png?v=1796782103"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:16366847689036",
+     "title": "Booster Pokémon M7 Aura Seeker – Japonais",
+     "price": 3.5,
+     "available": true,
+     "url": "https://www.poke-geek.fr/products/booster-pokemon-m7-aura-seeker-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/pokemon-tcg-mega-expansion-pack-aura-seeker-30packsbox-the-pokemon-company-_1.jpg?v=1796640808"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:15554661089613",
+     "title": "Pokémon TCG MEGA: Aura Seeker (M7) Japanese Booster",
+     "price": 3.5,
+     "available": true,
+     "url": "https://templarsarena.com/products/pokemon-tcg-aura-seeker-m7-booster-pack-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/produto1.avif?v=1796932539"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:11329007616343",
+     "title": "Pokémon - Aura Seeker M7 Booster - JPN",
+     "price": 3.9,
+     "available": true,
+     "url": "https://cardcosmos.de/products/pokemon-aura-seeker-m7-booster-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/PKMM7AuraSeekerBBJPN_2.png?v=1795020320"
+    },
+    {
+     "store": "universetcg",
+     "id": "universetcg:11913876406613:56377481625941",
+     "title": "Pokémon TCG Aura Seeker (M7) Booster Pack – Japanese",
+     "price": 4.0,
+     "available": true,
+     "url": "https://www.universetcg.com/products/pokemon-tcg-aura-seeker-m7-booster-pack?variant=56377481625941",
+     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/pokemon-tcg-aura-seeker-m7-booster-pack-japanese.jpg?v=1797410760"
     }
    ]
   },
