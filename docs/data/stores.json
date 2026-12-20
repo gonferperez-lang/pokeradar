@@ -15,8 +15,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.001,
-   "matched": 29,
+   "price_index": 1.002,
+   "matched": 26,
    "products": 254,
    "score": 96
   },
@@ -118,8 +118,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.06,
-   "matched": 320,
+   "price_index": 1.062,
+   "matched": 321,
    "products": 867,
    "score": 93
   },
@@ -186,26 +186,6 @@
    "score": 89
   },
   {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
-   },
-   "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.029,
-   "matched": 197,
-   "products": 779,
-   "score": 88
-  },
-  {
    "id": "jjcollection",
    "name": "JJCOLLECTION",
    "url": "https://www.jjcollection.es",
@@ -241,8 +221,28 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 261,
+   "matched": 260,
    "products": 704,
+   "score": 87
+  },
+  {
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
+   },
+   "country": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.03,
+   "matched": 196,
+   "products": 779,
    "score": 87
   },
   {
@@ -423,10 +423,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.133,
-   "matched": 268,
+   "price_index": 1.13,
+   "matched": 271,
    "products": 1681,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -444,7 +444,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.117,
-   "matched": 396,
+   "matched": 395,
    "products": 861,
    "score": 78
   },
@@ -669,8 +669,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.501,
-   "matched": 199,
+   "price_index": 1.5,
+   "matched": 200,
    "products": 655,
    "score": 53
   },
