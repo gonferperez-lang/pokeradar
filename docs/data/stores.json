@@ -15,8 +15,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.002,
-   "matched": 26,
+   "price_index": 1.001,
+   "matched": 29,
    "products": 254,
    "score": 96
   },
@@ -139,8 +139,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.064,
-   "matched": 321,
+   "price_index": 1.063,
+   "matched": 320,
    "products": 867,
    "score": 92
   },
@@ -186,26 +186,6 @@
    "score": 89
   },
   {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
-   },
-   "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.029,
-   "matched": 197,
-   "products": 779,
-   "score": 88
-  },
-  {
    "id": "jjcollection",
    "name": "JJCOLLECTION",
    "url": "https://www.jjcollection.es",
@@ -223,6 +203,26 @@
    "price_index": 1.031,
    "matched": 53,
    "products": 179,
+   "score": 88
+  },
+  {
+   "id": "gracianocards",
+   "name": "Graciano Cards",
+   "url": "https://gracianocards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 193,
+    "url": "https://es.trustpilot.com/review/gracianocards.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 89,
+   "price_index": 1.052,
+   "matched": 31,
+   "products": 203,
    "score": 88
   },
   {
@@ -246,23 +246,23 @@
    "score": 87
   },
   {
-   "id": "gracianocards",
-   "name": "Graciano Cards",
-   "url": "https://gracianocards.com",
-   "platform": "woocommerce",
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
+   "platform": "shopify",
    "tier": "especializada",
-   "note": "",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
    "trustpilot": {
     "score": 4.9,
-    "reviews": 193,
-    "url": "https://es.trustpilot.com/review/gracianocards.com"
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
    },
    "country": "ES",
-   "city": "Madrid",
-   "reliability": 89,
-   "price_index": 1.066,
-   "matched": 30,
-   "products": 203,
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.03,
+   "matched": 197,
+   "products": 779,
    "score": 87
   },
   {
@@ -382,7 +382,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.083,
+   "price_index": 1.084,
    "matched": 128,
    "products": 277,
    "score": 81
@@ -423,10 +423,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.129,
-   "matched": 272,
+   "price_index": 1.132,
+   "matched": 269,
    "products": 1681,
-   "score": 79
+   "score": 78
   },
   {
    "id": "todohits",
@@ -524,7 +524,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.198,
+   "price_index": 1.2,
    "matched": 119,
    "products": 277,
    "score": 69
@@ -606,8 +606,8 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.4,
-   "matched": 61,
+   "price_index": 1.395,
+   "matched": 62,
    "products": 297,
    "score": 58
   },
@@ -669,8 +669,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 199,
+   "price_index": 1.501,
+   "matched": 201,
    "products": 655,
    "score": 53
   },
@@ -4164,84 +4164,6 @@
    ]
   },
   {
-   "title": "Pokemon Phantasmal Flames Elite Trainer Box",
-   "saving": 74.95,
-   "offers": [
-    {
-     "store": "bescards",
-     "id": "bescards:16272473194840",
-     "title": "Pokemon Phantasmal Flames Elite Trainer Box",
-     "price": 119.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-phantasmal-flames-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16272473194840-9ae7bc78cdcd7d1e30761cbaf9ec7e62e47aa9fe.webp?v=1795642555"
-    },
-    {
-     "store": "elduelista",
-     "id": "elduelista:15419953250635",
-     "title": "Pokémon Phantasmal Flames Elite Trainer Box [PFL]",
-     "price": 60.0,
-     "available": false,
-     "url": "https://www.elduelista.com/products/phantasmal-flames-elite-trainer-box-846744",
-     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/sin-fondo-original-15419953250635.webp?v=1796327255"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15182776893763",
-     "title": "Pokémon Phantasmal Flames Elite Trainer Box",
-     "price": 69.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-phantasmal-flames-expansion-elite-trainer-box-max-1-p-p",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/rn-image_picker_lib_temp_252a604a-f27b-4245-b7d2-c20b07667867.png?v=1762955509"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15745104576861",
-     "title": "ELITE TRAINER BOX - PHANTASMAL FLAMES [EN]",
-     "price": 89.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/elite-trainer-box-phantasmal-flames-en",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/4_a2375976-f867-49a1-b0dc-2ffe99a38570.webp?v=1763034760"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15458639937880",
-     "title": "ETB Caja de Entrenador Elite Phantasmal Flames - Ingles",
-     "price": 89.95,
-     "available": false,
-     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-phantasmal-flames-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/siguemeeninstagram_1920x1920px_-2025-11-18T160725.216.png?v=1763479399"
-    },
-    {
-     "store": "thepokeshop",
-     "id": "thepokeshop:1570",
-     "title": "Phantasmal Flames ETB – Inglés",
-     "price": 89.95,
-     "available": false,
-     "url": "https://thepoke.shop/comprar/phantasmal-flames-etb-ingles/",
-     "image": "https://thepoke.shop/wp-content/uploads/2025/11/p10347_me02_3d_etb_outersleeve_left_en-2711x2584-70f70a8-high-1.webp"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10459373437265",
-     "title": "ETB Phantasmal Flames | Elite Trainer Box | POKÉMON | Inglés",
-     "price": 89.99,
-     "available": false,
-     "url": "https://todohits.com/products/etb-fuegos-fantasmales-elite-trainer-box-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Phatasmal_Flames_ETB_POK_MON_Ingl_s.jpg?v=1762521802"
-    },
-    {
-     "store": "godofcards",
-     "id": "godofcards:11027937198347",
-     "title": "Pokemon Phantasmal Flames Elite Trainer Box",
-     "price": 134.95,
-     "available": false,
-     "url": "https://godofcards.com/products/pokemon-phantasmal-flames-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/shopify-image-Photoroom_15.jpg?v=1792421483"
-    }
-   ]
-  },
-  {
    "title": "Pokémon Terastal Festival EX SV8A Booster Box (Japanese)",
    "saving": 70.04,
    "offers": [
@@ -7334,6 +7256,75 @@
      "available": false,
      "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-twilight-masquerade-booster-pack-englisch",
      "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_Twilight_Masquerade_Booster_Pack_-_EN_1c1c9b3bf6439ea6.webp?v=1791207085"
+    }
+   ]
+  },
+  {
+   "title": "ETB Dominio Delta español | Caja de Entrenador Élite",
+   "saving": 5.06,
+   "offers": [
+    {
+     "store": "reinodecartas",
+     "id": "reinodecartas:5157",
+     "title": "ETB Dominio Delta español | Caja de Entrenador Élite",
+     "price": 64.89,
+     "available": true,
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/etb-dominio-delta-espanol/",
+     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/Dominio-Delta-ETB-Front-Reino-de-Cartas.jpg"
+    },
+    {
+     "store": "cartadia",
+     "id": "cartadia:15987190432084",
+     "title": "ETB Caja de Entrenador Elite Dominio Delta - Español",
+     "price": 64.9,
+     "available": true,
+     "url": "https://cartadia.com/products/etb-caja-de-entrenador-elite-dominio-delta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/1007/1077/7172/files/etb-caja-de-entrenador-elite-dominio-delta-reign-rayquaza-cartas-pokemon-tcg-cardzone.webp?v=1794939434"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:11248396599633",
+     "title": "ETB Dominio Delta | Elite Trainer Box | POKÉMON | Español",
+     "price": 64.99,
+     "available": true,
+     "url": "https://todohits.com/products/etb-dominio-delta-elite-trainer-box-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Dominio_Delta_Elite_Trainer_Box_POKEMON_Espa_ol.png?v=1796117819"
+    },
+    {
+     "store": "elbazartcg",
+     "id": "elbazartcg:15978500292956",
+     "title": "ETB Dominio Delta (ESP)",
+     "price": 66.99,
+     "available": true,
+     "url": "https://elbazartcg.com/products/etb-dominio-delta-esp",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/DominioDeltaETBesp.png?v=1794503032"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16685181501789",
+     "title": "ELITE TRAINER BOX - DOMINIO DELTA [ES]",
+     "price": 65.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/elite-trainer-box-dominio-delta-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/etbdelta.webp?v=1793891903"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15433566028162",
+     "title": "ETB POKEMON DOMINIO DELTA ELITE TRAINER BOX (ESPAÑOL)",
+     "price": 69.9,
+     "available": false,
+     "url": "https://sunnystore.es/products/etb-pokemon-dominio-delta-elite-trainer-box-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/1999990258y00.jpg?v=1794934753"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:16214239314264",
+     "title": "ETB Caja de Entrenador Elite Dominio Delta - Español",
+     "price": 69.95,
+     "available": false,
+     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-dominio-delta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/etb-caja-de-entrenador-elite-dominio-delta-reign-rayquaza-cartas-pokemon-tcg-cardzone.png?v=1793948311"
     }
    ]
   }
