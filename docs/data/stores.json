@@ -103,6 +103,27 @@
    "score": 93
   },
   {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.06,
+   "matched": 320,
+   "products": 867,
+   "score": 93
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -124,27 +145,6 @@
    "score": 92
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.063,
-   "matched": 320,
-   "products": 867,
-   "score": 92
-  },
-  {
    "id": "sunnystore",
    "name": "SunnyStore",
    "url": "https://sunnystore.es",
@@ -163,6 +163,47 @@
    "matched": 226,
    "products": 461,
    "score": 89
+  },
+  {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.0,
+   "matched": 125,
+   "products": 442,
+   "score": 89
+  },
+  {
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
+   },
+   "country": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.029,
+   "matched": 197,
+   "products": 779,
+   "score": 88
   },
   {
    "id": "jjcollection",
@@ -199,30 +240,9 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.055,
-   "matched": 30,
+   "price_index": 1.057,
+   "matched": 31,
    "products": 203,
-   "score": 88
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.017,
-   "matched": 125,
-   "products": 442,
    "score": 88
   },
   {
@@ -241,28 +261,8 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 261,
+   "matched": 260,
    "products": 704,
-   "score": 87
-  },
-  {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
-   },
-   "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.03,
-   "matched": 197,
-   "products": 779,
    "score": 87
   },
   {
@@ -282,7 +282,7 @@
    "lang": "fr",
    "reliability": 96,
    "price_index": 1.112,
-   "matched": 114,
+   "matched": 113,
    "products": 914,
    "score": 86
   },
@@ -382,7 +382,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.084,
+   "price_index": 1.083,
    "matched": 128,
    "products": 277,
    "score": 81
@@ -444,7 +444,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.117,
-   "matched": 396,
+   "matched": 395,
    "products": 861,
    "score": 78
   },
@@ -484,8 +484,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.136,
-   "matched": 96,
+   "price_index": 1.133,
+   "matched": 97,
    "products": 895,
    "score": 77
   },
@@ -524,10 +524,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.247,
+   "price_index": 1.198,
    "matched": 119,
    "products": 277,
-   "score": 64
+   "score": 69
   },
   {
    "id": "thepokeshop",
@@ -550,25 +550,24 @@
    "score": 63
   },
   {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
    "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "note": "",
    "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
    },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.342,
-   "matched": 28,
-   "products": 447,
-   "score": 58
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.251,
+   "matched": 35,
+   "products": 71,
+   "score": 62
   },
   {
    "id": "universecards",
@@ -607,29 +606,30 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.4,
-   "matched": 61,
+   "price_index": 1.395,
+   "matched": 62,
    "products": 297,
    "score": 58
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
    "tier": "especializada",
-   "note": "",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
    "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
    },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.294,
-   "matched": 34,
-   "products": 71,
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.352,
+   "matched": 28,
+   "products": 447,
    "score": 57
   },
   {
@@ -648,10 +648,10 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.343,
-   "matched": 192,
+   "price_index": 1.331,
+   "matched": 194,
    "products": 998,
-   "score": 54
+   "score": 55
   },
   {
    "id": "bescards",
@@ -670,7 +670,7 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 200,
+   "matched": 201,
    "products": 655,
    "score": 53
   },
@@ -711,7 +711,7 @@
    "city": "Mollet del Vallès",
    "reliability": 50,
    "price_index": 1.504,
-   "matched": 32,
+   "matched": 33,
    "products": 148,
    "score": 30
   },
@@ -1071,18 +1071,9 @@
    ]
   },
   {
-   "title": "Pokémon - Mega Brave 30er Display - JPN",
+   "title": "Pokémon Mega Brave Booster Box",
    "saving": 75.1,
    "offers": [
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10200847941975",
-     "title": "Pokémon - Mega Brave 30er Display - JPN",
-     "price": 64.9,
-     "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-mega-brave-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Mega_Brave_30er_Display_-_JPN_8089330c88046099.webp?v=1791207724"
-    },
     {
      "store": "pokeca",
      "id": "pokeca:15024195305795",
@@ -1127,6 +1118,15 @@
      "available": true,
      "url": "https://templarsarena.com/products/mega-evolutions-mega-brave-booster-box-japanese",
      "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/mega-brave-booster-box-jp-5190511.webp?v=1754930053"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10200847941975",
+     "title": "Pokémon - Mega Brave 30er Display - JPN",
+     "price": 64.9,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-mega-brave-display-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Mega_Brave_30er_Display_-_JPN_8089330c88046099.webp?v=1791207724"
     },
     {
      "store": "godofcards",
