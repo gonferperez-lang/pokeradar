@@ -15,8 +15,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.001,
-   "matched": 30,
+   "price_index": 1.002,
+   "matched": 26,
    "products": 266,
    "score": 96
   },
@@ -118,7 +118,7 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.058,
+   "price_index": 1.06,
    "matched": 320,
    "products": 867,
    "score": 93
@@ -159,8 +159,8 @@
    "country": "ES",
    "city": "Burgos",
    "reliability": 88,
-   "price_index": 1.034,
-   "matched": 226,
+   "price_index": 1.036,
+   "matched": 227,
    "products": 457,
    "score": 89
   },
@@ -182,6 +182,26 @@
    "price_index": 1.031,
    "matched": 53,
    "products": 179,
+   "score": 88
+  },
+  {
+   "id": "gracianocards",
+   "name": "Graciano Cards",
+   "url": "https://gracianocards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 193,
+    "url": "https://es.trustpilot.com/review/gracianocards.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 89,
+   "price_index": 1.052,
+   "matched": 31,
+   "products": 203,
    "score": 88
   },
   {
@@ -240,29 +260,9 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.033,
-   "matched": 196,
+   "price_index": 1.036,
+   "matched": 197,
    "products": 779,
-   "score": 87
-  },
-  {
-   "id": "gracianocards",
-   "name": "Graciano Cards",
-   "url": "https://gracianocards.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 193,
-    "url": "https://es.trustpilot.com/review/gracianocards.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 89,
-   "price_index": 1.066,
-   "matched": 30,
-   "products": 203,
    "score": 87
   },
   {
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.134,
-   "matched": 269,
+   "price_index": 1.131,
+   "matched": 272,
    "products": 1681,
    "score": 78
   },
@@ -524,10 +524,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.198,
-   "matched": 121,
+   "price_index": 1.213,
+   "matched": 120,
    "products": 277,
-   "score": 69
+   "score": 67
   },
   {
    "id": "thepokeshop",
@@ -649,7 +649,7 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 200,
+   "matched": 201,
    "products": 655,
    "score": 53
   },
@@ -691,7 +691,7 @@
    "lang": "en",
    "reliability": 76,
    "price_index": 1.461,
-   "matched": 179,
+   "matched": 178,
    "products": 426,
    "score": 46
   },
