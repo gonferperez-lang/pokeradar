@@ -14,7 +14,7 @@ Vigila las tiendas de **Pokémon TCG** más baratas y fiables, te enseña dónde
 
 ## ¿Qué tiendas vigila?
 
-**36 fuentes**: Amazon y Pokémon Center (principales), **18 tiendas especializadas en España**, **15 tiendas de la UE que envían a España** y noticias de lanzamientos.
+**35 fuentes**: Amazon y Pokémon Center (principales), **17 tiendas especializadas en España**, **15 tiendas de la UE que envían a España** y noticias de lanzamientos.
 
 Criterios para que una tienda entre (revisados en noviembre de 2026 sobre más de 170 tiendas de los directorios StockTCG y PokeOfertaTCG, y en diciembre de 2026 sobre otras 50):
 1. **Vende Pokémon TCG y envía a España.** En las tiendas Shopify se comprueba en la configuración pública de envíos de la propia tienda.
@@ -26,21 +26,20 @@ Criterios para que una tienda entre (revisados en noviembre de 2026 sobre más d
 
 | | Tiendas |
 |---|---|
-| 🇪🇸 **España** | Universe TCG · El Duelista · SunnyStore · Graciano Cards · Pokewoke · TodoHits · JJCOLLECTION · Kadoplay · Tiger Cards · El Bazar TCG · Reino de Cartas · CardZone · Pokemillon · UNSOBREMAS · La Tienda de las Cartas · Cartadia · Flash Store · The Poke Shop |
+| 🇪🇸 **España** | Universe TCG · El Duelista · SunnyStore · Graciano Cards · Pokewoke · TodoHits · JJCOLLECTION · Kadoplay · Tiger Cards · El Bazar TCG · Reino de Cartas · CardZone · Pokemillon · UNSOBREMAS · La Tienda de las Cartas · Cartadia · The Poke Shop |
 | 🇪🇺 **UE** | BaruzCard 🇮🇹 · Beam Card Shop 🇳🇱 · Hikaru Distribution 🇫🇷 · Pikamon 🇳🇱 · Otakura 🇮🇹 · Dracau Games 🇫🇷 · Poke-Geek 🇫🇷 · Bescards 🇳🇱 · CardCosmos 🇩🇪 · Cardverse 🇮🇹 · Universe Cards 🇫🇷 · Templars Arena 🇵🇹 · God of Cards 🇩🇪 · Pokeca 🇳🇱 · Pokestock 🇳🇱 |
 | ⭐ **Principales** | Amazon.es (API oficial, opcional) · Pokémon Center (vía noticias) |
 | 📰 **Noticias** | PokéBeach (portada): nuevas colecciones, cajas y preventas |
 
 **Catálogo completo.** De cada tienda se lee su sección Pokémon entera (todas sus páginas), no solo lo más reciente: así no se pierden productos antiguos que siguen a la venta ni se quedan «sin confirmar» por salir de la primera página. Esas colecciones son solo de Pokémon, así que entran también las cajas japonesas o chinas cuyo título solo nombra la expansión. Las cartas sueltas y accesorios que dejan de aparecer se quitan a los 3 días; el producto sellado se guarda 21 días por si vuelve a stock.
 
-**Retiradas en diciembre de 2026** (no se pueden leer sin saltarse sus protecciones, y eso no se hace): Monsters Collectors (su `robots.txt` ahora lo prohíbe), CandyCards (rechaza todo acceso automático desde el 21 de noviembre) y Ruta 151 (responde «demasiadas peticiones» a la primera petición desde GitHub). Si alguna vuelve a permitirlo, basta con volver a añadirla en `config.toml`.
+**Retiradas en diciembre de 2026** (no se pueden leer sin saltarse sus protecciones, y eso no se hace): Monsters Collectors (su `robots.txt` ahora lo prohíbe), CandyCards (rechaza todo acceso automático desde el 21 de noviembre), Ruta 151 (responde «demasiadas peticiones» a la primera petición desde GitHub) y Flash Store (su feed de productos rechaza todo acceso automático desde el 10 de diciembre). Si alguna vuelve a permitirlo, basta con volver a añadirla en `config.toml`.
 
 La nota de **fiabilidad** (0-100) sale de Trustpilot ponderado por el número de reseñas: un 4,9 con 74 reseñas pesa menos que un 4,6 con 2.599. La **puntuación** del ranking combina fiabilidad (60 %) y precio (40 %). El precio se mide comparando el mismo producto, en el mismo idioma, entre tiendas, y solo cuenta cuando hay al menos 8 comparaciones.
 
 **Ten en cuenta**
 - **Pokémon Center** solo vende online en Europa en Reino Unido y Alemania (sin envío a España según la información disponible). Por eso se vigila con noticias: te enterarás de sus lanzamientos, preventas y colecciones exclusivas.
 - **Amazon** retiró en 2026 su API antigua (PA-API 5). La nueva *Creators API* exige una cuenta de **Amazon Afiliados** (afiliados.amazon.es, el programa de comisiones; no tiene nada que ver con Amazon Prime) con la aprobación definitiva. Sin ella, la app te deja un acceso directo a las novedades de Amazon ordenadas por fecha.
-- **Flash Store** bloquea su catálogo completo a programas automáticos, pero publica un feed RSS de novedades. Por eso de esta tienda verás sus últimos productos (con precio y stock), no todo su catálogo.
 - PokéRadar **respeta el `robots.txt`** de cada web, se identifica como lo que es y no intenta saltarse captchas ni protecciones anti-bot. Si una tienda bloquea el acceso, hace una pausa progresiva (1 h, 2 h, 4 h… hasta 12 h) antes de reintentarlo.
 - **Tiendas de Canarias** (como La Tienda de las Cartas): los envíos a la Península pueden tener trámites de aduana. Revisa plazos y gastos.
 
@@ -220,7 +219,7 @@ El programador de GitHub queda como **respaldo**: si el reloj acaba de revisar, 
 
 El radar revisa todas las tiendas cada 15 minutos, día y noche. Algunas tiendas tienen protecciones que **limitan el acceso automático** cuando reciben muchas peticiones (sobre todo desde los servidores de GitHub). El radar **las respeta y no intenta saltárselas**: se identifica siempre como PokeRadar, cumple su `robots.txt` y, si una tienda le corta el paso:
 - hace una **pausa progresiva** (1 h, 2 h, 4 h… hasta 12 h; 1 h, 2 h… hasta 3 h si pide bajar el ritmo) y vuelve a intentarlo solo; al reconectar, el contador vuelve a cero;
-- las tiendas más sensibles se consultan con menos frecuencia (`every_minutes`): Flash Store y Graciano Cards cada 30 min;
+- las tiendas más sensibles se consultan con menos frecuencia (`every_minutes`): Graciano Cards cada 30 min;
 - si su `robots.txt` no se puede leer (error del servidor o de red), no se toma como un bloqueo: esa pasada no se consulta la tienda y en la siguiente se vuelve a probar, sin pausa;
 - si ntfy rechaza avisos por exceso (HTTP 429), se guardan y se reenvían en las pasadas siguientes (durante una hora como máximo) en vez de perderse.
 
