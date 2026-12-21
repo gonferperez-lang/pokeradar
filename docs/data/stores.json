@@ -16,7 +16,7 @@
    "city": "Valladolid",
    "reliability": 94,
    "price_index": 1.001,
-   "matched": 30,
+   "matched": 29,
    "products": 267,
    "score": 96
   },
@@ -118,8 +118,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.058,
-   "matched": 320,
+   "price_index": 1.059,
+   "matched": 321,
    "products": 867,
    "score": 93
   },
@@ -159,30 +159,9 @@
    "country": "ES",
    "city": "Burgos",
    "reliability": 88,
-   "price_index": 1.034,
-   "matched": 226,
+   "price_index": 1.036,
+   "matched": 227,
    "products": 457,
-   "score": 89
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.0,
-   "matched": 125,
-   "products": 442,
    "score": 89
   },
   {
@@ -206,6 +185,27 @@
    "score": 88
   },
   {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.017,
+   "matched": 125,
+   "products": 442,
+   "score": 88
+  },
+  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -221,7 +221,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 260,
+   "matched": 261,
    "products": 773,
    "score": 87
   },
@@ -362,10 +362,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.083,
+   "price_index": 1.074,
    "matched": 130,
    "products": 276,
-   "score": 81
+   "score": 82
   },
   {
    "id": "pokestock",
@@ -424,7 +424,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.116,
-   "matched": 393,
+   "matched": 394,
    "products": 860,
    "score": 78
   },
@@ -530,26 +530,6 @@
    "score": 63
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.251,
-   "matched": 35,
-   "products": 71,
-   "score": 62
-  },
-  {
    "id": "universecards",
    "name": "Universe Cards",
    "url": "https://universecards00.com",
@@ -590,6 +570,26 @@
    "matched": 61,
    "products": 297,
    "score": 58
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.294,
+   "matched": 34,
+   "products": 71,
+   "score": 57
   },
   {
    "id": "dracaugames",
@@ -671,7 +671,7 @@
    "lang": "en",
    "reliability": 76,
    "price_index": 1.461,
-   "matched": 179,
+   "matched": 178,
    "products": 426,
    "score": 46
   },
