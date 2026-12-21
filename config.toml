@@ -223,20 +223,6 @@ pokemon_only = true                # tienda 100 % Pokémon: sus títulos no siem
 max_pages = 2
 trustpilot = { score = 4.6, reviews = 122, url = "https://es.trustpilot.com/review/unsobremas.com" }
 
-[[stores]]
-id = "flashstore"
-country = "ES"
-name = "Flash Store"
-platform = "woo_rss"               # solo permite su feed RSS de productos; precio y stock se leen de cada ficha
-url = "https://flashstore.es"
-tier = "especializada"
-max_pages = 2
-details_per_run = 6                # fichas nuevas consultadas por pasada
-refresh_per_run = 2                # fichas ya conocidas que se revisan por pasada (stock / precio)
-every_minutes = 30                 # bloquea si recibe muchas peticiones: se consulta cada 30 min
-note = "Publica pocas fichas en su feed: aquí verás sus últimas novedades, no todo su catálogo."
-trustpilot = { score = 4.3, reviews = 669, url = "https://es.trustpilot.com/review/flashstore.es" }
-
 # ─────────────────────────────────────────────────────────────────────────────
 #  MÁS TIENDAS EN ESPAÑA (Trustpilot ≥ 4,0 con 10 reseñas o más · nov. 2026)
 # ─────────────────────────────────────────────────────────────────────────────
@@ -576,6 +562,11 @@ trustpilot = { score = 4.7, reviews = 60, url = "https://es.trustpilot.com/revie
 #  · Monsters Collectors: desde nov. 2026 su robots.txt prohíbe leer su catálogo (/wp-json/).
 #  · CandyCards: desde el 21 nov. 2026 rechaza todo acceso automático (HTTP 403).
 #  · Ruta 151: responde «demasiadas peticiones» (HTTP 429) a la primera petición desde GitHub.
+#  · Flash Store: desde el 10 dic. 2026 su feed RSS de productos responde HTTP 403 a todo acceso
+#    automático (ningún reintento funcionó en 12 días). Su bloque era:
+#    id = "flashstore" · platform = "woo_rss" · url = "https://flashstore.es" · max_pages = 2
+#    details_per_run = 6 · refresh_per_run = 2 · every_minutes = 30
+#    trustpilot = { score = 4.3, reviews = 669, url = "https://es.trustpilot.com/review/flashstore.es" }
 #  Si alguna vuelve a permitirlo, basta con volver a añadir su bloque [[stores]].
 # ─────────────────────────────────────────────────────────────────────────────
 
