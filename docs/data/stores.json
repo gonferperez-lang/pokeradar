@@ -15,8 +15,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.002,
-   "matched": 26,
+   "price_index": 1.001,
+   "matched": 29,
    "products": 266,
    "score": 96
   },
@@ -118,7 +118,7 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.06,
+   "price_index": 1.058,
    "matched": 320,
    "products": 867,
    "score": 93
@@ -165,6 +165,27 @@
    "score": 89
   },
   {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.0,
+   "matched": 125,
+   "products": 442,
+   "score": 89
+  },
+  {
    "id": "jjcollection",
    "name": "JJCOLLECTION",
    "url": "https://www.jjcollection.es",
@@ -182,47 +203,6 @@
    "price_index": 1.031,
    "matched": 53,
    "products": 179,
-   "score": 88
-  },
-  {
-   "id": "gracianocards",
-   "name": "Graciano Cards",
-   "url": "https://gracianocards.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 193,
-    "url": "https://es.trustpilot.com/review/gracianocards.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 89,
-   "price_index": 1.055,
-   "matched": 30,
-   "products": 203,
-   "score": 88
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.017,
-   "matched": 125,
-   "products": 442,
    "score": 88
   },
   {
@@ -266,6 +246,26 @@
    "score": 87
   },
   {
+   "id": "gracianocards",
+   "name": "Graciano Cards",
+   "url": "https://gracianocards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 193,
+    "url": "https://es.trustpilot.com/review/gracianocards.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 89,
+   "price_index": 1.066,
+   "matched": 30,
+   "products": 203,
+   "score": 87
+  },
+  {
    "id": "hikaru",
    "name": "Hikaru Distribution",
    "url": "https://hikarudistribution.com",
@@ -281,8 +281,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 96,
-   "price_index": 1.112,
-   "matched": 115,
+   "price_index": 1.121,
+   "matched": 114,
    "products": 912,
    "score": 86
   },
@@ -382,10 +382,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.083,
+   "price_index": 1.074,
    "matched": 130,
    "products": 276,
-   "score": 81
+   "score": 82
   },
   {
    "id": "pokestock",
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.131,
-   "matched": 272,
+   "price_index": 1.133,
+   "matched": 268,
    "products": 1681,
    "score": 78
   },
@@ -484,8 +484,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.133,
-   "matched": 97,
+   "price_index": 1.13,
+   "matched": 98,
    "products": 889,
    "score": 77
   },
@@ -524,10 +524,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.248,
+   "price_index": 1.199,
    "matched": 120,
    "products": 277,
-   "score": 64
+   "score": 69
   },
   {
    "id": "thepokeshop",
@@ -550,25 +550,24 @@
    "score": 63
   },
   {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
    "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "note": "",
    "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
    },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.342,
-   "matched": 28,
-   "products": 439,
-   "score": 58
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.251,
+   "matched": 35,
+   "products": 71,
+   "score": 62
   },
   {
    "id": "universecards",
@@ -613,45 +612,25 @@
    "score": 58
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.294,
-   "matched": 34,
-   "products": 71,
-   "score": 57
-  },
-  {
-   "id": "bescards",
-   "name": "Bescards",
-   "url": "https://www.bescards.com",
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
    "trustpilot": {
-    "score": 4.4,
-    "reviews": 6125,
-    "url": "https://es.trustpilot.com/review/bescards.com"
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
    },
-   "country": "NL",
+   "country": "FR",
    "city": "",
-   "lang": "en",
-   "reliability": 88,
-   "price_index": 1.501,
-   "matched": 200,
-   "products": 655,
-   "score": 53
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.352,
+   "matched": 28,
+   "products": 439,
+   "score": 57
   },
   {
    "id": "cardcosmos",
@@ -669,9 +648,30 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.353,
-   "matched": 193,
+   "price_index": 1.333,
+   "matched": 195,
    "products": 1002,
+   "score": 55
+  },
+  {
+   "id": "bescards",
+   "name": "Bescards",
+   "url": "https://www.bescards.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 6125,
+    "url": "https://es.trustpilot.com/review/bescards.com"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 88,
+   "price_index": 1.5,
+   "matched": 201,
+   "products": 655,
    "score": 53
   },
   {
@@ -2188,7 +2188,7 @@
      "store": "latiendadelascartas",
      "id": "latiendadelascartas:10387689242888",
      "title": "Sobre Pokémon Glory Of Team Rocket SV10 - Japonés",
-     "price": 7.99,
+     "price": 7.95,
      "available": true,
      "url": "https://latiendadelascartas.com/products/sobre-glory-of-team-rocket-japones-1",
      "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pokemon-Glory-of-tem-rocket-sv10-booster-sobre.jpg?v=1749830139"
