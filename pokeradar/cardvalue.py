@@ -57,8 +57,16 @@ GENERIC = {"mega evolution", "megaevolucion", "mega evolution", "megaevoluzione"
            "karmesin & purpur", "sword & shield", "espada y escudo"}
 EXTRA_ALIASES = {  # cómo lo escriben las tiendas cuando difiere del nombre oficial
     "30th": ["30th celebration", "celebracion 30", "30 aniversario", "30th anniversary",
-             "30e anniversaire", "30 anniversario", "30o aniversario"],
+             "30e anniversaire", "30 anniversario", "30o aniversario",
+             # en plural, como la colección de 2021: «30th Celebrations», «30th Celebraciones»
+             "30th celebrations", "30th celebraciones", "celebrations 30th", "celebraciones 30th"],
 }
+# «Celebrations» (2021, 25 aniversario) y la colección del 30 aniversario comparten nombre: muchas
+# tiendas escriben «30th Celebrations» o «Celebraciones 30th» y el único nombre que encaja es el
+# de 2021. Si el título dice 30 aniversario (y no 25), es la del 30 aniversario.
+CELEBRATIONS_30 = {"cel25": "30th", "cel25cc": "30th-c"}
+_SAYS_30 = re.compile(r"\b30 ?(th|e|o)\b|\b30 (aniv|anniv|jahre|ans\b|celebra)")
+_SAYS_25 = re.compile(r"\b25 ?(th|e|o)\b|\b25 (aniv|anniv|jahre|ans\b|celebra)")
 
 
 def _norm(s: str) -> str:
@@ -236,6 +244,10 @@ class CardValue:
             specific = [a for a in found if a not in GENERIC] or found
             if specific:
                 result = self.cache.get("aliases", {})[max(specific, key=len)]
+            if result in CELEBRATIONS_30:
+                t = _norm(title)
+                if _SAYS_30.search(t) and not _SAYS_25.search(t):
+                    result = CELEBRATIONS_30[result]
         self._memo[title] = result
         return result
 

@@ -6,7 +6,9 @@ la omite y lo registra: nunca intenta saltarse protecciones anti-bot.
 """
 from __future__ import annotations
 
+import http.client
 import json
+import socket
 import threading
 import time
 import urllib.error
@@ -35,6 +37,61 @@ class SourceSkipped(Exception):
 class RobotsUnavailable(FetchError):
     """robots.txt no se ha podido leer (error del servidor o de red). No es un bloqueo: esa pasada
     no se consulta la tienda y en la siguiente se vuelve a probar."""
+
+
+def _connect(address: tuple[str, int], timeout: Any = socket._GLOBAL_DEFAULT_TIMEOUT,
+             source_address: tuple[str, int] | None = None) -> socket.socket:
+    """Como socket.create_connection, pero si fallan todas las direcciones de la web el error dice
+    qué pasó con cada una. Python solo informa de la primera: en GitHub, el «Network is unreachable»
+    de la dirección IPv6 tapaba el fallo real de la IPv4 (conexión rechazada, tiempo agotado…)."""
+    host, port = address
+    errors: list[tuple[str, OSError]] = []
+    for family, socktype, proto, _, addr in socket.getaddrinfo(host, port, 0, socket.SOCK_STREAM):
+        sock = None
+        try:
+            sock = socket.socket(family, socktype, proto)
+            if timeout is not socket._GLOBAL_DEFAULT_TIMEOUT:
+                sock.settimeout(timeout)
+            if source_address:
+                sock.bind(source_address)
+            sock.connect(addr)
+            return sock
+        except OSError as e:
+            if sock is not None:
+                sock.close()
+            errors.append((addr[0], e))
+    if not errors:
+        raise OSError(f"{host} no tiene direcciones")
+    if len(errors) == 1:
+        raise errors[0][1]
+    first = errors[0][1]
+    detail = "; ".join(f"{ip} → {e.strerror or e or type(e).__name__}" for ip, e in errors)
+    raise (type(first)(first.errno, detail) if first.errno else type(first)(detail)) from first
+
+
+class _HTTPConnection(http.client.HTTPConnection):
+    def __init__(self, *a: Any, **kw: Any) -> None:
+        super().__init__(*a, **kw)
+        self._create_connection = _connect
+
+
+class _HTTPSConnection(http.client.HTTPSConnection):
+    def __init__(self, *a: Any, **kw: Any) -> None:
+        super().__init__(*a, **kw)
+        self._create_connection = _connect
+
+
+class _HTTPHandler(urllib.request.HTTPHandler):
+    def http_open(self, req: urllib.request.Request) -> Any:
+        return self.do_open(_HTTPConnection, req)
+
+
+class _HTTPSHandler(urllib.request.HTTPSHandler):
+    def https_open(self, req: urllib.request.Request) -> Any:
+        return self.do_open(_HTTPSConnection, req, context=self._context)
+
+
+_OPENER = urllib.request.build_opener(_HTTPHandler, _HTTPSHandler)
 
 
 class PoliteClient:
@@ -109,7 +166,7 @@ class PoliteClient:
         h = {"User-Agent": self.user_agent, "Accept-Encoding": "identity"}
         h.update(headers or {})
         req = urllib.request.Request(url, data=data, headers=h, method=method)
-        with urllib.request.urlopen(req, timeout=self.timeout) as resp:
+        with _OPENER.open(req, timeout=self.timeout) as resp:
             return resp.status, resp.read()
 
     def request(self, method: str, url: str, *, data: bytes | None = None,
