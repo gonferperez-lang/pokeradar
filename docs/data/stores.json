@@ -16,7 +16,7 @@
    "city": "Valladolid",
    "reliability": 94,
    "price_index": 1.001,
-   "matched": 30,
+   "matched": 29,
    "products": 254,
    "score": 96
   },
@@ -103,6 +103,27 @@
    "score": 93
   },
   {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.06,
+   "matched": 320,
+   "products": 867,
+   "score": 93
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -124,27 +145,6 @@
    "score": 92
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.064,
-   "matched": 321,
-   "products": 867,
-   "score": 92
-  },
-  {
    "id": "sunnystore",
    "name": "SunnyStore",
    "url": "https://sunnystore.es",
@@ -159,31 +159,30 @@
    "country": "ES",
    "city": "Burgos",
    "reliability": 88,
-   "price_index": 1.034,
-   "matched": 226,
+   "price_index": 1.036,
+   "matched": 227,
    "products": 457,
    "score": 89
   },
   {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
+   "id": "latiendadelascartas",
+   "name": "La Tienda de las Cartas",
+   "url": "https://latiendadelascartas.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
    "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
+    "score": 4.9,
+    "reviews": 74,
+    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
    },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.0,
-   "matched": 125,
-   "products": 442,
-   "score": 89
+   "country": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "reliability": 84,
+   "price_index": 1.029,
+   "matched": 197,
+   "products": 779,
+   "score": 88
   },
   {
    "id": "jjcollection",
@@ -206,6 +205,27 @@
    "score": 88
   },
   {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.017,
+   "matched": 125,
+   "products": 442,
+   "score": 88
+  },
+  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -221,28 +241,8 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 260,
+   "matched": 261,
    "products": 700,
-   "score": 87
-  },
-  {
-   "id": "latiendadelascartas",
-   "name": "La Tienda de las Cartas",
-   "url": "https://latiendadelascartas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Gran Canaria: revisa plazos y gastos de envío a la Península.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 74,
-    "url": "https://es.trustpilot.com/review/latiendadelascartas.com"
-   },
-   "country": "ES",
-   "city": "Las Palmas de Gran Canaria",
-   "reliability": 84,
-   "price_index": 1.03,
-   "matched": 196,
-   "products": 779,
    "score": 87
   },
   {
@@ -382,7 +382,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.084,
+   "price_index": 1.082,
    "matched": 129,
    "products": 276,
    "score": 81
@@ -444,7 +444,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.116,
-   "matched": 393,
+   "matched": 394,
    "products": 859,
    "score": 78
   },
@@ -550,26 +550,6 @@
    "score": 63
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.251,
-   "matched": 35,
-   "products": 71,
-   "score": 62
-  },
-  {
    "id": "universecards",
    "name": "Universe Cards",
    "url": "https://universecards00.com",
@@ -610,6 +590,26 @@
    "matched": 61,
    "products": 297,
    "score": 58
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.294,
+   "matched": 34,
+   "products": 71,
+   "score": 57
   },
   {
    "id": "dracaugames",
@@ -670,7 +670,7 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 199,
+   "matched": 200,
    "products": 655,
    "score": 53
   },
@@ -691,7 +691,7 @@
    "lang": "en",
    "reliability": 76,
    "price_index": 1.461,
-   "matched": 178,
+   "matched": 177,
    "products": 426,
    "score": 46
   },
