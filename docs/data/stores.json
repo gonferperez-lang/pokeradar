@@ -15,8 +15,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.001,
-   "matched": 29,
+   "price_index": 1.002,
+   "matched": 26,
    "products": 266,
    "score": 96
   },
@@ -103,27 +103,6 @@
    "score": 93
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.06,
-   "matched": 320,
-   "products": 867,
-   "score": 93
-  },
-  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -142,6 +121,27 @@
    "price_index": 1.077,
    "matched": 81,
    "products": 632,
+   "score": 92
+  },
+  {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.064,
+   "matched": 321,
+   "products": 867,
    "score": 92
   },
   {
@@ -240,8 +240,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.03,
-   "matched": 197,
+   "price_index": 1.033,
+   "matched": 196,
    "products": 779,
    "score": 87
   },
@@ -282,7 +282,7 @@
    "lang": "fr",
    "reliability": 96,
    "price_index": 1.112,
-   "matched": 114,
+   "matched": 113,
    "products": 915,
    "score": 86
   },
@@ -423,10 +423,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.133,
-   "matched": 270,
+   "price_index": 1.13,
+   "matched": 271,
    "products": 1681,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -484,9 +484,9 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.136,
-   "matched": 96,
-   "products": 894,
+   "price_index": 1.133,
+   "matched": 97,
+   "products": 893,
    "score": 77
   },
   {
@@ -524,8 +524,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.198,
-   "matched": 121,
+   "price_index": 1.199,
+   "matched": 120,
    "products": 277,
    "score": 69
   },
@@ -570,27 +570,6 @@
    "score": 62
   },
   {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.342,
-   "matched": 28,
-   "products": 439,
-   "score": 58
-  },
-  {
    "id": "universecards",
    "name": "Universe Cards",
    "url": "https://universecards00.com",
@@ -633,6 +612,27 @@
    "score": 58
   },
   {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.352,
+   "matched": 28,
+   "products": 439,
+   "score": 57
+  },
+  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -669,7 +669,7 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.501,
+   "price_index": 1.5,
    "matched": 200,
    "products": 655,
    "score": 53
@@ -3856,6 +3856,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Abyss_Eye_POKEMON_Japones.webp?v=1780048488"
     },
     {
+     "store": "pokegeek",
+     "id": "pokegeek:15782381748556",
+     "title": "Booster Pokémon MEGA Abyss Eye (M5) – Japonais",
+     "price": 3.95,
+     "available": true,
+     "url": "https://www.poke-geek.fr/products/booster-pokemon-tcg-mega-abyss-eye-japonais-unite",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-mega-abyss-eye-m5-japonais-311.webp?v=1780998847"
+    },
+    {
      "store": "cardcosmos",
      "id": "cardcosmos:10919187906903",
      "title": "Pokémon - Abyss Eye Booster Pack - JPN",
@@ -3872,15 +3881,6 @@
      "available": true,
      "url": "https://www.bescards.com/products/pokemon-abyss-eye-booster-pack-jp",
      "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831760011608-65674de470f2123e47c17c9e82623166f45f2f2b.webp?v=1782435147"
-    },
-    {
-     "store": "pokegeek",
-     "id": "pokegeek:15782381748556",
-     "title": "Booster Pokémon MEGA Abyss Eye (M5) – Japonais",
-     "price": 4.9,
-     "available": true,
-     "url": "https://www.poke-geek.fr/products/booster-pokemon-tcg-mega-abyss-eye-japonais-unite",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-mega-abyss-eye-m5-japonais-311.webp?v=1780998847"
     },
     {
      "store": "pokemillon",
