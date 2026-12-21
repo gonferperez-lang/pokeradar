@@ -83,27 +83,6 @@
    "score": 93
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.062,
-   "matched": 319,
-   "products": 867,
-   "score": 93
-  },
-  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -125,6 +104,27 @@
    "score": 92
   },
   {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.063,
+   "matched": 320,
+   "products": 867,
+   "score": 92
+  },
+  {
    "id": "elduelista",
    "name": "El Duelista",
    "url": "https://www.elduelista.com",
@@ -139,8 +139,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.064,
-   "matched": 33,
+   "price_index": 1.059,
+   "matched": 34,
    "products": 267,
    "score": 90
   },
@@ -159,8 +159,8 @@
    "country": "ES",
    "city": "Burgos",
    "reliability": 88,
-   "price_index": 1.039,
-   "matched": 237,
+   "price_index": 1.034,
+   "matched": 236,
    "products": 457,
    "score": 89
   },
@@ -281,10 +281,31 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.037,
-   "matched": 200,
+   "price_index": 1.036,
+   "matched": 201,
    "products": 779,
    "score": 87
+  },
+  {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 96,
+   "price_index": 1.121,
+   "matched": 116,
+   "products": 906,
+   "score": 86
   },
   {
    "id": "amazon",
@@ -307,27 +328,6 @@
    "score": 85
   },
   {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 96,
-   "price_index": 1.13,
-   "matched": 115,
-   "products": 906,
-   "score": 85
-  },
-  {
    "id": "unsobremas",
    "name": "UNSOBREMAS",
    "url": "https://unsobremas.com",
@@ -342,10 +342,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.084,
-   "matched": 131,
+   "price_index": 1.074,
+   "matched": 132,
    "products": 276,
-   "score": 81
+   "score": 82
   },
   {
    "id": "cartadia",
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.13,
+   "price_index": 1.132,
    "matched": 283,
    "products": 1681,
-   "score": 79
+   "score": 78
   },
   {
    "id": "todohits",
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.116,
-   "matched": 395,
+   "price_index": 1.115,
+   "matched": 396,
    "products": 860,
    "score": 78
   },
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.083,
-   "matched": 38,
+   "price_index": 1.077,
+   "matched": 39,
    "products": 83,
    "score": 78
   },
@@ -483,9 +483,9 @@
    "country": "ES",
    "city": "",
    "reliability": 88,
-   "price_index": 1.145,
-   "matched": 58,
-   "products": 71,
+   "price_index": 1.143,
+   "matched": 73,
+   "products": 93,
    "score": 78
   },
   {
@@ -504,8 +504,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.13,
-   "matched": 100,
+   "price_index": 1.133,
+   "matched": 99,
    "products": 889,
    "score": 77
   },
@@ -715,30 +715,10 @@
    "country": "ES",
    "city": "",
    "reliability": 61,
-   "price_index": 1.173,
-   "matched": 95,
+   "price_index": 1.172,
+   "matched": 94,
    "products": 176,
    "score": 59
-  },
-  {
-   "id": "canarypop",
-   "name": "Canary Pop",
-   "url": "https://canarypop.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Tenerife: los envíos a la Península pasan por aduana (DUA). Revisa impuestos y gastos de envío antes de comprar. Solo 1 reseña en Trustpilot.",
-   "trustpilot": {
-    "score": 3.7,
-    "reviews": 1,
-    "url": "https://es.trustpilot.com/review/canarypop.com"
-   },
-   "country": "ES",
-   "city": "Arona (Tenerife)",
-   "reliability": 61,
-   "price_index": 1.188,
-   "matched": 76,
-   "products": 280,
-   "score": 58
   },
   {
    "id": "dracaugames",
@@ -756,10 +736,30 @@
    "city": "",
    "lang": "fr",
    "reliability": 87,
-   "price_index": 1.352,
+   "price_index": 1.342,
    "matched": 28,
    "products": 439,
-   "score": 57
+   "score": 58
+  },
+  {
+   "id": "canarypop",
+   "name": "Canary Pop",
+   "url": "https://canarypop.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Con sede en Tenerife: los envíos a la Península pasan por aduana (DUA). Revisa impuestos y gastos de envío antes de comprar. Solo 1 reseña en Trustpilot.",
+   "trustpilot": {
+    "score": 3.7,
+    "reviews": 1,
+    "url": "https://es.trustpilot.com/review/canarypop.com"
+   },
+   "country": "ES",
+   "city": "Arona (Tenerife)",
+   "reliability": 61,
+   "price_index": 1.19,
+   "matched": 77,
+   "products": 280,
+   "score": 58
   },
   {
    "id": "cardcosmos",
@@ -777,10 +777,10 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.333,
-   "matched": 197,
+   "price_index": 1.343,
+   "matched": 198,
    "products": 1002,
-   "score": 55
+   "score": 54
   },
   {
    "id": "bescards",
@@ -799,8 +799,24 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 203,
+   "matched": 202,
    "products": 655,
+   "score": 53
+  },
+  {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.174,
+   "matched": 13,
+   "products": 25,
    "score": 53
   },
   {
@@ -830,26 +846,10 @@
    "country": "ES",
    "city": "Gandia (Valencia)",
    "reliability": 50,
-   "price_index": 1.185,
+   "price_index": 1.181,
    "matched": 54,
    "products": 212,
    "score": 52
-  },
-  {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.187,
-   "matched": 12,
-   "products": 25,
-   "score": 51
   },
   {
    "id": "madridnorte",
@@ -866,8 +866,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.198,
-   "matched": 40,
+   "price_index": 1.197,
+   "matched": 41,
    "products": 66,
    "score": 50
   },
@@ -923,8 +923,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.406,
-   "matched": 187,
+   "price_index": 1.414,
+   "matched": 188,
    "products": 426,
    "score": 46
   },
@@ -959,8 +959,8 @@
    "country": "ES",
    "city": "Mollet del Vallès",
    "reliability": 50,
-   "price_index": 1.418,
-   "matched": 42,
+   "price_index": 1.429,
+   "matched": 43,
    "products": 148,
    "score": 30
   },
@@ -1043,6 +1043,15 @@
      "available": true,
      "url": "https://pokezilla.com/products/scarlet-violet-destined-rivals-elite-trainer-box?variant=41960366571610",
      "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/DestinedRivalsEliteTrainerBox.webp?v=1744299966"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:rivales-predestinados-etb-ingles",
+     "title": "Destined Rivals ETB [Inglés]",
+     "price": 154.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/ofertas-navidad-tcg/rivales-predestinados-etb-ingles/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/08/Producto_600x600px-3-4.webp"
     },
     {
      "store": "otakuya",
@@ -1336,6 +1345,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_30_Sobres_Mega_Symphonia_Sin_Fondo_Pokemillon.png?v=1764623815"
     },
     {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:pokemon-caja-mega-symphonia-japon",
+     "title": "Mega Symphonia Booster Box [Japonés]",
+     "price": 69.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/ofertas-navidad-tcg/pokemon-caja-mega-symphonia-japon/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2025/07/Producto_600x600px-4-46.webp"
+    },
+    {
      "store": "pokeca",
      "id": "pokeca:15024197763395",
      "title": "Pokémon Mega Symphonia Booster Box",
@@ -1475,6 +1493,15 @@
      "available": true,
      "url": "https://kadoplay.com/products/pokemon-tcg-dominio-delta-booster-box-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-dominio-delta-booster-box-espanol.png?v=1796644023"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:pokemon-delta-reign-booster-box-36-sobres-espanol",
+     "title": "Dominio Delta Booster Box [Español]",
+     "price": 189.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/pokemon-delta-reign-booster-box-36-sobres-espanol/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/04/Producto_600x600px-4-55.webp"
     },
     {
      "store": "jjcollection",
@@ -1741,6 +1768,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/ETB_Oscuridad_Absoluta_Elite_Trainer_Box_POKEMON_Espa_ol.webp?v=1783761264"
     },
     {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:oscuridad-absoluta-etb-danada-espanol",
+     "title": "Oscuridad Absoluta ETB *DAÑADA* [Español]",
+     "price": 59.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/oscuridad-absoluta-etb-danada-espanol/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/12/Producto_600x600px-2026-12-16T145450.244.webp"
+    },
+    {
      "store": "todohits",
      "id": "todohits:10935277191505:54479423635793",
      "title": "ETB Oscuridad Absoluta | Elite Trainer Box | POKÉMON | Español – x1 Unidad",
@@ -1775,15 +1811,6 @@
      "available": true,
      "url": "https://elbazartcg.com/products/etb-oscuridad-absoluta-esp",
      "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/OscuridadAbsolutaETBespanol.png?v=1783791658"
-    },
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:pokemon-oscuridad-absoluta-elite-trainer-box",
-     "title": "Oscuridad Absoluta ETB [Español]",
-     "price": 64.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/pokemon-oscuridad-absoluta-elite-trainer-box/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/04/Producto_600x600px-3.webp"
     },
     {
      "store": "bimbacards",
@@ -2580,116 +2607,116 @@
    ]
   },
   {
-   "title": "Pokémon TCG: Delta Reign - Elite Trainer Box",
+   "title": "Abyss Eye Booster Box [Japonés]",
    "saving": 50.05,
    "offers": [
     {
-     "store": "beastland",
-     "id": "beastland:10435769205064",
-     "title": "Pokémon TCG: Delta Reign - Elite Trainer Box",
-     "price": 69.99,
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:pokemon-abyss-eye-booster-box-japones",
+     "title": "Abyss Eye Booster Box [Japonés]",
+     "price": 69.9,
      "available": true,
-     "url": "https://beastland.eu/products/pokemon-tcg-delta-reign-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0614/6926/2055/files/PCI10438-101.jpg?v=1794310599"
+     "url": "https://frikidenacimiento.es/ofertas-navidad-tcg/pokemon-abyss-eye-booster-box-japones/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/04/Producto_600x600px-4-35.webp"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10766383317335",
+     "title": "Pokémon - Abyss Eye 30er Display - JPN",
+     "price": 69.9,
+     "available": true,
+     "url": "https://cardcosmos.de/products/pokemon-abyss-eye-30er-display-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Abyss_Eye_30er_Display_-_JPN_c5a6494b49afd576.webp?v=1791206560"
     },
     {
      "store": "templarsarena",
-     "id": "templarsarena:10984331805005",
-     "title": "Delta Reign Elite Trainer Box",
+     "id": "templarsarena:10691636560205",
+     "title": "Pokémon TCG: Abyss Eye Booster Box JP",
+     "price": 78.0,
+     "available": true,
+     "url": "https://templarsarena.com/products/pokemon-tcg-abyss-eye-booster-box-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/abyss-eye-booster-box-jp-7573025.webp?v=1780662709"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:15323146289475",
+     "title": "Pokémon Abyss Eye Booster Box",
+     "price": 79.99,
+     "available": true,
+     "url": "https://pokeca.nl/products/pokemon-abyss-eye-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/37c3f9165d08008c7ac98c4b3712053b6a0c72cdad72079bb758cb3ec650aec2-high.webp?v=1777236602"
+    },
+    {
+     "store": "ryucards",
+     "id": "ryucards:10645459960147",
+     "title": "Abyss Eye Booster Box Japonés",
      "price": 84.9,
      "available": true,
-     "url": "https://templarsarena.com/products/delta-reign-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/shopping_5d7f1050-33d9-4e8c-bae2-cbcb065423f0.webp?v=1793201202"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15434061808002",
-     "title": "ETB POKEMON TCG DELTA REIGN ELITE TRAINER BOX (INGLÉS)",
-     "price": 84.9,
-     "available": true,
-     "url": "https://sunnystore.es/products/etb-pokemon-tcg-delta-reign-elite-trainer-box-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/DME0088_001_2x_c6cc6f7f-e780-4925-a457-99490b848f2c.jpg?v=1795000013"
-    },
-    {
-     "store": "elbazartcg",
-     "id": "elbazartcg:15993353404764",
-     "title": "ETB Delta Reign (ENG)",
-     "price": 84.99,
-     "available": true,
-     "url": "https://elbazartcg.com/products/etb-delta-reign-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/DominioDeltaETBingles.png?v=1794845388"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:12560650141960",
-     "title": "Pokémon TCG Delta Reign Elite Trainer Box ETB - Inglés",
-     "price": 69.9,
-     "available": false,
-     "url": "https://kadoplay.com/products/pokemon-tcg-delta-reign-elite-trainer-box-etb-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-delta-reign-elite-trainer-box-etb-ingles.png?v=1796646181"
-    },
-    {
-     "store": "elduelista",
-     "id": "elduelista:16161593360715",
-     "title": "Pokémon Delta Reign Elite Trainer Box [DLR]",
-     "price": 70.0,
-     "available": false,
-     "url": "https://www.elduelista.com/products/delta-reign-elite-trainer-box-903955",
-     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/etb-es.png?v=1794247465"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16704420053341",
-     "title": "ELITE TRAINER BOX - DELTA REIGN [EN]",
-     "price": 84.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/elite-trainer-box-dominio-delta-en",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/etbdelta.webp?v=1793891903"
+     "url": "https://ryucardstcg.com/products/abyss-eye-booster-box-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS-2026-05-27T112820.589.png?v=1779874111"
     },
     {
      "store": "todohits",
-     "id": "todohits:11325002842449",
-     "title": "ETB Delta Reign | Elite Trainer Box | POKÉMON | Inglés",
-     "price": 84.99,
-     "available": false,
-     "url": "https://todohits.com/products/etb-delta-reign-elite-trainer-box-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Delta_Reign_Elite_Trainer_Box_POKEMON_Ingl_s.webp?v=1793780741"
+     "id": "todohits:10836893106513",
+     "title": "Booster Box Abyss Eye | POKÉMON | Japonés",
+     "price": 96.99,
+     "available": true,
+     "url": "https://todohits.com/products/booster-box-abyss-eye-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Abyss_Eye_POKEMON_Japones.jpg?v=1780048443"
+    },
+    {
+     "store": "reinodecartas",
+     "id": "reinodecartas:5153",
+     "title": "Caja Abyss Eye japonés | Pokémon M5 — 30 sobres",
+     "price": 99.0,
+     "available": true,
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/caja-abyss-eye-japones/",
+     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/abyss-eye-japones-caja-30-sobres.png"
     },
     {
      "store": "otakuya",
-     "id": "otakuya:15991863083385",
-     "title": "ETb Delta Reign inglés",
-     "price": 89.99,
-     "available": false,
-     "url": "https://tcg.otakuya.es/products/estuche-entrenador-elite-megaevolucion-dominio-delta-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0965/4019/7241/files/etb-delta-reign-otakuya-tcg-pokemon-ingles.webp?v=1795251503"
+     "id": "otakuya:15599202632057",
+     "title": "Caja de Sobres Abyss Eye Japonés",
+     "price": 109.95,
+     "available": true,
+     "url": "https://tcg.otakuya.es/products/caja-de-sobres-abyss-eye-m5",
+     "image": "https://cdn.shopify.com/s/files/1/0965/4019/7241/files/Caja_de_Sobres_Abyss_Eye_M5_otakuya-tcg.webp?v=1781262367"
     },
     {
      "store": "bescards",
-     "id": "bescards:16237232882008",
-     "title": "Pokemon Delta Reign Elite Trainer Box",
-     "price": 89.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-delta-reign-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16237232882008-a509a47124be4dfb705aec59abecf3d924b0ac45.webp?v=1794584802"
+     "id": "bescards:15831759913304",
+     "title": "Pokemon Abyss Eye Booster BOX [JP-M5]",
+     "price": 109.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-abyss-eye-booster-box-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831759913304-d02ccb34731e554b42f503612538337ac23bdfce.webp?v=1782435131"
     },
     {
-     "store": "cardzone",
-     "id": "cardzone:16285427007832",
-     "title": "ETB Caja de Entrenador Elite Delta Reign - Inglés",
-     "price": 99.95,
+     "store": "pokemillon",
+     "id": "pokemillon:15314617008451:54364511109443",
+     "title": "Caja 30 Sobres Abyss Eye M5 – Japonés",
+     "price": 69.92,
      "available": false,
-     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-delta-reign-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/caja-entrenador-elite-dominio-delta-reign-etb-cartas-pokemon-tcg-cardzone.png?v=1796064173"
+     "url": "https://www.pokemillon.com/products/abyss-eye-m5?variant=54364511109443",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_de_Sobres_Abyss_Eye_M5_Pokemillon.jpg?v=1782470412"
     },
     {
-     "store": "pokezilla",
-     "id": "pokezilla:8131919020122:44010744807514",
-     "title": "Pokémon TCG: Delta Reign Pokémon Elite Trainer Box – Inglés",
+     "store": "cardverse",
+     "id": "cardverse:10530610348374",
+     "title": "Pokémon - Abyss Eye Booster Box (JP)",
+     "price": 82.9,
+     "available": false,
+     "url": "https://cardverse.it/products/pokemon-abyss-eye-booster-box-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/PKM-BBX-ABY-00002.png?v=1778496086"
+    },
+    {
+     "store": "canarypop",
+     "id": "canarypop:10497953792347",
+     "title": "Booster Box - Abyss Eye M5 JAPONÉS 🇯🇵",
      "price": 119.95,
      "available": false,
-     "url": "https://pokezilla.com/products/pokemon-tcg-delta-reign-pokemon-elite-trainer-box-preventa?variant=44010744807514",
-     "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/Delta-Reign_Elite_Trainer_Box_1.webp?v=1788519800"
+     "url": "https://canarypop.com/products/booster-box-abyss-eye-m5-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/AbyssEyeJAP.png?v=1779818808"
     }
    ]
   },
@@ -3863,111 +3890,6 @@
      "available": false,
      "url": "https://thepoke.shop/comprar/booster-box-evoluciones-en-paldea-pokemon-espanol/",
      "image": "https://thepoke.shop/wp-content/uploads/2026/09/paldeaevolvedespanol.webp"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon - Abyss Eye 30er Display - JPN",
-   "saving": 50.05,
-   "offers": [
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10766383317335",
-     "title": "Pokémon - Abyss Eye 30er Display - JPN",
-     "price": 69.9,
-     "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-abyss-eye-30er-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Abyss_Eye_30er_Display_-_JPN_c5a6494b49afd576.webp?v=1791206560"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10691636560205",
-     "title": "Pokémon TCG: Abyss Eye Booster Box JP",
-     "price": 78.0,
-     "available": true,
-     "url": "https://templarsarena.com/products/pokemon-tcg-abyss-eye-booster-box-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/abyss-eye-booster-box-jp-7573025.webp?v=1780662709"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15323146289475",
-     "title": "Pokémon Abyss Eye Booster Box",
-     "price": 79.99,
-     "available": true,
-     "url": "https://pokeca.nl/products/pokemon-abyss-eye-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/37c3f9165d08008c7ac98c4b3712053b6a0c72cdad72079bb758cb3ec650aec2-high.webp?v=1777236602"
-    },
-    {
-     "store": "ryucards",
-     "id": "ryucards:10645459960147",
-     "title": "Abyss Eye Booster Box Japonés",
-     "price": 84.9,
-     "available": true,
-     "url": "https://ryucardstcg.com/products/abyss-eye-booster-box-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS-2026-05-27T112820.589.png?v=1779874111"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10836893106513",
-     "title": "Booster Box Abyss Eye | POKÉMON | Japonés",
-     "price": 96.99,
-     "available": true,
-     "url": "https://todohits.com/products/booster-box-abyss-eye-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Abyss_Eye_POKEMON_Japones.jpg?v=1780048443"
-    },
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:5153",
-     "title": "Caja Abyss Eye japonés | Pokémon M5 — 30 sobres",
-     "price": 99.0,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/caja-abyss-eye-japones/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/abyss-eye-japones-caja-30-sobres.png"
-    },
-    {
-     "store": "otakuya",
-     "id": "otakuya:15599202632057",
-     "title": "Caja de Sobres Abyss Eye Japonés",
-     "price": 109.95,
-     "available": true,
-     "url": "https://tcg.otakuya.es/products/caja-de-sobres-abyss-eye-m5",
-     "image": "https://cdn.shopify.com/s/files/1/0965/4019/7241/files/Caja_de_Sobres_Abyss_Eye_M5_otakuya-tcg.webp?v=1781262367"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831759913304",
-     "title": "Pokemon Abyss Eye Booster BOX [JP-M5]",
-     "price": 109.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-abyss-eye-booster-box-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831759913304-d02ccb34731e554b42f503612538337ac23bdfce.webp?v=1782435131"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15314617008451:54364511109443",
-     "title": "Caja 30 Sobres Abyss Eye M5 – Japonés",
-     "price": 69.92,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/abyss-eye-m5?variant=54364511109443",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_de_Sobres_Abyss_Eye_M5_Pokemillon.jpg?v=1782470412"
-    },
-    {
-     "store": "cardverse",
-     "id": "cardverse:10530610348374",
-     "title": "Pokémon - Abyss Eye Booster Box (JP)",
-     "price": 82.9,
-     "available": false,
-     "url": "https://cardverse.it/products/pokemon-abyss-eye-booster-box-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/PKM-BBX-ABY-00002.png?v=1778496086"
-    },
-    {
-     "store": "canarypop",
-     "id": "canarypop:10497953792347",
-     "title": "Booster Box - Abyss Eye M5 JAPONÉS 🇯🇵",
-     "price": 119.95,
-     "available": false,
-     "url": "https://canarypop.com/products/booster-box-abyss-eye-m5-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/AbyssEyeJAP.png?v=1779818808"
     }
    ]
   },
@@ -7902,6 +7824,93 @@
    ]
   },
   {
+   "title": "Sobre Oscuridad Absoluta",
+   "saving": 2.18,
+   "offers": [
+    {
+     "store": "darizard9",
+     "id": "darizard9:15644169273670",
+     "title": "Sobre Oscuridad Absoluta",
+     "price": 4.99,
+     "available": true,
+     "url": "https://darizard9.com/products/sobre-oscuridad-absoluta",
+     "image": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/sobre-Nihil-Zero.webp?v=1783761801"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10935336763729",
+     "title": "Sobre Oscuridad Absoluta | POKÉMON | Español",
+     "price": 5.39,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-oscuridad-absoluta-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Oscuridad_Absoluta_POKEMON_Espa_ol.jpg?v=1785427899"
+    },
+    {
+     "store": "elbazartcg",
+     "id": "elbazartcg:15670497902940",
+     "title": "Sobre Oscuridad Absoluta (ESP)",
+     "price": 5.49,
+     "available": true,
+     "url": "https://elbazartcg.com/products/sobre-oscuridad-absoluta-esp",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/OscuridadAbsolutasobreespanol.png?v=1783792388"
+    },
+    {
+     "store": "ryucards",
+     "id": "ryucards:10734825341267",
+     "title": "Sobre Emblistado de Oscuridad Absoluta",
+     "price": 5.9,
+     "available": true,
+     "url": "https://ryucardstcg.com/products/sobre-emblistado-de-oscuridad-absoluta",
+     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS-2026-07-25T081017.619.png?v=1784959924"
+    },
+    {
+     "store": "bimbacards",
+     "id": "bimbacards:63839",
+     "title": "Oscuridad Absoluta Booster Pack",
+     "price": 5.95,
+     "available": true,
+     "url": "https://bimbacards.com/pokemon/oscuridad-absoluta-booster-pack/",
+     "image": "https://bimbacards.com/wp-content/uploads/2026/11/oscuridad-absoluta-booster-packs.webp"
+    },
+    {
+     "store": "madridnorte",
+     "id": "madridnorte:15339262607746",
+     "title": "Sobre Oscuridad Absoluta Español - Pokémon TCG",
+     "price": 7.08,
+     "available": true,
+     "url": "https://madridnortetcg.com/products/sobre-oscuridad-absoluta-espanol-pokemon-tcg",
+     "image": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/sobre-oscuridad-absoluta-espanol-pokemon-tcg.png?v=1779523188"
+    },
+    {
+     "store": "cartadia",
+     "id": "cartadia:15626249699668",
+     "title": "Sobre Pokémon Oscuridad Absoluta - Español",
+     "price": 4.9,
+     "available": false,
+     "url": "https://cartadia.com/products/sobre-pokemon-oscuridad-absoluta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/1007/1077/7172/files/www-001044850504018-01.avif?v=1784587070"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:pokemon-oscuridad-absoluta-sobre-suelto",
+     "title": "Oscuridad Absoluta Sobre [Español]",
+     "price": 5.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/pokemon-oscuridad-absoluta-sobre-suelto/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/04/Producto_600x600px-22-9-3.webp"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16320080314717",
+     "title": "BOOSTER PACK - OSCURIDAD ABSOLUTA [ES]",
+     "price": 5.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-pack-oscuridad-absoluta-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/pitchpack.webp?v=1784198405"
+    }
+   ]
+  },
+  {
    "title": "Sobre Violet EX - Japonés",
    "saving": 2.04,
    "offers": [
@@ -8159,6 +8168,84 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-pack-evoluciones-en-paldea-arte-aleatorio",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/1_eb21b055-a745-48a5-bdf9-aa4f8cd5c6fa.webp?v=1760527677"
+    }
+   ]
+  },
+  {
+   "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
+   "saving": 220.0,
+   "offers": [
+    {
+     "store": "hikaru",
+     "id": "hikaru:9704948957517:53964564824397",
+     "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
+     "price": 379.9,
+     "available": true,
+     "url": "https://hikarudistribution.com/products/display-pokemon-151-sv2a-japonais?variant=53964564824397",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/display-pokemon-151-sv2A.png?v=1729122336"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:8626302583116",
+     "title": "Display Pokémon 151 SV2a – Japonais",
+     "price": 455.9,
+     "available": true,
+     "url": "https://www.poke-geek.fr/products/display-pokemon-151-sv2a-booster-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/display-pokemon-151-sv2a-japonais-414.webp?v=1774525208"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:8588045222211",
+     "title": "Pokémon 151 sv2a Booster Box",
+     "price": 249.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-151-sv2a-booster-box-japans",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-151-sv2a-booster-box-4304531.webp?v=1755461158"
+    },
+    {
+     "store": "universecards",
+     "id": "universecards:15216850993482",
+     "title": "Display Pokémon Japonais – Pokémon 151 SV2a",
+     "price": 265.0,
+     "available": false,
+     "url": "https://universecards00.com/products/display-pokemon-151-sv2a",
+     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_8.png?v=1764545893"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:11394722922839",
+     "title": "Pokémon - SV2A 151 20er Display - JPN",
+     "price": 379.9,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-sv2a-151-20er-display-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_151_20er_Display_-_JPN_11685b28edf210ec.webp?v=1795018227"
+    },
+    {
+     "store": "masquesobres",
+     "id": "masquesobres:11143359529302",
+     "title": "Booster Box 151 SV2a [JP]",
+     "price": 399.9,
+     "available": false,
+     "url": "https://masquesobres.com/products/booster-box-151-sv2a-jp",
+     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/26.png?v=1784910232"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831758045528",
+     "title": "Pokemon 151 Booster BOX [sv2a-JP]",
+     "price": 459.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-151-booster-box-sv2a-jap",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831758045528-ff2aef62607230f7b762cb7aa9d4297c5101d61a.jpg?v=1782435043"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:8658472665411:53406859460931",
+     "title": "Caja 20 Sobres Pokémon 151 sv2a – Japonés",
+     "price": 469.99,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/caja-pokemon-151?variant=53406859460931",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_151_Pokemon_Sin_Fondo_Pokemillon.png?v=1759863544"
     }
    ]
   },
@@ -8783,84 +8870,6 @@
      "available": false,
      "url": "https://templarsarena.com/products/pokemon-mega-evolution-ascended-heroes-ex-box-mega-feraligatr",
      "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/9149945_1_c4d3a6d7-f4f5-4dea-8772-19d985e572ae.jpg?v=1776789057"
-    }
-   ]
-  },
-  {
-   "title": "Ascended Heroes Mega Box – Mega Meganium",
-   "saving": 50.0,
-   "offers": [
-    {
-     "store": "ryucards",
-     "id": "ryucards:10587951268179:53741431325011",
-     "title": "Ascended Heroes Mega Box – Mega Meganium",
-     "price": 62.9,
-     "available": true,
-     "url": "https://ryucardstcg.com/products/ascended-heroes-mega-box?variant=53741431325011",
-     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLES_HITS_-_2026-05-13T121251.582.png?v=1778667185"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10633187885389",
-     "title": "Pokémon: Mega Evolution - Ascended Heroes EX Box: Mega Meganium",
-     "price": 75.0,
-     "available": true,
-     "url": "https://templarsarena.com/products/pokemon-mega-evolution-ascended-heroes-ex-box-mega-meganium-1",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/9149946_1.jpg?v=1776789158"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15352849105219:54560995148099",
-     "title": "Mega Meganium Box Collection Héroes Ascendentes | Ascended Heroes – Inglés",
-     "price": 99.9,
-     "available": true,
-     "url": "https://www.pokemillon.com/products/mega-meganium-box-collection-heroes-ascendentes-ascended-heroes?variant=54560995148099",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20251219_181135_X.jpg?v=1773573460"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:11966434279688",
-     "title": "Pokémon TCG: Ascended Heroes – Mega Meganium EX Collection Box - Inglés",
-     "price": 49.9,
-     "available": false,
-     "url": "https://kadoplay.com/products/pokemon-tcg-ascended-heroes-mega-meganium-ex-box-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-ascended-heroes-mega-meganium-ex-box-ingles.png?v=1778519194"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15734550102360:57203058278744",
-     "title": "Caja Mega EX Box Ascended Heroes - Ingles – Mega Meganium EX",
-     "price": 49.95,
-     "available": false,
-     "url": "https://cardzone.es/products/caja-mega-ex-box-ascended-heroes-ingles?variant=57203058278744",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/caja-coleccion-mega-meganium-ex-heroes-ascendentes-ascended-heroes-cartas-pokemon-tcg-cardzone_3055809c-c304-45a2-896f-b35305be34c0.png?v=1777454668"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15315410256195:54367019696451",
-     "title": "Pokémon Ascended Heroes ex Box – Mega Meganium",
-     "price": 49.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-ascended-heroes-ex-box?variant=54367019696451",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/Pokemon-ascended-heroes-mega-meganium-ex-box.webp?v=1776589161"
-    },
-    {
-     "store": "pokezilla",
-     "id": "pokezilla:7904010338394:43720453292122",
-     "title": "Pokémon TCG: Mega Evolution—Ascended Heroes ex Box – Inglés / Mega Meganium",
-     "price": 59.95,
-     "available": false,
-     "url": "https://pokezilla.com/products/pokemon-tcg-mega-evolution-ascended-heroes-ex-box?variant=43720453292122",
-     "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/imgi_300_Screenshot_20251219_181140_X_1.jpg?v=1778321823"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831761453400",
-     "title": "Pokemon Ascended Heroes Mega Meganium Ex Collection Box",
-     "price": 69.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-ascended-heroes-mega-meganium-ex-collection-box",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831761453400-c76c7845ff09dcc9a52f456f746219c4e69aad8d.webp?v=1782435225"
     }
    ]
   }
