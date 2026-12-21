@@ -83,6 +83,26 @@
    "score": 93
   },
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.042,
+   "matched": 30,
+   "products": 267,
+   "score": 92
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -119,30 +139,10 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.064,
+   "price_index": 1.067,
    "matched": 319,
    "products": 867,
    "score": 92
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.064,
-   "matched": 33,
-   "products": 267,
-   "score": 90
   },
   {
    "id": "sunnystore",
@@ -159,7 +159,7 @@
    "country": "ES",
    "city": "Burgos",
    "reliability": 88,
-   "price_index": 1.04,
+   "price_index": 1.042,
    "matched": 237,
    "products": 457,
    "score": 89
@@ -199,8 +199,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.052,
-   "matched": 39,
+   "price_index": 1.051,
+   "matched": 40,
    "products": 203,
    "score": 88
   },
@@ -226,27 +226,6 @@
    "score": 88
   },
   {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.017,
-   "matched": 123,
-   "products": 442,
-   "score": 88
-  },
-  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -261,8 +240,8 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.082,
-   "matched": 276,
+   "price_index": 1.083,
+   "matched": 277,
    "products": 773,
    "score": 87
   },
@@ -281,9 +260,30 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.036,
+   "price_index": 1.037,
    "matched": 201,
    "products": 779,
+   "score": 87
+  },
+  {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.026,
+   "matched": 123,
+   "products": 442,
    "score": 87
   },
   {
@@ -342,10 +342,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.082,
-   "matched": 133,
+   "price_index": 1.074,
+   "matched": 134,
    "products": 276,
-   "score": 81
+   "score": 82
   },
   {
    "id": "cartadia",
@@ -389,23 +389,23 @@
    "score": 80
   },
   {
-   "id": "frikidenacimiento",
-   "name": "Friki de Nacimiento",
-   "url": "https://frikidenacimiento.es",
-   "platform": "woo_rss",
+   "id": "elbazartcg",
+   "name": "El Bazar TCG",
+   "url": "https://elbazartcg.com",
+   "platform": "shopify",
    "tier": "especializada",
    "note": "",
    "trustpilot": {
-    "score": 4.9,
-    "reviews": 153,
-    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
+    "score": 4.7,
+    "reviews": 31,
+    "url": "https://es.trustpilot.com/review/elbazartcg.com"
    },
    "country": "ES",
-   "city": "",
-   "reliability": 88,
-   "price_index": 1.137,
-   "matched": 107,
-   "products": 140,
+   "city": "Cádiz",
+   "reliability": 77,
+   "price_index": 1.07,
+   "matched": 40,
+   "products": 83,
    "score": 79
   },
   {
@@ -423,8 +423,8 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.132,
-   "matched": 283,
+   "price_index": 1.139,
+   "matched": 284,
    "products": 1681,
    "score": 78
   },
@@ -443,29 +443,9 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.115,
+   "price_index": 1.116,
    "matched": 396,
    "products": 860,
-   "score": 78
-  },
-  {
-   "id": "elbazartcg",
-   "name": "El Bazar TCG",
-   "url": "https://elbazartcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 31,
-    "url": "https://es.trustpilot.com/review/elbazartcg.com"
-   },
-   "country": "ES",
-   "city": "Cádiz",
-   "reliability": 77,
-   "price_index": 1.082,
-   "matched": 37,
-   "products": 83,
    "score": 78
   },
   {
@@ -486,6 +466,26 @@
    "price_index": 1.003,
    "matched": 32,
    "products": 73,
+   "score": 78
+  },
+  {
+   "id": "frikidenacimiento",
+   "name": "Friki de Nacimiento",
+   "url": "https://frikidenacimiento.es",
+   "platform": "woo_rss",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 153,
+    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 88,
+   "price_index": 1.145,
+   "matched": 120,
+   "products": 164,
    "score": 78
   },
   {
@@ -561,46 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.198,
+   "price_index": 1.2,
    "matched": 123,
    "products": 277,
    "score": 69
-  },
-  {
-   "id": "mazobueno",
-   "name": "Mazo Bueno",
-   "url": "https://mazobueno.es",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "Pocas reseñas en Trustpilot (7), todas buenas.",
-   "trustpilot": {
-    "score": 4.2,
-    "reviews": 7,
-    "url": "https://es.trustpilot.com/review/mazobueno.es"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 67,
-   "price_index": null,
-   "matched": 0,
-   "products": 0,
-   "score": 67
-  },
-  {
-   "id": "noraku",
-   "name": "Noraku",
-   "url": "https://noraku.es",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Catálogo pequeño. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Granada",
-   "reliability": 50,
-   "price_index": 1.049,
-   "matched": 14,
-   "products": 25,
-   "score": 65
   },
   {
    "id": "thepokeshop",
@@ -623,23 +587,35 @@
    "score": 63
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
+   "id": "gamebros",
+   "name": "Game Bros Collection",
+   "url": "https://www.gamebroscollection.com",
+   "platform": "shopify",
    "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
+   "note": "Sin reseñas en Trustpilot.",
+   "trustpilot": {},
    "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.25,
-   "matched": 37,
-   "products": 71,
+   "city": "Madrid",
+   "reliability": 50,
+   "price_index": 1.071,
+   "matched": 8,
+   "products": 32,
+   "score": 63
+  },
+  {
+   "id": "noraku",
+   "name": "Noraku",
+   "url": "https://noraku.es",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Catálogo pequeño. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Granada",
+   "reliability": 50,
+   "price_index": 1.08,
+   "matched": 14,
+   "products": 25,
    "score": 62
   },
   {
@@ -653,8 +629,8 @@
    "country": "ES",
    "city": "",
    "reliability": 50,
-   "price_index": 1.08,
-   "matched": 16,
+   "price_index": 1.079,
+   "matched": 17,
    "products": 25,
    "score": 62
   },
@@ -680,6 +656,26 @@
    "score": 60
   },
   {
+   "id": "bimbacards",
+   "name": "Bimba Cards",
+   "url": "https://bimbacards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "Pocas reseñas en Trustpilot (4), alguna por producto roto y reembolso solo parcial.",
+   "trustpilot": {
+    "score": 3.3,
+    "reviews": 4,
+    "url": "https://es.trustpilot.com/review/bimbacards.com"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 61,
+   "price_index": 1.165,
+   "matched": 95,
+   "products": 176,
+   "score": 60
+  },
+  {
    "id": "godofcards",
    "name": "God of Cards",
    "url": "https://godofcards.com",
@@ -701,24 +697,24 @@
    "score": 59
   },
   {
-   "id": "bimbacards",
-   "name": "Bimba Cards",
-   "url": "https://bimbacards.com",
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
    "platform": "woocommerce",
    "tier": "especializada",
-   "note": "Pocas reseñas en Trustpilot (4), alguna por producto roto y reembolso solo parcial.",
+   "note": "",
    "trustpilot": {
-    "score": 3.3,
-    "reviews": 4,
-    "url": "https://es.trustpilot.com/review/bimbacards.com"
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
    },
    "country": "ES",
-   "city": "",
-   "reliability": 61,
-   "price_index": 1.172,
-   "matched": 94,
-   "products": 176,
-   "score": 59
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.293,
+   "matched": 36,
+   "products": 71,
+   "score": 58
   },
   {
    "id": "canarypop",
@@ -738,6 +734,26 @@
    "price_index": 1.188,
    "matched": 76,
    "products": 280,
+   "score": 58
+  },
+  {
+   "id": "mazobueno",
+   "name": "Mazo Bueno",
+   "url": "https://mazobueno.es",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "Pocas reseñas en Trustpilot (7), todas buenas.",
+   "trustpilot": {
+    "score": 4.2,
+    "reviews": 7,
+    "url": "https://es.trustpilot.com/review/mazobueno.es"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 67,
+   "price_index": 1.22,
+   "matched": 22,
+   "products": 35,
    "score": 58
   },
   {
@@ -777,8 +793,8 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.345,
-   "matched": 197,
+   "price_index": 1.339,
+   "matched": 196,
    "products": 1002,
    "score": 54
   },
@@ -814,9 +830,25 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 200,
+   "price_index": 1.501,
+   "matched": 199,
    "products": 655,
+   "score": 53
+  },
+  {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.174,
+   "matched": 13,
+   "products": 25,
    "score": 53
   },
   {
@@ -836,22 +868,6 @@
    "score": 52
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
-   "products": 25,
-   "score": 50
-  },
-  {
    "id": "madridnorte",
    "name": "Madrid Norte TCG",
    "url": "https://madridnortetcg.com",
@@ -866,26 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.197,
-   "matched": 39,
+   "price_index": 1.221,
+   "matched": 40,
    "products": 66,
-   "score": 50
-  },
-  {
-   "id": "gamebros",
-   "name": "Game Bros Collection",
-   "url": "https://www.gamebroscollection.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 50,
-   "price_index": 1.091,
-   "matched": 7,
-   "products": 32,
-   "score": 50
+   "score": 48
   },
   {
    "id": "templarsarena",
@@ -903,7 +903,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.391,
+   "price_index": 1.458,
    "matched": 185,
    "products": 426,
    "score": 46
@@ -923,7 +923,7 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.358,
+   "price_index": 1.363,
    "matched": 90,
    "products": 344,
    "score": 46
@@ -1016,6 +1016,15 @@
      "available": true,
      "url": "https://cartadia.com/products/etb-caja-de-entrenador-elite-destined-rivals-ingles",
      "image": "https://cdn.shopify.com/s/files/1/1007/1077/7172/files/siguemeeninstagram_1920x1920px_-2025-05-30T104011.418.webp?v=1793031286"
+    },
+    {
+     "store": "mazobueno",
+     "id": "mazobueno:146",
+     "title": "ETB Destined Rivals – Inglés",
+     "price": 138.0,
+     "available": true,
+     "url": "https://mazobueno.es/producto/etb-destined-rivals-ingles/",
+     "image": "https://mazobueno.es/wp-content/uploads/2026/11/ETB-destined-rivals-600x600-1.png.webp"
     },
     {
      "store": "ryucards",
@@ -1663,6 +1672,15 @@
      "image": "https://thepoke.shop/wp-content/uploads/2026/05/CHAOSETB.webp"
     },
     {
+     "store": "mazobueno",
+     "id": "mazobueno:273",
+     "title": "ETB Chaos Rising – Inglés",
+     "price": 84.5,
+     "available": true,
+     "url": "https://mazobueno.es/producto/etb-chaos-rising-ingles/",
+     "image": "https://mazobueno.es/wp-content/uploads/2026/11/etb-chaos-rising-ingles-sin-fondo.png.webp"
+    },
+    {
      "store": "sunnystore",
      "id": "sunnystore:15337329918338",
      "title": "ELITE TRAINER BOX POKEMON TCG CHAOS RISING ETB (INGLÉS)",
@@ -1756,7 +1774,7 @@
   },
   {
    "title": "Elite Trainer Box Oscuridad Absoluta",
-   "saving": 12.96,
+   "saving": 14.91,
    "offers": [
     {
      "store": "darizard9",
@@ -1822,6 +1840,15 @@
      "image": "https://bimbacards.com/wp-content/uploads/2026/07/oscuridad-absoluta-etb.webp"
     },
     {
+     "store": "mazobueno",
+     "id": "mazobueno:156",
+     "title": "ETB Oscuridad Absoluta – Español",
+     "price": 71.9,
+     "available": true,
+     "url": "https://mazobueno.es/producto/etb-caja-de-entrenador-elite-oscuridad-absoluta-espanol/",
+     "image": "https://mazobueno.es/wp-content/uploads/2026/10/ETB-OSCURIDAD-ABSOLUTA-scaled.png.webp"
+    },
+    {
      "store": "cartadia",
      "id": "cartadia:15626258121044",
      "title": "ETB Caja de Entrenador Elite Oscuridad Absoluta - Español",
@@ -1883,6 +1910,270 @@
      "available": false,
      "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-oscuridad-absoluta-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/etb-caja-de-entrenador-elite-oscuridad-absoluta-pitch-black-cartas-pokemon-tcg-cardzone.png?v=1784019795"
+    }
+   ]
+  },
+  {
+   "title": "Caja de 36 Sobres Escarlata y Púrpura – Chispas Fulgurantes – JCC Pokémon (Español)",
+   "saving": 44.95,
+   "offers": [
+    {
+     "store": "gamebros",
+     "id": "gamebros:15752888942923",
+     "title": "Caja de 36 Sobres Escarlata y Púrpura – Chispas Fulgurantes – JCC Pokémon (Español)",
+     "price": 179.99,
+     "available": true,
+     "url": "https://www.gamebroscollection.com/products/caja-de-36-sobres-escarlata-y-purpura-chispas-fulgurantes-jcc-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/1051/7060/0267/files/BB-CHISPAS-Photoroom.jpg?v=1794507961"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10320896262481:54505469968721",
+     "title": "Booster Box Chispas Fulgurantes | POKÉMON | Español – x1 Booster Box",
+     "price": 184.99,
+     "available": true,
+     "url": "https://todohits.com/products/booster-box-chispas-fulgurantes-pokemon-espanol?variant=54505469968721",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Chispas_Fulgurantes_POKEMON_Espa_ol.webp?v=1786002124"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:escarlata-y-purpura-chispas-fulgurantes-booster-box-36-sobres-pokemon-tcg",
+     "title": "Chispas Fulgurantes Booster Box [Español]",
+     "price": 189.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/escarlata-y-purpura-chispas-fulgurantes-booster-box-36-sobres-pokemon-tcg/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2025/02/Producto_600x600px-4-53.webp"
+    },
+    {
+     "store": "otakuya",
+     "id": "otakuya:15316087570809",
+     "title": "Caja 36 Sobres Chispas Fulgurantes",
+     "price": 194.99,
+     "available": true,
+     "url": "https://tcg.otakuya.es/products/sobre-juego-cartas-coleccionables-chispas-fulgurantes-pokemon-espanol-surtido",
+     "image": "https://cdn.shopify.com/s/files/1/0965/4019/7241/files/Caja-36-Sobres-Chispas-Fulgurantes-67132707275129.jpg?v=1771960126"
+    },
+    {
+     "store": "bimbacards",
+     "id": "bimbacards:58355",
+     "title": "Chispas Fulgurantes Booster Box",
+     "price": 209.9,
+     "available": true,
+     "url": "https://bimbacards.com/pokemon/booster-box-chispas-fulgurantes-es/",
+     "image": "https://bimbacards.com/wp-content/uploads/2026/03/chispas-fulgurantes-booster-scaled.webp"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:12016071999752",
+     "title": "Caja Pokémon 36 Sobres Chispas Fulgurantes - Español",
+     "price": 164.95,
+     "available": false,
+     "url": "https://latiendadelascartas.com/products/caja-pokemon-36-sobres-chispas-fulgurantes-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/caja-Pokemon_TCG_booster-box-chispas-fulgurantes.jpg?v=1781209313"
+    },
+    {
+     "store": "gracianocards",
+     "id": "gracianocards:1632",
+     "title": "Caja de 36 Sobres Chispas Fulgurantes| Cartas Pokémon | 2024",
+     "price": 169.9,
+     "available": false,
+     "url": "https://gracianocards.com/producto/caja-de-36-sobres-de-chispas-fulgurantes-espanol/",
+     "image": "https://gracianocards.com/wp-content/uploads/2024/12/BB-CHISPAS.jpg"
+    },
+    {
+     "store": "cartadia",
+     "id": "cartadia:15503532261716",
+     "title": "Caja de 36 Sobres de Chispas Fulgurantes - Español",
+     "price": 179.9,
+     "available": false,
+     "url": "https://cartadia.com/products/caja-de-36-sobres-de-chispas-fulgurantes-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/1007/1077/7172/files/BB-CHISPAS-Photoroom.webp?v=1781256490"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:11995988459784",
+     "title": "Pokémon TCG Chispas Fulgurantes Booster Box – Español",
+     "price": 179.9,
+     "available": false,
+     "url": "https://kadoplay.com/products/pokemon-tcg-chispas-fulgurantes-booster-box-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-chispas-fulgurantes-booster-box-espanol.png?v=1780427515"
+    },
+    {
+     "store": "tigercards",
+     "id": "tigercards:8539238432953",
+     "title": "Booster Box Chispas Fulgurantes Español | Caja sellada 36 sobres TCG",
+     "price": 179.95,
+     "available": false,
+     "url": "https://www.tigercards.es/products/booster-box-chispas-fulgurantes-espanol-caja-sellada-36-sobres-tcg",
+     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/3_dc2e1c04-86a0-48e9-b287-86cbc7f86780.png?v=1780569106"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15275032248706",
+     "title": "CAJA POKEMON SV8 CHISPAS FULGURANTES (36 SOBRES)",
+     "price": 189.9,
+     "available": false,
+     "url": "https://sunnystore.es/products/caja-pokemon-chispas-fulgurantes-sv8-surging-sparks-36-sobres",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/BB-CHISPAS-Photoroom.jpg?v=1771501083"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:15936580649309",
+     "title": "BOOSTER BOX - CHISPAS FULGURANTES [ES]",
+     "price": 189.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-box-chispas-fulgurantes-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/sparks.webp?v=1771587056"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:10083602170200",
+     "title": "Caja de 36 Sobres de Chispas Fulgurantes - Español",
+     "price": 189.95,
+     "available": false,
+     "url": "https://cardzone.es/products/caja-de-36-sobres-de-chispas-fulgurantes-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/siguemeeninstagram_1920x1920px_-2024-09-13T112836.753_e0f9c928-8f50-4a16-be25-ce82e11048b9.png?v=1729505535"
+    },
+    {
+     "store": "thepokeshop",
+     "id": "thepokeshop:1932",
+     "title": "Booster Box Chispas Fulgurantes – Pokémon TCG",
+     "price": 199.0,
+     "available": false,
+     "url": "https://thepoke.shop/comprar/booster-box-chispas-fulgurantes/",
+     "image": "https://thepoke.shop/wp-content/uploads/2026/06/chispas2-1.webp"
+    }
+   ]
+  },
+  {
+   "title": "Dominio Delta Blister 3 sobres [Español]",
+   "saving": 15.0,
+   "offers": [
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:blister-3-sobres-delta-reign-seel-espanol",
+     "title": "Dominio Delta Blister 3 sobres [Español]",
+     "price": 16.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/ofertas-navidad-tcg/blister-3-sobres-delta-reign-seel-espanol/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/08/Producto_600x600px-22-9-2.webp"
+    },
+    {
+     "store": "canarypop",
+     "id": "canarypop:10856508260699",
+     "title": "Blister 3 Sobres - Dominio Delta ESPAÑOL",
+     "price": 16.95,
+     "available": true,
+     "url": "https://canarypop.com/products/blister-3-sobres-dominio-delta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/pokemon-blister-es-bandera-1284.png?v=1793726211"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:11248420454737",
+     "title": "Blister 3 Sobres Dominio Delta | POKÉMON | Español",
+     "price": 18.99,
+     "available": true,
+     "url": "https://todohits.com/products/blister-3-sobres-dominio-delta-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Blister_3_Sobres_Dominio_Delta_POKEMON_Espa_ol.jpg?v=1792070359"
+    },
+    {
+     "store": "reinodecartas",
+     "id": "reinodecartas:5362",
+     "title": "Blíster Dominio Delta en español | 3 sobres Pokémon",
+     "price": 18.99,
+     "available": true,
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/blister-dominio-delta-en-espanol-3-sobres-pokemon/",
+     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/Dominio-Delta-Blister.jpg"
+    },
+    {
+     "store": "jjcollection",
+     "id": "jjcollection:10525333586249",
+     "title": "Pokémon TCG - Dominio Delta - Blíster 3 Sobres (Español)",
+     "price": 18.99,
+     "available": true,
+     "url": "https://www.jjcollection.es/products/pokemon-tcg-blister-3-sobres-dominio-delta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/delta-5-Photoroom.webp?v=1794303105"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15434036773250",
+     "title": "BLISTER POKEMON 3 SOBRES DOMINIO DELTA (ESPAÑOL)",
+     "price": 19.9,
+     "available": true,
+     "url": "https://sunnystore.es/products/blister-pokemon-3-sobres-dominio-delta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/Pokemon-JCC-Dominio-Delta-Blister-3-Sobres_2x_be4793c0-2007-452d-9784-b19964593d1b.jpg?v=1794999206"
+    },
+    {
+     "store": "ryucards",
+     "id": "ryucards:11062871163219",
+     "title": "Blister 3 Sobres Dominio Delta",
+     "price": 19.9,
+     "available": true,
+     "url": "https://ryucardstcg.com/products/blister-3-sobres-dominio-delta",
+     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS_82_6d51acef-c212-47e9-b1ee-741b5a0a3fd6.png?v=1793872617"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:12446523392264",
+     "title": "Pokémon TCG Dominio Delta Seel Blister 3 Sobres - Español",
+     "price": 19.9,
+     "available": true,
+     "url": "https://kadoplay.com/products/pokemon-tcg-dominio-delta-seel-blister-3-sobres-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-dominio-delta-seel-blister-3-sobres-espanol.png?v=1794419856"
+    },
+    {
+     "store": "todosaintseiya",
+     "id": "todosaintseiya:421524",
+     "title": "BLISTER 3 SOBRES POKEMON DOMINIO DELTA - ESPAÑOL",
+     "price": 19.95,
+     "available": true,
+     "url": "https://www.todosaintseiya.com/productos/421524-blister-3-sobres-pokemon-dominio-delta-espanol.html",
+     "image": "https://www.todosaintseiya.com/630234-square_large_default/blister-3-sobres-pokemon-dominio-delta-espanol.jpg"
+    },
+    {
+     "store": "otakuya",
+     "id": "otakuya:16063361286521",
+     "title": "Blister 3 Sobres Dominio Delta Español",
+     "price": 19.95,
+     "available": true,
+     "url": "https://tcg.otakuya.es/products/blister-3-sobres-domio-delta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0965/4019/7241/files/IMG_7374.jpg?v=1797242560"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:12593526309128",
+     "title": "Blister Pokémon 3 Pack Dominio Delta - Español",
+     "price": 19.95,
+     "available": true,
+     "url": "https://latiendadelascartas.com/products/blister-pokemon-3-pack-dominio-delta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pokemon-dominio-delta-blister-3-sobres-seel-espanol.webp?v=1797457712"
+    },
+    {
+     "store": "noraku",
+     "id": "noraku:16231656915269:59597749715269",
+     "title": "Blister 3 sobres Dominio Delta (Delta Reign) – Pokémon TCG – Español",
+     "price": 19.99,
+     "available": true,
+     "url": "https://noraku.es/products/blister-3-sobres-dominio-delta-delta-reign-pokemon-tcg?variant=59597749715269",
+     "image": "https://cdn.shopify.com/s/files/1/1074/6894/7781/files/delta_regin_blister_3_sobres_espanol.png?v=1792523569"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15397657051459:54759187775811",
+     "title": "Blister 3 Sobres Dominio Delta | Delta Reign – Español",
+     "price": 23.9,
+     "available": true,
+     "url": "https://www.pokemillon.com/products/blister-3-sobres-dominio-delta-delta-reign?variant=54759187775811",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/blister-3-sobres-dominio-delta-delta-reign.png?v=1788134384"
+    },
+    {
+     "store": "mazobueno",
+     "id": "mazobueno:255",
+     "title": "Blister 3 sobres Dominio Delta – Español",
+     "price": 31.9,
+     "available": true,
+     "url": "https://mazobueno.es/producto/blister-3-sobres-dominio-delta-espanol/",
+     "image": "https://mazobueno.es/wp-content/uploads/2026/11/blister-sobres-dominio-delta-reign-rayquaza-cartas-pokemon-tcg-cardzone.webp"
     }
    ]
   },
@@ -2019,6 +2310,129 @@
    ]
   },
   {
+   "title": "Pokémon Heat Wave Arena Booster Box",
+   "saving": 110.1,
+   "offers": [
+    {
+     "store": "pokeca",
+     "id": "pokeca:14815101518147",
+     "title": "Pokémon Heat Wave Arena Booster Box",
+     "price": 139.99,
+     "available": true,
+     "url": "https://pokeca.nl/products/pokemon-heat-wave-arena-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-heat-wave-arena-booster-box-9163292.webp?v=1755459824"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10320889348433",
+     "title": "Booster Box Heat Wave Arena | POKÉMON | Japonés",
+     "price": 157.99,
+     "available": true,
+     "url": "https://todohits.com/products/booster-box-heat-wave-arena-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Heat_Wave_Arena_POK_MON_Japon_s.jpg?v=1756573711"
+    },
+    {
+     "store": "tigercards",
+     "id": "tigercards:8662742958265",
+     "title": "Booster Box SV9A Heat Wave Arena Pokémon Japonés | Caja sellada 30 sobres Pokémon TCG",
+     "price": 159.95,
+     "available": true,
+     "url": "https://www.tigercards.es/products/booster-box-sv9a-heat-wave-arena-pokemon-japones-caja-sellada-30-sobres-pokemon-tcg",
+     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/etb-pokemon-chaos-rising-ingles-tiger-cards_23.png?v=1787584837"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:heat-wave-arena-booster-box-japones",
+     "title": "Heat Wave Arena Booster Box [Japonés]",
+     "price": 169.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/heat-wave-arena-booster-box-japones/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-44.webp"
+    },
+    {
+     "store": "pokezilla",
+     "id": "pokezilla:7532834979930:42128656302170",
+     "title": "Scarlet & Violet - Heat Wave Arena Japanese Booster Box – Japonés",
+     "price": 194.95,
+     "available": true,
+     "url": "https://pokezilla.com/products/scarlet-violet-heat-wave-arena-japanese-booster-box?variant=42128656302170",
+     "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/imgi_2_Capturadepantalla2025-03-04003556_530x_f05b548f-1dec-45d8-9b71-90e15f323f91.png?v=1753987739"
+    },
+    {
+     "store": "cardverse",
+     "id": "cardverse:9425322443094",
+     "title": "Pokémon - Heat Wave Arena Booster Box (JP)",
+     "price": 99.9,
+     "available": false,
+     "url": "https://cardverse.it/products/pokemon-heat-wave-arena-booster-box-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/HeatWaveArenaBox.png?v=1741192985"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:15597369327965",
+     "title": "BOOSTER BOX - HEAT WAVE ARENA [JP]",
+     "price": 102.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-box-heat-wave",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/7_7a774fca-22b5-4f22-85c8-0e53accff561.webp?v=1757109275"
+    },
+    {
+     "store": "canarypop",
+     "id": "canarypop:10016644235611",
+     "title": "Booster Box - Heat Wave Arena sv9a JAPONES 🇯🇵",
+     "price": 129.95,
+     "available": false,
+     "url": "https://canarypop.com/products/pre-venta-booster-box-heat-wave-arena-sv9a-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/Heat-Have-arena.webp?v=1753093866"
+    },
+    {
+     "store": "thepokeshop",
+     "id": "thepokeshop:1216",
+     "title": "Pokemon Heat Wave Arena Caja 30 sobres – Japonés",
+     "price": 129.95,
+     "available": false,
+     "url": "https://thepoke.shop/comprar/pokemon-heat-wave-arena/",
+     "image": "https://thepoke.shop/wp-content/uploads/2025/05/pokejp_sv9a_bbox.webp"
+    },
+    {
+     "store": "godofcards",
+     "id": "godofcards:10077515874571",
+     "title": "Pokemon Heat Wave Arena 30er Display Japanisch",
+     "price": 149.95,
+     "available": false,
+     "url": "https://godofcards.com/products/pokemon-heat-wave-arena-display-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/PokemonHeatWaveArenaHotAirArenaDisplayJapanischKomprimiert.jpg?v=1741956518"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831774921048",
+     "title": "Pokemon Heat Wave Arena Booster Box [JP]",
+     "price": 149.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-heat-wave-arena-booster-box-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831774921048-c8509a4a5612f4779323de494852752f59823bb0.jpg?v=1782436085"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:14847238177091:53399900881219",
+     "title": "Caja 30 Sobres Heat Wave Arena – Japonés",
+     "price": 159.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/caja-heat-wind-arena-jp?variant=53399900881219",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_Heat_Wave_Arena_Sin_Fondo_Pokemillon.png?v=1774633825"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10681068126541",
+     "title": "Pokemon TCG: Heat Wave Arena Booster Box - Japanese",
+     "price": 210.0,
+     "available": false,
+     "url": "https://templarsarena.com/products/pokemon-tcg-heat-wave-arena-booster-box-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Heat-Wave-Arena-Booster-Box.png?v=1780050819"
+    }
+   ]
+  },
+  {
    "title": "Pokémon 30th Celebration Elite Trainer Box",
    "saving": 104.9,
    "offers": [
@@ -2142,362 +2556,125 @@
    ]
   },
   {
-   "title": "Caja de 36 Sobres Escarlata y Púrpura – Chispas Fulgurantes – JCC Pokémon (Español)",
-   "saving": 44.95,
+   "title": "ETB Dominio Delta español | Caja de Entrenador Élite",
+   "saving": 28.0,
    "offers": [
     {
-     "store": "gamebros",
-     "id": "gamebros:15752888942923",
-     "title": "Caja de 36 Sobres Escarlata y Púrpura – Chispas Fulgurantes – JCC Pokémon (Español)",
-     "price": 179.99,
+     "store": "reinodecartas",
+     "id": "reinodecartas:5157",
+     "title": "ETB Dominio Delta español | Caja de Entrenador Élite",
+     "price": 64.89,
      "available": true,
-     "url": "https://www.gamebroscollection.com/products/caja-de-36-sobres-escarlata-y-purpura-chispas-fulgurantes-jcc-pokemon-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/1051/7060/0267/files/BB-CHISPAS-Photoroom.jpg?v=1794507961"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320896262481:54505469968721",
-     "title": "Booster Box Chispas Fulgurantes | POKÉMON | Español – x1 Booster Box",
-     "price": 184.99,
-     "available": true,
-     "url": "https://todohits.com/products/booster-box-chispas-fulgurantes-pokemon-espanol?variant=54505469968721",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Chispas_Fulgurantes_POKEMON_Espa_ol.webp?v=1786002124"
-    },
-    {
-     "store": "otakuya",
-     "id": "otakuya:15316087570809",
-     "title": "Caja 36 Sobres Chispas Fulgurantes",
-     "price": 194.99,
-     "available": true,
-     "url": "https://tcg.otakuya.es/products/sobre-juego-cartas-coleccionables-chispas-fulgurantes-pokemon-espanol-surtido",
-     "image": "https://cdn.shopify.com/s/files/1/0965/4019/7241/files/Caja-36-Sobres-Chispas-Fulgurantes-67132707275129.jpg?v=1771960126"
-    },
-    {
-     "store": "bimbacards",
-     "id": "bimbacards:58355",
-     "title": "Chispas Fulgurantes Booster Box",
-     "price": 209.9,
-     "available": true,
-     "url": "https://bimbacards.com/pokemon/booster-box-chispas-fulgurantes-es/",
-     "image": "https://bimbacards.com/wp-content/uploads/2026/03/chispas-fulgurantes-booster-scaled.webp"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:12016071999752",
-     "title": "Caja Pokémon 36 Sobres Chispas Fulgurantes - Español",
-     "price": 164.95,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/caja-pokemon-36-sobres-chispas-fulgurantes-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/caja-Pokemon_TCG_booster-box-chispas-fulgurantes.jpg?v=1781209313"
-    },
-    {
-     "store": "gracianocards",
-     "id": "gracianocards:1632",
-     "title": "Caja de 36 Sobres Chispas Fulgurantes| Cartas Pokémon | 2024",
-     "price": 169.9,
-     "available": false,
-     "url": "https://gracianocards.com/producto/caja-de-36-sobres-de-chispas-fulgurantes-espanol/",
-     "image": "https://gracianocards.com/wp-content/uploads/2024/12/BB-CHISPAS.jpg"
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/etb-dominio-delta-espanol/",
+     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/Dominio-Delta-ETB-Front-Reino-de-Cartas.jpg"
     },
     {
      "store": "cartadia",
-     "id": "cartadia:15503532261716",
-     "title": "Caja de 36 Sobres de Chispas Fulgurantes - Español",
-     "price": 179.9,
-     "available": false,
-     "url": "https://cartadia.com/products/caja-de-36-sobres-de-chispas-fulgurantes-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/1007/1077/7172/files/BB-CHISPAS-Photoroom.webp?v=1781256490"
+     "id": "cartadia:15987190432084",
+     "title": "ETB Caja de Entrenador Elite Dominio Delta - Español",
+     "price": 64.9,
+     "available": true,
+     "url": "https://cartadia.com/products/etb-caja-de-entrenador-elite-dominio-delta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/1007/1077/7172/files/etb-caja-de-entrenador-elite-dominio-delta-reign-rayquaza-cartas-pokemon-tcg-cardzone.webp?v=1794939434"
     },
     {
-     "store": "kadoplay",
-     "id": "kadoplay:11995988459784",
-     "title": "Pokémon TCG Chispas Fulgurantes Booster Box – Español",
-     "price": 179.9,
-     "available": false,
-     "url": "https://kadoplay.com/products/pokemon-tcg-chispas-fulgurantes-booster-box-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-chispas-fulgurantes-booster-box-espanol.png?v=1780427515"
+     "store": "todohits",
+     "id": "todohits:11248396599633",
+     "title": "ETB Dominio Delta | Elite Trainer Box | POKÉMON | Español",
+     "price": 64.99,
+     "available": true,
+     "url": "https://todohits.com/products/etb-dominio-delta-elite-trainer-box-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Dominio_Delta_Elite_Trainer_Box_POKEMON_Espa_ol.png?v=1796117819"
     },
     {
-     "store": "tigercards",
-     "id": "tigercards:8539238432953",
-     "title": "Booster Box Chispas Fulgurantes Español | Caja sellada 36 sobres TCG",
-     "price": 179.95,
-     "available": false,
-     "url": "https://www.tigercards.es/products/booster-box-chispas-fulgurantes-espanol-caja-sellada-36-sobres-tcg",
-     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/3_dc2e1c04-86a0-48e9-b287-86cbc7f86780.png?v=1780569106"
+     "store": "darizard9",
+     "id": "darizard9:15858669093190",
+     "title": "Elite Trainer Box Dominio Delta",
+     "price": 64.99,
+     "available": true,
+     "url": "https://darizard9.com/products/eite-trainr-box-dominio-dlta",
+     "image": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/pokemon-dominio-delta-caja-de-entrenador-elite-sobres-y-accesorios-coleccionables-espanol-comprar.jpg?v=1794832536"
+    },
+    {
+     "store": "elbazartcg",
+     "id": "elbazartcg:15978500292956",
+     "title": "ETB Dominio Delta (ESP)",
+     "price": 66.99,
+     "available": true,
+     "url": "https://elbazartcg.com/products/etb-dominio-delta-esp",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/DominioDeltaETBesp.png?v=1794503032"
+    },
+    {
+     "store": "bimbacards",
+     "id": "bimbacards:62590",
+     "title": "Dominio Delta ETB",
+     "price": 69.9,
+     "available": true,
+     "url": "https://bimbacards.com/pokemon/etb-dominio-delta-pokemon-tcg/",
+     "image": "https://bimbacards.com/wp-content/uploads/2026/10/pokemon-tcg-etb.webp"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:elite-trainer-box-dominio-delta-etb-espanol",
+     "title": "Dominio Delta ETB [Español]",
+     "price": 69.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/elite-trainer-box-dominio-delta-etb-espanol/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/08/Producto_600x600px-4-4.webp"
+    },
+    {
+     "store": "gracianocards",
+     "id": "gracianocards:42208",
+     "title": "ETB Dominio Delta | Cartas Pokémon | 2026",
+     "price": 69.9,
+     "available": true,
+     "url": "https://gracianocards.com/producto/etb-dominio-delta-cartas-pokemon-2026/",
+     "image": "https://gracianocards.com/wp-content/uploads/2026/11/ETB.jpg"
     },
     {
      "store": "sunnystore",
-     "id": "sunnystore:15275032248706",
-     "title": "CAJA POKEMON SV8 CHISPAS FULGURANTES (36 SOBRES)",
-     "price": 189.9,
+     "id": "sunnystore:15433566028162",
+     "title": "ETB POKEMON DOMINIO DELTA ELITE TRAINER BOX (ESPAÑOL)",
+     "price": 69.9,
+     "available": true,
+     "url": "https://sunnystore.es/products/etb-pokemon-dominio-delta-elite-trainer-box-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/1999990258y00.jpg?v=1794934753"
+    },
+    {
+     "store": "mazobueno",
+     "id": "mazobueno:229",
+     "title": "ETB Dominio Delta – Español",
+     "price": 88.0,
+     "available": true,
+     "url": "https://mazobueno.es/producto/etb-dominio-delta-espanol/",
+     "image": "https://mazobueno.es/wp-content/uploads/2026/11/delta-reing-etb.webp"
+    },
+    {
+     "store": "madridnorte",
+     "id": "madridnorte:15438144799106",
+     "title": "Pokémon TCG Dominio Delta - Elite Trainer Box (ETB) Español",
+     "price": 60.0,
      "available": false,
-     "url": "https://sunnystore.es/products/caja-pokemon-chispas-fulgurantes-sv8-surging-sparks-36-sobres",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/BB-CHISPAS-Photoroom.jpg?v=1771501083"
+     "url": "https://madridnortetcg.com/products/pokemon-dominio-delta-elite-trainer-box-etb-es",
+     "image": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/pokemon-tcg-dominio-delta-elite-trainer-box-etb-espanol.png?v=1795539050"
     },
     {
      "store": "unsobremas",
-     "id": "unsobremas:15936580649309",
-     "title": "BOOSTER BOX - CHISPAS FULGURANTES [ES]",
-     "price": 189.95,
+     "id": "unsobremas:16685181501789",
+     "title": "ELITE TRAINER BOX - DOMINIO DELTA [ES]",
+     "price": 65.95,
      "available": false,
-     "url": "https://unsobremas.com/products/booster-box-chispas-fulgurantes-es",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/sparks.webp?v=1771587056"
+     "url": "https://unsobremas.com/products/elite-trainer-box-dominio-delta-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/etbdelta.webp?v=1793891903"
     },
     {
      "store": "cardzone",
-     "id": "cardzone:10083602170200",
-     "title": "Caja de 36 Sobres de Chispas Fulgurantes - Español",
-     "price": 189.95,
+     "id": "cardzone:16214239314264",
+     "title": "ETB Caja de Entrenador Elite Dominio Delta - Español",
+     "price": 69.95,
      "available": false,
-     "url": "https://cardzone.es/products/caja-de-36-sobres-de-chispas-fulgurantes-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/siguemeeninstagram_1920x1920px_-2024-09-13T112836.753_e0f9c928-8f50-4a16-be25-ce82e11048b9.png?v=1729505535"
-    },
-    {
-     "store": "thepokeshop",
-     "id": "thepokeshop:1932",
-     "title": "Booster Box Chispas Fulgurantes – Pokémon TCG",
-     "price": 199.0,
-     "available": false,
-     "url": "https://thepoke.shop/comprar/booster-box-chispas-fulgurantes/",
-     "image": "https://thepoke.shop/wp-content/uploads/2026/06/chispas2-1.webp"
-    }
-   ]
-  },
-  {
-   "title": "Dominio Delta Blister 3 sobres [Español]",
-   "saving": 7.0,
-   "offers": [
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:blister-3-sobres-delta-reign-seel-espanol",
-     "title": "Dominio Delta Blister 3 sobres [Español]",
-     "price": 16.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/ofertas-navidad-tcg/blister-3-sobres-delta-reign-seel-espanol/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/08/Producto_600x600px-22-9-2.webp"
-    },
-    {
-     "store": "canarypop",
-     "id": "canarypop:10856508260699",
-     "title": "Blister 3 Sobres - Dominio Delta ESPAÑOL",
-     "price": 16.95,
-     "available": true,
-     "url": "https://canarypop.com/products/blister-3-sobres-dominio-delta-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/pokemon-blister-es-bandera-1284.png?v=1793726211"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:11248420454737",
-     "title": "Blister 3 Sobres Dominio Delta | POKÉMON | Español",
-     "price": 18.99,
-     "available": true,
-     "url": "https://todohits.com/products/blister-3-sobres-dominio-delta-pokemon-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Blister_3_Sobres_Dominio_Delta_POKEMON_Espa_ol.jpg?v=1792070359"
-    },
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:5362",
-     "title": "Blíster Dominio Delta en español | 3 sobres Pokémon",
-     "price": 18.99,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/blister-dominio-delta-en-espanol-3-sobres-pokemon/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/Dominio-Delta-Blister.jpg"
-    },
-    {
-     "store": "jjcollection",
-     "id": "jjcollection:10525333586249",
-     "title": "Pokémon TCG - Dominio Delta - Blíster 3 Sobres (Español)",
-     "price": 18.99,
-     "available": true,
-     "url": "https://www.jjcollection.es/products/pokemon-tcg-blister-3-sobres-dominio-delta-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/delta-5-Photoroom.webp?v=1794303105"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15434036773250",
-     "title": "BLISTER POKEMON 3 SOBRES DOMINIO DELTA (ESPAÑOL)",
-     "price": 19.9,
-     "available": true,
-     "url": "https://sunnystore.es/products/blister-pokemon-3-sobres-dominio-delta-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/Pokemon-JCC-Dominio-Delta-Blister-3-Sobres_2x_be4793c0-2007-452d-9784-b19964593d1b.jpg?v=1794999206"
-    },
-    {
-     "store": "ryucards",
-     "id": "ryucards:11062871163219",
-     "title": "Blister 3 Sobres Dominio Delta",
-     "price": 19.9,
-     "available": true,
-     "url": "https://ryucardstcg.com/products/blister-3-sobres-dominio-delta",
-     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS_82_6d51acef-c212-47e9-b1ee-741b5a0a3fd6.png?v=1793872617"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:12446523392264",
-     "title": "Pokémon TCG Dominio Delta Seel Blister 3 Sobres - Español",
-     "price": 19.9,
-     "available": true,
-     "url": "https://kadoplay.com/products/pokemon-tcg-dominio-delta-seel-blister-3-sobres-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-dominio-delta-seel-blister-3-sobres-espanol.png?v=1794419856"
-    },
-    {
-     "store": "todosaintseiya",
-     "id": "todosaintseiya:421524",
-     "title": "BLISTER 3 SOBRES POKEMON DOMINIO DELTA - ESPAÑOL",
-     "price": 19.95,
-     "available": true,
-     "url": "https://www.todosaintseiya.com/productos/421524-blister-3-sobres-pokemon-dominio-delta-espanol.html",
-     "image": "https://www.todosaintseiya.com/630234-square_large_default/blister-3-sobres-pokemon-dominio-delta-espanol.jpg"
-    },
-    {
-     "store": "otakuya",
-     "id": "otakuya:16063361286521",
-     "title": "Blister 3 Sobres Dominio Delta Español",
-     "price": 19.95,
-     "available": true,
-     "url": "https://tcg.otakuya.es/products/blister-3-sobres-domio-delta-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0965/4019/7241/files/IMG_7374.jpg?v=1797242560"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:12593526309128",
-     "title": "Blister Pokémon 3 Pack Dominio Delta - Español",
-     "price": 19.95,
-     "available": true,
-     "url": "https://latiendadelascartas.com/products/blister-pokemon-3-pack-dominio-delta-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pokemon-dominio-delta-blister-3-sobres-seel-espanol.webp?v=1797457712"
-    },
-    {
-     "store": "noraku",
-     "id": "noraku:16231656915269:59597749715269",
-     "title": "Blister 3 sobres Dominio Delta (Delta Reign) – Pokémon TCG – Español",
-     "price": 19.99,
-     "available": true,
-     "url": "https://noraku.es/products/blister-3-sobres-dominio-delta-delta-reign-pokemon-tcg?variant=59597749715269",
-     "image": "https://cdn.shopify.com/s/files/1/1074/6894/7781/files/delta_regin_blister_3_sobres_espanol.png?v=1792523569"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15397657051459:54759187775811",
-     "title": "Blister 3 Sobres Dominio Delta | Delta Reign – Español",
-     "price": 23.9,
-     "available": true,
-     "url": "https://www.pokemillon.com/products/blister-3-sobres-dominio-delta-delta-reign?variant=54759187775811",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/blister-3-sobres-dominio-delta-delta-reign.png?v=1788134384"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon Heat Wave Arena Booster Box",
-   "saving": 110.1,
-   "offers": [
-    {
-     "store": "pokeca",
-     "id": "pokeca:14815101518147",
-     "title": "Pokémon Heat Wave Arena Booster Box",
-     "price": 139.99,
-     "available": true,
-     "url": "https://pokeca.nl/products/pokemon-heat-wave-arena-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-heat-wave-arena-booster-box-9163292.webp?v=1755459824"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320889348433",
-     "title": "Booster Box Heat Wave Arena | POKÉMON | Japonés",
-     "price": 157.99,
-     "available": true,
-     "url": "https://todohits.com/products/booster-box-heat-wave-arena-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Heat_Wave_Arena_POK_MON_Japon_s.jpg?v=1756573711"
-    },
-    {
-     "store": "tigercards",
-     "id": "tigercards:8662742958265",
-     "title": "Booster Box SV9A Heat Wave Arena Pokémon Japonés | Caja sellada 30 sobres Pokémon TCG",
-     "price": 159.95,
-     "available": true,
-     "url": "https://www.tigercards.es/products/booster-box-sv9a-heat-wave-arena-pokemon-japones-caja-sellada-30-sobres-pokemon-tcg",
-     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/etb-pokemon-chaos-rising-ingles-tiger-cards_23.png?v=1787584837"
-    },
-    {
-     "store": "pokezilla",
-     "id": "pokezilla:7532834979930:42128656302170",
-     "title": "Scarlet & Violet - Heat Wave Arena Japanese Booster Box – Japonés",
-     "price": 194.95,
-     "available": true,
-     "url": "https://pokezilla.com/products/scarlet-violet-heat-wave-arena-japanese-booster-box?variant=42128656302170",
-     "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/imgi_2_Capturadepantalla2025-03-04003556_530x_f05b548f-1dec-45d8-9b71-90e15f323f91.png?v=1753987739"
-    },
-    {
-     "store": "cardverse",
-     "id": "cardverse:9425322443094",
-     "title": "Pokémon - Heat Wave Arena Booster Box (JP)",
-     "price": 99.9,
-     "available": false,
-     "url": "https://cardverse.it/products/pokemon-heat-wave-arena-booster-box-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/HeatWaveArenaBox.png?v=1741192985"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15597369327965",
-     "title": "BOOSTER BOX - HEAT WAVE ARENA [JP]",
-     "price": 102.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-box-heat-wave",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/7_7a774fca-22b5-4f22-85c8-0e53accff561.webp?v=1757109275"
-    },
-    {
-     "store": "canarypop",
-     "id": "canarypop:10016644235611",
-     "title": "Booster Box - Heat Wave Arena sv9a JAPONES 🇯🇵",
-     "price": 129.95,
-     "available": false,
-     "url": "https://canarypop.com/products/pre-venta-booster-box-heat-wave-arena-sv9a-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/Heat-Have-arena.webp?v=1753093866"
-    },
-    {
-     "store": "thepokeshop",
-     "id": "thepokeshop:1216",
-     "title": "Pokemon Heat Wave Arena Caja 30 sobres – Japonés",
-     "price": 129.95,
-     "available": false,
-     "url": "https://thepoke.shop/comprar/pokemon-heat-wave-arena/",
-     "image": "https://thepoke.shop/wp-content/uploads/2025/05/pokejp_sv9a_bbox.webp"
-    },
-    {
-     "store": "godofcards",
-     "id": "godofcards:10077515874571",
-     "title": "Pokemon Heat Wave Arena 30er Display Japanisch",
-     "price": 149.95,
-     "available": false,
-     "url": "https://godofcards.com/products/pokemon-heat-wave-arena-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/PokemonHeatWaveArenaHotAirArenaDisplayJapanischKomprimiert.jpg?v=1741956518"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831774921048",
-     "title": "Pokemon Heat Wave Arena Booster Box [JP]",
-     "price": 149.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-heat-wave-arena-booster-box-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831774921048-c8509a4a5612f4779323de494852752f59823bb0.jpg?v=1782436085"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:14847238177091:53399900881219",
-     "title": "Caja 30 Sobres Heat Wave Arena – Japonés",
-     "price": 159.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-heat-wind-arena-jp?variant=53399900881219",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_Heat_Wave_Arena_Sin_Fondo_Pokemillon.png?v=1774633825"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10681068126541",
-     "title": "Pokemon TCG: Heat Wave Arena Booster Box - Japanese",
-     "price": 210.0,
-     "available": false,
-     "url": "https://templarsarena.com/products/pokemon-tcg-heat-wave-arena-booster-box-japanese",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Heat-Wave-Arena-Booster-Box.png?v=1780050819"
+     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-dominio-delta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/etb-caja-de-entrenador-elite-dominio-delta-reign-rayquaza-cartas-pokemon-tcg-cardzone.png?v=1793948311"
     }
    ]
   },
@@ -2958,120 +3135,6 @@
    ]
   },
   {
-   "title": "ETB Dominio Delta español | Caja de Entrenador Élite",
-   "saving": 9.95,
-   "offers": [
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:5157",
-     "title": "ETB Dominio Delta español | Caja de Entrenador Élite",
-     "price": 64.89,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/etb-dominio-delta-espanol/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/Dominio-Delta-ETB-Front-Reino-de-Cartas.jpg"
-    },
-    {
-     "store": "cartadia",
-     "id": "cartadia:15987190432084",
-     "title": "ETB Caja de Entrenador Elite Dominio Delta - Español",
-     "price": 64.9,
-     "available": true,
-     "url": "https://cartadia.com/products/etb-caja-de-entrenador-elite-dominio-delta-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/1007/1077/7172/files/etb-caja-de-entrenador-elite-dominio-delta-reign-rayquaza-cartas-pokemon-tcg-cardzone.webp?v=1794939434"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:11248396599633",
-     "title": "ETB Dominio Delta | Elite Trainer Box | POKÉMON | Español",
-     "price": 64.99,
-     "available": true,
-     "url": "https://todohits.com/products/etb-dominio-delta-elite-trainer-box-pokemon-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Dominio_Delta_Elite_Trainer_Box_POKEMON_Espa_ol.png?v=1796117819"
-    },
-    {
-     "store": "darizard9",
-     "id": "darizard9:15858669093190",
-     "title": "Elite Trainer Box Dominio Delta",
-     "price": 64.99,
-     "available": true,
-     "url": "https://darizard9.com/products/eite-trainr-box-dominio-dlta",
-     "image": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/pokemon-dominio-delta-caja-de-entrenador-elite-sobres-y-accesorios-coleccionables-espanol-comprar.jpg?v=1794832536"
-    },
-    {
-     "store": "elbazartcg",
-     "id": "elbazartcg:15978500292956",
-     "title": "ETB Dominio Delta (ESP)",
-     "price": 66.99,
-     "available": true,
-     "url": "https://elbazartcg.com/products/etb-dominio-delta-esp",
-     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/DominioDeltaETBesp.png?v=1794503032"
-    },
-    {
-     "store": "bimbacards",
-     "id": "bimbacards:62590",
-     "title": "Dominio Delta ETB",
-     "price": 69.9,
-     "available": true,
-     "url": "https://bimbacards.com/pokemon/etb-dominio-delta-pokemon-tcg/",
-     "image": "https://bimbacards.com/wp-content/uploads/2026/10/pokemon-tcg-etb.webp"
-    },
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:elite-trainer-box-dominio-delta-etb-espanol",
-     "title": "Dominio Delta ETB [Español]",
-     "price": 69.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/elite-trainer-box-dominio-delta-etb-espanol/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/08/Producto_600x600px-4-4.webp"
-    },
-    {
-     "store": "gracianocards",
-     "id": "gracianocards:42208",
-     "title": "ETB Dominio Delta | Cartas Pokémon | 2026",
-     "price": 69.9,
-     "available": true,
-     "url": "https://gracianocards.com/producto/etb-dominio-delta-cartas-pokemon-2026/",
-     "image": "https://gracianocards.com/wp-content/uploads/2026/11/ETB.jpg"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15433566028162",
-     "title": "ETB POKEMON DOMINIO DELTA ELITE TRAINER BOX (ESPAÑOL)",
-     "price": 69.9,
-     "available": true,
-     "url": "https://sunnystore.es/products/etb-pokemon-dominio-delta-elite-trainer-box-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/1999990258y00.jpg?v=1794934753"
-    },
-    {
-     "store": "madridnorte",
-     "id": "madridnorte:15438144799106",
-     "title": "Pokémon TCG Dominio Delta - Elite Trainer Box (ETB) Español",
-     "price": 60.0,
-     "available": false,
-     "url": "https://madridnortetcg.com/products/pokemon-dominio-delta-elite-trainer-box-etb-es",
-     "image": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/pokemon-tcg-dominio-delta-elite-trainer-box-etb-espanol.png?v=1795539050"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16685181501789",
-     "title": "ELITE TRAINER BOX - DOMINIO DELTA [ES]",
-     "price": 65.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/elite-trainer-box-dominio-delta-es",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/etbdelta.webp?v=1793891903"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:16214239314264",
-     "title": "ETB Caja de Entrenador Elite Dominio Delta - Español",
-     "price": 69.95,
-     "available": false,
-     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-dominio-delta-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/etb-caja-de-entrenador-elite-dominio-delta-reign-rayquaza-cartas-pokemon-tcg-cardzone.png?v=1793948311"
-    }
-   ]
-  },
-  {
    "title": "Pokemon Journey Together Booster Box",
    "saving": 100.09,
    "offers": [
@@ -3488,6 +3551,111 @@
      "available": false,
      "url": "https://www.universetcg.com/products/pokemon-tcg-aura-seeker-m7-booster-box?variant=56377479463253",
      "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/pokemon-tcg-aura-seeker-m7-booster-box-japanese-open.jpg?v=1797411859"
+    }
+   ]
+  },
+  {
+   "title": "Pokemon Ascended Heroes Booster Bundle",
+   "saving": 61.95,
+   "offers": [
+    {
+     "store": "bescards",
+     "id": "bescards:15831760798040",
+     "title": "Pokemon Ascended Heroes Booster Bundle",
+     "price": 99.95,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-ascended-heroes-booster-bundle",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831760798040-3ade1c0e05d72a3827fa875c7aec332b71e54532.webp?v=1782435161"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16188616081757:64662979510621",
+     "title": "BOOSTER BUNDLE - ASCENDED HEROES [EN] – BUNDLE",
+     "price": 74.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-bundle-heroes-ascendentes-en?variant=64662979510621",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/1_c80b500e-28a4-4c7d-9ef5-8771a9d53c46.webp?v=1778005353"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15333909463426",
+     "title": "BOOSTER BUNDLE POKEMON MEGA ASCENDED HEROES (INGLÉS)",
+     "price": 79.9,
+     "available": false,
+     "url": "https://sunnystore.es/products/booster-bundle-pokemon-mega-ascended-heroes-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/406_298bfc6f-c913-4255-b8ef-d3a5eb218e5b.jpg?v=1778665812"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:10758442385672",
+     "title": "Booster Bundle Pokémon Ascended Heroes - Inglés",
+     "price": 79.9,
+     "available": false,
+     "url": "https://latiendadelascartas.com/products/booster-bundle-pokemon-ascended-heroes-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pokemon-booster-bundle-ascended-heroes-ingles.jpg?v=1771288445"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10773495316817",
+     "title": "Booster Bundle Ascended Heroes | POKÉMON | Inglés",
+     "price": 79.99,
+     "available": false,
+     "url": "https://todohits.com/products/booster-bundle-heroes-ascendentes-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Bundle_Ascended_Heroes_POKeMON_Ingles.webp?v=1777324280"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:15734529982808",
+     "title": "Booster Bundle Ascended Heroes - Ingles",
+     "price": 84.95,
+     "available": false,
+     "url": "https://cardzone.es/products/booster-bundle-ascended-heroes-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-bundle-heroes-ascendentes-ascended-heroes-ingles-cartas-pokemon-tcg-cardzone.png?v=1777454130"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:15315395871043",
+     "title": "Pokémon Ascended Heroes Booster Bundle",
+     "price": 84.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-ascended-heroes-booster-bundle",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/Ascended_Heroes_Booster_Bundle_600x600_ba6955d1-20e7-4efd-86ab-33de6364507c.webp?v=1776588630"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:heroes-ascendentes-booster-bundle-ingles",
+     "title": "Ascended Heroes Booster Bundle [Inglés]",
+     "price": 89.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/ofertas-navidad-tcg/heroes-ascendentes-booster-bundle-ingles/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/04/Producto_600x600px-22-9.webp"
+    },
+    {
+     "store": "beamcardshop",
+     "id": "beamcardshop:16007102464345",
+     "title": "Pokémon Ascended Heroes - Booster Bundle",
+     "price": 89.95,
+     "available": false,
+     "url": "https://beamcardshop.com/products/ascended-heroes-booster-bundle",
+     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/PokemonTCG-AscendedHeroesBoosterBundle_ed84096a-c4a3-4e42-839b-5c77f7f0d4d7-Photoroom.png?v=1776858088"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10499640623437",
+     "title": "Pokémon Ascended Heroes Booster Bundle - English",
+     "price": 90.0,
+     "available": false,
+     "url": "https://templarsarena.com/products/pokemon-ascended-heroes-booster-bundle-en",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/pc10311101_5e3888cf-d4c4-49fb-9521-3d97149fe8a6.jpg?v=1768823746"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15190837788995:53909141848387",
+     "title": "Booster Bundle Ascended Heroes | Héroes Ascendentes – Inglés",
+     "price": 136.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/booster-bundle-ascended-heroes?variant=53909141848387",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Sobres___Bundle_Ascended_Heroes_Ingles_Pokemillon.png?v=1779282138"
     }
    ]
   },
@@ -4437,6 +4605,111 @@
    ]
   },
   {
+   "title": "Sobre Dominio Delta | POKÉMON | Español",
+   "saving": 1.06,
+   "offers": [
+    {
+     "store": "todohits",
+     "id": "todohits:11248464298321",
+     "title": "Sobre Dominio Delta | POKÉMON | Español",
+     "price": 5.39,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-dominio-delta-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Blister_Dominio_Delta_POKEMON_Espa_ol.png?v=1795083403"
+    },
+    {
+     "store": "elbazartcg",
+     "id": "elbazartcg:16098285093212",
+     "title": "Sobre Dominio Delta (ESP)",
+     "price": 5.49,
+     "available": true,
+     "url": "https://elbazartcg.com/products/sobre-dominio-delta-esp",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/delta_sobre.png?v=1797618168"
+    },
+    {
+     "store": "reinodecartas",
+     "id": "reinodecartas:5377",
+     "title": "Sobre Dominio Delta en español | Pokémon Sleeved",
+     "price": 5.49,
+     "available": true,
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/sobre-dominio-delta-en-espanol-pokemon-sleeved/",
+     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/195849_A.JPG.jpg"
+    },
+    {
+     "store": "bimbacards",
+     "id": "bimbacards:63825",
+     "title": "Dominio Delta Booster Pack",
+     "price": 5.5,
+     "available": true,
+     "url": "https://bimbacards.com/pokemon/dominio-delta-booster-pack/",
+     "image": "https://bimbacards.com/wp-content/uploads/2026/11/dominio-delta-booster-packs.webp"
+    },
+    {
+     "store": "jjcollection",
+     "id": "jjcollection:10550817685833",
+     "title": "Pokémon TCG - Sobre emblistado Dominio Delta (Español)",
+     "price": 5.5,
+     "available": true,
+     "url": "https://www.jjcollection.es/products/pokemon-tcg-sobre-emblistado-dominio-delta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/41233123-Photoroom.webp?v=1795278993"
+    },
+    {
+     "store": "tigercards",
+     "id": "tigercards:15674327367865",
+     "title": "Sobre Dominio Delta Pokémon Español | 10 cartas TCG Coleccionables",
+     "price": 5.79,
+     "available": true,
+     "url": "https://www.tigercards.es/products/sobre-dominio-delta-pokemon-espanol-10-cartas-tcg-coleccionables",
+     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/sobre-dominio-delta-espanol-pokemon-tcg-tiger-cards.png?v=1796387320"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:dominio-delta-sobre-emblistado-espanol",
+     "title": "Dominio Delta Sobre Emblistado [Español]",
+     "price": 5.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/dominio-delta-sobre-emblistado-espanol/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-28-1.webp"
+    },
+    {
+     "store": "mazobueno",
+     "id": "mazobueno:253",
+     "title": "Sobre Dominio Delta – Español",
+     "price": 5.99,
+     "available": true,
+     "url": "https://mazobueno.es/producto/sobre-dominio-delta-espanol/",
+     "image": "https://mazobueno.es/wp-content/uploads/2026/11/288380ff-a4f4-40d6-b213-eae413758c57.png.webp"
+    },
+    {
+     "store": "madridnorte",
+     "id": "madridnorte:15438148764034",
+     "title": "Pokémon TCG Dominio Delta - Sobre Emblistado (ES)",
+     "price": 6.45,
+     "available": true,
+     "url": "https://madridnortetcg.com/products/pokemon-dominio-delta-sobre-emblistado-es",
+     "image": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/pokemon-tcg-dominio-delta-sobre-emblistado-sleeved-booster-espanol.png?v=1795539315"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15397658853699:54759192854851",
+     "title": "Sobre Dominio Delta | Delta Reign – Español",
+     "price": 5.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobres-dominio-delta-delta-reign?variant=54759192854851",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/caja-36-sobres-dominio-delta-delta-reign-2.webp?v=1788134377"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16690881429853",
+     "title": "BOOSTER PACK - DOMINIO DELTA [ES]",
+     "price": 5.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-pack-dominio-delta-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/deltareigpack.webp?v=1794265737"
+    }
+   ]
+  },
+  {
    "title": "Pokemon Surging Sparks Booster Box",
    "saving": 160.09,
    "offers": [
@@ -4725,6 +4998,102 @@
    ]
   },
   {
+   "title": "Mega Dream ex Booster Box [Japonés]",
+   "saving": 67.95,
+   "offers": [
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:mega-dream-ex-japones",
+     "title": "Mega Dream ex Booster Box [Japonés]",
+     "price": 99.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/expansiones/megaevolucion/ascended-heroes-pokemon-tcg/mega-dream-ex-japones/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2025/11/Producto_600x600px-11.webp"
+    },
+    {
+     "store": "ryucards",
+     "id": "ryucards:10310951502163",
+     "title": "MEGA Dream ex Booster Box Japonés",
+     "price": 104.9,
+     "available": true,
+     "url": "https://ryucardstcg.com/products/mega-dream-ex-booster-box-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/MEGA_Dream_ex_Booster_Box_Japon_s.png?v=1765721961"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10449452990797",
+     "title": "Mega Dream EX Booster Box JP",
+     "price": 109.9,
+     "available": true,
+     "url": "https://templarsarena.com/products/mega-dream-ex-booster-box-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/mega-dream-ex-booster-box-jp-8975626.webp?v=1766314055"
+    },
+    {
+     "store": "masquesobres",
+     "id": "masquesobres:11143360545110",
+     "title": "Booster Box MEGA Dream ex M2a [JP]",
+     "price": 119.9,
+     "available": true,
+     "url": "https://masquesobres.com/products/booster-box-mega-dream-ex-m2a-jp",
+     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/40.png?v=1784906225"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10469375541585",
+     "title": "Booster Box Mega Dream EX | POKÉMON | Japonés",
+     "price": 119.99,
+     "available": true,
+     "url": "https://todohits.com/products/booster-box-mega-dream-ex-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Nueva_Booster_Box_Mega_Dream_EX_POK_MON_Japon_s.jpg?v=1766237703"
+    },
+    {
+     "store": "pokezilla",
+     "id": "pokezilla:7807282217050",
+     "title": "Mega Evolutions - Mega Dream Ex Japanese Booster Box",
+     "price": 139.95,
+     "available": true,
+     "url": "https://pokezilla.com/products/mega-evolutions-mega-dream-ex-japanese-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/megadream-jap.webp?v=1772724560"
+    },
+    {
+     "store": "pikamon",
+     "id": "pikamon:9978484556105:53664908673353",
+     "title": "Pokémon TCG: Mega Dream Ex - Booster Box - Japanese – Sealed",
+     "price": 72.0,
+     "available": false,
+     "url": "https://pikamon.eu/products/pokemon-tcg-mega-dream-ex-booster-box-japanese?variant=53664908673353",
+     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/MegaDreamExJapaneseBoosterBoxPikamon.png?v=1765914947"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:15810907570525",
+     "title": "BOOSTER BOX - MEGA DREAM EX [JP]",
+     "price": 82.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-box-mega-dream-ex-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/6_2551a6da-3c18-48c0-b7ef-9741e7544f52.webp?v=1765528256"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15176040939843:53858637283651",
+     "title": "Caja 10 Sobres Mega Dream ex M2A – Japonés",
+     "price": 94.95,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/mega-dream-ex?variant=53858637283651",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Mega-Dream-Sin-Fondo-Pokemillon.png?v=1765101998"
+    },
+    {
+     "store": "mazobueno",
+     "id": "mazobueno:64",
+     "title": "Booster Box Mega Dream ex M2a – Japonés",
+     "price": 120.49,
+     "available": false,
+     "url": "https://mazobueno.es/producto/booster-box-mega-dream-ex-m2a-japones/",
+     "image": "https://mazobueno.es/wp-content/uploads/2026/10/MegaDreamex_M2a.webp"
+    }
+   ]
+  },
+  {
    "title": "Pokemon Shrouded Fable Elite Trainer Box",
    "saving": 52.36,
    "offers": [
@@ -5009,6 +5378,102 @@
      "available": false,
      "url": "https://kadoplay.com/products/pokemon-tcg-caja-de-entrenador-elite-etb-fuegos-fantasmales-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-mega-evolucion-fuegos-fantasmales-caja-entrenador-elite-etb-espanol.png?v=1768859881"
+    }
+   ]
+  },
+  {
+   "title": "ETB Corona Astral | Cartas Pokémon | 2024",
+   "saving": 24.95,
+   "offers": [
+    {
+     "store": "gracianocards",
+     "id": "gracianocards:1699",
+     "title": "ETB Corona Astral | Cartas Pokémon | 2024",
+     "price": 64.9,
+     "available": true,
+     "url": "https://gracianocards.com/producto/etb-stellar-crown-cartas-pokemon-2024/",
+     "image": "https://gracianocards.com/wp-content/uploads/2025/06/ETB-STELLAR-ESP.jpg"
+    },
+    {
+     "store": "elbazartcg",
+     "id": "elbazartcg:15954945474908",
+     "title": "ETB Corona Astral (ESP)",
+     "price": 67.99,
+     "available": true,
+     "url": "https://elbazartcg.com/products/etb-corona-astral-esp",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/etbcorona.png?v=1793818123"
+    },
+    {
+     "store": "bimbacards",
+     "id": "bimbacards:63301",
+     "title": "Corona Astral ETB Español",
+     "price": 74.9,
+     "available": true,
+     "url": "https://bimbacards.com/pokemon/corona-astral-etb/",
+     "image": "https://bimbacards.com/wp-content/uploads/2026/10/pokemon-tcg-etb-1.webp"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:9641000698120",
+     "title": "ETB Caja De Entrenador Elite Corona Astral - Español",
+     "price": 49.95,
+     "available": false,
+     "url": "https://latiendadelascartas.com/products/etb-caja-de-entrenador-elite-corona-astral-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon_TCG_Scarlet_Violet_Stellar_Crown_Elite_Trainer_Box_ES.jpg?v=1738119023"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:15487808045405",
+     "title": "ELITE TRAINER BOX - CORONA ASTRAL [ES]",
+     "price": 54.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/elite-trainer-box-corona-astral",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/STELLAR.webp?v=1752060512"
+    },
+    {
+     "store": "canarypop",
+     "id": "canarypop:9519723839835",
+     "title": "Estuche Entrenador Elite Corona Astral Escarlata & Purpura Pokemon ESPAÑOL",
+     "price": 59.95,
+     "available": false,
+     "url": "https://canarypop.com/products/estuche-entrenador-elite-corona-astral-escarlata-purpura-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/img_352473_a2c9181a1688d7ce5981a1f650b3df82_1.jpg?v=1728297156"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:10010911146328",
+     "title": "ETB Caja de Entrenador Elite Corona Astral - Español",
+     "price": 64.95,
+     "available": false,
+     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-corona-astral-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/siguemeeninstagram_1920x1920px_-2024-09-16T130417.816.png?v=1726484668"
+    },
+    {
+     "store": "madridnorte",
+     "id": "madridnorte:15305572024706",
+     "title": "Elite Trainer Box Corona Astral ES – Pokémon TCG",
+     "price": 66.49,
+     "available": false,
+     "url": "https://madridnortetcg.com/products/elite-trainer-box-corona-astral-es-pokemon-tcg",
+     "image": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/elite-trainer-box-corona-astral-es-pokemon-tcg.png?v=1775041629"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10320897671505",
+     "title": "ETB Corona Astral | Elite Trainer Box | POKÉMON | Español",
+     "price": 71.99,
+     "available": false,
+     "url": "https://todohits.com/products/reserva-etb-corona-astral-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/pokemon-sv7-elite-trainer-box-eng.png?v=1756573950"
+    },
+    {
+     "store": "mazobueno",
+     "id": "mazobueno:72",
+     "title": "ETB Corona Astral – Español",
+     "price": 74.9,
+     "available": false,
+     "url": "https://mazobueno.es/producto/etb-corona-astral-espanol/",
+     "image": "https://mazobueno.es/wp-content/uploads/2026/10/b3932246-54fa-4299-b67a-461e19a83aaf.png.webp"
     }
    ]
   },
@@ -5397,6 +5862,102 @@
    ]
   },
   {
+   "title": "Sobre de Equilibrio Perfecto",
+   "saving": 1.59,
+   "offers": [
+    {
+     "store": "ryucards",
+     "id": "ryucards:10665963684179",
+     "title": "Sobre de Equilibrio Perfecto",
+     "price": 4.4,
+     "available": true,
+     "url": "https://ryucardstcg.com/products/sobre-de-equilibrio-perfecto",
+     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS-2026-06-26T120644.549.png?v=1782468733"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10705322377553",
+     "title": "Sobre Equilibrio Perfecto | POKÉMON | Español",
+     "price": 4.89,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-equilibrio-perfecto-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Equilibrio_Perfecto_POKEMON_Espa_ol.webp?v=1775898525"
+    },
+    {
+     "store": "darizard9",
+     "id": "darizard9:15504174154054",
+     "title": "Sobre Equilibrio Perfecto",
+     "price": 4.99,
+     "available": true,
+     "url": "https://darizard9.com/products/sobre-equilibrio-perfecto",
+     "image": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/EQUILIBRIO-SOBRE_7db28aa0-e97b-4b2a-abb8-5be1107a2274.jpg?v=1775555270"
+    },
+    {
+     "store": "elbazartcg",
+     "id": "elbazartcg:15538710315356",
+     "title": "Sobre Equilibrio Perfecto (ESP)",
+     "price": 4.99,
+     "available": true,
+     "url": "https://elbazartcg.com/products/sobre-equilibrio-perfecto-esp",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/sobreespa.png?v=1776190366"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15318807445890",
+     "title": "SOBRE POKEMON EQUILIBRIO PERFECTO (ESPAÑOL)",
+     "price": 5.5,
+     "available": true,
+     "url": "https://sunnystore.es/products/sobre-pokemon-equilibrio-perfecto-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/Pokemon_TCG_Mega_Evolution__Perfect_Order_Booster_Wrap_Mega_Clefable_ES_1024x1024_2x_cb152924-f799-4981-bad5-5a766174ecd1.jpg?v=1776268691"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:12002338341128",
+     "title": "Sobre Pokémon Equilibrio Perfecto - Español",
+     "price": 5.5,
+     "available": true,
+     "url": "https://latiendadelascartas.com/products/sobre-pokemon-equilibrio-perfecto-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon_TCG_Mega_Evolution__Equilibrio_Perfecto_Mega_Zygarde_ES.jpg?v=1780681821"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:equilibrio-perfecto-sobre-espanol",
+     "title": "Equilibrio Perfecto Sobre [Español]",
+     "price": 5.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/equilibrio-perfecto-sobre-espanol/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/12/Producto_600x600px-2026-12-07T124107.969.webp"
+    },
+    {
+     "store": "bimbacards",
+     "id": "bimbacards:63874",
+     "title": "Equilibrio Perfecto Booster Pack",
+     "price": 5.95,
+     "available": true,
+     "url": "https://bimbacards.com/pokemon/equilibrio-perfecto-booster-pack/",
+     "image": "https://bimbacards.com/wp-content/uploads/2026/11/equilibro-perfecto-booster-packs.webp"
+    },
+    {
+     "store": "mazobueno",
+     "id": "mazobueno:283",
+     "title": "Sobre Equilibrio Perfecto – Español",
+     "price": 5.99,
+     "available": true,
+     "url": "https://mazobueno.es/producto/sobre-equilibrio-perfecto-espanol/",
+     "image": "https://mazobueno.es/wp-content/uploads/2026/11/5ac65bb3-9ee0-4504-9802-5b92e359440a.png.webp"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16265512452445",
+     "title": "BOOSTER PACK - EQUILIBRIO PERFECTO [ES]",
+     "price": 5.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-pack-perfect-order-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/BPPO.webp?v=1779086821"
+    }
+   ]
+  },
+  {
    "title": "Sobre Rivales Predestinados (ESP)",
    "saving": 1.37,
    "offers": [
@@ -5489,102 +6050,6 @@
      "available": false,
      "url": "https://kadoplay.com/products/pokemon-tcg-rivales-predestinados-sleeved-booster-pack-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-rivales-predestinados-sleeved-booster-pack-espanol.png?v=1768865261"
-    }
-   ]
-  },
-  {
-   "title": "Sobre Dominio Delta | POKÉMON | Español",
-   "saving": 1.06,
-   "offers": [
-    {
-     "store": "todohits",
-     "id": "todohits:11248464298321",
-     "title": "Sobre Dominio Delta | POKÉMON | Español",
-     "price": 5.39,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-dominio-delta-pokemon-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Blister_Dominio_Delta_POKEMON_Espa_ol.png?v=1795083403"
-    },
-    {
-     "store": "elbazartcg",
-     "id": "elbazartcg:16098285093212",
-     "title": "Sobre Dominio Delta (ESP)",
-     "price": 5.49,
-     "available": true,
-     "url": "https://elbazartcg.com/products/sobre-dominio-delta-esp",
-     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/delta_sobre.png?v=1797618168"
-    },
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:5377",
-     "title": "Sobre Dominio Delta en español | Pokémon Sleeved",
-     "price": 5.49,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/sobre-dominio-delta-en-espanol-pokemon-sleeved/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/195849_A.JPG.jpg"
-    },
-    {
-     "store": "bimbacards",
-     "id": "bimbacards:63825",
-     "title": "Dominio Delta Booster Pack",
-     "price": 5.5,
-     "available": true,
-     "url": "https://bimbacards.com/pokemon/dominio-delta-booster-pack/",
-     "image": "https://bimbacards.com/wp-content/uploads/2026/11/dominio-delta-booster-packs.webp"
-    },
-    {
-     "store": "jjcollection",
-     "id": "jjcollection:10550817685833",
-     "title": "Pokémon TCG - Sobre emblistado Dominio Delta (Español)",
-     "price": 5.5,
-     "available": true,
-     "url": "https://www.jjcollection.es/products/pokemon-tcg-sobre-emblistado-dominio-delta-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/41233123-Photoroom.webp?v=1795278993"
-    },
-    {
-     "store": "tigercards",
-     "id": "tigercards:15674327367865",
-     "title": "Sobre Dominio Delta Pokémon Español | 10 cartas TCG Coleccionables",
-     "price": 5.79,
-     "available": true,
-     "url": "https://www.tigercards.es/products/sobre-dominio-delta-pokemon-espanol-10-cartas-tcg-coleccionables",
-     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/sobre-dominio-delta-espanol-pokemon-tcg-tiger-cards.png?v=1796387320"
-    },
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:dominio-delta-sobre-emblistado-espanol",
-     "title": "Dominio Delta Sobre Emblistado [Español]",
-     "price": 5.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/dominio-delta-sobre-emblistado-espanol/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-28-1.webp"
-    },
-    {
-     "store": "madridnorte",
-     "id": "madridnorte:15438148764034",
-     "title": "Pokémon TCG Dominio Delta - Sobre Emblistado (ES)",
-     "price": 6.45,
-     "available": true,
-     "url": "https://madridnortetcg.com/products/pokemon-dominio-delta-sobre-emblistado-es",
-     "image": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/pokemon-tcg-dominio-delta-sobre-emblistado-sleeved-booster-espanol.png?v=1795539315"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15397658853699:54759192854851",
-     "title": "Sobre Dominio Delta | Delta Reign – Español",
-     "price": 5.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobres-dominio-delta-delta-reign?variant=54759192854851",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/caja-36-sobres-dominio-delta-delta-reign-2.webp?v=1788134377"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16690881429853",
-     "title": "BOOSTER PACK - DOMINIO DELTA [ES]",
-     "price": 5.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-pack-dominio-delta-es",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/deltareigpack.webp?v=1794265737"
     }
    ]
   },
@@ -6020,93 +6485,6 @@
      "available": false,
      "url": "https://kadoplay.com/products/pokemon-tcg-caja-de-entrenador-elite-etb-heroes-ascendentes-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-caja-de-entrenador-elite-etb-heroes-ascendentes-espanol.png?v=1773082175"
-    }
-   ]
-  },
-  {
-   "title": "Mega Dream ex Booster Box [Japonés]",
-   "saving": 67.95,
-   "offers": [
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:mega-dream-ex-japones",
-     "title": "Mega Dream ex Booster Box [Japonés]",
-     "price": 99.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/expansiones/megaevolucion/ascended-heroes-pokemon-tcg/mega-dream-ex-japones/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2025/11/Producto_600x600px-11.webp"
-    },
-    {
-     "store": "ryucards",
-     "id": "ryucards:10310951502163",
-     "title": "MEGA Dream ex Booster Box Japonés",
-     "price": 104.9,
-     "available": true,
-     "url": "https://ryucardstcg.com/products/mega-dream-ex-booster-box-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/MEGA_Dream_ex_Booster_Box_Japon_s.png?v=1765721961"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10449452990797",
-     "title": "Mega Dream EX Booster Box JP",
-     "price": 109.9,
-     "available": true,
-     "url": "https://templarsarena.com/products/mega-dream-ex-booster-box-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/mega-dream-ex-booster-box-jp-8975626.webp?v=1766314055"
-    },
-    {
-     "store": "masquesobres",
-     "id": "masquesobres:11143360545110",
-     "title": "Booster Box MEGA Dream ex M2a [JP]",
-     "price": 119.9,
-     "available": true,
-     "url": "https://masquesobres.com/products/booster-box-mega-dream-ex-m2a-jp",
-     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/40.png?v=1784906225"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10469375541585",
-     "title": "Booster Box Mega Dream EX | POKÉMON | Japonés",
-     "price": 119.99,
-     "available": true,
-     "url": "https://todohits.com/products/booster-box-mega-dream-ex-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Nueva_Booster_Box_Mega_Dream_EX_POK_MON_Japon_s.jpg?v=1766237703"
-    },
-    {
-     "store": "pokezilla",
-     "id": "pokezilla:7807282217050",
-     "title": "Mega Evolutions - Mega Dream Ex Japanese Booster Box",
-     "price": 139.95,
-     "available": true,
-     "url": "https://pokezilla.com/products/mega-evolutions-mega-dream-ex-japanese-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/megadream-jap.webp?v=1772724560"
-    },
-    {
-     "store": "pikamon",
-     "id": "pikamon:9978484556105:53664908673353",
-     "title": "Pokémon TCG: Mega Dream Ex - Booster Box - Japanese – Sealed",
-     "price": 72.0,
-     "available": false,
-     "url": "https://pikamon.eu/products/pokemon-tcg-mega-dream-ex-booster-box-japanese?variant=53664908673353",
-     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/MegaDreamExJapaneseBoosterBoxPikamon.png?v=1765914947"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15810907570525",
-     "title": "BOOSTER BOX - MEGA DREAM EX [JP]",
-     "price": 82.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-box-mega-dream-ex-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/6_2551a6da-3c18-48c0-b7ef-9741e7544f52.webp?v=1765528256"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15176040939843:53858637283651",
-     "title": "Caja 10 Sobres Mega Dream ex M2A – Japonés",
-     "price": 94.95,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/mega-dream-ex?variant=53858637283651",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Mega-Dream-Sin-Fondo-Pokemillon.png?v=1765101998"
     }
    ]
   },
@@ -6890,93 +7268,6 @@
      "available": false,
      "url": "https://www.pokemillon.com/products/armarouge-ex?variant=53420367708483",
      "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Armarougeex.png?v=1754155145"
-    }
-   ]
-  },
-  {
-   "title": "ETB Corona Astral | Cartas Pokémon | 2024",
-   "saving": 24.95,
-   "offers": [
-    {
-     "store": "gracianocards",
-     "id": "gracianocards:1699",
-     "title": "ETB Corona Astral | Cartas Pokémon | 2024",
-     "price": 64.9,
-     "available": true,
-     "url": "https://gracianocards.com/producto/etb-stellar-crown-cartas-pokemon-2024/",
-     "image": "https://gracianocards.com/wp-content/uploads/2025/06/ETB-STELLAR-ESP.jpg"
-    },
-    {
-     "store": "elbazartcg",
-     "id": "elbazartcg:15954945474908",
-     "title": "ETB Corona Astral (ESP)",
-     "price": 67.99,
-     "available": true,
-     "url": "https://elbazartcg.com/products/etb-corona-astral-esp",
-     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/etbcorona.png?v=1793818123"
-    },
-    {
-     "store": "bimbacards",
-     "id": "bimbacards:63301",
-     "title": "Corona Astral ETB Español",
-     "price": 74.9,
-     "available": true,
-     "url": "https://bimbacards.com/pokemon/corona-astral-etb/",
-     "image": "https://bimbacards.com/wp-content/uploads/2026/10/pokemon-tcg-etb-1.webp"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:9641000698120",
-     "title": "ETB Caja De Entrenador Elite Corona Astral - Español",
-     "price": 49.95,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/etb-caja-de-entrenador-elite-corona-astral-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon_TCG_Scarlet_Violet_Stellar_Crown_Elite_Trainer_Box_ES.jpg?v=1738119023"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15487808045405",
-     "title": "ELITE TRAINER BOX - CORONA ASTRAL [ES]",
-     "price": 54.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/elite-trainer-box-corona-astral",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/STELLAR.webp?v=1752060512"
-    },
-    {
-     "store": "canarypop",
-     "id": "canarypop:9519723839835",
-     "title": "Estuche Entrenador Elite Corona Astral Escarlata & Purpura Pokemon ESPAÑOL",
-     "price": 59.95,
-     "available": false,
-     "url": "https://canarypop.com/products/estuche-entrenador-elite-corona-astral-escarlata-purpura-pokemon-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/img_352473_a2c9181a1688d7ce5981a1f650b3df82_1.jpg?v=1728297156"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:10010911146328",
-     "title": "ETB Caja de Entrenador Elite Corona Astral - Español",
-     "price": 64.95,
-     "available": false,
-     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-corona-astral-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/siguemeeninstagram_1920x1920px_-2024-09-16T130417.816.png?v=1726484668"
-    },
-    {
-     "store": "madridnorte",
-     "id": "madridnorte:15305572024706",
-     "title": "Elite Trainer Box Corona Astral ES – Pokémon TCG",
-     "price": 66.49,
-     "available": false,
-     "url": "https://madridnortetcg.com/products/elite-trainer-box-corona-astral-es-pokemon-tcg",
-     "image": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/elite-trainer-box-corona-astral-es-pokemon-tcg.png?v=1775041629"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320897671505",
-     "title": "ETB Corona Astral | Elite Trainer Box | POKÉMON | Español",
-     "price": 71.99,
-     "available": false,
-     "url": "https://todohits.com/products/reserva-etb-corona-astral-pokemon-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/pokemon-sv7-elite-trainer-box-eng.png?v=1756573950"
     }
    ]
   },
@@ -8634,93 +8925,6 @@
    ]
   },
   {
-   "title": "Sobre de Equilibrio Perfecto",
-   "saving": 1.55,
-   "offers": [
-    {
-     "store": "ryucards",
-     "id": "ryucards:10665963684179",
-     "title": "Sobre de Equilibrio Perfecto",
-     "price": 4.4,
-     "available": true,
-     "url": "https://ryucardstcg.com/products/sobre-de-equilibrio-perfecto",
-     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS-2026-06-26T120644.549.png?v=1782468733"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10705322377553",
-     "title": "Sobre Equilibrio Perfecto | POKÉMON | Español",
-     "price": 4.89,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-equilibrio-perfecto-pokemon-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Equilibrio_Perfecto_POKEMON_Espa_ol.webp?v=1775898525"
-    },
-    {
-     "store": "darizard9",
-     "id": "darizard9:15504174154054",
-     "title": "Sobre Equilibrio Perfecto",
-     "price": 4.99,
-     "available": true,
-     "url": "https://darizard9.com/products/sobre-equilibrio-perfecto",
-     "image": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/EQUILIBRIO-SOBRE_7db28aa0-e97b-4b2a-abb8-5be1107a2274.jpg?v=1775555270"
-    },
-    {
-     "store": "elbazartcg",
-     "id": "elbazartcg:15538710315356",
-     "title": "Sobre Equilibrio Perfecto (ESP)",
-     "price": 4.99,
-     "available": true,
-     "url": "https://elbazartcg.com/products/sobre-equilibrio-perfecto-esp",
-     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/sobreespa.png?v=1776190366"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15318807445890",
-     "title": "SOBRE POKEMON EQUILIBRIO PERFECTO (ESPAÑOL)",
-     "price": 5.5,
-     "available": true,
-     "url": "https://sunnystore.es/products/sobre-pokemon-equilibrio-perfecto-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/Pokemon_TCG_Mega_Evolution__Perfect_Order_Booster_Wrap_Mega_Clefable_ES_1024x1024_2x_cb152924-f799-4981-bad5-5a766174ecd1.jpg?v=1776268691"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:12002338341128",
-     "title": "Sobre Pokémon Equilibrio Perfecto - Español",
-     "price": 5.5,
-     "available": true,
-     "url": "https://latiendadelascartas.com/products/sobre-pokemon-equilibrio-perfecto-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon_TCG_Mega_Evolution__Equilibrio_Perfecto_Mega_Zygarde_ES.jpg?v=1780681821"
-    },
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:equilibrio-perfecto-sobre-espanol",
-     "title": "Equilibrio Perfecto Sobre [Español]",
-     "price": 5.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/equilibrio-perfecto-sobre-espanol/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/12/Producto_600x600px-2026-12-07T124107.969.webp"
-    },
-    {
-     "store": "bimbacards",
-     "id": "bimbacards:63874",
-     "title": "Equilibrio Perfecto Booster Pack",
-     "price": 5.95,
-     "available": true,
-     "url": "https://bimbacards.com/pokemon/equilibrio-perfecto-booster-pack/",
-     "image": "https://bimbacards.com/wp-content/uploads/2026/11/equilibro-perfecto-booster-packs.webp"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16265512452445",
-     "title": "BOOSTER PACK - EQUILIBRIO PERFECTO [ES]",
-     "price": 5.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-pack-perfect-order-es",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/BPPO.webp?v=1779086821"
-    }
-   ]
-  },
-  {
    "title": "Celebration 30th Premium Set Umbreon & Espeon",
    "saving": 142.0,
    "offers": [
@@ -8873,84 +9077,6 @@
      "available": false,
      "url": "https://godofcards.com/products/pokemon-phantasmal-flames-elite-trainer-box",
      "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/shopify-image-Photoroom_15.jpg?v=1792421483"
-    }
-   ]
-  },
-  {
-   "title": "Display Snow Hazard - SV2P - Japonais",
-   "saving": 60.01,
-   "offers": [
-    {
-     "store": "hikaru",
-     "id": "hikaru:9765007589709",
-     "title": "Display Snow Hazard - SV2P - Japonais",
-     "price": 94.9,
-     "available": true,
-     "url": "https://hikarudistribution.com/products/display-snow-hasard-sv4k-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/snow-hazard-sv2p-box.png?v=1729123465"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320888693073",
-     "title": "Booster Box Snow Hazard | POKÉMON | Japonés",
-     "price": 99.99,
-     "available": true,
-     "url": "https://todohits.com/products/booster-box-snow-hazard-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Snow_Hazard_POK_MON_Japon_s.jpg?v=1776423072"
-    },
-    {
-     "store": "godofcards",
-     "id": "godofcards:8248184963339",
-     "title": "Pokemon Snow Hazard 30er Display Japanisch",
-     "price": 109.95,
-     "available": true,
-     "url": "https://godofcards.com/products/pokemon-snow-hazard-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/PokemonSnowHazardDisplayJapanischKomprimiert.jpg?v=1684431325"
-    },
-    {
-     "store": "cardverse",
-     "id": "cardverse:9366357246294",
-     "title": "Pokémon - Snow Hazard Booster Box (JP)",
-     "price": 69.99,
-     "available": false,
-     "url": "https://cardverse.it/products/pokemon-snow-hazard-booster-box-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/SnowHazard.png?v=1734140060"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:8371772358979",
-     "title": "Pokémon Snow Hazard Booster Box",
-     "price": 89.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-scarlet-violet-snow-hazard-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/products/pokemon-snow-hazard-booster-box-1833875.jpg?v=1755460913"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:14955972329795:53420349882691",
-     "title": "Caja 30 Sobres Snow Hazard sv2P – Japonés",
-     "price": 96.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-snow-hazard?variant=53420349882691",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_Snow_Hazard_Sin_Fondo_Pokemillon.png?v=1774629797"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:9343798837591",
-     "title": "Pokémon - Snow Hazard 30er Display - JPN",
-     "price": 99.99,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-snow-hazard-30er-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Snow_Hazard_30er_Display_-_JPN_6c5824c20013a31d.webp?v=1795019002"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10584848269645",
-     "title": "Pokémon TCG: Snow Hazard Booster Box Japanese",
-     "price": 130.0,
-     "available": false,
-     "url": "https://templarsarena.com/products/pokemon-tcg-snow-hazard-booster-box-japanese",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/pokemon-snow-hazard-booster-display-sv2p-jp.png?v=1773930946"
     }
    ]
   }
