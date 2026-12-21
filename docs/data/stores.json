@@ -83,27 +83,6 @@
    "score": 93
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.058,
-   "matched": 320,
-   "products": 867,
-   "score": 93
-  },
-  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -122,6 +101,27 @@
    "price_index": 1.077,
    "matched": 80,
    "products": 631,
+   "score": 92
+  },
+  {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.064,
+   "matched": 319,
+   "products": 867,
    "score": 92
   },
   {
@@ -159,7 +159,7 @@
    "country": "ES",
    "city": "Burgos",
    "reliability": 88,
-   "price_index": 1.036,
+   "price_index": 1.04,
    "matched": 237,
    "products": 457,
    "score": 89
@@ -199,7 +199,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.053,
+   "price_index": 1.052,
    "matched": 39,
    "products": 203,
    "score": 88
@@ -226,6 +226,27 @@
    "score": 88
   },
   {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.017,
+   "matched": 123,
+   "products": 442,
+   "score": 88
+  },
+  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -241,7 +262,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 278,
+   "matched": 276,
    "products": 773,
    "score": 87
   },
@@ -261,51 +282,9 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.036,
-   "matched": 200,
+   "matched": 201,
    "products": 779,
    "score": 87
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.026,
-   "matched": 123,
-   "products": 442,
-   "score": 87
-  },
-  {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 96,
-   "price_index": 1.121,
-   "matched": 116,
-   "products": 906,
-   "score": 86
   },
   {
    "id": "amazon",
@@ -328,6 +307,27 @@
    "score": 85
   },
   {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 96,
+   "price_index": 1.13,
+   "matched": 115,
+   "products": 906,
+   "score": 85
+  },
+  {
    "id": "unsobremas",
    "name": "UNSOBREMAS",
    "url": "https://unsobremas.com",
@@ -342,10 +342,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.074,
-   "matched": 132,
+   "price_index": 1.082,
+   "matched": 133,
    "products": 276,
-   "score": 82
+   "score": 81
   },
   {
    "id": "cartadia",
@@ -389,6 +389,26 @@
    "score": 80
   },
   {
+   "id": "frikidenacimiento",
+   "name": "Friki de Nacimiento",
+   "url": "https://frikidenacimiento.es",
+   "platform": "woo_rss",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 153,
+    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 88,
+   "price_index": 1.137,
+   "matched": 107,
+   "products": 140,
+   "score": 79
+  },
+  {
    "id": "pokemillon",
    "name": "Pokemillon",
    "url": "https://www.pokemillon.com",
@@ -403,10 +423,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.13,
+   "price_index": 1.132,
    "matched": 283,
    "products": 1681,
-   "score": 79
+   "score": 78
   },
   {
    "id": "todohits",
@@ -423,7 +443,7 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.114,
+   "price_index": 1.115,
    "matched": 396,
    "products": 860,
    "score": 78
@@ -469,26 +489,6 @@
    "score": 78
   },
   {
-   "id": "frikidenacimiento",
-   "name": "Friki de Nacimiento",
-   "url": "https://frikidenacimiento.es",
-   "platform": "woo_rss",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 153,
-    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 88,
-   "price_index": 1.143,
-   "matched": 89,
-   "products": 116,
-   "score": 78
-  },
-  {
    "id": "pokegeek",
    "name": "Poke-Geek",
    "url": "https://www.poke-geek.fr",
@@ -504,8 +504,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.138,
-   "matched": 99,
+   "price_index": 1.136,
+   "matched": 100,
    "products": 889,
    "score": 77
   },
@@ -562,7 +562,7 @@
    "city": "Madrid",
    "reliability": 81,
    "price_index": 1.198,
-   "matched": 125,
+   "matched": 123,
    "products": 277,
    "score": 69
   },
@@ -621,6 +621,26 @@
    "matched": 109,
    "products": 177,
    "score": 63
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.25,
+   "matched": 37,
+   "products": 71,
+   "score": 62
   },
   {
    "id": "todosaintseiya",
@@ -695,51 +715,10 @@
    "country": "ES",
    "city": "",
    "reliability": 61,
-   "price_index": 1.173,
-   "matched": 95,
+   "price_index": 1.172,
+   "matched": 94,
    "products": 176,
    "score": 59
-  },
-  {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.293,
-   "matched": 36,
-   "products": 71,
-   "score": 58
-  },
-  {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.342,
-   "matched": 28,
-   "products": 439,
-   "score": 58
   },
   {
    "id": "canarypop",
@@ -762,25 +741,25 @@
    "score": 58
   },
   {
-   "id": "bescards",
-   "name": "Bescards",
-   "url": "https://www.bescards.com",
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
    "trustpilot": {
-    "score": 4.4,
-    "reviews": 6125,
-    "url": "https://es.trustpilot.com/review/bescards.com"
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
    },
-   "country": "NL",
+   "country": "FR",
    "city": "",
-   "lang": "en",
-   "reliability": 88,
-   "price_index": 1.5,
-   "matched": 202,
-   "products": 655,
-   "score": 53
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.352,
+   "matched": 28,
+   "products": 439,
+   "score": 57
   },
   {
    "id": "cardcosmos",
@@ -798,10 +777,10 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.355,
-   "matched": 196,
+   "price_index": 1.345,
+   "matched": 197,
    "products": 1002,
-   "score": 52
+   "score": 54
   },
   {
    "id": "ryucards",
@@ -814,10 +793,31 @@
    "country": "ES",
    "city": "Mungia (Bizkaia)",
    "reliability": 50,
-   "price_index": 1.178,
+   "price_index": 1.158,
    "matched": 67,
    "products": 147,
-   "score": 52
+   "score": 54
+  },
+  {
+   "id": "bescards",
+   "name": "Bescards",
+   "url": "https://www.bescards.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 6125,
+    "url": "https://es.trustpilot.com/review/bescards.com"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 88,
+   "price_index": 1.5,
+   "matched": 200,
+   "products": 655,
+   "score": 53
   },
   {
    "id": "otakuya",
@@ -866,8 +866,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.196,
-   "matched": 40,
+   "price_index": 1.197,
+   "matched": 39,
    "products": 66,
    "score": 50
   },
@@ -888,26 +888,6 @@
    "score": 50
   },
   {
-   "id": "pokezilla",
-   "name": "Pokezilla",
-   "url": "https://pokezilla.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Algunas reseñas mencionan retrasos en la entrega y preventas canceladas por falta de stock.",
-   "trustpilot": {
-    "score": 3.8,
-    "reviews": 81,
-    "url": "https://es.trustpilot.com/review/pokezilla.com"
-   },
-   "country": "ES",
-   "city": "Cambrils (Tarragona)",
-   "reliability": 70,
-   "price_index": 1.354,
-   "matched": 92,
-   "products": 344,
-   "score": 47
-  },
-  {
    "id": "templarsarena",
    "name": "Templars Arena",
    "url": "https://templarsarena.com",
@@ -923,9 +903,29 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.423,
-   "matched": 187,
+   "price_index": 1.391,
+   "matched": 185,
    "products": 426,
+   "score": 46
+  },
+  {
+   "id": "pokezilla",
+   "name": "Pokezilla",
+   "url": "https://pokezilla.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Algunas reseñas mencionan retrasos en la entrega y preventas canceladas por falta de stock.",
+   "trustpilot": {
+    "score": 3.8,
+    "reviews": 81,
+    "url": "https://es.trustpilot.com/review/pokezilla.com"
+   },
+   "country": "ES",
+   "city": "Cambrils (Tarragona)",
+   "reliability": 70,
+   "price_index": 1.358,
+   "matched": 90,
+   "products": 344,
    "score": 46
   },
   {
@@ -2502,6 +2502,120 @@
    ]
   },
   {
+   "title": "Pokémon Terastal Festival EX SV8A Booster Box (Japanese)",
+   "saving": 70.04,
+   "offers": [
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:15554925887821",
+     "title": "Pokémon Terastal Festival EX SV8A Booster Box (Japanese)",
+     "price": 149.9,
+     "available": true,
+     "url": "https://templarsarena.com/products/terastal-festival-ex-sv8a-booster-box-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/images_24.jpg?v=1796947685"
+    },
+    {
+     "store": "ryucards",
+     "id": "ryucards:10328178557267",
+     "title": "Terastal Festival ex Booster Box Japonés",
+     "price": 149.9,
+     "available": true,
+     "url": "https://ryucardstcg.com/products/terastal-festival-ex-booster-box-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS_2.png?v=1766071911"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10320893935953",
+     "title": "Booster Box Terastal Festival | POKÉMON | Japonés",
+     "price": 179.99,
+     "available": true,
+     "url": "https://todohits.com/products/apertura-en-directo-booster-box-terastal-festival-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Terastal_Festival.jpg?v=1776405825"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:15581350003037",
+     "title": "BOOSTER BOX - TERASTAL FESTIVAL EX [JP]",
+     "price": 109.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-box-terastal-festival-ex",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/6_d1e1f3cc-6562-4b90-95d6-154ffb2c4878.webp?v=1756678186"
+    },
+    {
+     "store": "jjcollection",
+     "id": "jjcollection:9947371176265",
+     "title": "Pokémon TCG - Terastal Festival Booster Box (Japonés)",
+     "price": 109.99,
+     "available": false,
+     "url": "https://www.jjcollection.es/products/pokemon-tcg-terastal-festival-booster-box-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/terastal-1-Photoroom.png?v=1764373837"
+    },
+    {
+     "store": "canarypop",
+     "id": "canarypop:10016678576475",
+     "title": "Booster Box - Terastal Festival ex sv8a JAPONES 🇯🇵",
+     "price": 139.95,
+     "available": false,
+     "url": "https://canarypop.com/products/pre-venta-booster-box-terastal-festival-ex-sv8a-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/TERASTAL-FESITIVAL-JAPONES.webp?v=1753094137"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:terastal-blast-booster-box-pokemon-tcg-japones",
+     "title": "Terastal Festival ex Booster Box [Japonés]",
+     "price": 144.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/ofertas-navidad-tcg/terastal-blast-booster-box-pokemon-tcg-japones/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/Producto-86.png"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831802970456",
+     "title": "Pokemon Terastal Festival Ex Booster BOX (JP)",
+     "price": 149.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-terastal-festival-ex-booster-box-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831802970456-91bd6ec411b6e130409434926aaefd34c753c19f.webp?v=1782437406"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:9670155632963",
+     "title": "Pokémon Terastal Festival ex Booster Box",
+     "price": 149.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-terastal-festival-ex-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-terastal-festival-ex-booster-box-9440931.jpg?v=1755460340"
+    },
+    {
+     "store": "masquesobres",
+     "id": "masquesobres:11143360446806",
+     "title": "Booster Box Terastal Festival ex SV8a [JP]",
+     "price": 164.9,
+     "available": false,
+     "url": "https://masquesobres.com/products/booster-box-terastal-festival-ex-sv8a-jp",
+     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/38.png?v=1784906997"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:9669391581507:53395209224515",
+     "title": "Caja 10 Sobres Terastal Festival ex sv8a – Japonés",
+     "price": 179.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/caja-terastal-festival?variant=53395209224515",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/sobre-terastal-festival-ex-sv8a-3.png?v=1797472211"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:9769020064087",
+     "title": "Pokémon - Terastal Festival ex 10er Display - JPN",
+     "price": 179.99,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-terastal-festival-ex-display-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Terastal_Festival_ex_10er_Display_-_JPN_ded4f7db8246e464.webp?v=1795018619"
+    }
+   ]
+  },
+  {
    "title": "Pitch Black : Elite Trainer Box",
    "saving": 65.04,
    "offers": [
@@ -3164,111 +3278,6 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-box-delta-reign-en",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/boosterdelta.webp?v=1793891741"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon Terastal Festival EX SV8A Booster Box (Japanese)",
-   "saving": 70.04,
-   "offers": [
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:15554925887821",
-     "title": "Pokémon Terastal Festival EX SV8A Booster Box (Japanese)",
-     "price": 149.9,
-     "available": true,
-     "url": "https://templarsarena.com/products/terastal-festival-ex-sv8a-booster-box-japanese",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/images_24.jpg?v=1796947685"
-    },
-    {
-     "store": "ryucards",
-     "id": "ryucards:10328178557267",
-     "title": "Terastal Festival ex Booster Box Japonés",
-     "price": 149.9,
-     "available": true,
-     "url": "https://ryucardstcg.com/products/terastal-festival-ex-booster-box-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS_2.png?v=1766071911"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320893935953",
-     "title": "Booster Box Terastal Festival | POKÉMON | Japonés",
-     "price": 179.99,
-     "available": true,
-     "url": "https://todohits.com/products/apertura-en-directo-booster-box-terastal-festival-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Terastal_Festival.jpg?v=1776405825"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15581350003037",
-     "title": "BOOSTER BOX - TERASTAL FESTIVAL EX [JP]",
-     "price": 109.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-box-terastal-festival-ex",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/6_d1e1f3cc-6562-4b90-95d6-154ffb2c4878.webp?v=1756678186"
-    },
-    {
-     "store": "jjcollection",
-     "id": "jjcollection:9947371176265",
-     "title": "Pokémon TCG - Terastal Festival Booster Box (Japonés)",
-     "price": 109.99,
-     "available": false,
-     "url": "https://www.jjcollection.es/products/pokemon-tcg-terastal-festival-booster-box-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/terastal-1-Photoroom.png?v=1764373837"
-    },
-    {
-     "store": "canarypop",
-     "id": "canarypop:10016678576475",
-     "title": "Booster Box - Terastal Festival ex sv8a JAPONES 🇯🇵",
-     "price": 139.95,
-     "available": false,
-     "url": "https://canarypop.com/products/pre-venta-booster-box-terastal-festival-ex-sv8a-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/TERASTAL-FESITIVAL-JAPONES.webp?v=1753094137"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831802970456",
-     "title": "Pokemon Terastal Festival Ex Booster BOX (JP)",
-     "price": 149.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-terastal-festival-ex-booster-box-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831802970456-91bd6ec411b6e130409434926aaefd34c753c19f.webp?v=1782437406"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:9670155632963",
-     "title": "Pokémon Terastal Festival ex Booster Box",
-     "price": 149.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-terastal-festival-ex-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-terastal-festival-ex-booster-box-9440931.jpg?v=1755460340"
-    },
-    {
-     "store": "masquesobres",
-     "id": "masquesobres:11143360446806",
-     "title": "Booster Box Terastal Festival ex SV8a [JP]",
-     "price": 164.9,
-     "available": false,
-     "url": "https://masquesobres.com/products/booster-box-terastal-festival-ex-sv8a-jp",
-     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/38.png?v=1784906997"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:9669391581507:53395209224515",
-     "title": "Caja 10 Sobres Terastal Festival ex sv8a – Japonés",
-     "price": 179.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-terastal-festival?variant=53395209224515",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/sobre-terastal-festival-ex-sv8a-3.png?v=1797472211"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:9769020064087",
-     "title": "Pokémon - Terastal Festival ex 10er Display - JPN",
-     "price": 179.99,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-terastal-festival-ex-display-jpn",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Terastal_Festival_ex_10er_Display_-_JPN_ded4f7db8246e464.webp?v=1795018619"
     }
    ]
   },
@@ -7059,6 +7068,93 @@
    ]
   },
   {
+   "title": "Booster Pokémon S12A VSTAR Universe – Japonais",
+   "saving": 17.9,
+   "offers": [
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:8266757964007",
+     "title": "Booster Pokémon S12A VSTAR Universe – Japonais",
+     "price": 27.9,
+     "available": true,
+     "url": "https://www.poke-geek.fr/products/booster-pokemon-s12a-vstar-universe-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-s12a-vstar-universe-japonais-509.webp?v=1778716807"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:vstar-universe-sobre-japones",
+     "title": "VSTAR Universe Sobre [Japonés]",
+     "price": 28.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/vstar-universe-sobre-japones/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/12/Producto_600x600px-2026-12-07T114540.485.webp"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:10273815396616",
+     "title": "Sobre Pokémon VSTAR Universe S12A - Japonés",
+     "price": 14.0,
+     "available": false,
+     "url": "https://latiendadelascartas.com/products/sobre-vstar-universe-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/vstar_universe_sobre_booster_pack.jpg?v=1748713625"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:7976091648224",
+     "title": "Pokémon Vstar Universe Booster Pack",
+     "price": 14.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-vstar-universe-booster-pack",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/products/pokemon-vstar-universe-booster-pack-7302945.webp?v=1755460908"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:9464833212713",
+     "title": "BOOSTER POKEMON S12A VSTAR UNIVERSE JAPONÉS - SOBRE JAPONÉS",
+     "price": 17.0,
+     "available": false,
+     "url": "https://sunnystore.es/products/booster-pokemon-s12a-vstar-universe-japones-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/61Ee2-MwJTL._AC_UF894_1000_QL80_-Photoroom_f12bae08-8607-42af-86c3-e9f3e4557b40.jpg?v=1725004252"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831805362520",
+     "title": "Pokemon VSTAR Universe Booster PACK (JP)",
+     "price": 24.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-vstar-universe-booster-pack-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831805362520-f8f91a86e092d330e6a48bee18fdae35e0957a7b.webp?v=1782437513"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15297529676099:54308880023875",
+     "title": "Sobre VStar Universe s12a – Japonés",
+     "price": 26.99,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobre-vstar-universe-s12a?variant=54308880023875",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/71iC-sfywDL.png?v=1782470337"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:9915907932503",
+     "title": "Pokémon - VStar Universe (S12a) Booster Pack - JPN",
+     "price": 29.99,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-vstar-universe-s12a-booster-pack-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_VStar_Universe_S12a_Booster_Pack_-_JPN_5ec4f0c5d1260693.webp?v=1795018493"
+    },
+    {
+     "store": "hikaru",
+     "id": "hikaru:9976670486861",
+     "title": "Booster VSTAR Universe - S12A - Japonais",
+     "price": 31.9,
+     "available": false,
+     "url": "https://hikarudistribution.com/products/booster-vstar-universe-s12a-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-sv12a.png?v=1740413701"
+    }
+   ]
+  },
+  {
    "title": "COLECCIÓN PREMIUM POKEMON MEGA VENUSAUR EX POKEMON (ESPAÑOL)",
    "saving": 17.0,
    "offers": [
@@ -7842,6 +7938,93 @@
    ]
   },
   {
+   "title": "Sobre Chaos Rising (ENG)",
+   "saving": 2.66,
+   "offers": [
+    {
+     "store": "elbazartcg",
+     "id": "elbazartcg:15641317671260",
+     "title": "Sobre Chaos Rising (ENG)",
+     "price": 6.49,
+     "available": true,
+     "url": "https://elbazartcg.com/products/sobre-chaos-rising-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/chaosingles.png?v=1782151524"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15346809602434",
+     "title": "BOOSTER POKEMON CHAOS RISING - SOBRE INGLÉS",
+     "price": 6.8,
+     "available": true,
+     "url": "https://sunnystore.es/products/booster-pokemon-chaos-rising-sobre-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/pokemon-chaos-rising-booster-box-eng-mentastore-6824207.jpg?v=1780646031"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:caos-creciente-sobre-ingles",
+     "title": "Chaos Rising Sobre [Inglés]",
+     "price": 6.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/caos-creciente-sobre-ingles/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/05/Producto_600x600px-24-1.webp"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15957768372568",
+     "title": "Pokemon Chaos Rising Sleeved Booster Pack",
+     "price": 6.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-chaos-rising-sleeved-booster-pack",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15957768372568-d5522e598e9aa726ddee1bb2fff725b8e25b8ba7.webp?v=1787663031"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:12219076444424",
+     "title": "Pokémon TCG Chaos Rising Sleeved Booster Pack – Inglés",
+     "price": 7.9,
+     "available": true,
+     "url": "https://kadoplay.com/products/pokemon-tcg-chaos-rising-sleeved-booster-pack-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-chaos-rising-sleeved-booster-pack-ingles_a8f3eff7-28b6-45ae-86f1-93844844d75a.png?v=1788469185"
+    },
+    {
+     "store": "madridnorte",
+     "id": "madridnorte:15350261121410",
+     "title": "Sobre Chaos Rising – (EN) Pokémon TCG",
+     "price": 8.85,
+     "available": true,
+     "url": "https://madridnortetcg.com/products/sobre-chaos-rising-ingles-pokemon-tcg",
+     "image": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/sobre-chaos-rising-ingles-pokemon-tcg.png?v=1781339149"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10816413401425",
+     "title": "Sobre Chaos Rising | POKÉMON | Inglés",
+     "price": 6.19,
+     "available": false,
+     "url": "https://todohits.com/products/sobre-chaos-rising-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Chaos_Rising_POKEMON_Ingles.webp?v=1779203800"
+    },
+    {
+     "store": "masquesobres",
+     "id": "masquesobres:11140159045974",
+     "title": "Sobre Chaos Rising [EN]",
+     "price": 6.9,
+     "available": false,
+     "url": "https://masquesobres.com/products/sobre-chaos-rising-en",
+     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/8.png?v=1784814490"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16238881800541",
+     "title": "BOOSTER PACK - CHAOS RISING [EN]",
+     "price": 6.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-pack-chaos-rising-en",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/bpchaos.webp?v=1779813844"
+    }
+   ]
+  },
+  {
    "title": "Booster Cyber Judge - SV5M - Japonais",
    "saving": 2.59,
    "offers": [
@@ -8364,80 +8547,176 @@
    ]
   },
   {
-   "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
-   "saving": 220.0,
+   "title": "Ninja Spinner Sobre [Japonés]",
+   "saving": 1.6,
    "offers": [
     {
-     "store": "hikaru",
-     "id": "hikaru:9704948957517:53964564824397",
-     "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
-     "price": 379.9,
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:ninja-spinner-sobre-japones",
+     "title": "Ninja Spinner Sobre [Japonés]",
+     "price": 2.9,
      "available": true,
-     "url": "https://hikarudistribution.com/products/display-pokemon-151-sv2a-japonais?variant=53964564824397",
-     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/display-pokemon-151-sv2A.png?v=1729122336"
+     "url": "https://frikidenacimiento.es/pokemon-tcg/ninja-spinner-sobre-japones/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/03/Producto_600x600px-22-9-2.webp"
     },
     {
-     "store": "pokegeek",
-     "id": "pokegeek:8626302583116",
-     "title": "Display Pokémon 151 SV2a – Japonais",
-     "price": 455.9,
+     "store": "todohits",
+     "id": "todohits:10715166343505",
+     "title": "Sobre Ninja Spinner | POKÉMON | Japonés",
+     "price": 2.99,
      "available": true,
-     "url": "https://www.poke-geek.fr/products/display-pokemon-151-sv2a-booster-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/display-pokemon-151-sv2a-japonais-414.webp?v=1774525208"
+     "url": "https://todohits.com/products/sobre-ninja-spinner-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Ninja_Spinner_POKEMON_Japones.webp?v=1774104227"
     },
     {
-     "store": "pokeca",
-     "id": "pokeca:8588045222211",
-     "title": "Pokémon 151 sv2a Booster Box",
-     "price": 249.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-151-sv2a-booster-box-japans",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-151-sv2a-booster-box-4304531.webp?v=1755461158"
+     "store": "sunnystore",
+     "id": "sunnystore:15300589158786",
+     "title": "BOOSTER POKEMON NINJA SPINNER M4 - SOBRE JAPONÉS",
+     "price": 3.0,
+     "available": true,
+     "url": "https://sunnystore.es/products/booster-pokemon-ninja-spinner-m4-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/nihil_booster_box_m4_pokemon_jp-Photoroom_d6324cb3-2de6-488f-94dd-d76ff0962c73.png?v=1774340745"
     },
     {
-     "store": "universecards",
-     "id": "universecards:15216850993482",
-     "title": "Display Pokémon Japonais – Pokémon 151 SV2a",
-     "price": 265.0,
-     "available": false,
-     "url": "https://universecards00.com/products/display-pokemon-151-sv2a",
-     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_8.png?v=1764545893"
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:11934336450824",
+     "title": "Sobre Pokémon Ninja Spinner M4 - Japonés",
+     "price": 3.5,
+     "available": true,
+     "url": "https://latiendadelascartas.com/products/sobre-pokemon-ninja-spinner-m4-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon-tcg-sobre-ninja-spinner-booster-japones.jpg?v=1776973601"
     },
     {
-     "store": "cardcosmos",
-     "id": "cardcosmos:11394722922839",
-     "title": "Pokémon - SV2A 151 20er Display - JPN",
-     "price": 379.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-sv2a-151-20er-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_151_20er_Display_-_JPN_11685b28edf210ec.webp?v=1795018227"
+     "store": "tigercards",
+     "id": "tigercards:8460149588153",
+     "title": "Sobre Pokémon Ninja Spinner M4 Japonés | 5 Cartas TCG Coleccionables",
+     "price": 3.99,
+     "available": true,
+     "url": "https://www.tigercards.es/products/ninja-spinner-sobre-m4",
+     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/sobre-pokemon-ninja-spinner-m4-japones-tiger-cards.png?v=1776330687"
     },
     {
-     "store": "masquesobres",
-     "id": "masquesobres:11143359529302",
-     "title": "Booster Box 151 SV2a [JP]",
-     "price": 399.9,
-     "available": false,
-     "url": "https://masquesobres.com/products/booster-box-151-sv2a-jp",
-     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/26.png?v=1784910232"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831758045528",
-     "title": "Pokemon 151 Booster BOX [sv2a-JP]",
-     "price": 459.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-151-booster-box-sv2a-jap",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831758045528-ff2aef62607230f7b762cb7aa9d4297c5101d61a.jpg?v=1782435043"
+     "store": "templarsarena",
+     "id": "templarsarena:10671786525005",
+     "title": "Ninja Spinner Booster - Japanese",
+     "price": 4.5,
+     "available": true,
+     "url": "https://templarsarena.com/products/ninja-spinne-booster-box-japanese-copy",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Pokemon-TCG_-Mega-Expansion-M4-Ninja-Spinner-Booster-Box-JPN-M4-NINJA-1.jpg?v=1779383938"
     },
     {
      "store": "pokemillon",
-     "id": "pokemillon:8658472665411:53406859460931",
-     "title": "Caja 20 Sobres Pokémon 151 sv2a – Japonés",
-     "price": 469.99,
+     "id": "pokemillon:15297521975619:54308848238915",
+     "title": "Sobre Ninja Spinner m4 – Japonés",
+     "price": 3.29,
      "available": false,
-     "url": "https://www.pokemillon.com/products/caja-pokemon-151?variant=53406859460931",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_151_Pokemon_Sin_Fondo_Pokemillon.png?v=1759863544"
+     "url": "https://www.pokemillon.com/products/sobre-ninja-spinner-m4?variant=54308848238915",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2026-02-15_234213.png?v=1787902418"
+    },
+    {
+     "store": "masquesobres",
+     "id": "masquesobres:11143360643414",
+     "title": "Sobre Ninja Spinner M4 [JP]",
+     "price": 3.4,
+     "available": false,
+     "url": "https://masquesobres.com/products/sobre-ninja-spinner-m4-jp",
+     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/43.png?v=1784905939"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10581635826007",
+     "title": "Pokémon - Ninja Spinner Booster Pack - JPN",
+     "price": 3.9,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pok-mon-ninja-spinner-booster-pack-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Ninja_Spinner_Booster_Pack_-_JPN_81ea7023e6e79888.webp?v=1791206777"
+    }
+   ]
+  },
+  {
+   "title": "Sobre de Equilibrio Perfecto",
+   "saving": 1.55,
+   "offers": [
+    {
+     "store": "ryucards",
+     "id": "ryucards:10665963684179",
+     "title": "Sobre de Equilibrio Perfecto",
+     "price": 4.4,
+     "available": true,
+     "url": "https://ryucardstcg.com/products/sobre-de-equilibrio-perfecto",
+     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS-2026-06-26T120644.549.png?v=1782468733"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10705322377553",
+     "title": "Sobre Equilibrio Perfecto | POKÉMON | Español",
+     "price": 4.89,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-equilibrio-perfecto-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Equilibrio_Perfecto_POKEMON_Espa_ol.webp?v=1775898525"
+    },
+    {
+     "store": "darizard9",
+     "id": "darizard9:15504174154054",
+     "title": "Sobre Equilibrio Perfecto",
+     "price": 4.99,
+     "available": true,
+     "url": "https://darizard9.com/products/sobre-equilibrio-perfecto",
+     "image": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/EQUILIBRIO-SOBRE_7db28aa0-e97b-4b2a-abb8-5be1107a2274.jpg?v=1775555270"
+    },
+    {
+     "store": "elbazartcg",
+     "id": "elbazartcg:15538710315356",
+     "title": "Sobre Equilibrio Perfecto (ESP)",
+     "price": 4.99,
+     "available": true,
+     "url": "https://elbazartcg.com/products/sobre-equilibrio-perfecto-esp",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/sobreespa.png?v=1776190366"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15318807445890",
+     "title": "SOBRE POKEMON EQUILIBRIO PERFECTO (ESPAÑOL)",
+     "price": 5.5,
+     "available": true,
+     "url": "https://sunnystore.es/products/sobre-pokemon-equilibrio-perfecto-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/Pokemon_TCG_Mega_Evolution__Perfect_Order_Booster_Wrap_Mega_Clefable_ES_1024x1024_2x_cb152924-f799-4981-bad5-5a766174ecd1.jpg?v=1776268691"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:12002338341128",
+     "title": "Sobre Pokémon Equilibrio Perfecto - Español",
+     "price": 5.5,
+     "available": true,
+     "url": "https://latiendadelascartas.com/products/sobre-pokemon-equilibrio-perfecto-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon_TCG_Mega_Evolution__Equilibrio_Perfecto_Mega_Zygarde_ES.jpg?v=1780681821"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:equilibrio-perfecto-sobre-espanol",
+     "title": "Equilibrio Perfecto Sobre [Español]",
+     "price": 5.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/equilibrio-perfecto-sobre-espanol/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/12/Producto_600x600px-2026-12-07T124107.969.webp"
+    },
+    {
+     "store": "bimbacards",
+     "id": "bimbacards:63874",
+     "title": "Equilibrio Perfecto Booster Pack",
+     "price": 5.95,
+     "available": true,
+     "url": "https://bimbacards.com/pokemon/equilibrio-perfecto-booster-pack/",
+     "image": "https://bimbacards.com/wp-content/uploads/2026/11/equilibro-perfecto-booster-packs.webp"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16265512452445",
+     "title": "BOOSTER PACK - EQUILIBRIO PERFECTO [ES]",
+     "price": 5.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-pack-perfect-order-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/BPPO.webp?v=1779086821"
     }
    ]
   },
@@ -8672,240 +8951,6 @@
      "available": false,
      "url": "https://templarsarena.com/products/pokemon-tcg-snow-hazard-booster-box-japanese",
      "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/pokemon-snow-hazard-booster-display-sv2p-jp.png?v=1773930946"
-    }
-   ]
-  },
-  {
-   "title": "Pokemon - Scarlet & Violet Black Bolt Booster Bundle (English)",
-   "saving": 59.0,
-   "offers": [
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10339395043661",
-     "title": "Pokemon - Scarlet & Violet Black Bolt Booster Bundle (English)",
-     "price": 89.9,
-     "available": true,
-     "url": "https://templarsarena.com/products/pokemon-scarlet-violet-black-bolt-booster-bundle",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/bb_pok_sv105_black_bolt_1.jpg?v=1761738093"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831763255640",
-     "title": "Pokemon Black Bolt Booster Bundle",
-     "price": 98.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-black-bolt-booster-bundle",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831763255640-206ea4aaf195f65792d6e714d0286c96075cb18a.webp?v=1782435285"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:15580592505177",
-     "title": "Pokémon Scarlet & Violet – Black Bolt Booster Bundle",
-     "price": 39.99,
-     "available": false,
-     "url": "https://beamcardshop.com/products/pokemon-scarlet-violet-black-bolt-bo-bundle",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/POC1171_1.png?v=1751981651"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15140490871107",
-     "title": "Pokémon Black Bolt Booster Bundle",
-     "price": 44.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-white-flare-booster-bundle-max-2-p-p-kopie",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/bb_pok_sv105_black_bolt_1.jpg?v=1759494587"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10507674288465",
-     "title": "Booster Bundle Black Bolt | POKÉMON | Inglés",
-     "price": 47.99,
-     "available": false,
-     "url": "https://todohits.com/products/booster-bundle-black-bolt-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Bundle_Black_Bolt_POK_MON_Ingl_s.webp?v=1764585239"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15315301302616",
-     "title": "Booster Bundle Black Bolt - Ingles",
-     "price": 49.95,
-     "available": false,
-     "url": "https://cardzone.es/products/booster-bundle-black-bolt-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/siguemeeninstagram_1920x1920px_-2025-09-18T140250.282.png?v=1758197080"
-    },
-    {
-     "store": "thepokeshop",
-     "id": "thepokeshop:1458",
-     "title": "Pokémon Booster Bundle Black Bolt – Ingles",
-     "price": 64.95,
-     "available": false,
-     "url": "https://thepoke.shop/comprar/pokemon-booster-bundle-black-bolt/",
-     "image": "https://thepoke.shop/wp-content/uploads/2025/08/BlackBoltBB1.jpg"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:11244427870551",
-     "title": "Pokémon - Scarlet & Violet: Black Bolt Booster Bundle - EN",
-     "price": 89.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-black-bolt-booster-bundle-englisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_Black_Bolt_Booster_Bundle_-_EN_03da826916bdb4bb.webp?v=1791205204"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon Night Wanderer Booster Box",
-   "saving": 55.05,
-   "offers": [
-    {
-     "store": "pokeca",
-     "id": "pokeca:9197202964803",
-     "title": "Pokémon Night Wanderer Booster Box",
-     "price": 89.99,
-     "available": true,
-     "url": "https://pokeca.nl/products/pokemon-night-wanderer-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-night-wanderer-booster-box-6088155.webp?v=1755460165"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:9484090474839",
-     "title": "Pokémon - Night Wanderer 30er Display - JPN",
-     "price": 94.99,
-     "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-night-wanderer-30er-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Night_Wanderer_30er_Display_-_JPN_dd5fab1f2bbe4052.webp?v=1795018633"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320900653393",
-     "title": "Booster Box Night Wanderer | POKÉMON | Japonés",
-     "price": 99.99,
-     "available": true,
-     "url": "https://todohits.com/products/booster-box-night-wanderer-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ardddddddddddddd.jpg?v=1776411914"
-    },
-    {
-     "store": "pokezilla",
-     "id": "pokezilla:7532834455642:42133401075802",
-     "title": "Scarlet & Violet - Night Wanderer Japanese Booster Box – Japonés",
-     "price": 119.95,
-     "available": true,
-     "url": "https://pokezilla.com/products/scarlet-violet-night-wanderer-japanese-booster-box?variant=42133401075802",
-     "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/Scarlet_Violet-NightWandererJapaneseBoosterBox-2.webp?v=1754082608"
-    },
-    {
-     "store": "cardverse",
-     "id": "cardverse:9366360686934",
-     "title": "Pokémon - Night Wanderer Booster Box (JP)",
-     "price": 64.9,
-     "available": false,
-     "url": "https://cardverse.it/products/pokemon-night-wanderer-booster-box-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/NightWanderer.png?v=1734141020"
-    },
-    {
-     "store": "baruzcard",
-     "id": "baruzcard:8677874041099",
-     "title": "Pokemon Night Wanderer Booster Box JAP",
-     "price": 69.9,
-     "available": false,
-     "url": "https://baruzcard.it/products/pokemon-night-wanderer-booster-box-jap",
-     "image": "https://cdn.shopify.com/s/files/1/0701/5360/1291/files/pokemon-night-wanderer-booster-box-jap-19075.jpg?v=1771095048"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10570146120013",
-     "title": "Pokémon TCG: Night Wanderer Booster Box Japanese",
-     "price": 82.0,
-     "available": false,
-     "url": "https://templarsarena.com/products/pokemon-tcg-night-wanderer-booster-box-japanese-copy",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/29592_1.jpg?v=1772905701"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:14955979604291",
-     "title": "Caja 30 Sobres Night Wanderer sv6a",
-     "price": 99.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-night-wanderer",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_Night_Wanderer_Sin_Fondo_Pokemillon.png?v=1757273343"
-    }
-   ]
-  },
-  {
-   "title": "Perfect Order Booster Box",
-   "saving": 54.05,
-   "offers": [
-    {
-     "store": "darizard9",
-     "id": "darizard9:15485826302278",
-     "title": "Perfect Order Booster Box",
-     "price": 189.99,
-     "available": true,
-     "url": "https://darizard9.com/products/perfect-order-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/perfect36_143960fb-0cef-41ac-b0c7-107c3b15c5f2.jpg?v=1774427905"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:11993054150920",
-     "title": "Pokémon TCG Perfect Order - Booster Box - Inglés",
-     "price": 219.0,
-     "available": true,
-     "url": "https://kadoplay.com/products/pokemon-tcg-perfect-order-booster-box-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-perfect-order-booster-box-ingles.png?v=1780225659"
-    },
-    {
-     "store": "elduelista",
-     "id": "elduelista:15668570587467",
-     "title": "Pokémon Perfect Order Booster Box [POR]",
-     "price": 164.95,
-     "available": false,
-     "url": "https://www.elduelista.com/products/perfect-order-booster-box-perfect-order-865408",
-     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/sin-fondo-original-15668570587467.webp?v=1796327790"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:16131374874969",
-     "title": "Pokémon Perfect Order - Booster Box",
-     "price": 189.95,
-     "available": false,
-     "url": "https://beamcardshop.com/products/pokemon-perfect-order-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/Perfect-Order-Booster-Box_2_-Photoroom.png?v=1776858183"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10757500469585",
-     "title": "Booster Box Perfect Order | POKÉMON | Inglés",
-     "price": 189.99,
-     "available": false,
-     "url": "https://todohits.com/products/booster-box-perfect-order-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Perfect_Order_POKeMON_Ingles.jpg?v=1776345439"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16155626406237",
-     "title": "BOOSTER BOX - PERFECT ORDER [EN]",
-     "price": 199.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-box-perfect-order-en",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/1_95565daf-76e4-47f1-97ba-6d6dd11fac2c.webp?v=1777314453"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15699920191832",
-     "title": "Caja de 36 Sobres de Perfect Order - Ingles",
-     "price": 199.95,
-     "available": false,
-     "url": "https://cardzone.es/products/caja-de-36-sobres-de-perfect-order-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-box-caja-de-36-sobres-equilibrio-perfecto-perfect-order-cartas-pokemon-tcg-ingles-cardzone.png?v=1775817007"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15308595429699",
-     "title": "Pokémon Perfect Order Booster Box",
-     "price": 199.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-perfect-order-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/Pokemon-Mega-Evolution-Perfect-Order-booster-box.webp?v=1775764764"
     }
    ]
   }
