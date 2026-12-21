@@ -1404,6 +1404,11 @@ class DirectoryStoresTest(unittest.TestCase):
             self.assertEqual([(e["type"], e["title"], e["price"]) for e in events],
                              [("new", "Caja de sobres Megaevolución", 160.0)])
             self.assertNotIn("fk:pokemon-y-mas-lote-sorpresa", {p.id for p in st.products()})
+        # una ficha con el nombre de otro producto (dirección «…-chino», nombre «(Coreano)»): oculta
+        sm = (b"<urlset>" + loc("white-flare-slim-booster-box-chino", "2026-12-21").encode() + b"</urlset>")
+        client = FakeClient([sm, self._page("Caja Pokémon Black Bolt SV11B (Coreano) - 20 sobres", 39.9)])
+        (p,) = woo_rss.fetch(client, {**store, "pokemon_only": True}, cfg, known={})
+        self.assertTrue(p.extra.get("hidden"))
 
     def test_shopify_mixed_collection_needs_pokemon_in_the_title(self):
         prod = lambda i, title: {"id": i, "title": title, "handle": f"h{i}", "tags": ["Pokemon"],

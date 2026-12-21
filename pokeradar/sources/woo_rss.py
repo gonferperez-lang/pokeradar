@@ -18,7 +18,7 @@ from datetime import datetime, timezone
 from typing import Any
 from urllib.parse import urlparse
 
-from ..filters import categorize, is_relevant, matches_any
+from ..filters import categorize, is_relevant, match_tokens, matches_any
 from ..http import PoliteClient
 from ..models import Product, now_iso, parse_iso
 from ..preorder import detect as detect_preorder
@@ -189,7 +189,11 @@ def fetch(client: PoliteClient, store: dict[str, Any], cfg: dict[str, Any],
                 ok = not matches_any(name, flt.get("exclude", []))
             else:
                 ok = is_relevant(f"{name} {path}", flt.get("include", []), flt.get("exclude", []))
-            if ok:
+            # la ficha lleva el nombre de otro producto (p. ej. dirección «…-chino» y nombre «(Coreano)»,
+            # un error de la tienda al copiar fichas): no se sabe qué es, así que no se compara ni enseña
+            langs = lambda t: {w for w in match_tokens(t) if w.startswith("l_")}
+            said, in_url = langs(name), langs(_slug_title(p.url))
+            if ok and not (said and in_url and not said & in_url):
                 p.extra.pop("hidden", None)
             else:
                 p.extra["hidden"] = True
