@@ -29,7 +29,11 @@ def reliability(store: dict[str, Any]) -> int | None:
     if not score or not reviews:
         return NEUTRAL_PRIOR - 10
     confidence = min(1.0, math.log10(reviews + 1) / 3)  # ~1000 reseñas → confianza plena
-    return round(score / 5 * 100 * confidence + NEUTRAL_PRIOR * (1 - confidence))
+    raw = score / 5 * 100
+    # con pocas reseñas la nota se acerca a la de una tienda normal (60); si son malas, a la de una
+    # tienda sin reseñas (50): unas pocas reseñas de 1 estrella no pueden puntuar mejor que ninguna
+    prior = NEUTRAL_PRIOR if raw >= NEUTRAL_PRIOR else NEUTRAL_PRIOR - 10
+    return round(raw * confidence + prior * (1 - confidence))
 
 
 def group_offers(products: list[Product], default_lang: dict[str, str] | None = None) -> list[list[Product]]:

@@ -1414,3 +1414,11 @@ class DirectoryStoresTest(unittest.TestCase):
         self.assertEqual(len(got), 2)                                   # colección de solo Pokémon
         got = shopify.fetch(FakeClient([{"products": []}, page]), {**store, "collections_mixed": True}, CFG)
         self.assertEqual([p.title for p in got], ["Pokémon TCG Mega Forces Tin"])
+
+    def test_few_bad_reviews_never_beat_no_reviews(self):
+        none = analysis.reliability({"tier": "especializada"})
+        bad = analysis.reliability({"tier": "especializada", "trustpilot": {"score": 2.6, "reviews": 4}})
+        ok = analysis.reliability({"tier": "especializada", "trustpilot": {"score": 4.6, "reviews": 2599}})
+        self.assertEqual(none, 50)
+        self.assertLessEqual(bad, none)
+        self.assertEqual(ok, 92)          # las tiendas con buena nota no cambian
