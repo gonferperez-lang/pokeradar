@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.058,
-   "matched": 318,
+   "price_index": 1.062,
+   "matched": 317,
    "products": 867,
    "score": 93
   },
@@ -139,8 +139,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.059,
-   "matched": 34,
+   "price_index": 1.064,
+   "matched": 33,
    "products": 267,
    "score": 90
   },
@@ -160,7 +160,7 @@
    "city": "Burgos",
    "reliability": 88,
    "price_index": 1.041,
-   "matched": 236,
+   "matched": 238,
    "products": 457,
    "score": 89
   },
@@ -202,27 +202,6 @@
    "price_index": 1.052,
    "matched": 40,
    "products": 203,
-   "score": 88
-  },
-  {
-   "id": "pikamon",
-   "name": "Pikamon",
-   "url": "https://pikamon.eu",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 330,
-    "url": "https://es.trustpilot.com/review/pikamon.eu"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 89,
-   "price_index": 1.051,
-   "matched": 63,
-   "products": 268,
    "score": 88
   },
   {
@@ -281,10 +260,31 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.037,
-   "matched": 200,
+   "price_index": 1.036,
+   "matched": 201,
    "products": 779,
    "score": 87
+  },
+  {
+   "id": "pikamon",
+   "name": "Pikamon",
+   "url": "https://pikamon.eu",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 330,
+    "url": "https://es.trustpilot.com/review/pikamon.eu"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 89,
+   "price_index": 1.069,
+   "matched": 63,
+   "products": 268,
+   "score": 86
   },
   {
    "id": "amazon",
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.074,
+   "price_index": 1.067,
    "matched": 134,
    "products": 276,
    "score": 82
@@ -365,26 +365,6 @@
    "price_index": 1.071,
    "matched": 30,
    "products": 41,
-   "score": 80
-  },
-  {
-   "id": "elbazartcg",
-   "name": "El Bazar TCG",
-   "url": "https://elbazartcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 31,
-    "url": "https://es.trustpilot.com/review/elbazartcg.com"
-   },
-   "country": "ES",
-   "city": "Cádiz",
-   "reliability": 77,
-   "price_index": 1.064,
-   "matched": 41,
-   "products": 83,
    "score": 80
   },
   {
@@ -423,7 +403,7 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.133,
+   "price_index": 1.136,
    "matched": 284,
    "products": 1681,
    "score": 78
@@ -443,9 +423,29 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.115,
-   "matched": 396,
+   "price_index": 1.116,
+   "matched": 395,
    "products": 860,
+   "score": 78
+  },
+  {
+   "id": "elbazartcg",
+   "name": "El Bazar TCG",
+   "url": "https://elbazartcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 31,
+    "url": "https://es.trustpilot.com/review/elbazartcg.com"
+   },
+   "country": "ES",
+   "city": "Cádiz",
+   "reliability": 77,
+   "price_index": 1.082,
+   "matched": 41,
+   "products": 83,
    "score": 78
   },
   {
@@ -505,8 +505,8 @@
    "city": "",
    "reliability": 88,
    "price_index": 1.159,
-   "matched": 145,
-   "products": 212,
+   "matched": 157,
+   "products": 230,
    "score": 77
   },
   {
@@ -562,7 +562,7 @@
    "city": "Madrid",
    "reliability": 81,
    "price_index": 1.196,
-   "matched": 125,
+   "matched": 123,
    "products": 277,
    "score": 69
   },
@@ -655,27 +655,6 @@
    "score": 62
   },
   {
-   "id": "universecards",
-   "name": "Universe Cards",
-   "url": "https://universecards00.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 55,
-    "url": "https://es.trustpilot.com/review/universecards00.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 80,
-   "price_index": 1.277,
-   "matched": 15,
-   "products": 66,
-   "score": 60
-  },
-  {
    "id": "bimbacards",
    "name": "Bimba Cards",
    "url": "https://bimbacards.com",
@@ -690,8 +669,8 @@
    "country": "ES",
    "city": "",
    "reliability": 61,
-   "price_index": 1.168,
-   "matched": 96,
+   "price_index": 1.165,
+   "matched": 95,
    "products": 176,
    "score": 60
   },
@@ -751,8 +730,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.19,
-   "matched": 77,
+   "price_index": 1.188,
+   "matched": 76,
    "products": 280,
    "score": 58
   },
@@ -794,24 +773,40 @@
    "score": 57
   },
   {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
+   "id": "universecards",
+   "name": "Universe Cards",
+   "url": "https://universecards00.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
    "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+    "score": 4.7,
+    "reviews": 55,
+    "url": "https://es.trustpilot.com/review/universecards00.com"
    },
-   "country": "DE",
+   "country": "FR",
    "city": "",
-   "lang": "en",
+   "lang": "fr",
    "reliability": 80,
-   "price_index": 1.339,
-   "matched": 198,
-   "products": 1002,
+   "price_index": 1.314,
+   "matched": 15,
+   "products": 66,
+   "score": 57
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.158,
+   "matched": 67,
+   "products": 147,
    "score": 54
   },
   {
@@ -836,20 +831,25 @@
    "score": 53
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.178,
-   "matched": 67,
-   "products": 147,
-   "score": 52
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.349,
+   "matched": 198,
+   "products": 1002,
+   "score": 53
   },
   {
    "id": "otakuya",
@@ -903,8 +903,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.424,
-   "matched": 186,
+   "price_index": 1.431,
+   "matched": 185,
    "products": 426,
    "score": 46
   },
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.358,
-   "matched": 92,
+   "price_index": 1.363,
+   "matched": 90,
    "products": 344,
    "score": 46
   },
@@ -1173,9 +1173,18 @@
    ]
   },
   {
-   "title": "Pokémon Mega Brave Booster Box",
+   "title": "Pokémon - Mega Brave 30er Display - JPN",
    "saving": 75.1,
    "offers": [
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10200847941975",
+     "title": "Pokémon - Mega Brave 30er Display - JPN",
+     "price": 64.9,
+     "available": true,
+     "url": "https://cardcosmos.de/products/pokemon-mega-brave-display-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Mega_Brave_30er_Display_-_JPN_8089330c88046099.webp?v=1791207724"
+    },
     {
      "store": "pokeca",
      "id": "pokeca:15024195305795",
@@ -1247,15 +1256,6 @@
      "available": true,
      "url": "https://templarsarena.com/products/mega-evolutions-mega-brave-booster-box-japanese",
      "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/mega-brave-booster-box-jp-5190511.webp?v=1754930053"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10200847941975",
-     "title": "Pokémon - Mega Brave 30er Display - JPN",
-     "price": 64.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-mega-brave-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Mega_Brave_30er_Display_-_JPN_8089330c88046099.webp?v=1791207724"
     },
     {
      "store": "pokemillon",
@@ -5505,6 +5505,102 @@
    ]
   },
   {
+   "title": "Booster Box 36 Sobres Equilibrio Perfecto DAÑADO",
+   "saving": 40.1,
+   "offers": [
+    {
+     "store": "ryucards",
+     "id": "ryucards:10541484966227",
+     "title": "Booster Box 36 Sobres Equilibrio Perfecto DAÑADO",
+     "price": 154.9,
+     "available": true,
+     "url": "https://ryucardstcg.com/products/booster-box-36-sobres-equilibrio-perfecto-danado",
+     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS-2026-07-25T082743.840.png?v=1784960872"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10705296720209",
+     "title": "Booster Box Equilibrio Perfecto | POKÉMON | Español",
+     "price": 177.99,
+     "available": true,
+     "url": "https://todohits.com/products/booster-box-equilibrio-perfecto-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Equilibrio_Perfecto_POKeMON_Espa_ol.jpg?v=1775898525"
+    },
+    {
+     "store": "elbazartcg",
+     "id": "elbazartcg:15538637242716",
+     "title": "Caja de 36 Sobres Equilibrio Perfecto (ESP)",
+     "price": 179.99,
+     "available": true,
+     "url": "https://elbazartcg.com/products/caja-de-36-sobres-equilibrio-perfecto-esp",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/cajaperfectorderespa_f65dc21a-42b9-482d-931f-9564c385ee3a.png?v=1776185596"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:11408106225928",
+     "title": "Caja Pokémon 36 Sobres Equilibrio Perfecto - Español",
+     "price": 159.95,
+     "available": false,
+     "url": "https://latiendadelascartas.com/products/caja-pokemon-36-sobres-equilibrio-perfecto-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pokemon-tcg-display-36-sobres-de-refuerzo-booster-box-equilibrio-perfecto-espanol.jpg?v=1775133396"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15318795649410",
+     "title": "CAJA POKEMON 36 SOBRES EQUILIBRIO PERFECTO (ESPAÑOL)",
+     "price": 169.9,
+     "available": false,
+     "url": "https://sunnystore.es/products/caja-pokemon-36-sobres-equilibrio-perfecto-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/1775589678798-prepedido-pokemon-tcg-display-36-sobres-de-refuerzo-marzo-26_1.jpg?v=1776267079"
+    },
+    {
+     "store": "tigercards",
+     "id": "tigercards:8513687453881",
+     "title": "Booster Box Equilibrio Perfecto Español | Caja sellada 36 sobres TCG",
+     "price": 169.95,
+     "available": false,
+     "url": "https://www.tigercards.es/products/booster-box-equilibrio-perfecto-espanol-caja-sellada-36-sobres-tcg",
+     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/IMG-2625.png?v=1780002370"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:11792990077192",
+     "title": "Pokémon TCG Equilibrio Perfecto Booster Box – 36 Sobres – Español",
+     "price": 179.9,
+     "available": false,
+     "url": "https://kadoplay.com/products/pokemon-tcg-equilibrio-perfecto-booster-box-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-equilibrio-perfecto-booster-box-espanol.png?v=1776281158"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:15699869172056",
+     "title": "Caja de 36 Sobres de Equilibrio Perfecto - Español",
+     "price": 179.95,
+     "available": false,
+     "url": "https://cardzone.es/products/caja-de-36-sobres-de-equilibrio-perfecto-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-box-caja-de-36-sobres-equilibrio-perfecto-perfect-order-cartas-pokemon-tcg-cardzone.png?v=1775815596"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:equilibrio-perfecto-booster-box-espanol",
+     "title": "Equilibrio Perfecto Booster Box [Español]",
+     "price": 189.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/equilibrio-perfecto-booster-box-espanol/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/02/Producto_600x600px-4-53.webp"
+    },
+    {
+     "store": "thepokeshop",
+     "id": "thepokeshop:1797",
+     "title": "Booster Box Equilibrio Perfecto – Pokémon TCG español",
+     "price": 195.0,
+     "available": false,
+     "url": "https://thepoke.shop/comprar/booster-box-equilibrio-perfecto-pokemon-tcg-espanol/",
+     "image": "https://thepoke.shop/wp-content/uploads/2026/02/pokemon-tcg-display-36-sobres-de-refuerzo-marzo-26.webp"
+    }
+   ]
+  },
+  {
    "title": "Fuegos Fantasmales ETB",
    "saving": 39.95,
    "offers": [
@@ -7043,93 +7139,6 @@
      "available": false,
      "url": "https://cardzone.es/products/caja-de-36-sobres-de-chaos-rising-ingles",
      "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-box-caja-de-36-sobres-chaos-rising-cartas-pokemon-tcg-cardzone.png?v=1779106725"
-    }
-   ]
-  },
-  {
-   "title": "Booster Box 36 Sobres Equilibrio Perfecto DAÑADO",
-   "saving": 40.1,
-   "offers": [
-    {
-     "store": "ryucards",
-     "id": "ryucards:10541484966227",
-     "title": "Booster Box 36 Sobres Equilibrio Perfecto DAÑADO",
-     "price": 154.9,
-     "available": true,
-     "url": "https://ryucardstcg.com/products/booster-box-36-sobres-equilibrio-perfecto-danado",
-     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS-2026-07-25T082743.840.png?v=1784960872"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10705296720209",
-     "title": "Booster Box Equilibrio Perfecto | POKÉMON | Español",
-     "price": 177.99,
-     "available": true,
-     "url": "https://todohits.com/products/booster-box-equilibrio-perfecto-pokemon-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Equilibrio_Perfecto_POKeMON_Espa_ol.jpg?v=1775898525"
-    },
-    {
-     "store": "elbazartcg",
-     "id": "elbazartcg:15538637242716",
-     "title": "Caja de 36 Sobres Equilibrio Perfecto (ESP)",
-     "price": 179.99,
-     "available": true,
-     "url": "https://elbazartcg.com/products/caja-de-36-sobres-equilibrio-perfecto-esp",
-     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/cajaperfectorderespa_f65dc21a-42b9-482d-931f-9564c385ee3a.png?v=1776185596"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:11408106225928",
-     "title": "Caja Pokémon 36 Sobres Equilibrio Perfecto - Español",
-     "price": 159.95,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/caja-pokemon-36-sobres-equilibrio-perfecto-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pokemon-tcg-display-36-sobres-de-refuerzo-booster-box-equilibrio-perfecto-espanol.jpg?v=1775133396"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15318795649410",
-     "title": "CAJA POKEMON 36 SOBRES EQUILIBRIO PERFECTO (ESPAÑOL)",
-     "price": 169.9,
-     "available": false,
-     "url": "https://sunnystore.es/products/caja-pokemon-36-sobres-equilibrio-perfecto-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/1775589678798-prepedido-pokemon-tcg-display-36-sobres-de-refuerzo-marzo-26_1.jpg?v=1776267079"
-    },
-    {
-     "store": "tigercards",
-     "id": "tigercards:8513687453881",
-     "title": "Booster Box Equilibrio Perfecto Español | Caja sellada 36 sobres TCG",
-     "price": 169.95,
-     "available": false,
-     "url": "https://www.tigercards.es/products/booster-box-equilibrio-perfecto-espanol-caja-sellada-36-sobres-tcg",
-     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/IMG-2625.png?v=1780002370"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:11792990077192",
-     "title": "Pokémon TCG Equilibrio Perfecto Booster Box – 36 Sobres – Español",
-     "price": 179.9,
-     "available": false,
-     "url": "https://kadoplay.com/products/pokemon-tcg-equilibrio-perfecto-booster-box-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-equilibrio-perfecto-booster-box-espanol.png?v=1776281158"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15699869172056",
-     "title": "Caja de 36 Sobres de Equilibrio Perfecto - Español",
-     "price": 179.95,
-     "available": false,
-     "url": "https://cardzone.es/products/caja-de-36-sobres-de-equilibrio-perfecto-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-box-caja-de-36-sobres-equilibrio-perfecto-perfect-order-cartas-pokemon-tcg-cardzone.png?v=1775815596"
-    },
-    {
-     "store": "thepokeshop",
-     "id": "thepokeshop:1797",
-     "title": "Booster Box Equilibrio Perfecto – Pokémon TCG español",
-     "price": 195.0,
-     "available": false,
-     "url": "https://thepoke.shop/comprar/booster-box-equilibrio-perfecto-pokemon-tcg-espanol/",
-     "image": "https://thepoke.shop/wp-content/uploads/2026/02/pokemon-tcg-display-36-sobres-de-refuerzo-marzo-26.webp"
     }
    ]
   },
