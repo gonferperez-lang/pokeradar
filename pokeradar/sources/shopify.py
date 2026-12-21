@@ -8,6 +8,8 @@ Opciones de la tienda en config.toml:
   Deben ser colecciones solo de Pokémon: sus productos no necesitan decir «Pokémon» en el título
   (muchas cajas japonesas solo llevan el nombre de la expansión); las exclusiones se aplican igual.
 - `collection_pages`: páginas de 250 productos por colección (4 por defecto).
+- `collections_mixed = true`: la colección «Pokémon» de la tienda trae también otros juegos (y les
+  pone la etiqueta de Pokémon): de esa tienda solo entra lo que dice «Pokémon» en el propio título.
 """
 from __future__ import annotations
 
@@ -30,6 +32,8 @@ def fetch(client: PoliteClient, store: dict[str, Any], cfg: dict[str, Any]) -> l
     out: list[Product] = []
     seen: set[str] = set()
     only_pokemon = {**store, "pokemon_only": True}   # colecciones Pokémon (ver arriba)
+    mixed = bool(store.get("collections_mixed"))
+    flt = cfg.get("filters", {})
     for n, (path, max_pages) in enumerate(sources):
         for page in range(1, max_pages + 1):
             data = client.get_json(f"{base}{path}?limit=250&page={page}")
@@ -37,6 +41,8 @@ def fetch(client: PoliteClient, store: dict[str, Any], cfg: dict[str, Any]) -> l
             for prod in _parse(items, only_pokemon if n else store, cfg, base):
                 # de las colecciones extra solo interesa lo sellado (no cientos de cartas sueltas o gradeadas)
                 if n and prod.category == "carta suelta":
+                    continue
+                if mixed and not is_relevant(prod.title, flt.get("include", []), flt.get("exclude", [])):
                     continue
                 if prod.id not in seen:
                     seen.add(prod.id)

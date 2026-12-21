@@ -14,7 +14,7 @@ Vigila las tiendas de **Pokémon TCG** más baratas y fiables, te enseña dónde
 
 ## ¿Qué tiendas vigila?
 
-**35 fuentes**: Amazon y Pokémon Center (principales), **17 tiendas especializadas en España**, **15 tiendas de la UE que envían a España** y noticias de lanzamientos.
+**50 fuentes**: Amazon y Pokémon Center (principales), **31 tiendas especializadas en España**, **16 tiendas de la UE que envían a España** y noticias de lanzamientos.
 
 Criterios para que una tienda entre (revisados en noviembre de 2026 sobre más de 170 tiendas de los directorios StockTCG y PokeOfertaTCG, y en diciembre de 2026 sobre otras 50):
 1. **Vende Pokémon TCG y envía a España.** En las tiendas Shopify se comprueba en la configuración pública de envíos de la propia tienda.
@@ -22,12 +22,14 @@ Criterios para que una tienda entre (revisados en noviembre de 2026 sobre más d
    - Tiendas españolas: nota de 4,0 o más con al menos 10 reseñas.
    - Tiendas de la UE: nota de 4,3 o más con al menos 30 reseñas (comprar fuera tiene más riesgo).
    - Las tiendas sin perfil en Trustpilot se han dejado fuera porque no se pueden verificar. **Única excepción: Universe TCG**, tienda física en Mollet del Vallès (Barcelona) y organizadora oficial de torneos Play! Pokémon; como aún no tiene reseñas, su fiabilidad sale como 50/100.
-3. **Publica su catálogo** en un formato público (Shopify, WooCommerce o RSS) y su `robots.txt` lo permite.
+3. **Publica su catálogo** en un formato público (Shopify, WooCommerce, PrestaShop, RSS o mapa de productos) y su `robots.txt` lo permite.
+
+**Añadidas a petición del usuario (21 de diciembre de 2026):** las tiendas de los niveles Diamante, Oro y Plata del directorio de tiendas de La Mafia del Sobre que se pueden leer. Aquí la referencia de confianza es ese directorio, así que no todas cumplen el criterio 2: varias no tienen perfil en Trustpilot (su fiabilidad sale como 50/100) y otras tienen pocas reseñas. La nota de cada tienda en la app lo explica.
 
 | | Tiendas |
 |---|---|
-| 🇪🇸 **España** | Universe TCG · El Duelista · SunnyStore · Graciano Cards · Pokewoke · TodoHits · JJCOLLECTION · Kadoplay · Tiger Cards · El Bazar TCG · Reino de Cartas · CardZone · Pokemillon · UNSOBREMAS · La Tienda de las Cartas · Cartadia · The Poke Shop |
-| 🇪🇺 **UE** | BaruzCard 🇮🇹 · Beam Card Shop 🇳🇱 · Hikaru Distribution 🇫🇷 · Pikamon 🇳🇱 · Otakura 🇮🇹 · Dracau Games 🇫🇷 · Poke-Geek 🇫🇷 · Bescards 🇳🇱 · CardCosmos 🇩🇪 · Cardverse 🇮🇹 · Universe Cards 🇫🇷 · Templars Arena 🇵🇹 · God of Cards 🇩🇪 · Pokeca 🇳🇱 · Pokestock 🇳🇱 |
+| 🇪🇸 **España** | Universe TCG · El Duelista · SunnyStore · Graciano Cards · Pokewoke · TodoHits · JJCOLLECTION · Kadoplay · Tiger Cards · El Bazar TCG · Reino de Cartas · CardZone · Pokemillon · UNSOBREMAS · La Tienda de las Cartas · Cartadia · The Poke Shop · RyuCards · Canary Pop · La Escotilla · Pokezilla · Otakuya · Darizard9 · Madrid Norte TCG · Noraku · Más que Sobres · Game Bros Collection · Bimba Cards · Mazobueno · Todo Saint Seiya · Friki de Nacimiento |
+| 🇪🇺 **UE** | BaruzCard 🇮🇹 · Beam Card Shop 🇳🇱 · Hikaru Distribution 🇫🇷 · Pikamon 🇳🇱 · Otakura 🇮🇹 · Dracau Games 🇫🇷 · Poke-Geek 🇫🇷 · Bescards 🇳🇱 · CardCosmos 🇩🇪 · Cardverse 🇮🇹 · Universe Cards 🇫🇷 · Templars Arena 🇵🇹 · God of Cards 🇩🇪 · Pokeca 🇳🇱 · Pokestock 🇳🇱 · Beastland 🇸🇰 |
 | ⭐ **Principales** | Amazon.es (API oficial, opcional) · Pokémon Center (vía noticias) |
 | 📰 **Noticias** | PokéBeach (portada): nuevas colecciones, cajas y preventas |
 
@@ -35,13 +37,17 @@ Criterios para que una tienda entre (revisados en noviembre de 2026 sobre más d
 
 **Retiradas en diciembre de 2026** (no se pueden leer sin saltarse sus protecciones, y eso no se hace): Monsters Collectors (su `robots.txt` ahora lo prohíbe), CandyCards (rechaza todo acceso automático desde el 21 de noviembre), Ruta 151 (responde «demasiadas peticiones» a la primera petición desde GitHub) y Flash Store (su feed de productos rechaza todo acceso automático desde el 10 de diciembre). Si alguna vuelve a permitirlo, basta con volver a añadirla en `config.toml`.
 
+**Pedidas en diciembre de 2026, pero no se pueden leer:** Metropolis Center (verificación anti-bots de Cloudflare), Pidopop (responde «demasiadas peticiones»), ShinyHit y Mundo Distorsión (rechazan el acceso automático) y Sklad Gier (cobra en zlotys polacos).
+
 La nota de **fiabilidad** (0-100) sale de Trustpilot ponderado por el número de reseñas: un 4,9 con 74 reseñas pesa menos que un 4,6 con 2.599. La **puntuación** del ranking combina fiabilidad (60 %) y precio (40 %). El precio se mide comparando el mismo producto, en el mismo idioma, entre tiendas, y solo cuenta cuando hay al menos 8 comparaciones.
 
 **Ten en cuenta**
 - **Pokémon Center** solo vende online en Europa en Reino Unido y Alemania (sin envío a España según la información disponible). Por eso se vigila con noticias: te enterarás de sus lanzamientos, preventas y colecciones exclusivas.
 - **Amazon** retiró en 2026 su API antigua (PA-API 5). La nueva *Creators API* exige una cuenta de **Amazon Afiliados** (afiliados.amazon.es, el programa de comisiones; no tiene nada que ver con Amazon Prime) con la aprobación definitiva. Sin ella, la app te deja un acceso directo a las novedades de Amazon ordenadas por fecha.
 - PokéRadar **respeta el `robots.txt`** de cada web, se identifica como lo que es y no intenta saltarse captchas ni protecciones anti-bot. Si una tienda bloquea el acceso, hace una pausa progresiva (1 h, 2 h, 4 h… hasta 12 h) antes de reintentarlo.
-- **Tiendas de Canarias** (como La Tienda de las Cartas): los envíos a la Península pueden tener trámites de aduana. Revisa plazos y gastos.
+- **Tiendas de Canarias** (como La Tienda de las Cartas o Canary Pop): los envíos a la Península pueden tener trámites de aduana. Revisa plazos y gastos.
+- **Madrid Norte TCG**: sus pocas reseñas en Trustpilot (4, de 1 estrella) hablan de pedidos que no llegan. Si compras ahí, paga con un método que te proteja.
+- **Beastland** envía desde Eslovaquia: el plazo de entrega es más largo que el de una tienda española.
 
 ---
 
@@ -237,6 +243,9 @@ Puedes editarlo desde la propia web de GitHub, también en el móvil. Al guardar
 - **Opciones de una tienda** (`[[stores]]`):
   - `default_lang`: idioma de lo que vende una tienda de fuera de España cuando ni el título ni el producto lo dicen (`"fr"`, `"it"`, `"de"`…; inglés si no se pone). Antes cuenta lo que se deduce del producto: código de expansión, colección o enlace (ver «Chollos»).
   - `focus_search = false` (WooCommerce): no buscar aparte las colecciones vigiladas cuando ya se lee todo su catálogo con `max_pages` (menos peticiones).
+  - `collections_mixed = true` (Shopify): la colección «Pokémon» de la tienda trae otros juegos; de esa tienda solo entra lo que dice «Pokémon» en el título.
+  - `platform = "prestashop"` con `categories = ["9755-mi-categoria"]`: lee la lista de productos de esas categorías en JSON (la misma que pide la web al cambiar de página).
+  - `platform = "woo_rss"` con `listing = "sitemap"`: para tiendas sin API ni feed, la lista sale de su mapa de productos (`sitemap`) y de cada producto se lee su ficha poco a poco (`details_per_run`). Hasta leerla no se enseña ni avisa; `sealed_only = true` se salta las cartas sueltas y los accesorios.
 - **Añadir una tienda**: muchas tiendas usan Shopify o WooCommerce. Para comprobarlo:
   - Shopify: abre `https://latienda.com/products.json`. Si ves texto con `"products"`, añádela con `platform = "shopify"`.
   - WooCommerce: abre `https://latienda.com/wp-json/wc/store/v1/products`. Si ves una lista de productos, añádela con `platform = "woocommerce"`.
@@ -279,6 +288,7 @@ cd docs && python3 -m http.server     # app en http://localhost:8000
 reloj.yml (cada 15 min) → GitHub Actions   (+ programador de GitHub como respaldo)
   └─ python -m pokeradar
        ├─ sources/shopify.py · woocommerce.py   catálogo público de cada tienda (respetando robots.txt)
+       ├─ sources/prestashop.py · woo_rss.py    tiendas PrestaShop y tiendas con feed o mapa de productos
        ├─ sources/amazon_creators.py            API oficial de Amazon (opcional)
        ├─ sources/news.py                       RSS de noticias (Pokémon Center, preventas)
        ├─ state.py      detecta novedades, reposiciones y bajadas de precio

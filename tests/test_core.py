@@ -1295,3 +1295,122 @@ class WeeklyReview21DecTest(unittest.TestCase):
         self.assertIn("newer=$(retry gh run list", text)
         self.assertIn("newer=0", text)
         self.assertIn('created=$(retry gh api', text)
+
+
+class DirectoryStoresTest(unittest.TestCase):
+    """Tiendas añadidas el 21 dic. 2026: PrestaShop, tiendas leídas por su mapa de productos
+    y colecciones de Shopify que mezclan juegos."""
+
+    def test_prestashop_category_json(self):
+        from pokeradar.sources import prestashop
+        url = lambda n: f"https://ps.test/9755-cartas/{n}-producto.html"
+        data = {
+            "products": [
+                {"id_product": 1, "name": "Pokémon Elite Trainer Box Llamas Fantasmales", "price_amount": 54.95,
+                 "url": url(1), "add_to_cart_url": "https://ps.test/carrito?add=1", "category_name": "Cartas",
+                 "cover": {"large": {"url": "https://ps.test/1-large.jpg"}}},
+                {"id_product": 2, "name": "Sobre Pokémon Megaevolución", "price_amount": 5.5,
+                 "url": url(2), "add_to_cart_url": None, "category_name": "Cartas"},
+                {"id_product": 3, "name": "Caja de sobres Pokémon Héroes Ascendentes", "price_amount": 180,
+                 "url": url(3), "add_to_cart_url": "https://ps.test/carrito?add=3", "category_name": "Cartas"},
+                {"id_product": 4, "name": "Sobre One Piece OP-12", "price_amount": 6, "url": url(4),
+                 "add_to_cart_url": "https://ps.test/carrito?add=4", "category_name": "Cartas"},
+            ],
+            "rendered_products": (f'<a href="{url(1)}">ETB</a><span>En stock</span>'
+                                  f'<a href="{url(2)}">Sobre</a><span class="product-unavailable">Agotado</span>'
+                                  f'<a href="{url(3)}">Caja</a><span>Preventa</span>'
+                                  f'<a href="{url(4)}">OP</a>'),
+            "pagination": {"pages_count": 1},
+        }
+        client = FakeClient([data])
+        store = {"id": "ps", "url": "https://ps.test", "categories": ["9755-cartas"]}
+        got = {p.id: p for p in prestashop.fetch(client, store, CFG)}
+        self.assertEqual(client.urls, ["https://ps.test/9755-cartas?page=1&resultsPerPage=100"])
+        self.assertEqual(set(got), {"ps:1", "ps:2", "ps:3"})          # One Piece fuera
+        self.assertTrue(got["ps:1"].available)
+        self.assertEqual(got["ps:1"].price, 54.95)
+        self.assertEqual(got["ps:1"].image, "https://ps.test/1-large.jpg")
+        self.assertEqual(got["ps:1"].url, url(1))
+        self.assertFalse(got["ps:2"].available)                         # sin botón de compra
+        self.assertTrue(got["ps:3"].extra.get("preventa"))
+
+    def test_parse_sitemap(self):
+        body = (b'<?xml version="1.0"?><urlset><url><loc>https://s.test/</loc></url>'
+                b'<url><loc><![CDATA[https://s.test/producto/etb-pokemon-151/]]></loc>'
+                b'<lastmod>2026-12-20T10:00:00+00:00</lastmod></url>'
+                b'<url><loc>https://s.test/producto/caja-&amp;-sobres/</loc></url></urlset>')
+        self.assertEqual(woo_rss.parse_sitemap(body), [
+            ("https://s.test/", ""),
+            ("https://s.test/producto/etb-pokemon-151/", "2026-12-20T10:00:00+00:00"),
+            ("https://s.test/producto/caja-&-sobres/", "")])
+
+    @staticmethod
+    def _page(name, price, stock="InStock"):
+        ld = {"@context": "https://schema.org", "@type": "Product", "name": name,
+              "offers": {"@type": "Offer", "price": price, "priceCurrency": "EUR",
+                         "availability": f"https://schema.org/{stock}"}}
+        return f'<script type="application/ld+json">{json.dumps(ld)}</script>'.encode()
+
+    def test_sitemap_store_reads_product_pages_and_stays_quiet_until_then(self):
+        loc = lambda slug, lm: f"<url><loc>https://fk.test/producto/{slug}/</loc><lastmod>{lm}</lastmod></url>"
+        sitemap = ("<urlset>" + loc("etb-pokemon-llamas", "2026-12-01") + loc("sobre-pokemon-151", "2026-12-02")
+                   + loc("figura-pokemon-pikachu", "2026-12-03") + loc("pokemon-carta-suelta-charizard-4-102", "2026-12-04")
+                   + "</urlset>").encode()
+        store = {"id": "fk", "name": "Friki Test", "url": "https://fk.test", "listing": "sitemap",
+                 "sitemap": "https://fk.test/product-sitemap.xml", "sealed_only": True,
+                 "details_per_run": 1, "refresh_per_run": 0}
+        cfg = {**CFG, "filters": {**CFG["filters"], "exclude": [*CFG["filters"]["exclude"], "figura"]}}
+        # 1.ª pasada: la figura y la carta suelta ni se miran; de las dos cajas solo cabe una ficha
+        # (la más reciente del mapa), y su nombre de verdad sale de la ficha, sin el de la tienda
+        client = FakeClient([sitemap, self._page("Sobre Pokémon 151 (Español) - Friki Test", 4.95)])
+        items = woo_rss.fetch(client, store, cfg, known={})
+        self.assertEqual(client.urls, ["https://fk.test/product-sitemap.xml", "https://fk.test/producto/sobre-pokemon-151/"])
+        got = {p.id: p for p in items}
+        self.assertEqual(set(got), {"fk:etb-pokemon-llamas", "fk:sobre-pokemon-151"})
+        self.assertEqual(got["fk:sobre-pokemon-151"].title, "Sobre Pokémon 151 (Español)")
+        self.assertEqual(got["fk:sobre-pokemon-151"].price, 4.95)
+        self.assertNotIn("pending", got["fk:sobre-pokemon-151"].extra)
+        self.assertTrue(got["fk:etb-pokemon-llamas"].extra["pending"])
+        with tempfile.TemporaryDirectory() as d:
+            st = State(d)
+            self.assertEqual(st.merge("fk", items, cfg), [])            # primera pasada: callada
+            # en la app solo está lo que tiene ficha, pero el fichero lo guarda todo (es la memoria)
+            self.assertEqual([p.id for p in st.products()], ["fk:sobre-pokemon-151"])
+            st.save({})
+            saved = json.loads((Path(d) / "products.json").read_text())["items"]
+            self.assertEqual(len(saved), 2)
+            st = State(d)
+            # 2.ª pasada: se lee la ficha que faltaba; ya era conocida, así que no es «nuevo»
+            client = FakeClient([sitemap, self._page("Elite Trainer Box Pokémon Llamas", 54.9)])
+            items = woo_rss.fetch(client, store, cfg, known=st.known("fk"))
+            self.assertEqual(client.urls[1], "https://fk.test/producto/etb-pokemon-llamas/")
+            got = {p.id: p for p in items}
+            self.assertEqual(got["fk:etb-pokemon-llamas"].title, "Elite Trainer Box Pokémon Llamas")
+            self.assertEqual(got["fk:sobre-pokemon-151"].title, "Sobre Pokémon 151 (Español)")   # lo leído se conserva
+            self.assertEqual(st.merge("fk", items, cfg), [])
+            self.assertEqual(len(st.products()), 2)
+            # 3.ª pasada: aparece un producto nuevo y otro que, leída la ficha, es un peluche (excluido)
+            sitemap2 = sitemap.replace(b"</urlset>", (loc("caja-sobres-pokemon-megaevolucion", "2026-12-21")
+                                                      + loc("pokemon-y-mas-lote-sorpresa", "2026-12-20")).encode() + b"</urlset>")
+            st.store_state["fk"]["seeded_at"] = iso(1)
+            known = st.known("fk")
+            client = FakeClient([sitemap2])
+            items = woo_rss.fetch(client, {**store, "details_per_run": 0}, cfg, known=known)
+            self.assertEqual(st.merge("fk", items, cfg), [])            # sin ficha todavía: sin aviso
+            client = FakeClient([sitemap2, self._page("Caja de sobres Megaevolución", 160),
+                                 self._page("Peluche Pikachu 30 cm", 20)])
+            items = woo_rss.fetch(client, {**store, "details_per_run": 2}, cfg, known=st.known("fk"))
+            events = st.merge("fk", items, cfg)
+            self.assertEqual([(e["type"], e["title"], e["price"]) for e in events],
+                             [("new", "Caja de sobres Megaevolución", 160.0)])
+            self.assertNotIn("fk:pokemon-y-mas-lote-sorpresa", {p.id for p in st.products()})
+
+    def test_shopify_mixed_collection_needs_pokemon_in_the_title(self):
+        prod = lambda i, title: {"id": i, "title": title, "handle": f"h{i}", "tags": ["Pokemon"],
+                                 "variants": [{"price": "30", "available": True}]}
+        page = {"products": [prod(1, "Pokémon TCG Mega Forces Tin"), prod(2, "Kill Team: Armageddon (Español)")]}
+        store = {"id": "e", "url": "https://e.test", "max_pages": 1, "collections": ["pokemon"]}
+        got = shopify.fetch(FakeClient([{"products": []}, page]), store, CFG)
+        self.assertEqual(len(got), 2)                                   # colección de solo Pokémon
+        got = shopify.fetch(FakeClient([{"products": []}, page]), {**store, "collections_mixed": True}, CFG)
+        self.assertEqual([p.title for p in got], ["Pokémon TCG Mega Forces Tin"])

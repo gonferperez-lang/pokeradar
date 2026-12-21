@@ -162,7 +162,8 @@ async function load() {
       status, meta, seededAt, byProduct, byId, groups, sets: sets.sets || {},
       setNames: { ...(sets.names_en || {}), ...(sets.names_es || {}) },
       aliases: sets.aliases || {},
-      products: products.items || [], news: news.items || [], events: events.items || [],
+      // sin ficha leída aún o que no son de Pokémon (tiendas leídas por su mapa de productos): no se enseñan
+      products: (products.items || []).filter((p) => !(p.extra && (p.extra.pending || p.extra.hidden))), news: news.items || [], events: events.items || [],
       stores: stores.stores || [], comparisons: stores.comparisons || [],
     };
     lastLoad = Date.now();
@@ -177,7 +178,7 @@ async function load() {
 
 // ── componentes ─────────────────────────────────────────────────────────────
 const shopName = (id) => S.data.meta[id]?.name || id;
-const COUNTRY = { ES: 'España', FR: 'Francia', IT: 'Italia', NL: 'Países Bajos', DE: 'Alemania', PT: 'Portugal', BE: 'Bélgica', IE: 'Irlanda' };
+const COUNTRY = { ES: 'España', FR: 'Francia', IT: 'Italia', NL: 'Países Bajos', DE: 'Alemania', PT: 'Portugal', SK: 'Eslovaquia', BE: 'Bélgica', IE: 'Irlanda' };
 const flag = (cc) => (cc && cc.length === 2 ? String.fromCodePoint(...[...cc.toUpperCase()].map((c) => 0x1f1a5 + c.charCodeAt(0))) : '');
 const countryOf = (id) => S.data.meta[id]?.country || 'ES';
 // bandera solo para tiendas de fuera de España (las españolas son la mayoría)

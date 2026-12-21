@@ -35,7 +35,8 @@ NTFY_MAX_PENDING = 20
 DETECTORS_VERSION = "idioma-edicion-1"   # cámbialo al mejorar la detección para re-sembrar sin avisos
 # opciones de una tienda que cambian QUÉ productos se leen: si cambian, esa tienda se re-siembra sin avisos
 FETCH_KEYS = ("platform", "url", "collection", "collections", "max_pages", "collection_pages", "per_page",
-              "feeds", "pokemon_only", "must_include", "must_include_any", "exclude")
+              "feeds", "pokemon_only", "must_include", "must_include_any", "exclude",
+              "categories", "listing", "sitemap", "url_match", "sealed_only", "collections_mixed")
 
 
 def fetch_hash(store: dict[str, Any], cfg: dict[str, Any] | None = None) -> str:

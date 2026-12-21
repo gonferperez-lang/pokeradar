@@ -558,6 +558,199 @@ note = "Envía desde Países Bajos (UE, sin aduanas). Catálogo pequeño, con ex
 trustpilot = { score = 4.7, reviews = 60, url = "https://es.trustpilot.com/review/pokestock.com" }
 
 # ─────────────────────────────────────────────────────────────────────────────
+#  AÑADIDAS EL 21 DIC. 2026 a petición del usuario: tiendas con buena fama entre coleccionistas
+#  (niveles «diamante», «oro» y «plata» de un directorio de tiendas de Pokémon TCG). Se ha
+#  comprobado que su catálogo se puede leer respetando su robots.txt, que envían a España y que
+#  cobran en euros. Trustpilot consultado el 21 dic. 2026; sin `trustpilot` = no tienen página.
+# ─────────────────────────────────────────────────────────────────────────────
+
+[[stores]]
+id = "beastland"
+name = "Beastland"
+platform = "shopify"
+url = "https://beastland.eu"
+tier = "especializada"
+country = "SK"
+city = "Nové Zámky"
+max_pages = 1                      # ~165 productos: se leen todos
+collections = ["pokemon-sealed", "pokemon-sealed-2", "japonske-produkty"]
+note = "Envía desde Eslovaquia (UE, sin aduanas). Sin reseñas en Trustpilot. Revisa gastos y plazos de envío a España."
+
+[[stores]]
+id = "ryucards"
+name = "RyuCards"
+platform = "shopify"
+url = "https://ryucardstcg.com"
+tier = "especializada"
+country = "ES"
+city = "Mungia (Bizkaia)"
+max_pages = 3                      # tienda solo de Pokémon: se lee todo su catálogo
+collections = ["japones", "chino", "coreano"]   # cajas asiáticas cuyo título no dice «Pokémon»
+note = "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot."
+
+[[stores]]
+id = "canarypop"
+name = "Canary Pop"
+platform = "shopify"
+url = "https://canarypop.com"
+tier = "especializada"
+country = "ES"
+city = "Arona (Tenerife)"
+max_pages = 1
+collections = ["pokemon-tcg", "aniversario-pokemon"]   # todo su Pokémon (~550 productos)
+collection_pages = 3
+note = "Con sede en Tenerife: los envíos a la Península pasan por aduana (DUA). Revisa impuestos y gastos de envío antes de comprar. Solo 1 reseña en Trustpilot."
+trustpilot = { score = 3.7, reviews = 1, url = "https://es.trustpilot.com/review/canarypop.com" }
+
+[[stores]]
+id = "laescotilla"
+name = "La Escotilla"
+platform = "shopify"
+url = "https://laescotillajuegos.com"
+tier = "especializada"
+country = "ES"
+city = "Murcia"
+max_pages = 1                      # vende sobre todo otros juegos: lo de Pokémon sale de su colección
+collections = ["pokemon"]
+collections_mixed = true           # su colección «Pokémon» también trae productos de Warhammer
+note = "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot."
+
+[[stores]]
+id = "pokezilla"
+name = "Pokezilla"
+platform = "shopify"
+url = "https://pokezilla.com"
+tier = "especializada"
+country = "ES"
+city = "Cambrils (Tarragona)"
+max_pages = 1                      # ~225 productos: se leen todos
+collections = ["ver-todos-productos", "pokemon-japon"]
+note = "Algunas reseñas mencionan retrasos en la entrega y preventas canceladas por falta de stock."
+trustpilot = { score = 3.8, reviews = 81, url = "https://es.trustpilot.com/review/pokezilla.com" }
+
+[[stores]]
+id = "otakuya"
+name = "Otakuya"
+platform = "shopify"
+url = "https://tcg.otakuya.es"
+tier = "especializada"
+country = "ES"
+city = "Gandia (Valencia)"
+max_pages = 1                      # vende varios juegos de cartas: lo de Pokémon sale de su colección
+collections = ["tcg-pokemon"]
+collection_pages = 2
+note = "Sin reseñas en Trustpilot."
+
+[[stores]]
+id = "darizard9"
+name = "Darizard9"
+platform = "shopify"
+url = "https://darizard9.com"
+tier = "especializada"
+country = "ES"
+city = "Arganda del Rey (Madrid)"
+max_pages = 1
+collections = ["pokemon"]
+note = "Pocas reseñas en Trustpilot (7), alguna por producto dañado sin solución."
+trustpilot = { score = 3.5, reviews = 7, url = "https://es.trustpilot.com/review/darizard9.com" }
+
+[[stores]]
+id = "madridnorte"
+name = "Madrid Norte TCG"
+platform = "shopify"
+url = "https://madridnortetcg.com"
+tier = "especializada"
+country = "ES"
+city = "San Sebastián de los Reyes (Madrid)"
+max_pages = 1
+collections = ["pokemon"]
+note = "Ojo: sus 4 reseñas en Trustpilot son de 1 estrella (preventas canceladas meses después y sin respuesta). Paga con un método que te proteja."
+trustpilot = { score = 2.6, reviews = 4, url = "https://es.trustpilot.com/review/madridnortetcg.com" }
+
+[[stores]]
+id = "noraku"
+name = "Noraku"
+platform = "shopify"
+url = "https://noraku.es"
+tier = "especializada"
+country = "ES"
+city = "Granada"
+max_pages = 1
+collections = ["pokemon"]
+note = "Catálogo pequeño. Sin reseñas en Trustpilot."
+
+[[stores]]
+id = "masquesobres"
+name = "Más que Sobres"
+platform = "shopify"
+url = "https://masquesobres.com"
+tier = "especializada"
+country = "ES"
+city = "Arroyomolinos (Madrid)"
+max_pages = 1
+collections = ["pokemon", "japones"]
+note = "Sin reseñas en Trustpilot."
+
+[[stores]]
+id = "gamebros"
+name = "Game Bros Collection"
+platform = "shopify"
+url = "https://www.gamebroscollection.com"
+tier = "especializada"
+country = "ES"
+city = "Madrid"
+max_pages = 1
+collections = ["pokemon"]
+note = "Sin reseñas en Trustpilot."
+
+[[stores]]
+id = "bimbacards"
+name = "Bimba Cards"
+platform = "woocommerce"
+url = "https://bimbacards.com"
+tier = "especializada"
+country = "ES"
+max_pages = 3
+note = "Pocas reseñas en Trustpilot (4), alguna por producto roto y reembolso solo parcial."
+trustpilot = { score = 3.3, reviews = 4, url = "https://es.trustpilot.com/review/bimbacards.com" }
+
+[[stores]]
+id = "mazobueno"
+name = "Mazo Bueno"
+platform = "woocommerce"
+url = "https://mazobueno.es"
+tier = "especializada"
+country = "ES"
+max_pages = 1                      # ~65 productos
+note = "Pocas reseñas en Trustpilot (7), todas buenas."
+trustpilot = { score = 4.2, reviews = 7, url = "https://es.trustpilot.com/review/mazobueno.es" }
+
+[[stores]]
+id = "todosaintseiya"
+name = "Todo Saint Seiya"
+platform = "prestashop"            # lista de su categoría de cartas en JSON (ver sources/prestashop.py)
+url = "https://www.todosaintseiya.com"
+tier = "especializada"
+country = "ES"
+categories = ["9755-merchandising-cartas-coleccionables"]
+max_pages = 1                      # ~55 productos
+note = "Tienda de merchandising con sección de cartas. Sin reseñas en Trustpilot."
+
+[[stores]]
+id = "frikidenacimiento"
+name = "Friki de Nacimiento"
+platform = "woo_rss"
+listing = "sitemap"                # sin API ni feed: la lista sale de su mapa de productos
+sitemap = "https://frikidenacimiento.es/product-sitemap.xml"
+sealed_only = true                 # sus cartas sueltas no se leen
+url = "https://frikidenacimiento.es"
+tier = "especializada"
+country = "ES"
+details_per_run = 25               # fichas nuevas por pasada (la primera vez tarda unas horas en completarse)
+refresh_per_run = 10               # fichas ya conocidas por pasada: primero las que su mapa marca como cambiadas
+trustpilot = { score = 4.9, reviews = 153, url = "https://es.trustpilot.com/review/frikidenacimiento.es" }
+
+# ─────────────────────────────────────────────────────────────────────────────
 #  TIENDAS RETIRADAS (no se pueden leer sin saltarse sus protecciones, y eso no se hace)
 #  · Monsters Collectors: desde nov. 2026 su robots.txt prohíbe leer su catálogo (/wp-json/).
 #  · CandyCards: desde el 21 nov. 2026 rechaza todo acceso automático (HTTP 403).
@@ -567,6 +760,12 @@ trustpilot = { score = 4.7, reviews = 60, url = "https://es.trustpilot.com/revie
 #    id = "flashstore" · platform = "woo_rss" · url = "https://flashstore.es" · max_pages = 2
 #    details_per_run = 6 · refresh_per_run = 2 · every_minutes = 30
 #    trustpilot = { score = 4.3, reviews = 669, url = "https://es.trustpilot.com/review/flashstore.es" }
+#  Pedidas el 21 dic. 2026, pero no se pueden leer:
+#  · Metropolis Center: su web pide una verificación anti-robots (Cloudflare) para ver el catálogo.
+#  · Pidopop: responde «demasiadas peticiones» (HTTP 429) tras unas pocas páginas.
+#  · ShinyHit: su API y sus fichas de producto responden HTTP 403 a todo acceso automático.
+#  · Mundo Distorsión: HTTP 403 a todo acceso automático.
+#  · Sklad Gier (Polonia): cobra en złotys (PLN), no en euros.
 #  Si alguna vuelve a permitirlo, basta con volver a añadir su bloque [[stores]].
 # ─────────────────────────────────────────────────────────────────────────────
 

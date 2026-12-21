@@ -91,7 +91,18 @@ class State:
                 p.extra = {k: v for k, v in p.extra.items() if k != "unseen"}
             n_before = len(events)
             old = self.items.get(p.id)
-            if old:
+            # sin ficha leída todavía, o no es de Pokémon (tiendas leídas por su mapa): nunca avisa
+            hold = bool((p.extra or {}).get("pending") or (p.extra or {}).get("hidden"))
+            if old and (old.extra or {}).get("pending") and not hold:
+                # por fin se leyó su ficha: «nuevo» si apareció después de la primera pasada de la tienda
+                p.first_seen = old.first_seen or now
+                seeded_at = parse_iso(self.store_state.get(store_id, {}).get("seeded_at"))
+                if (seeded and p.kind == "product" and p.id not in announced and seeded_at
+                        and (parse_iso(p.first_seen) or now_dt) > seeded_at):
+                    events.append(self._event("preorder" if (p.extra or {}).get("preventa") else "new", p, now))
+                if p.available is True:
+                    p.extra = {**(p.extra or {}), "avail_since": now}
+            elif old:
                 # memoria que no viene de la tienda (p. ej. a qué precio ya se avisó de un chollo)
                 kept = {k: old.extra[k] for k in CARRY_EXTRA if k in (old.extra or {})}
                 if kept:
@@ -103,7 +114,7 @@ class State:
                     p.prev_price = old.prev_price
                 if p.kind == "product":
                     self._track_stock(old, p, now)
-                if p.kind == "product" and seeded:
+                if p.kind == "product" and seeded and not hold:
                     pre = bool((p.extra or {}).get("preventa"))
                     if old.available is False and p.available is True:
                         # en una preventa, pasar a "disponible" = ya se puede reservar
@@ -122,7 +133,7 @@ class State:
                 created = parse_iso(p.created)
                 # de una colección vigilada interesa aunque sea antiguo (p. ej. una tienda lo vuelve a subir)
                 fresh = created is None or now_dt - created <= max_age or bool(fid)
-                if seeded and fresh and p.id not in announced:
+                if seeded and fresh and p.id not in announced and not hold:
                     kind = "news" if p.kind == "news" else ("preorder" if (p.extra or {}).get("preventa") else "new")
                     events.append(self._event(kind, p, now))
                     if p.kind == "product" and p.available is True:
@@ -190,7 +201,11 @@ class State:
         return {k: p for k, p in self.items.items() if p.store == store_id}
 
     def products(self) -> list[Product]:
-        return [p for p in self.items.values() if p.kind == "product"]
+        """Los productos que se ven en la app. No incluye los que aún no tienen ficha leída
+        («pending», tiendas leídas por su mapa de productos) ni los que resultaron no ser de
+        Pokémon («hidden»): se guardan solo para no volver a leerlos en cada pasada."""
+        return [p for p in self.items.values() if p.kind == "product"
+                and not ((p.extra or {}).get("pending") or (p.extra or {}).get("hidden"))]
 
     def news(self) -> list[Product]:
         return [p for p in self.items.values() if p.kind == "news"]
@@ -201,7 +216,8 @@ class State:
             return [p.to_dict() for p in ps]
 
         files: dict[str, Any] = {
-            "products.json": {"items": newest(self.products())},
+            # todos, también los «pending»/«hidden» (este fichero es la memoria del radar; la app los oculta)
+            "products.json": {"items": newest([p for p in self.items.values() if p.kind == "product"])},
             "news.json": {"items": newest(self.news())},
             "events.json": {"items": self.events},
             "state.json": {"stores": self.store_state, "filters_hash": self.filters_hash,
