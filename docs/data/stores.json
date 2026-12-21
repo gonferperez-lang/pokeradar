@@ -83,24 +83,25 @@
    "score": 93
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
    "trustpilot": {
     "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
    },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.042,
-   "matched": 30,
-   "products": 267,
-   "score": 92
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.058,
+   "matched": 320,
+   "products": 867,
+   "score": 93
   },
   {
    "id": "baruzcard",
@@ -124,25 +125,24 @@
    "score": 92
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "note": "",
    "trustpilot": {
     "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
    },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.067,
-   "matched": 319,
-   "products": 867,
-   "score": 92
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.064,
+   "matched": 33,
+   "products": 267,
+   "score": 90
   },
   {
    "id": "sunnystore",
@@ -199,7 +199,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.051,
+   "price_index": 1.052,
    "matched": 40,
    "products": 203,
    "score": 88
@@ -240,8 +240,8 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.083,
-   "matched": 277,
+   "price_index": 1.082,
+   "matched": 279,
    "products": 773,
    "score": 87
   },
@@ -260,7 +260,7 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.037,
+   "price_index": 1.036,
    "matched": 201,
    "products": 779,
    "score": 87
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.074,
+   "price_index": 1.067,
    "matched": 134,
    "products": 276,
    "score": 82
@@ -423,7 +423,7 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.139,
+   "price_index": 1.133,
    "matched": 284,
    "products": 1681,
    "score": 78
@@ -483,9 +483,9 @@
    "country": "ES",
    "city": "",
    "reliability": 88,
-   "price_index": 1.145,
-   "matched": 120,
-   "products": 164,
+   "price_index": 1.15,
+   "matched": 134,
+   "products": 188,
    "score": 78
   },
   {
@@ -561,8 +561,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.2,
-   "matched": 123,
+   "price_index": 1.198,
+   "matched": 125,
    "products": 277,
    "score": 69
   },
@@ -697,6 +697,26 @@
    "score": 59
   },
   {
+   "id": "mazobueno",
+   "name": "Mazo Bueno",
+   "url": "https://mazobueno.es",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "Pocas reseñas en Trustpilot (7), todas buenas.",
+   "trustpilot": {
+    "score": 4.2,
+    "reviews": 7,
+    "url": "https://es.trustpilot.com/review/mazobueno.es"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 67,
+   "price_index": 1.208,
+   "matched": 24,
+   "products": 35,
+   "score": 59
+  },
+  {
    "id": "reinodecartas",
    "name": "Reino de Cartas",
    "url": "https://reinodecartas.com",
@@ -737,26 +757,6 @@
    "score": 58
   },
   {
-   "id": "mazobueno",
-   "name": "Mazo Bueno",
-   "url": "https://mazobueno.es",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "Pocas reseñas en Trustpilot (7), todas buenas.",
-   "trustpilot": {
-    "score": 4.2,
-    "reviews": 7,
-    "url": "https://es.trustpilot.com/review/mazobueno.es"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 67,
-   "price_index": 1.22,
-   "matched": 22,
-   "products": 35,
-   "score": 58
-  },
-  {
    "id": "dracaugames",
    "name": "Dracau Games",
    "url": "https://www.dracaugames.com",
@@ -793,25 +793,9 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.339,
-   "matched": 196,
+   "price_index": 1.345,
+   "matched": 195,
    "products": 1002,
-   "score": 54
-  },
-  {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.158,
-   "matched": 67,
-   "products": 147,
    "score": 54
   },
   {
@@ -830,8 +814,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.501,
-   "matched": 199,
+   "price_index": 1.5,
+   "matched": 203,
    "products": 655,
    "score": 53
   },
@@ -850,6 +834,22 @@
    "matched": 13,
    "products": 25,
    "score": 53
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.178,
+   "matched": 67,
+   "products": 147,
+   "score": 52
   },
   {
    "id": "otakuya",
@@ -903,8 +903,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.458,
-   "matched": 185,
+   "price_index": 1.423,
+   "matched": 187,
    "products": 426,
    "score": 46
   },
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.363,
-   "matched": 90,
+   "price_index": 1.358,
+   "matched": 92,
    "products": 344,
    "score": 46
   },
@@ -2679,6 +2679,120 @@
    ]
   },
   {
+   "title": "Pokemon Journey Together Booster Box",
+   "saving": 100.09,
+   "offers": [
+    {
+     "store": "bescards",
+     "id": "bescards:15831776690520",
+     "title": "Pokemon Journey Together Booster Box",
+     "price": 249.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-journey-together-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831776690520-dce49b35e6a41ca63ebe64ce35dbf0ec3c6151c4.webp?v=1782436155"
+    },
+    {
+     "store": "cardverse",
+     "id": "cardverse:9403663941974",
+     "title": "Pokémon - Journey Together Box 36 Buste (ENG)",
+     "price": 179.9,
+     "available": false,
+     "url": "https://cardverse.it/products/pokemon-journey-together-box-36-buste-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/violet_d901fc3c-2614-4afd-97e2-7bc03cde110a.png?v=1736469130"
+    },
+    {
+     "store": "beamcardshop",
+     "id": "beamcardshop:15871093539161",
+     "title": "Pokémon Scarlet & Violet – Journey Together Booster Box",
+     "price": 179.95,
+     "available": false,
+     "url": "https://beamcardshop.com/products/pokemon-scarlet-violet-journey-together-booster-box-1",
+     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/qngfhl7j4msm6amgcjzl7fwqfwwkq6cw_1_-Photoroom.png?v=1776858706"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:journey-together-booster-box-ingles",
+     "title": "Journey Together Booster Box [Inglés]",
+     "price": 189.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/ofertas-navidad-tcg/journey-together-booster-box-ingles/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-22-18.webp"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10320891609425",
+     "title": "Booster Box Journey Together | POKÉMON | Inglés",
+     "price": 198.99,
+     "available": false,
+     "url": "https://todohits.com/products/booster-box-journey-together-sin-promo-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Journey_Together_POK_MON_Ingl_s.jpg?v=1756573776"
+    },
+    {
+     "store": "thepokeshop",
+     "id": "thepokeshop:919",
+     "title": "Pokémon Booster Box Journey Together (Caja de 36 Sobres)",
+     "price": 199.0,
+     "available": false,
+     "url": "https://thepoke.shop/comprar/pokemon-booster-box-journey-together/",
+     "image": "https://thepoke.shop/wp-content/uploads/2025/02/poke_sv09_bbox.webp"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:10148635279624",
+     "title": "Pokémon TCG Journey Together Booster Box – Inglés",
+     "price": 199.9,
+     "available": false,
+     "url": "https://kadoplay.com/products/pokemon-tcg-journey-together-booster-box-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-journey-together-booster-box.png?v=1768865218"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:15011512156504",
+     "title": "Caja de 36 Sobres de Journey Together - Ingles",
+     "price": 199.95,
+     "available": false,
+     "url": "https://cardzone.es/products/caja-de-36-sobres-de-journey-together-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/siguemeeninstagram_1920x1920px_-2025-03-14T170828.465.png?v=1741968562"
+    },
+    {
+     "store": "jjcollection",
+     "id": "jjcollection:10005819294025",
+     "title": "Pokémon TCG - Booster Box Journey Together (Inglés)",
+     "price": 209.95,
+     "available": false,
+     "url": "https://www.jjcollection.es/products/pokemon-tcg-booster-box-journey-together-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/caja-de-sobres-Photoroom.png?v=1767302573"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:14723021209923",
+     "title": "Pokémon Journey Together Booster Box",
+     "price": 229.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-journey-together-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-journey-together-booster-box-6118445.png?v=1755460361"
+    },
+    {
+     "store": "godofcards",
+     "id": "godofcards:10102208954635",
+     "title": "Pokemon Journey Together 36er Display",
+     "price": 249.95,
+     "available": false,
+     "url": "https://godofcards.com/products/pokemon-journey-together-display",
+     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/PokemonJourneyTogetherDisplaykaufenbeiGodofCardsKomprimiert.jpg?v=1743220573"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:9827535520087",
+     "title": "Pokémon - Scarlet & Violet: Journey Together Enhanced Booster Box - EN",
+     "price": 279.99,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-journey-together-enhanced-booster-box-en",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_Journey_Together_Enhanced_Booster_Box_-_EN_df57673e0ecaf4fa.webp?v=1791208311"
+    }
+   ]
+  },
+  {
    "title": "Pokémon Terastal Festival EX SV8A Booster Box (Japanese)",
    "saving": 70.04,
    "offers": [
@@ -3131,111 +3245,6 @@
      "available": false,
      "url": "https://tcg.otakuya.es/products/sobre-cartas-expansion-julio-2026-pokemon-espanol-surtido",
      "image": "https://cdn.shopify.com/s/files/1/0965/4019/7241/files/img_466054_b8ef79a12f643684041ac815c408c834_1.jpg?v=1784313938"
-    }
-   ]
-  },
-  {
-   "title": "Pokemon Journey Together Booster Box",
-   "saving": 100.09,
-   "offers": [
-    {
-     "store": "bescards",
-     "id": "bescards:15831776690520",
-     "title": "Pokemon Journey Together Booster Box",
-     "price": 249.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-journey-together-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831776690520-dce49b35e6a41ca63ebe64ce35dbf0ec3c6151c4.webp?v=1782436155"
-    },
-    {
-     "store": "cardverse",
-     "id": "cardverse:9403663941974",
-     "title": "Pokémon - Journey Together Box 36 Buste (ENG)",
-     "price": 179.9,
-     "available": false,
-     "url": "https://cardverse.it/products/pokemon-journey-together-box-36-buste-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/violet_d901fc3c-2614-4afd-97e2-7bc03cde110a.png?v=1736469130"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:15871093539161",
-     "title": "Pokémon Scarlet & Violet – Journey Together Booster Box",
-     "price": 179.95,
-     "available": false,
-     "url": "https://beamcardshop.com/products/pokemon-scarlet-violet-journey-together-booster-box-1",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/qngfhl7j4msm6amgcjzl7fwqfwwkq6cw_1_-Photoroom.png?v=1776858706"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320891609425",
-     "title": "Booster Box Journey Together | POKÉMON | Inglés",
-     "price": 198.99,
-     "available": false,
-     "url": "https://todohits.com/products/booster-box-journey-together-sin-promo-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Journey_Together_POK_MON_Ingl_s.jpg?v=1756573776"
-    },
-    {
-     "store": "thepokeshop",
-     "id": "thepokeshop:919",
-     "title": "Pokémon Booster Box Journey Together (Caja de 36 Sobres)",
-     "price": 199.0,
-     "available": false,
-     "url": "https://thepoke.shop/comprar/pokemon-booster-box-journey-together/",
-     "image": "https://thepoke.shop/wp-content/uploads/2025/02/poke_sv09_bbox.webp"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:10148635279624",
-     "title": "Pokémon TCG Journey Together Booster Box – Inglés",
-     "price": 199.9,
-     "available": false,
-     "url": "https://kadoplay.com/products/pokemon-tcg-journey-together-booster-box-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-journey-together-booster-box.png?v=1768865218"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15011512156504",
-     "title": "Caja de 36 Sobres de Journey Together - Ingles",
-     "price": 199.95,
-     "available": false,
-     "url": "https://cardzone.es/products/caja-de-36-sobres-de-journey-together-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/siguemeeninstagram_1920x1920px_-2025-03-14T170828.465.png?v=1741968562"
-    },
-    {
-     "store": "jjcollection",
-     "id": "jjcollection:10005819294025",
-     "title": "Pokémon TCG - Booster Box Journey Together (Inglés)",
-     "price": 209.95,
-     "available": false,
-     "url": "https://www.jjcollection.es/products/pokemon-tcg-booster-box-journey-together-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/caja-de-sobres-Photoroom.png?v=1767302573"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:14723021209923",
-     "title": "Pokémon Journey Together Booster Box",
-     "price": 229.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-journey-together-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-journey-together-booster-box-6118445.png?v=1755460361"
-    },
-    {
-     "store": "godofcards",
-     "id": "godofcards:10102208954635",
-     "title": "Pokemon Journey Together 36er Display",
-     "price": 249.95,
-     "available": false,
-     "url": "https://godofcards.com/products/pokemon-journey-together-display",
-     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/PokemonJourneyTogetherDisplaykaufenbeiGodofCardsKomprimiert.jpg?v=1743220573"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:9827535520087",
-     "title": "Pokémon - Scarlet & Violet: Journey Together Enhanced Booster Box - EN",
-     "price": 279.99,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-journey-together-enhanced-booster-box-en",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_Journey_Together_Enhanced_Booster_Box_-_EN_df57673e0ecaf4fa.webp?v=1791208311"
     }
    ]
   },
@@ -4902,6 +4911,102 @@
    ]
   },
   {
+   "title": "Pokémon Inferno X Booster Box",
+   "saving": 92.45,
+   "offers": [
+    {
+     "store": "pokeca",
+     "id": "pokeca:15113944269123",
+     "title": "Pokémon Inferno X Booster Box",
+     "price": 134.99,
+     "available": true,
+     "url": "https://pokeca.nl/products/pokemon-inferno-x-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/Inferno-X-Booster-Box.webp?v=1764277581"
+    },
+    {
+     "store": "ryucards",
+     "id": "ryucards:10310951567699",
+     "title": "Inferno X Booster Box Japonés",
+     "price": 149.9,
+     "available": true,
+     "url": "https://ryucardstcg.com/products/inferno-x-booster-box-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/Inferno_X_Booster_Box_Japon_s.png?v=1765721941"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10368616923473",
+     "title": "Booster Box Inferno X | POKÉMON | Japonés",
+     "price": 169.99,
+     "available": true,
+     "url": "https://todohits.com/products/booster-box-inferno-x-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Inferno_X_POK_MON_Japon_s.png?v=1758149447"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10300413575501",
+     "title": "Pokémon TCG: Inferno X Booster Box (Japanese)",
+     "price": 179.9,
+     "available": true,
+     "url": "https://templarsarena.com/products/pokemon-tcg-inferno-x-booster-box-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Inferno-X-Booster-Box.png?v=1759356718"
+    },
+    {
+     "store": "pokezilla",
+     "id": "pokezilla:7602123571290:42331427930202",
+     "title": "Pokemon TCG: Inferno X Booster Box – Japonés",
+     "price": 179.95,
+     "available": true,
+     "url": "https://pokezilla.com/products/pokemon-tcg-inferno-x-booster-box-preventa?variant=42331427930202",
+     "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/imgi_242_Screenshot_20250829_204918_X_1.jpg?v=1758635179"
+    },
+    {
+     "store": "pikamon",
+     "id": "pikamon:9995182113097",
+     "title": "Pokémon TCG: Inferno X - Booster Box - Japanese",
+     "price": 87.5,
+     "available": false,
+     "url": "https://pikamon.eu/products/pokemon-tcg-mega-inferno-x-booster-box-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/InfernoXboosterBoxJapanese-Pikamon.png?v=1766596342"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:15666328600925",
+     "title": "BOOSTER BOX - INFERNO X [JP]",
+     "price": 102.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-box-inferno-x",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/10_e9c47ae7-b3f7-452e-bc98-a5cb6b266d66.webp?v=1759416974"
+    },
+    {
+     "store": "jjcollection",
+     "id": "jjcollection:9948436201801",
+     "title": "Pokémon TCG - Inferno x Booster Box (Japonés)",
+     "price": 109.69,
+     "available": false,
+     "url": "https://www.jjcollection.es/products/pokemon-tcg-inferno-x-booster-box-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/inferno-x-bb-Photoroom_f572c84b-49de-4dfd-8c47-e1b038b2543c.png?v=1764455629"
+    },
+    {
+     "store": "cardverse",
+     "id": "cardverse:9771071734102",
+     "title": "Pokémon - Inferno X Booster Box (JP)",
+     "price": 124.9,
+     "available": false,
+     "url": "https://cardverse.it/products/pokemon-inferno-x-booster-box-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/BoosterBoxInfernoX.png?v=1756799278"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:inferno-x-booster-box-30-sobres-japones",
+     "title": "Inferno X Booster Box [Japonés]",
+     "price": 144.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/expansiones/megaevolucion/phantasmal-flames/inferno-x-booster-box-30-sobres-japones/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2025/09/Producto_600x600px-11.webp"
+    }
+   ]
+  },
+  {
    "title": "Display Pokémon SV7a Paradise Dragona – Japonais",
    "saving": 85.05,
    "offers": [
@@ -6141,93 +6246,6 @@
    ]
   },
   {
-   "title": "Pokémon Inferno X Booster Box",
-   "saving": 92.45,
-   "offers": [
-    {
-     "store": "pokeca",
-     "id": "pokeca:15113944269123",
-     "title": "Pokémon Inferno X Booster Box",
-     "price": 134.99,
-     "available": true,
-     "url": "https://pokeca.nl/products/pokemon-inferno-x-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/Inferno-X-Booster-Box.webp?v=1764277581"
-    },
-    {
-     "store": "ryucards",
-     "id": "ryucards:10310951567699",
-     "title": "Inferno X Booster Box Japonés",
-     "price": 149.9,
-     "available": true,
-     "url": "https://ryucardstcg.com/products/inferno-x-booster-box-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/Inferno_X_Booster_Box_Japon_s.png?v=1765721941"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10368616923473",
-     "title": "Booster Box Inferno X | POKÉMON | Japonés",
-     "price": 169.99,
-     "available": true,
-     "url": "https://todohits.com/products/booster-box-inferno-x-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Inferno_X_POK_MON_Japon_s.png?v=1758149447"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10300413575501",
-     "title": "Pokémon TCG: Inferno X Booster Box (Japanese)",
-     "price": 179.9,
-     "available": true,
-     "url": "https://templarsarena.com/products/pokemon-tcg-inferno-x-booster-box-japanese",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Inferno-X-Booster-Box.png?v=1759356718"
-    },
-    {
-     "store": "pokezilla",
-     "id": "pokezilla:7602123571290:42331427930202",
-     "title": "Pokemon TCG: Inferno X Booster Box – Japonés",
-     "price": 179.95,
-     "available": true,
-     "url": "https://pokezilla.com/products/pokemon-tcg-inferno-x-booster-box-preventa?variant=42331427930202",
-     "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/imgi_242_Screenshot_20250829_204918_X_1.jpg?v=1758635179"
-    },
-    {
-     "store": "pikamon",
-     "id": "pikamon:9995182113097",
-     "title": "Pokémon TCG: Inferno X - Booster Box - Japanese",
-     "price": 87.5,
-     "available": false,
-     "url": "https://pikamon.eu/products/pokemon-tcg-mega-inferno-x-booster-box-japanese",
-     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/InfernoXboosterBoxJapanese-Pikamon.png?v=1766596342"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15666328600925",
-     "title": "BOOSTER BOX - INFERNO X [JP]",
-     "price": 102.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-box-inferno-x",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/10_e9c47ae7-b3f7-452e-bc98-a5cb6b266d66.webp?v=1759416974"
-    },
-    {
-     "store": "jjcollection",
-     "id": "jjcollection:9948436201801",
-     "title": "Pokémon TCG - Inferno x Booster Box (Japonés)",
-     "price": 109.69,
-     "available": false,
-     "url": "https://www.jjcollection.es/products/pokemon-tcg-inferno-x-booster-box-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/inferno-x-bb-Photoroom_f572c84b-49de-4dfd-8c47-e1b038b2543c.png?v=1764455629"
-    },
-    {
-     "store": "cardverse",
-     "id": "cardverse:9771071734102",
-     "title": "Pokémon - Inferno X Booster Box (JP)",
-     "price": 124.9,
-     "available": false,
-     "url": "https://cardverse.it/products/pokemon-inferno-x-booster-box-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/BoosterBoxInfernoX.png?v=1756799278"
-    }
-   ]
-  },
-  {
    "title": "Display Pokémon Raging Surf SV3a – Japonais",
    "saving": 74.96,
    "offers": [
@@ -6924,6 +6942,93 @@
    ]
   },
   {
+   "title": "Pokemon Chaos Rising Booster Box",
+   "saving": 50.0,
+   "offers": [
+    {
+     "store": "bescards",
+     "id": "bescards:15831766040920",
+     "title": "Pokemon Chaos Rising Booster Box",
+     "price": 209.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-chaos-rising-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831766040920-c21555edf91d2df683f3835b2cc3b7a180af520c.webp?v=1782435460"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:12005852578056",
+     "title": "Caja Pokémon 36 Sobres Chaos Rising - Inglés",
+     "price": 219.95,
+     "available": true,
+     "url": "https://latiendadelascartas.com/products/caja-pokemon-36-sobres-chaos-rising-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/pokemon-tcg-chaos-rising-booster-box-36-sobres.webp?v=1796496161"
+    },
+    {
+     "store": "elbazartcg",
+     "id": "elbazartcg:15593944908124",
+     "title": "Booster Box 36 Sobres Chaos Rising (ENG)",
+     "price": 219.99,
+     "available": true,
+     "url": "https://elbazartcg.com/products/caja-de-36-sobres-chaos-rising-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/cajachaosing_f2a99abd-e51a-40de-9ed9-c057a8163095.png?v=1779219643"
+    },
+    {
+     "store": "elduelista",
+     "id": "elduelista:15765696741707",
+     "title": "Pokémon Chaos Rising Booster Box [CRI]",
+     "price": 179.95,
+     "available": false,
+     "url": "https://www.elduelista.com/products/chaos-rising-booster-box-chaos-rising-877295",
+     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/booster-box-caja-de-36-sobres-caos-creciente-cartas-pokemon-tcg.webp?v=1780181505"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:caos-creciente-booster-box-ingles",
+     "title": "Chaos Rising Booster Box [Inglés]",
+     "price": 209.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/caos-creciente-booster-box-ingles/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/05/Producto_600x600px-5-5.webp"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10816351404369",
+     "title": "Booster Box Chaos Rising | POKÉMON | Inglés",
+     "price": 212.99,
+     "available": false,
+     "url": "https://todohits.com/products/booster-box-chaos-rising-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Chaos_Rising_POKEMON_Ingles.jpg?v=1779201675"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16238804959581",
+     "title": "BOOSTER BOX - CHAOS RISING [EN]",
+     "price": 219.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-box-chaos-rising-en",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/bbchaos.webp?v=1779813865"
+    },
+    {
+     "store": "otakuya",
+     "id": "otakuya:15515572371833",
+     "title": "Booster Box 36 Sobres Chaos Rising Inglés",
+     "price": 225.99,
+     "available": false,
+     "url": "https://tcg.otakuya.es/products/booster-box-36-sobres-chaos-rising-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0965/4019/7241/files/tcg-otakuya-oikemon-chaos-rising-ingles.webp?v=1779787369"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:15760650502488",
+     "title": "Caja de 36 Sobres de Chaos Rising - Ingles",
+     "price": 229.95,
+     "available": false,
+     "url": "https://cardzone.es/products/caja-de-36-sobres-de-chaos-rising-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-box-caja-de-36-sobres-chaos-rising-cartas-pokemon-tcg-cardzone.png?v=1779106725"
+    }
+   ]
+  },
+  {
    "title": "Booster Box 36 Sobres Equilibrio Perfecto DAÑADO",
    "saving": 40.1,
    "offers": [
@@ -7268,6 +7373,93 @@
      "available": false,
      "url": "https://www.pokemillon.com/products/armarouge-ex?variant=53420367708483",
      "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Armarougeex.png?v=1754155145"
+    }
+   ]
+  },
+  {
+   "title": "Nihil Zero Booster Box [Japonés]",
+   "saving": 23.99,
+   "offers": [
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:caja-booster-pokemon-nihil-zero-japones",
+     "title": "Nihil Zero Booster Box [Japonés]",
+     "price": 69.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/caja-booster-pokemon-nihil-zero-japones/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/03/Producto_600x600px-11-1.webp"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10504165851479",
+     "title": "Pokémon - Nihil Zero 30er Display - JPN",
+     "price": 69.9,
+     "available": true,
+     "url": "https://cardcosmos.de/products/pokemon-nihil-zero-display-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Nihil_Zero_30er_Display_-_JPN_5236303cc5760c1a.webp?v=1791206920"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:15228737421635",
+     "title": "Pokémon Nihil Zero Booster Box",
+     "price": 69.99,
+     "available": true,
+     "url": "https://pokeca.nl/products/pokemon-nihil-zero-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/s-l1600.webp?v=1767124757"
+    },
+    {
+     "store": "ryucards",
+     "id": "ryucards:10392868716883",
+     "title": "Nihil Zero Booster Box Japonés",
+     "price": 79.9,
+     "available": true,
+     "url": "https://ryucardstcg.com/products/nihil-zero-booster-box-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/Nihil_Zero_Booster_Box.png?v=1769364176"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10586478215505",
+     "title": "Booster Box Nihil Zero [Munikis Zero] | POKÉMON | Japonés",
+     "price": 83.99,
+     "available": true,
+     "url": "https://todohits.com/products/reserva-booster-munikis-zero-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Nihil_Zero_Munikis_Zero_POK_MON_Japon_s.jpg?v=1769698491"
+    },
+    {
+     "store": "pikamon",
+     "id": "pikamon:10055426769225:53815522885961",
+     "title": "Pokémon TCG: Nihil Zero - Booster Box - Japanese – Sealed",
+     "price": 60.0,
+     "available": false,
+     "url": "https://pikamon.eu/products/pokemon-tcg-nihil-zero-booster-box-japanese?variant=53815522885961",
+     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/NihilZeroJapaneseBoosterBox-Pikamon.png?v=1770373572"
+    },
+    {
+     "store": "universecards",
+     "id": "universecards:15446429630794",
+     "title": "Display Pokémon Japonais – Nihil Zero M3",
+     "price": 69.9,
+     "available": false,
+     "url": "https://universecards00.com/products/display-pokemon-mega-dream-m2a-1",
+     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_42_0e2d721e-1476-484a-921f-9e7f5528f0fb.png?v=1770460456"
+    },
+    {
+     "store": "tigercards",
+     "id": "tigercards:8458649993401",
+     "title": "Booster Box Nihil Zero M3 Japonés | Caja sellada 30 sobres Pokémon TCG",
+     "price": 72.5,
+     "available": false,
+     "url": "https://www.tigercards.es/products/booster-box-nihil-zero-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/booster-box-nihil-zero-m3-japones-sellada-tiger-cards.png?v=1776332559"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:15896842305885",
+     "title": "BOOSTER BOX - NIHIL ZERO [JP]",
+     "price": 74.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-box-nihil-zero-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/1_3092de0c-fe89-453e-8dc7-fa4e2b500438.webp?v=1770215392"
     }
    ]
   },
@@ -8921,162 +9113,6 @@
      "available": false,
      "url": "https://cardcosmos.de/products/pok-mon-ninja-spinner-booster-pack-japanisch",
      "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Ninja_Spinner_Booster_Pack_-_JPN_81ea7023e6e79888.webp?v=1791206777"
-    }
-   ]
-  },
-  {
-   "title": "Celebration 30th Premium Set Umbreon & Espeon",
-   "saving": 142.0,
-   "offers": [
-    {
-     "store": "ryucards",
-     "id": "ryucards:11192491639123",
-     "title": "Celebration 30th Premium Set Umbreon & Espeon",
-     "price": 107.9,
-     "available": true,
-     "url": "https://ryucardstcg.com/products/celebration-30th-premium-set-umbreon-espeon",
-     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS-2026-12-03T111716.921.png?v=1796293108"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:16016479682904",
-     "title": "Pokemon 30th Anniversary Celebration Premium Deck Set Espeon & Umbreon (Japanese)",
-     "price": 149.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-30th-anniversary-celebration-premium-deck-set-espeon-umbreon-japanese",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16016479682904-85acce4e31ede6e140cd1df6ac367f6fa51ef81d.webp?v=1789716782"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15400664826242",
-     "title": "PREMIUM DECK SET ESPEON & UMBREON 30TH CELEBRATION (JAPONÉS)",
-     "price": 159.9,
-     "available": true,
-     "url": "https://sunnystore.es/products/premium-deck-set-espeon-umbreon-30th-celebration-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/71RQY_K9JzL._AC_SL1500.jpg?v=1789717078"
-    },
-    {
-     "store": "masquesobres",
-     "id": "masquesobres:11229817635158",
-     "title": "Pokémon Card Game MEGA 30th Celebration Premium Deck Set Espeon & Umbreon [JP]",
-     "price": 159.9,
-     "available": true,
-     "url": "https://masquesobres.com/products/pokemon-card-game-mega-30th-celebration-premium-deck-set-espeon-umbreon-jp",
-     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/premium-deck-set-espeon-umbreon-30th-japones.png?v=1788688280"
-    },
-    {
-     "store": "todosaintseiya",
-     "id": "todosaintseiya:421325",
-     "title": "PREMIUM DECK SET ESPEON & UMBREON 30TH CELEBRATION (JAPONÉS)",
-     "price": 170.0,
-     "available": true,
-     "url": "https://www.todosaintseiya.com/productos/421325-premium-deck-set-espeon-umbreon-30th-celebration-japones.html",
-     "image": "https://www.todosaintseiya.com/629984-square_large_default/premium-deck-set-espeon-umbreon-30th-celebration-japones.jpg"
-    },
-    {
-     "store": "cardverse",
-     "id": "cardverse:10870090203478",
-     "title": "Pokémon - 30th Celebration Premium Set Espeon & Umbreon (JP)",
-     "price": 249.9,
-     "available": true,
-     "url": "https://cardverse.it/products/pokemon-30th-celebration-premium-set-espeon-umbreon-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/PKM-CLB-JP-00002.png?v=1781745117"
-    },
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:30th-celebration-premium-set-umbreon-y-espeon-japones",
-     "title": "30th Celebration Premium Set Umbreon y Espeon [Japonés]",
-     "price": 119.9,
-     "available": false,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/30th-celebration-premium-set-umbreon-y-espeon-japones/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/10/Producto_600x600px-22-5.webp"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:11186822512983",
-     "title": "Pokémon - 30th Celebration Premium Deck Set Espeon & Umbreon - JPN",
-     "price": 139.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-30th-celebration-premium-deck-set-espeon-umbreon-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_30th_Celebration_Premium_Deck_Set_Espeon_Umbreon_-_JPN_426d24c1e3fe376d.webp?v=1795023740"
-    }
-   ]
-  },
-  {
-   "title": "Pokemon Phantasmal Flames Elite Trainer Box",
-   "saving": 74.95,
-   "offers": [
-    {
-     "store": "bescards",
-     "id": "bescards:16272473194840",
-     "title": "Pokemon Phantasmal Flames Elite Trainer Box",
-     "price": 119.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-phantasmal-flames-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16272473194840-9ae7bc78cdcd7d1e30761cbaf9ec7e62e47aa9fe.webp?v=1795642555"
-    },
-    {
-     "store": "elduelista",
-     "id": "elduelista:15419953250635",
-     "title": "Pokémon Phantasmal Flames Elite Trainer Box [PFL]",
-     "price": 60.0,
-     "available": false,
-     "url": "https://www.elduelista.com/products/phantasmal-flames-elite-trainer-box-846744",
-     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/sin-fondo-original-15419953250635.webp?v=1796327255"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15182776893763",
-     "title": "Pokémon Phantasmal Flames Elite Trainer Box",
-     "price": 69.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-phantasmal-flames-expansion-elite-trainer-box-max-1-p-p",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/rn-image_picker_lib_temp_252a604a-f27b-4245-b7d2-c20b07667867.png?v=1762955509"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15745104576861",
-     "title": "ELITE TRAINER BOX - PHANTASMAL FLAMES [EN]",
-     "price": 89.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/elite-trainer-box-phantasmal-flames-en",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/4_a2375976-f867-49a1-b0dc-2ffe99a38570.webp?v=1763034760"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15458639937880",
-     "title": "ETB Caja de Entrenador Elite Phantasmal Flames - Ingles",
-     "price": 89.95,
-     "available": false,
-     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-phantasmal-flames-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/siguemeeninstagram_1920x1920px_-2025-11-18T160725.216.png?v=1763479399"
-    },
-    {
-     "store": "thepokeshop",
-     "id": "thepokeshop:1570",
-     "title": "Phantasmal Flames ETB – Inglés",
-     "price": 89.95,
-     "available": false,
-     "url": "https://thepoke.shop/comprar/phantasmal-flames-etb-ingles/",
-     "image": "https://thepoke.shop/wp-content/uploads/2025/11/p10347_me02_3d_etb_outersleeve_left_en-2711x2584-70f70a8-high-1.webp"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10459373437265",
-     "title": "ETB Phantasmal Flames | Elite Trainer Box | POKÉMON | Inglés",
-     "price": 89.99,
-     "available": false,
-     "url": "https://todohits.com/products/etb-fuegos-fantasmales-elite-trainer-box-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Phatasmal_Flames_ETB_POK_MON_Ingl_s.jpg?v=1762521802"
-    },
-    {
-     "store": "godofcards",
-     "id": "godofcards:11027937198347",
-     "title": "Pokemon Phantasmal Flames Elite Trainer Box",
-     "price": 134.95,
-     "available": false,
-     "url": "https://godofcards.com/products/pokemon-phantasmal-flames-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/shopify-image-Photoroom_15.jpg?v=1792421483"
     }
    ]
   }
