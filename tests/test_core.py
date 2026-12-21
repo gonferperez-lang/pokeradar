@@ -1213,3 +1213,85 @@ class EditionLanguageTest(unittest.TestCase):
                                     match_tokens("Pokémon Inferno X Booster Box Case (JP)")), 0.0)
         self.assertNotIn("t_case", match_tokens("Pokémon TCG: Ultra Premium Case – Terapagos ex – Español"))
         self.assertNotIn("t_case", match_tokens("Pokémon Back To School Pencil Case 2024"))
+
+
+class WeeklyReview21DecTest(unittest.TestCase):
+    """Arreglos de la revisión semanal del 21 dic. 2026."""
+
+    # 1 · «30th Celebrations» es la colección del 30 aniversario, no Celebrations (2021)
+    def test_30th_celebrations_is_not_the_2021_set(self):
+        from pokeradar.cardvalue import CardValue
+        sets = {"en": [{"id": "cel25", "name": "Celebrations"},
+                       {"id": "cel25cc", "name": "Celebrations Classic Collection"},
+                       {"id": "30th", "name": "30th Celebration"},
+                       {"id": "30th-c", "name": "30th Classic Collection"}],
+                "es": [{"id": "cel25", "name": "Celebraciones"}, {"id": "30th", "name": "Celebración 30.º Aniversario"}],
+                "fr": [{"id": "cel25", "name": "Célébrations"}], "it": [], "de": []}
+        client = mock.Mock(get_json=lambda url, **_: sets[url.rstrip("/").split("/")[-2]])
+        with tempfile.TemporaryDirectory() as d:
+            cv = CardValue("t", d, client=client)
+            for title in ("Pokémon TCG 30th Celebrations Elite Trainer Box ETB - Inglés",
+                          "ETB POKEMON 30TH CELEBRACIONES ELITE TRAINER BOX (ESPAÑOL)",
+                          "UPC POKEMON ULTRA PREMIUM COLLECTION 30TH CELEBRATIONS (INGLÉS) – UPC ESPEON DAY",
+                          "Celebraciones Caja 10 Mini Latas 30th Aniversario | 30 Anniversary Celebrations",
+                          "Pokémon Center ETB Celebrations 30th",
+                          "Celebraciones 30th Ultra Premium Collection Espeon",
+                          "Pokémon 30th Celebration Elite Trainer Box - EN"):
+                self.assertEqual(cv.match_set(title), "30th", title)
+            # la de 2021 sigue siendo la de 2021, también si dice «25th» o lleva otros números
+            for title in ("Pokémon TCG Celebrations Elite Trainer Box – Anglais",
+                          "Álbum 30 Cartas Jumbo 25th Celebraciones",
+                          "Pokemon: 25th Anniversary Celebrations Elite Trainer Box",
+                          "Coffret Dresseur d'Elite - Célébrations - ETB EB7.5"):
+                self.assertEqual(cv.match_set(title), "cel25", title)
+            self.assertEqual(cv.match_set("Celebrations Classic Collection"), "cel25cc")
+            self.assertEqual(cv.match_set("Pokémon 30th Classic Collection"), "30th-c")
+
+    # 4 · si falla la conexión, el error dice qué pasó con cada dirección de la web
+    def test_connection_error_lists_every_address(self):
+        import errno
+        import socket
+        from pokeradar import http as phttp
+        addrs = [(socket.AF_INET6, socket.SOCK_STREAM, 6, "", ("2001:db8::1", 443, 0, 0)),
+                 (socket.AF_INET, socket.SOCK_STREAM, 6, "", ("192.0.2.1", 443))]
+        fails = {"2001:db8::1": OSError(errno.ENETUNREACH, "Network is unreachable"),
+                 "192.0.2.1": TimeoutError("timed out")}
+
+        class FakeSocket:
+            def __init__(self, *a):
+                pass
+
+            def settimeout(self, t):
+                pass
+
+            def connect(self, addr):
+                raise fails[addr[0]]
+
+            def close(self):
+                pass
+
+        with mock.patch.object(phttp.socket, "getaddrinfo", return_value=addrs), \
+                mock.patch.object(phttp.socket, "socket", FakeSocket):
+            with self.assertRaises(OSError) as cm:
+                phttp._connect(("tienda.test", 443), timeout=5)
+        msg = str(cm.exception)
+        self.assertIn("2001:db8::1 → Network is unreachable", msg)
+        self.assertIn("192.0.2.1 → timed out", msg)
+        self.assertEqual(cm.exception.errno, errno.ENETUNREACH)
+        # con una sola dirección, el error de siempre
+        fails["192.0.2.1"] = ConnectionRefusedError(errno.ECONNREFUSED, "Connection refused")
+        with mock.patch.object(phttp.socket, "getaddrinfo", return_value=addrs[1:]), \
+                mock.patch.object(phttp.socket, "socket", FakeSocket):
+            with self.assertRaises(ConnectionRefusedError):
+                phttp._connect(("tienda.test", 443), timeout=5)
+        # el cliente usa esa conexión en HTTP y en HTTPS
+        self.assertIs(phttp._HTTPSConnection("tienda.test")._create_connection, phttp._connect)
+        self.assertIs(phttp._HTTPConnection("tienda.test")._create_connection, phttp._connect)
+
+    # 3 · un fallo pasajero de GitHub no para el reloj
+    def test_clock_survives_github_hiccups(self):
+        text = (Path(__file__).resolve().parent.parent / ".github" / "workflows" / "reloj.yml").read_text(
+            encoding="utf-8")
+        self.assertIn("newer=$(retry gh run list", text)
+        self.assertIn("newer=0", text)
+        self.assertIn('created=$(retry gh api', text)
