@@ -15,8 +15,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.001,
-   "matched": 29,
+   "price_index": 1.002,
+   "matched": 26,
    "products": 266,
    "score": 96
   },
@@ -118,8 +118,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.058,
-   "matched": 320,
+   "price_index": 1.062,
+   "matched": 321,
    "products": 867,
    "score": 93
   },
@@ -206,6 +206,26 @@
    "score": 88
   },
   {
+   "id": "gracianocards",
+   "name": "Graciano Cards",
+   "url": "https://gracianocards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 193,
+    "url": "https://es.trustpilot.com/review/gracianocards.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 89,
+   "price_index": 1.052,
+   "matched": 31,
+   "products": 203,
+   "score": 88
+  },
+  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -221,7 +241,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 261,
+   "matched": 260,
    "products": 773,
    "score": 87
   },
@@ -240,29 +260,9 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.03,
+   "price_index": 1.036,
    "matched": 197,
    "products": 779,
-   "score": 87
-  },
-  {
-   "id": "gracianocards",
-   "name": "Graciano Cards",
-   "url": "https://gracianocards.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 193,
-    "url": "https://es.trustpilot.com/review/gracianocards.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 89,
-   "price_index": 1.066,
-   "matched": 30,
-   "products": 203,
    "score": 87
   },
   {
@@ -281,8 +281,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 96,
-   "price_index": 1.112,
-   "matched": 115,
+   "price_index": 1.121,
+   "matched": 114,
    "products": 912,
    "score": 86
   },
@@ -382,10 +382,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.074,
+   "price_index": 1.083,
    "matched": 130,
    "products": 276,
-   "score": 82
+   "score": 81
   },
   {
    "id": "pokestock",
@@ -423,10 +423,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.133,
-   "matched": 268,
+   "price_index": 1.13,
+   "matched": 271,
    "products": 1681,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -444,7 +444,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.116,
-   "matched": 394,
+   "matched": 393,
    "products": 860,
    "score": 78
   },
@@ -484,8 +484,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.138,
-   "matched": 97,
+   "price_index": 1.136,
+   "matched": 98,
    "products": 889,
    "score": 77
   },
@@ -524,10 +524,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.236,
+   "price_index": 1.213,
    "matched": 120,
    "products": 277,
-   "score": 65
+   "score": 67
   },
   {
    "id": "thepokeshop",
@@ -568,27 +568,6 @@
    "matched": 35,
    "products": 71,
    "score": 62
-  },
-  {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.342,
-   "matched": 28,
-   "products": 439,
-   "score": 58
   },
   {
    "id": "universecards",
@@ -633,6 +612,27 @@
    "score": 58
   },
   {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.352,
+   "matched": 28,
+   "products": 439,
+   "score": 57
+  },
+  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -649,7 +649,7 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 200,
+   "matched": 201,
    "products": 655,
    "score": 53
   },
@@ -669,10 +669,10 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.357,
-   "matched": 193,
+   "price_index": 1.353,
+   "matched": 195,
    "products": 1002,
-   "score": 52
+   "score": 53
   },
   {
    "id": "templarsarena",
