@@ -205,6 +205,27 @@
    "score": 88
   },
   {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.017,
+   "matched": 123,
+   "products": 442,
+   "score": 88
+  },
+  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -239,30 +260,9 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.037,
-   "matched": 200,
+   "price_index": 1.036,
+   "matched": 201,
    "products": 779,
-   "score": 87
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.026,
-   "matched": 123,
-   "products": 442,
    "score": 87
   },
   {
@@ -423,7 +423,7 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 83,
-   "price_index": 1.114,
+   "price_index": 1.116,
    "matched": 395,
    "products": 860,
    "score": 78
@@ -603,6 +603,26 @@
    "score": 63
   },
   {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.25,
+   "matched": 37,
+   "products": 71,
+   "score": 62
+  },
+  {
    "id": "noraku",
    "name": "Noraku",
    "url": "https://noraku.es",
@@ -649,8 +669,8 @@
    "country": "ES",
    "city": "",
    "reliability": 61,
-   "price_index": 1.168,
-   "matched": 96,
+   "price_index": 1.165,
+   "matched": 95,
    "products": 176,
    "score": 60
   },
@@ -696,26 +716,6 @@
    "score": 59
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.293,
-   "matched": 36,
-   "products": 71,
-   "score": 58
-  },
-  {
    "id": "canarypop",
    "name": "Canary Pop",
    "url": "https://canarypop.com",
@@ -733,6 +733,22 @@
    "price_index": 1.188,
    "matched": 76,
    "products": 280,
+   "score": 58
+  },
+  {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.118,
+   "matched": 12,
+   "products": 25,
    "score": 58
   },
   {
@@ -831,24 +847,8 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 200,
+   "matched": 201,
    "products": 655,
-   "score": 53
-  },
-  {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.174,
-   "matched": 13,
-   "products": 25,
    "score": 53
   },
   {
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.221,
-   "matched": 40,
+   "price_index": 1.211,
+   "matched": 39,
    "products": 66,
-   "score": 48
+   "score": 49
   },
   {
    "id": "templarsarena",
@@ -903,7 +903,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.431,
+   "price_index": 1.426,
    "matched": 185,
    "products": 426,
    "score": 46
@@ -1345,15 +1345,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Mega_Symphonia_30er_Display_-_JPN_c9fc05134bafe5f1.webp?v=1791207722"
     },
     {
-     "store": "pokemillon",
-     "id": "pokemillon:15026529468739:53378475327811",
-     "title": "Caja 30 Sobres Mega Symphonia m1S – Japonés",
-     "price": 67.9,
-     "available": true,
-     "url": "https://www.pokemillon.com/products/caja-mega-symphonia?variant=53378475327811",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_30_Sobres_Mega_Symphonia_Sin_Fondo_Pokemillon.png?v=1764623815"
-    },
-    {
      "store": "frikidenacimiento",
      "id": "frikidenacimiento:pokemon-caja-mega-symphonia-japon",
      "title": "Mega Symphonia Booster Box [Japonés]",
@@ -1433,6 +1424,15 @@
      "available": true,
      "url": "https://tcg.otakuya.es/products/caja-30-sobres-mega-symphonia",
      "image": "https://cdn.shopify.com/s/files/1/0965/4019/7241/files/Caja-30-Sobres-Mega-Symphonia-Pokemon-67132710617465.webp?v=1771960126"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15026529468739:53378475327811",
+     "title": "Caja 30 Sobres Mega Symphonia m1S – Japonés",
+     "price": 67.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/caja-mega-symphonia?variant=53378475327811",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_30_Sobres_Mega_Symphonia_Sin_Fondo_Pokemillon.png?v=1764623815"
     },
     {
      "store": "universecards",
