@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.059,
-   "matched": 319,
+   "price_index": 1.062,
+   "matched": 317,
    "products": 867,
    "score": 93
   },
@@ -139,8 +139,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.059,
-   "matched": 34,
+   "price_index": 1.064,
+   "matched": 33,
    "products": 254,
    "score": 90
   },
@@ -159,8 +159,8 @@
    "country": "ES",
    "city": "Burgos",
    "reliability": 88,
-   "price_index": 1.041,
-   "matched": 238,
+   "price_index": 1.042,
+   "matched": 239,
    "products": 458,
    "score": 89
   },
@@ -220,7 +220,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 279,
+   "matched": 277,
    "products": 774,
    "score": 87
   },
@@ -245,6 +245,48 @@
    "score": 87
   },
   {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.026,
+   "matched": 123,
+   "products": 442,
+   "score": 87
+  },
+  {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 96,
+   "price_index": 1.121,
+   "matched": 116,
+   "products": 906,
+   "score": 86
+  },
+  {
    "id": "pikamon",
    "name": "Pikamon",
    "url": "https://pikamon.eu",
@@ -263,27 +305,6 @@
    "price_index": 1.069,
    "matched": 63,
    "products": 268,
-   "score": 86
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.036,
-   "matched": 123,
-   "products": 442,
    "score": 86
   },
   {
@@ -307,27 +328,6 @@
    "score": 85
   },
   {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 96,
-   "price_index": 1.13,
-   "matched": 115,
-   "products": 906,
-   "score": 85
-  },
-  {
    "id": "unsobremas",
    "name": "UNSOBREMAS",
    "url": "https://unsobremas.com",
@@ -342,10 +342,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.067,
+   "price_index": 1.066,
    "matched": 135,
    "products": 277,
-   "score": 82
+   "score": 83
   },
   {
    "id": "cartadia",
@@ -403,7 +403,7 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.134,
+   "price_index": 1.138,
    "matched": 285,
    "products": 1680,
    "score": 78
@@ -449,26 +449,6 @@
    "score": 78
   },
   {
-   "id": "frikidenacimiento",
-   "name": "Friki de Nacimiento",
-   "url": "https://frikidenacimiento.es",
-   "platform": "woo_rss",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 153,
-    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 88,
-   "price_index": 1.152,
-   "matched": 155,
-   "products": 230,
-   "score": 78
-  },
-  {
    "id": "pokegeek",
    "name": "Poke-Geek",
    "url": "https://www.poke-geek.fr",
@@ -484,8 +464,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.13,
-   "matched": 100,
+   "price_index": 1.133,
+   "matched": 99,
    "products": 889,
    "score": 77
   },
@@ -507,6 +487,26 @@
    "price_index": 1.005,
    "matched": 33,
    "products": 74,
+   "score": 77
+  },
+  {
+   "id": "frikidenacimiento",
+   "name": "Friki de Nacimiento",
+   "url": "https://frikidenacimiento.es",
+   "platform": "woo_rss",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 153,
+    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 88,
+   "price_index": 1.155,
+   "matched": 156,
+   "products": 230,
    "score": 77
   },
   {
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.198,
-   "matched": 125,
+   "price_index": 1.223,
+   "matched": 123,
    "products": 277,
-   "score": 69
+   "score": 66
   },
   {
    "id": "gamebros",
@@ -601,6 +601,26 @@
    "matched": 109,
    "products": 178,
    "score": 63
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.25,
+   "matched": 37,
+   "products": 71,
+   "score": 62
   },
   {
    "id": "noraku",
@@ -696,23 +716,24 @@
    "score": 59
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
    "tier": "especializada",
-   "note": "",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
    "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
    },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.293,
-   "matched": 36,
-   "products": 71,
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.342,
+   "matched": 28,
+   "products": 439,
    "score": 58
   },
   {
@@ -730,31 +751,10 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.19,
-   "matched": 77,
+   "price_index": 1.188,
+   "matched": 76,
    "products": 280,
    "score": 58
-  },
-  {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.352,
-   "matched": 28,
-   "products": 439,
-   "score": 57
   },
   {
    "id": "universecards",
@@ -778,25 +778,20 @@
    "score": 57
   },
   {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.339,
-   "matched": 198,
-   "products": 1005,
-   "score": 54
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.15,
+   "matched": 67,
+   "products": 147,
+   "score": 55
   },
   {
    "id": "bescards",
@@ -815,8 +810,29 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 202,
+   "matched": 201,
    "products": 655,
+   "score": 53
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.349,
+   "matched": 196,
+   "products": 1005,
    "score": 53
   },
   {
@@ -852,22 +868,6 @@
    "score": 53
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.175,
-   "matched": 67,
-   "products": 147,
-   "score": 52
-  },
-  {
    "id": "madridnorte",
    "name": "Madrid Norte TCG",
    "url": "https://madridnortetcg.com",
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.221,
-   "matched": 40,
+   "price_index": 1.211,
+   "matched": 41,
    "products": 66,
-   "score": 48
+   "score": 49
   },
   {
    "id": "templarsarena",
@@ -903,8 +903,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.458,
-   "matched": 188,
+   "price_index": 1.426,
+   "matched": 185,
    "products": 434,
    "score": 46
   },
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.358,
-   "matched": 92,
+   "price_index": 1.363,
+   "matched": 90,
    "products": 344,
    "score": 46
   },
@@ -3341,6 +3341,111 @@
      "available": false,
      "url": "https://www.bescards.com/products/pokemon-delta-reign-booster-box",
      "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16237215973720-353a6415d12834376a467365b091d6b3d3ca63cb.webp?v=1794584614"
+    }
+   ]
+  },
+  {
+   "title": "Pokemon Black Bolt Elite Trainer Box",
+   "saving": 75.09,
+   "offers": [
+    {
+     "store": "bescards",
+     "id": "bescards:16272437641560",
+     "title": "Pokemon Black Bolt Elite Trainer Box",
+     "price": 139.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-black-bolt-elite-trainer-box",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16272437641560-c8d097926bfedba55da9b0d798f369de336a676b.webp?v=1795641522"
+    },
+    {
+     "store": "otakura",
+     "id": "otakura:10745821233486",
+     "title": "Black Bolt - Elite Trainer Box - Pokémon (ENG)",
+     "price": 64.9,
+     "available": false,
+     "url": "https://otakura.com/products/black-bolt-elite-trainer-box-pokemon-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/BlackBolt-EliteTrainerBox-Pokemon_ENG.webp?v=1755166964"
+    },
+    {
+     "store": "beamcardshop",
+     "id": "beamcardshop:15580504195417",
+     "title": "Pokémon Scarlet & Violet – Black Bolt Elite Trainer Box Zekrom",
+     "price": 64.99,
+     "available": false,
+     "url": "https://beamcardshop.com/products/pokemon-scarlet-violet-black-bolt-elite-trainer-box-zekrom",
+     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/POC1162_1.png?v=1751979796"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:10490478723336",
+     "title": "Pokémon TCG Black Bolt Elite Trainer Box – Inglés",
+     "price": 74.9,
+     "available": false,
+     "url": "https://kadoplay.com/products/pokemon-tcg-black-bolt-elite-trainer-box-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-black-bolt-zekrom-elite-trainer-box-etb-ingles.png?v=1768859881"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10507668685137",
+     "title": "ETB Black Bolt | Elite Trainer Box | POKÉMON | Inglés",
+     "price": 74.99,
+     "available": false,
+     "url": "https://todohits.com/products/etb-black-bolt-elite-trainer-box-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Black_Bolt_Elite_Trainer_Box_POK_MON_Ingl_s.jpg?v=1764585043"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:15269922275651",
+     "title": "Pokémon Black Bolt Elite Trainer Box Zekrom",
+     "price": 79.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-black-bolt-elite-trainer-box-zekrom",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/nsn3x65uxt54milqykq6ii4q32jvdyyd.png?v=1771686024"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:15247877505368",
+     "title": "ETB Caja de Entrenador Elite Black Bolt - Ingles",
+     "price": 84.95,
+     "available": false,
+     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-black-bolt-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/siguemeeninstagram_1920x1920px_-2025-08-13T110644.823.png?v=1755076219"
+    },
+    {
+     "store": "pokezilla",
+     "id": "pokezilla:7461958942810:41910512091226",
+     "title": "Scarlet & Violet - Black Bolt Elite Trainer Box – Inglés",
+     "price": 87.9,
+     "available": false,
+     "url": "https://pokezilla.com/products/pokemon-caja-elite-de-entrenador-etb-de-fulgor-negro?variant=41910512091226",
+     "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/0196214113701.main_530x_d5a61488-6b97-48a7-a1d8-06b743bb788d.jpg?v=1746714468"
+    },
+    {
+     "store": "thepokeshop",
+     "id": "thepokeshop:1442",
+     "title": "ETB Black Bolt Elite Trainer Box – Inglés – Pokémon",
+     "price": 89.95,
+     "available": false,
+     "url": "https://thepoke.shop/comprar/etb-black-bolt-elite-trainer-box/",
+     "image": "https://thepoke.shop/wp-content/uploads/2025/08/blackboltetb.jpg"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10103014359383",
+     "title": "Pokémon - Scarlet & Violet: Black Bolt Elite Trainer Box - EN",
+     "price": 94.99,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-black-bolt-elite-top-trainer-box-en",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_Black_Bolt_Elite_Trainer_Box_-_EN_aeedc006cc124544.webp?v=1795022905"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:black-bolt-etb-ingles",
+     "title": "Black Bolt ETB [Inglés]",
+     "price": 139.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/ofertas-navidad-tcg/black-bolt-etb-ingles/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-38.webp"
     }
    ]
   },
@@ -9035,93 +9140,6 @@
      "available": false,
      "url": "https://www.bescards.com/products/pokemon-wild-force-booster-pack-jp",
      "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831807000920-6ac34b00d6cf818906192d10fe345e1ad4042a6d.jpg?v=1782437599"
-    }
-   ]
-  },
-  {
-   "title": "Sobre Evoluciones en Paldea (ESP)",
-   "saving": 1.88,
-   "offers": [
-    {
-     "store": "elbazartcg",
-     "id": "elbazartcg:16079609790812",
-     "title": "Sobre Evoluciones en Paldea (ESP)",
-     "price": 5.99,
-     "available": true,
-     "url": "https://elbazartcg.com/products/sobre-evoluciones-en-paldea-esp",
-     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/paldeasobreesp_4b7f0e07-aada-4f25-a94a-d3449a310618.png?v=1797096370"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320894263633",
-     "title": "Sobre Evoluciones en Paldea | POKÉMON | Español",
-     "price": 6.69,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-evoluciones-en-paldea-pokemon-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/display-sobres-cartas-pokemon-escarlata-y-violeta-evolved_14c44bcb-0243-43b6-a3fa-625e43350df1.jpg?v=1756573842"
-    },
-    {
-     "store": "bimbacards",
-     "id": "bimbacards:63828",
-     "title": "Evoluciones en Paldea Booster Pack",
-     "price": 6.9,
-     "available": true,
-     "url": "https://bimbacards.com/pokemon/evoluciones-en-paldea-booster-pack/",
-     "image": "https://bimbacards.com/wp-content/uploads/2026/11/evoluciones-paldea-booster-packs.webp"
-    },
-    {
-     "store": "madridnorte",
-     "id": "madridnorte:15339272601986",
-     "title": "Sobre Evoluciones de Paldea Español - Pokémon TCG",
-     "price": 7.08,
-     "available": true,
-     "url": "https://madridnortetcg.com/products/sobre-evoluciones-de-paldea-espanol-pokemon-tcg",
-     "image": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/sobre-evoluciones-de-paldea-espanol-pokemon-tcg.png?v=1779524132"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15040296059266",
-     "title": "SOBRE POKEMON SV2 EVOLUCIONES DE PALDEA (ESPAÑOL)",
-     "price": 5.2,
-     "available": false,
-     "url": "https://sunnystore.es/products/sobre-pokemon-sv2-evoluciones-de-paldea-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/PANDEA-SOBRES-1-Photoroom.jpg?v=1753115583"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15297378058563:54308405051715",
-     "title": "Sobre Evoluciones de Paldea | Paldea Evolved Booster – Español",
-     "price": 5.33,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/paldea-evolved-sobre?variant=54308405051715",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/products/Pokemon_TCG_Scarlet_Violet_Paldea_Evolved_Booster_Wrap_Chien_Pao_pokemillon.png?v=1775561980"
-    },
-    {
-     "store": "canarypop",
-     "id": "canarypop:9702865043803",
-     "title": "Sobre juego cartas coleccionables Evoluciones en Paldea Pokemon surtido español",
-     "price": 5.95,
-     "available": false,
-     "url": "https://canarypop.com/products/148436",
-     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/img_308537_2ab83e4a6a18c1f73d432a99ab735919_1.jpg?v=1739473871"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:10762691379464",
-     "title": "Sobre Pokémon Evoluciones En Paldea - Español",
-     "price": 6.5,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/sobre-pokemon-evoluciones-en-paldea-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/sobre-pokemon-evoluciones-en-pladea-crocalor_6e1a3dcd-1a55-47a8-8e1a-d4d233762c6e.jpg?v=1771542811"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15692685640029",
-     "title": "BOOSTER PACK - EVOLUCIONES EN PALDEA [ES]",
-     "price": 6.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-pack-evoluciones-en-paldea-arte-aleatorio",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/1_eb21b055-a745-48a5-bdf9-aa4f8cd5c6fa.webp?v=1760527677"
     }
    ]
   }
