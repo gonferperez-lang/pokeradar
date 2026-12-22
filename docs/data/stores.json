@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.059,
-   "matched": 317,
+   "price_index": 1.058,
+   "matched": 319,
    "products": 867,
    "score": 93
   },
@@ -139,8 +139,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.059,
-   "matched": 34,
+   "price_index": 1.064,
+   "matched": 33,
    "products": 267,
    "score": 90
   },
@@ -159,10 +159,10 @@
    "country": "ES",
    "city": "Burgos",
    "reliability": 88,
-   "price_index": 1.04,
-   "matched": 237,
+   "price_index": 1.047,
+   "matched": 238,
    "products": 457,
-   "score": 89
+   "score": 88
   },
   {
    "id": "jjcollection",
@@ -241,7 +241,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 277,
+   "matched": 279,
    "products": 774,
    "score": 87
   },
@@ -260,8 +260,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.037,
-   "matched": 200,
+   "price_index": 1.036,
+   "matched": 201,
    "products": 779,
    "score": 87
   },
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.074,
+   "price_index": 1.067,
    "matched": 134,
    "products": 276,
    "score": 82
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.083,
-   "matched": 40,
+   "price_index": 1.084,
+   "matched": 39,
    "products": 81,
    "score": 78
   },
@@ -561,8 +561,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.198,
-   "matched": 125,
+   "price_index": 1.2,
+   "matched": 123,
    "products": 277,
    "score": 69
   },
@@ -669,8 +669,8 @@
    "country": "ES",
    "city": "",
    "reliability": 61,
-   "price_index": 1.168,
-   "matched": 96,
+   "price_index": 1.165,
+   "matched": 95,
    "products": 176,
    "score": 60
   },
@@ -730,8 +730,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.19,
-   "matched": 77,
+   "price_index": 1.188,
+   "matched": 76,
    "products": 280,
    "score": 58
   },
@@ -795,7 +795,7 @@
    "reliability": 80,
    "price_index": 1.339,
    "matched": 198,
-   "products": 1002,
+   "products": 1005,
    "score": 54
   },
   {
@@ -815,7 +815,7 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 201,
+   "matched": 200,
    "products": 655,
    "score": 53
   },
@@ -830,26 +830,10 @@
    "country": "ES",
    "city": "Mungia (Bizkaia)",
    "reliability": 50,
-   "price_index": 1.172,
+   "price_index": 1.175,
    "matched": 67,
    "products": 147,
-   "score": 53
-  },
-  {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.174,
-   "matched": 13,
-   "products": 25,
-   "score": 53
+   "score": 52
   },
   {
    "id": "otakuya",
@@ -868,6 +852,22 @@
    "score": 52
   },
   {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.2,
+   "matched": 11,
+   "products": 25,
+   "score": 50
+  },
+  {
    "id": "madridnorte",
    "name": "Madrid Norte TCG",
    "url": "https://madridnortetcg.com",
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.221,
-   "matched": 40,
+   "price_index": 1.211,
+   "matched": 39,
    "products": 66,
-   "score": 48
+   "score": 49
   },
   {
    "id": "templarsarena",
@@ -903,8 +903,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.429,
-   "matched": 186,
+   "price_index": 1.455,
+   "matched": 187,
    "products": 426,
    "score": 46
   },
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.358,
-   "matched": 92,
+   "price_index": 1.363,
+   "matched": 90,
    "products": 344,
    "score": 46
   },
@@ -959,8 +959,8 @@
    "country": "ES",
    "city": "Mollet del Vallès",
    "reliability": 50,
-   "price_index": 1.429,
-   "matched": 43,
+   "price_index": 1.418,
+   "matched": 42,
    "products": 148,
    "score": 30
   },
