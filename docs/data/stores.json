@@ -98,10 +98,30 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.059,
+   "price_index": 1.062,
    "matched": 317,
    "products": 867,
    "score": 93
+  },
+  {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.042,
+   "matched": 30,
+   "products": 267,
+   "score": 92
   },
   {
    "id": "baruzcard",
@@ -123,26 +143,6 @@
    "matched": 80,
    "products": 631,
    "score": 92
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.054,
-   "matched": 33,
-   "products": 267,
-   "score": 91
   },
   {
    "id": "sunnystore",
@@ -239,8 +239,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.037,
-   "matched": 200,
+   "price_index": 1.036,
+   "matched": 201,
    "products": 779,
    "score": 87
   },
@@ -389,26 +389,6 @@
    "score": 80
   },
   {
-   "id": "pokemillon",
-   "name": "Pokemillon",
-   "url": "https://www.pokemillon.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Algunas reseñas mencionan precios altos en preventas: compara antes de reservar.",
-   "trustpilot": {
-    "score": 4.3,
-    "reviews": 1070,
-    "url": "https://es.trustpilot.com/review/pokemillon.com"
-   },
-   "country": "ES",
-   "city": "Salou (Tarragona)",
-   "reliability": 86,
-   "price_index": 1.141,
-   "matched": 284,
-   "products": 1680,
-   "score": 78
-  },
-  {
    "id": "todohits",
    "name": "TodoHits",
    "url": "https://todohits.com",
@@ -467,6 +447,26 @@
    "matched": 32,
    "products": 73,
    "score": 78
+  },
+  {
+   "id": "pokemillon",
+   "name": "Pokemillon",
+   "url": "https://www.pokemillon.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Algunas reseñas mencionan precios altos en preventas: compara antes de reservar.",
+   "trustpilot": {
+    "score": 4.3,
+    "reviews": 1070,
+    "url": "https://es.trustpilot.com/review/pokemillon.com"
+   },
+   "country": "ES",
+   "city": "Salou (Tarragona)",
+   "reliability": 86,
+   "price_index": 1.145,
+   "matched": 284,
+   "products": 1680,
+   "score": 77
   },
   {
    "id": "pokegeek",
@@ -562,7 +562,7 @@
    "city": "Madrid",
    "reliability": 81,
    "price_index": 1.2,
-   "matched": 125,
+   "matched": 123,
    "products": 277,
    "score": 69
   },
@@ -649,8 +649,8 @@
    "country": "ES",
    "city": "",
    "reliability": 61,
-   "price_index": 1.168,
-   "matched": 96,
+   "price_index": 1.165,
+   "matched": 95,
    "products": 176,
    "score": 60
   },
@@ -778,6 +778,22 @@
    "score": 57
   },
   {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.15,
+   "matched": 67,
+   "products": 147,
+   "score": 55
+  },
+  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -794,7 +810,7 @@
    "lang": "en",
    "reliability": 80,
    "price_index": 1.345,
-   "matched": 197,
+   "matched": 199,
    "products": 1005,
    "score": 54
   },
@@ -817,22 +833,6 @@
    "price_index": 1.5,
    "matched": 201,
    "products": 655,
-   "score": 53
-  },
-  {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.172,
-   "matched": 67,
-   "products": 147,
    "score": 53
   },
   {
@@ -862,10 +862,10 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 50,
-   "price_index": 1.187,
-   "matched": 12,
+   "price_index": 1.2,
+   "matched": 11,
    "products": 25,
-   "score": 51
+   "score": 50
   },
   {
    "id": "madridnorte",
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.221,
-   "matched": 40,
+   "price_index": 1.211,
+   "matched": 39,
    "products": 66,
-   "score": 48
+   "score": 49
   },
   {
    "id": "templarsarena",
@@ -903,7 +903,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.431,
+   "price_index": 1.458,
    "matched": 185,
    "products": 426,
    "score": 46
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.358,
-   "matched": 92,
+   "price_index": 1.363,
+   "matched": 90,
    "products": 344,
    "score": 46
   },
@@ -7540,15 +7540,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Gem_Pack_Vol._7_CBB7C_POKEMON_Chino.webp?v=1793779466"
     },
     {
-     "store": "elduelista",
-     "id": "elduelista:16364902285643",
-     "title": "Pokémon Gem Pack Vol. 7 Booster Box [CBB7C]",
-     "price": 50.0,
-     "available": true,
-     "url": "https://www.elduelista.com/products/cbb7c-gem-pack-vol-7-booster-box-gem-pack-vol-7-918517",
-     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/gem-pack-vol-7-cbb7c-sobre.webp?v=1797494330"
-    },
-    {
      "store": "templarsarena",
      "id": "templarsarena:11113007841613",
      "title": "Pokemon TCG: Gem Pack Booster Box Vol. 7 - CBB7C (Simplified Chinese)",
@@ -7556,6 +7547,15 @@
      "available": true,
      "url": "https://templarsarena.com/products/pokemon-tcg-gem-pack-booster-box-vol-7-cbb7c-simplified-chinese",
      "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Gem7Psyduckboxx_53d8cb31-fa1d-447e-ae84-5f28b297e937.webp?v=1796063146"
+    },
+    {
+     "store": "elduelista",
+     "id": "elduelista:16364902285643",
+     "title": "Pokémon Gem Pack Vol. 7 Booster Box [CBB7C]",
+     "price": 50.0,
+     "available": false,
+     "url": "https://www.elduelista.com/products/cbb7c-gem-pack-vol-7-booster-box-gem-pack-vol-7-918517",
+     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/gem-pack-vol-7-cbb7c-sobre.webp?v=1797494330"
     }
    ]
   },
