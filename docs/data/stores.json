@@ -83,6 +83,26 @@
    "score": 93
   },
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.042,
+   "matched": 30,
+   "products": 267,
+   "score": 92
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -123,26 +143,6 @@
    "matched": 318,
    "products": 867,
    "score": 92
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.064,
-   "matched": 33,
-   "products": 267,
-   "score": 90
   },
   {
    "id": "sunnystore",
@@ -199,30 +199,9 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.051,
+   "price_index": 1.052,
    "matched": 40,
    "products": 203,
-   "score": 88
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.017,
-   "matched": 123,
-   "products": 442,
    "score": 88
   },
   {
@@ -240,7 +219,7 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.083,
+   "price_index": 1.082,
    "matched": 277,
    "products": 774,
    "score": 87
@@ -260,9 +239,30 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.037,
+   "price_index": 1.036,
    "matched": 201,
    "products": 779,
+   "score": 87
+  },
+  {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.026,
+   "matched": 123,
+   "products": 442,
    "score": 87
   },
   {
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.074,
+   "price_index": 1.067,
    "matched": 134,
    "products": 276,
    "score": 82
@@ -387,26 +387,6 @@
    "matched": 1,
    "products": 38,
    "score": 80
-  },
-  {
-   "id": "pokemillon",
-   "name": "Pokemillon",
-   "url": "https://www.pokemillon.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Algunas reseñas mencionan precios altos en preventas: compara antes de reservar.",
-   "trustpilot": {
-    "score": 4.3,
-    "reviews": 1070,
-    "url": "https://es.trustpilot.com/review/pokemillon.com"
-   },
-   "country": "ES",
-   "city": "Salou (Tarragona)",
-   "reliability": 86,
-   "price_index": 1.136,
-   "matched": 284,
-   "products": 1680,
-   "score": 78
   },
   {
    "id": "todohits",
@@ -467,6 +447,26 @@
    "matched": 32,
    "products": 73,
    "score": 78
+  },
+  {
+   "id": "pokemillon",
+   "name": "Pokemillon",
+   "url": "https://www.pokemillon.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Algunas reseñas mencionan precios altos en preventas: compara antes de reservar.",
+   "trustpilot": {
+    "score": 4.3,
+    "reviews": 1070,
+    "url": "https://es.trustpilot.com/review/pokemillon.com"
+   },
+   "country": "ES",
+   "city": "Salou (Tarragona)",
+   "reliability": 86,
+   "price_index": 1.145,
+   "matched": 284,
+   "products": 1680,
+   "score": 77
   },
   {
    "id": "pokegeek",
@@ -561,9 +561,25 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.223,
+   "price_index": 1.2,
    "matched": 123,
    "products": 277,
+   "score": 69
+  },
+  {
+   "id": "gamebros",
+   "name": "Game Bros Collection",
+   "url": "https://www.gamebroscollection.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 50,
+   "price_index": 1.04,
+   "matched": 8,
+   "products": 32,
    "score": 66
   },
   {
@@ -584,22 +600,6 @@
    "price_index": 1.179,
    "matched": 109,
    "products": 178,
-   "score": 63
-  },
-  {
-   "id": "gamebros",
-   "name": "Game Bros Collection",
-   "url": "https://www.gamebroscollection.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 50,
-   "price_index": 1.071,
-   "matched": 8,
-   "products": 32,
    "score": 63
   },
   {
@@ -830,8 +830,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 200,
+   "price_index": 1.501,
+   "matched": 199,
    "products": 655,
    "score": 53
   },
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.221,
-   "matched": 40,
+   "price_index": 1.211,
+   "matched": 39,
    "products": 66,
-   "score": 48
+   "score": 49
   },
   {
    "id": "templarsarena",
@@ -903,7 +903,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.426,
+   "price_index": 1.458,
    "matched": 185,
    "products": 426,
    "score": 46
@@ -7386,9 +7386,18 @@
    ]
   },
   {
-   "title": "Nihil Zero Booster Box [Japonés]",
-   "saving": 23.99,
+   "title": "Pokémon - Nihil Zero 30er Display - JPN",
+   "saving": 24.09,
    "offers": [
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10504165851479",
+     "title": "Pokémon - Nihil Zero 30er Display - JPN",
+     "price": 59.9,
+     "available": true,
+     "url": "https://cardcosmos.de/products/pokemon-nihil-zero-display-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Nihil_Zero_30er_Display_-_JPN_5236303cc5760c1a.webp?v=1791206920"
+    },
     {
      "store": "frikidenacimiento",
      "id": "frikidenacimiento:caja-booster-pokemon-nihil-zero-japones",
@@ -7397,15 +7406,6 @@
      "available": true,
      "url": "https://frikidenacimiento.es/pokemon-tcg/caja-booster-pokemon-nihil-zero-japones/",
      "image": "https://frikidenacimiento.es/wp-content/uploads/2026/03/Producto_600x600px-11-1.webp"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10504165851479",
-     "title": "Pokémon - Nihil Zero 30er Display - JPN",
-     "price": 69.9,
-     "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-nihil-zero-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Nihil_Zero_30er_Display_-_JPN_5236303cc5760c1a.webp?v=1791206920"
     },
     {
      "store": "pokeca",
