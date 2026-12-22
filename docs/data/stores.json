@@ -140,7 +140,7 @@
    "city": "Valladolid",
    "reliability": 94,
    "price_index": 1.059,
-   "matched": 34,
+   "matched": 32,
    "products": 267,
    "score": 90
   },
@@ -159,8 +159,8 @@
    "country": "ES",
    "city": "Burgos",
    "reliability": 88,
-   "price_index": 1.04,
-   "matched": 237,
+   "price_index": 1.041,
+   "matched": 238,
    "products": 457,
    "score": 89
   },
@@ -205,6 +205,27 @@
    "score": 88
   },
   {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.017,
+   "matched": 123,
+   "products": 442,
+   "score": 88
+  },
+  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -242,27 +263,6 @@
    "price_index": 1.036,
    "matched": 201,
    "products": 779,
-   "score": 87
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.026,
-   "matched": 123,
-   "products": 442,
    "score": 87
   },
   {
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.074,
+   "price_index": 1.067,
    "matched": 134,
    "products": 276,
    "score": 82
@@ -403,7 +403,7 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.136,
+   "price_index": 1.139,
    "matched": 284,
    "products": 1680,
    "score": 78
@@ -603,6 +603,26 @@
    "score": 63
   },
   {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.25,
+   "matched": 37,
+   "products": 71,
+   "score": 62
+  },
+  {
    "id": "noraku",
    "name": "Noraku",
    "url": "https://noraku.es",
@@ -696,26 +716,6 @@
    "score": 59
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.293,
-   "matched": 36,
-   "products": 71,
-   "score": 58
-  },
-  {
    "id": "canarypop",
    "name": "Canary Pop",
    "url": "https://canarypop.com",
@@ -730,8 +730,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.19,
-   "matched": 77,
+   "price_index": 1.188,
+   "matched": 76,
    "products": 280,
    "score": 58
   },
@@ -788,9 +788,46 @@
    "country": "ES",
    "city": "Mungia (Bizkaia)",
    "reliability": 50,
-   "price_index": 1.158,
+   "price_index": 1.15,
    "matched": 67,
    "products": 147,
+   "score": 55
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.345,
+   "matched": 197,
+   "products": 1002,
+   "score": 54
+  },
+  {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.156,
+   "matched": 12,
+   "products": 25,
    "score": 54
   },
   {
@@ -809,46 +846,9 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 200,
+   "price_index": 1.501,
+   "matched": 199,
    "products": 655,
-   "score": 53
-  },
-  {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.349,
-   "matched": 198,
-   "products": 1002,
-   "score": 53
-  },
-  {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.174,
-   "matched": 13,
-   "products": 25,
    "score": 53
   },
   {
@@ -903,8 +903,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.429,
-   "matched": 186,
+   "price_index": 1.455,
+   "matched": 185,
    "products": 426,
    "score": 46
   },
@@ -3466,7 +3466,7 @@
      "store": "ryucards",
      "id": "ryucards:11168922468691",
      "title": "Aura Seeker Booster Box Japonés",
-     "price": 67.9,
+     "price": 59.9,
      "available": true,
      "url": "https://ryucardstcg.com/products/aura-seeker-booster-box-japones",
      "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS-2026-11-26T163059.036.png?v=1795707220"
@@ -5199,9 +5199,18 @@
    ]
   },
   {
-   "title": "Mega Dream ex Booster Box [Japonés]",
+   "title": "MEGA Dream ex Booster Box Japonés",
    "saving": 67.95,
    "offers": [
+    {
+     "store": "ryucards",
+     "id": "ryucards:10310951502163",
+     "title": "MEGA Dream ex Booster Box Japonés",
+     "price": 94.9,
+     "available": true,
+     "url": "https://ryucardstcg.com/products/mega-dream-ex-booster-box-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/MEGA_Dream_ex_Booster_Box_Japon_s.png?v=1765721961"
+    },
     {
      "store": "frikidenacimiento",
      "id": "frikidenacimiento:mega-dream-ex-japones",
@@ -5210,15 +5219,6 @@
      "available": true,
      "url": "https://frikidenacimiento.es/pokemon-tcg/expansiones/megaevolucion/ascended-heroes-pokemon-tcg/mega-dream-ex-japones/",
      "image": "https://frikidenacimiento.es/wp-content/uploads/2025/11/Producto_600x600px-11.webp"
-    },
-    {
-     "store": "ryucards",
-     "id": "ryucards:10310951502163",
-     "title": "MEGA Dream ex Booster Box Japonés",
-     "price": 104.9,
-     "available": true,
-     "url": "https://ryucardstcg.com/products/mega-dream-ex-booster-box-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/MEGA_Dream_ex_Booster_Box_Japon_s.png?v=1765721961"
     },
     {
      "store": "templarsarena",
