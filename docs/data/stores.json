@@ -38,7 +38,7 @@
    "reliability": 96,
    "price_index": 1.035,
    "matched": 114,
-   "products": 331,
+   "products": 332,
    "score": 94
   },
   {
@@ -242,7 +242,7 @@
    "reliability": 92,
    "price_index": 1.082,
    "matched": 277,
-   "products": 773,
+   "products": 774,
    "score": 87
   },
   {
@@ -264,27 +264,6 @@
    "matched": 201,
    "products": 779,
    "score": 87
-  },
-  {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 96,
-   "price_index": 1.121,
-   "matched": 116,
-   "products": 906,
-   "score": 86
   },
   {
    "id": "pikamon",
@@ -325,6 +304,27 @@
    "price_index": null,
    "matched": 0,
    "products": 0,
+   "score": 85
+  },
+  {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 96,
+   "price_index": 1.13,
+   "matched": 115,
+   "products": 906,
    "score": 85
   },
   {
@@ -403,7 +403,7 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.139,
+   "price_index": 1.136,
    "matched": 284,
    "products": 1680,
    "score": 78
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
    "score": 78
   },
@@ -484,8 +484,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.133,
-   "matched": 99,
+   "price_index": 1.13,
+   "matched": 100,
    "products": 889,
    "score": 77
   },
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.223,
+   "price_index": 1.2,
    "matched": 123,
    "products": 277,
-   "score": 66
+   "score": 69
   },
   {
    "id": "thepokeshop",
@@ -716,27 +716,6 @@
    "score": 59
   },
   {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.342,
-   "matched": 28,
-   "products": 439,
-   "score": 58
-  },
-  {
    "id": "canarypop",
    "name": "Canary Pop",
    "url": "https://canarypop.com",
@@ -755,6 +734,27 @@
    "matched": 76,
    "products": 280,
    "score": 58
+  },
+  {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.352,
+   "matched": 28,
+   "products": 439,
+   "score": 57
   },
   {
    "id": "universecards",
@@ -794,6 +794,27 @@
    "score": 55
   },
   {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.339,
+   "matched": 198,
+   "products": 1002,
+   "score": 54
+  },
+  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -810,29 +831,24 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 201,
+   "matched": 200,
    "products": 655,
    "score": 53
   },
   {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.353,
-   "matched": 197,
-   "products": 1002,
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.174,
+   "matched": 13,
+   "products": 25,
    "score": 53
   },
   {
@@ -852,22 +868,6 @@
    "score": 52
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
-   "products": 25,
-   "score": 50
-  },
-  {
    "id": "madridnorte",
    "name": "Madrid Norte TCG",
    "url": "https://madridnortetcg.com",
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.204,
-   "matched": 40,
+   "price_index": 1.211,
+   "matched": 39,
    "products": 66,
-   "score": 50
+   "score": 49
   },
   {
    "id": "templarsarena",
@@ -903,7 +903,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.426,
+   "price_index": 1.431,
    "matched": 185,
    "products": 426,
    "score": 46
@@ -3061,6 +3061,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon_TCG_Mega_Evolution_Pitch_Black_ETB.webp?v=1796496959"
     },
     {
+     "store": "cardzone",
+     "id": "cardzone:15873925939544",
+     "title": "ETB Caja de Entrenador Elite Pitch Black - Ingles",
+     "price": 94.95,
+     "available": true,
+     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-pitch-black-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/etb-caja-de-entrenador-elite-oscuridad-absoluta-pitch-black-ingles-cartas-pokemon-tcg-cardzone.png?v=1784020266"
+    },
+    {
      "store": "elduelista",
      "id": "elduelista:15903225151819",
      "title": "Pokémon Pitch Black Elite Trainer Box [PBL]",
@@ -3104,15 +3113,6 @@
      "available": false,
      "url": "https://todohits.com/products/reserva-etb-pitch-black-elite-trainer-box-pokemon-ingles",
      "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Pitch_Black_Elite_Trainer_Box_POK_MON_Ingl_s.webp?v=1784120153"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15873925939544",
-     "title": "ETB Caja de Entrenador Elite Pitch Black - Ingles",
-     "price": 94.95,
-     "available": false,
-     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-pitch-black-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/etb-caja-de-entrenador-elite-oscuridad-absoluta-pitch-black-ingles-cartas-pokemon-tcg-cardzone.png?v=1784020266"
     },
     {
      "store": "otakuya",
@@ -8053,6 +8053,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/DominioDeltaBoosterBundleingles.png?v=1794844791"
     },
     {
+     "store": "cardzone",
+     "id": "cardzone:16285417439576",
+     "title": "Booster Bundle Delta Reign - Ingles",
+     "price": 49.95,
+     "available": true,
+     "url": "https://cardzone.es/products/booster-bundle-delta-reign-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-bundle-caja-dominio-delta-reign-sobres-cartas-pokemon-tcg-cardzone.png?v=1796063783"
+    },
+    {
      "store": "cartadia",
      "id": "cartadia:16084528300372",
      "title": "Booster Bundle Delta Reign - Ingles",
@@ -8069,15 +8078,6 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-bundle-delta-reign-en",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/boosterbundleDELTA_12c1214f-6530-48bb-988f-2cf90f3b5451.webp?v=1794839758"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:16285417439576",
-     "title": "Booster Bundle Delta Reign - Ingles",
-     "price": 49.95,
-     "available": false,
-     "url": "https://cardzone.es/products/booster-bundle-delta-reign-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-bundle-caja-dominio-delta-reign-sobres-cartas-pokemon-tcg-cardzone.png?v=1796063783"
     }
    ]
   },
@@ -8122,6 +8122,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/1234-Photoroom.png?v=1777571813"
     },
     {
+     "store": "cardzone",
+     "id": "cardzone:15873950548312",
+     "title": "Booster Bundle Pitch Black - Ingles",
+     "price": 49.95,
+     "available": true,
+     "url": "https://cardzone.es/products/booster-bundle-pitch-black-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-bundle-oscuridad-absoluta-pitch-black-ingles-cartas-pokemon-tcg-cardzone.png?v=1784021669"
+    },
+    {
      "store": "cartadia",
      "id": "cartadia:15626252026196",
      "title": "Booster Bundle Pitch Black - Ingles",
@@ -8156,15 +8165,6 @@
      "available": false,
      "url": "https://templarsarena.com/products/pokemon-scarlet-violet-white-flare-booster-bundle-english-copy",
      "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/P11220_10-10422-109_01.jpg?v=1784232685"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15873950548312",
-     "title": "Booster Bundle Pitch Black - Ingles",
-     "price": 49.95,
-     "available": false,
-     "url": "https://cardzone.es/products/booster-bundle-pitch-black-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-bundle-oscuridad-absoluta-pitch-black-ingles-cartas-pokemon-tcg-cardzone.png?v=1784021669"
     }
    ]
   },
