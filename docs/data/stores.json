@@ -104,6 +104,26 @@
    "score": 93
   },
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.042,
+   "matched": 32,
+   "products": 267,
+   "score": 92
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -125,26 +145,6 @@
    "score": 92
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.064,
-   "matched": 33,
-   "products": 267,
-   "score": 90
-  },
-  {
    "id": "sunnystore",
    "name": "SunnyStore",
    "url": "https://sunnystore.es",
@@ -159,8 +159,8 @@
    "country": "ES",
    "city": "Burgos",
    "reliability": 88,
-   "price_index": 1.041,
-   "matched": 238,
+   "price_index": 1.04,
+   "matched": 237,
    "products": 457,
    "score": 89
   },
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.067,
+   "price_index": 1.074,
    "matched": 134,
    "products": 276,
    "score": 82
@@ -403,7 +403,7 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.136,
+   "price_index": 1.141,
    "matched": 284,
    "products": 1680,
    "score": 78
@@ -730,8 +730,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.188,
-   "matched": 76,
+   "price_index": 1.19,
+   "matched": 77,
    "products": 280,
    "score": 58
   },
@@ -778,27 +778,6 @@
    "score": 57
   },
   {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.345,
-   "matched": 197,
-   "products": 1002,
-   "score": 54
-  },
-  {
    "id": "ryucards",
    "name": "RyuCards",
    "url": "https://ryucardstcg.com",
@@ -831,8 +810,29 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 201,
+   "matched": 200,
    "products": 655,
+   "score": 53
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.349,
+   "matched": 198,
+   "products": 1002,
    "score": 53
   },
   {
@@ -903,8 +903,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.426,
-   "matched": 185,
+   "price_index": 1.458,
+   "matched": 186,
    "products": 426,
    "score": 46
   },
@@ -4911,18 +4911,9 @@
    ]
   },
   {
-   "title": "30th Celebration Booster Box [Japonés]",
+   "title": "30th CELEBRATION Japanese Booster Box",
    "saving": 135.05,
    "offers": [
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:30th-celebration-booster-box-japones",
-     "title": "30th Celebration Booster Box [Japonés]",
-     "price": 154.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/30th-celebration-booster-box-japones/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/09/Producto_600x600px-4-42.webp"
-    },
     {
      "store": "pokezilla",
      "id": "pokezilla:8128169148506",
@@ -4958,6 +4949,15 @@
      "available": false,
      "url": "https://pikamon.eu/products/pokemon-tcg-30th-celebration-booster-box-japanese?variant=56041367830857",
      "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/0001-6227875081239757182.png?v=1795116821"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:30th-celebration-booster-box-japones",
+     "title": "30th Celebration Booster Box [Japonés]",
+     "price": 154.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/30th-celebration-booster-box-japones/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/09/Producto_600x600px-4-42.webp"
     },
     {
      "store": "jjcollection",
