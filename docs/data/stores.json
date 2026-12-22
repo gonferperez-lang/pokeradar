@@ -1,26 +1,6 @@
 {
  "stores": [
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.003,
-   "matched": 33,
-   "products": 257,
-   "score": 96
-  },
-  {
    "id": "pokemoncenter",
    "name": "Pokémon Center",
    "url": "https://www.pokemoncenter.com/en-gb",
@@ -103,6 +83,27 @@
    "score": 93
   },
   {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.059,
+   "matched": 319,
+   "products": 867,
+   "score": 93
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -124,25 +125,24 @@
    "score": 92
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "note": "",
    "trustpilot": {
     "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
    },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.067,
-   "matched": 317,
-   "products": 867,
-   "score": 92
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.059,
+   "matched": 34,
+   "products": 257,
+   "score": 90
   },
   {
    "id": "sunnystore",
@@ -159,8 +159,8 @@
    "country": "ES",
    "city": "Burgos",
    "reliability": 88,
-   "price_index": 1.041,
-   "matched": 238,
+   "price_index": 1.04,
+   "matched": 237,
    "products": 458,
    "score": 89
   },
@@ -199,7 +199,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.051,
+   "price_index": 1.052,
    "matched": 40,
    "products": 203,
    "score": 88
@@ -219,8 +219,8 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.083,
-   "matched": 277,
+   "price_index": 1.082,
+   "matched": 279,
    "products": 774,
    "score": 87
   },
@@ -239,7 +239,7 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.037,
+   "price_index": 1.036,
    "matched": 201,
    "products": 779,
    "score": 87
@@ -342,9 +342,9 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.069,
-   "matched": 134,
-   "products": 276,
+   "price_index": 1.067,
+   "matched": 135,
+   "products": 277,
    "score": 82
   },
   {
@@ -403,7 +403,7 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.141,
+   "price_index": 1.134,
    "matched": 285,
    "products": 1680,
    "score": 78
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
    "score": 78
   },
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.217,
-   "matched": 123,
+   "price_index": 1.198,
+   "matched": 125,
    "products": 277,
-   "score": 67
+   "score": 69
   },
   {
    "id": "gamebros",
@@ -730,8 +730,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.188,
-   "matched": 76,
+   "price_index": 1.19,
+   "matched": 77,
    "products": 280,
    "score": 58
   },
@@ -778,22 +778,6 @@
    "score": 57
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.15,
-   "matched": 67,
-   "products": 147,
-   "score": 55
-  },
-  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -809,8 +793,8 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.345,
-   "matched": 199,
+   "price_index": 1.339,
+   "matched": 198,
    "products": 1005,
    "score": 54
   },
@@ -831,8 +815,40 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 201,
+   "matched": 203,
    "products": 655,
+   "score": 53
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.172,
+   "matched": 67,
+   "products": 147,
+   "score": 53
+  },
+  {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.174,
+   "matched": 13,
+   "products": 25,
    "score": 53
   },
   {
@@ -852,22 +868,6 @@
    "score": 52
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
-   "products": 25,
-   "score": 50
-  },
-  {
    "id": "madridnorte",
    "name": "Madrid Norte TCG",
    "url": "https://madridnortetcg.com",
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.211,
-   "matched": 39,
+   "price_index": 1.221,
+   "matched": 40,
    "products": 66,
-   "score": 49
+   "score": 48
   },
   {
    "id": "templarsarena",
@@ -903,9 +903,9 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.458,
-   "matched": 185,
-   "products": 426,
+   "price_index": 1.443,
+   "matched": 188,
+   "products": 433,
    "score": 46
   },
   {
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.363,
-   "matched": 90,
+   "price_index": 1.358,
+   "matched": 92,
    "products": 344,
    "score": 46
   },
@@ -1336,6 +1336,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Mega_Symphonia_30er_Display_-_JPN_c9fc05134bafe5f1.webp?v=1791207722"
     },
     {
+     "store": "pokeca",
+     "id": "pokeca:15024197763395",
+     "title": "Pokémon Mega Symphonia Booster Box",
+     "price": 64.99,
+     "available": true,
+     "url": "https://pokeca.nl/products/pokemon-mega-symphonia-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-mega-symphonia-booster-box-2055659.webp?v=1755459619"
+    },
+    {
      "store": "frikidenacimiento",
      "id": "frikidenacimiento:pokemon-caja-mega-symphonia-japon",
      "title": "Mega Symphonia Booster Box [Japonés]",
@@ -1343,15 +1352,6 @@
      "available": true,
      "url": "https://frikidenacimiento.es/ofertas-navidad-tcg/pokemon-caja-mega-symphonia-japon/",
      "image": "https://frikidenacimiento.es/wp-content/uploads/2025/07/Producto_600x600px-4-46.webp"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15024197763395",
-     "title": "Pokémon Mega Symphonia Booster Box",
-     "price": 69.99,
-     "available": true,
-     "url": "https://pokeca.nl/products/pokemon-mega-symphonia-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-mega-symphonia-booster-box-2055659.webp?v=1755459619"
     },
     {
      "store": "templarsarena",
@@ -1495,6 +1495,15 @@
      "image": "https://frikidenacimiento.es/wp-content/uploads/2026/04/Producto_600x600px-4-55.webp"
     },
     {
+     "store": "unsobremas",
+     "id": "unsobremas:16685289144669",
+     "title": "BOOSTER BOX - DOMINIO DELTA [ES]",
+     "price": 189.95,
+     "available": true,
+     "url": "https://unsobremas.com/products/booster-box-dominio-delta-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/boosterdelta.webp?v=1793891741"
+    },
+    {
      "store": "jjcollection",
      "id": "jjcollection:10525319233865",
      "title": "Pokémon TCG - Dominio Delta - Booster Box (Español)",
@@ -1601,15 +1610,6 @@
      "available": false,
      "url": "https://cardzone.es/products/caja-de-36-sobres-de-dominio-delta-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-box-caja-de-36-sobres-dominio-delta-reign-cartas-pokemon-tcg-cardzone.png?v=1793949274"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16685289144669",
-     "title": "BOOSTER BOX - DOMINIO DELTA [ES]",
-     "price": 199.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-box-dominio-delta-es",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/boosterdelta.webp?v=1793891741"
     }
    ]
   },
@@ -3450,9 +3450,18 @@
    ]
   },
   {
-   "title": "Aura Seeker Booster Box Japonés",
+   "title": "Pokémon Aura Seeker Booster Box",
    "saving": 67.02,
    "offers": [
+    {
+     "store": "pokeca",
+     "id": "pokeca:15479993434435",
+     "title": "Pokémon Aura Seeker Booster Box",
+     "price": 59.89,
+     "available": true,
+     "url": "https://pokeca.nl/products/pokemon-aura-seeker-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/1000032300.jpg?v=1794077503"
+    },
     {
      "store": "ryucards",
      "id": "ryucards:11168922468691",
@@ -3506,15 +3515,6 @@
      "available": false,
      "url": "https://pikamon.eu/products/pokemon-tcg-aura-seeker-booster-box-japanese?variant=56413244391753",
      "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/Aura-Seeker-Booster-Box.webp?v=1797611481"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15479993434435",
-     "title": "Pokémon Aura Seeker Booster Box",
-     "price": 59.89,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-aura-seeker-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/1000032300.jpg?v=1794077503"
     },
     {
      "store": "pokemillon",
@@ -4777,6 +4777,15 @@
      "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-28-1.webp"
     },
     {
+     "store": "unsobremas",
+     "id": "unsobremas:16690881429853",
+     "title": "BOOSTER PACK - DOMINIO DELTA [ES]",
+     "price": 5.95,
+     "available": true,
+     "url": "https://unsobremas.com/products/booster-pack-dominio-delta-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/deltareigpack.webp?v=1794265737"
+    },
+    {
      "store": "mazobueno",
      "id": "mazobueno:253",
      "title": "Sobre Dominio Delta – Español",
@@ -4802,15 +4811,6 @@
      "available": false,
      "url": "https://www.pokemillon.com/products/sobres-dominio-delta-delta-reign?variant=54759192854851",
      "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/caja-36-sobres-dominio-delta-delta-reign-2.webp?v=1788134377"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16690881429853",
-     "title": "BOOSTER PACK - DOMINIO DELTA [ES]",
-     "price": 5.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-pack-dominio-delta-es",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/deltareigpack.webp?v=1794265737"
     }
    ]
   },
@@ -5679,18 +5679,9 @@
    ]
   },
   {
-   "title": "ETB Corona Astral | Cartas Pokémon | 2024",
+   "title": "ETB Corona Astral (ESP)",
    "saving": 24.95,
    "offers": [
-    {
-     "store": "gracianocards",
-     "id": "gracianocards:1699",
-     "title": "ETB Corona Astral | Cartas Pokémon | 2024",
-     "price": 64.9,
-     "available": true,
-     "url": "https://gracianocards.com/producto/etb-stellar-crown-cartas-pokemon-2024/",
-     "image": "https://gracianocards.com/wp-content/uploads/2025/06/ETB-STELLAR-ESP.jpg"
-    },
     {
      "store": "elbazartcg",
      "id": "elbazartcg:15954945474908",
@@ -5735,6 +5726,15 @@
      "available": false,
      "url": "https://canarypop.com/products/estuche-entrenador-elite-corona-astral-escarlata-purpura-pokemon-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/img_352473_a2c9181a1688d7ce5981a1f650b3df82_1.jpg?v=1728297156"
+    },
+    {
+     "store": "gracianocards",
+     "id": "gracianocards:1699",
+     "title": "ETB Corona Astral | Cartas Pokémon | 2024",
+     "price": 64.9,
+     "available": false,
+     "url": "https://gracianocards.com/producto/etb-stellar-crown-cartas-pokemon-2024/",
+     "image": "https://gracianocards.com/wp-content/uploads/2025/06/ETB-STELLAR-ESP.jpg"
     },
     {
      "store": "cardzone",
@@ -8256,6 +8256,93 @@
    ]
   },
   {
+   "title": "Booster Bundle Dominio Delta(ESP)",
+   "saving": 6.09,
+   "offers": [
+    {
+     "store": "elbazartcg",
+     "id": "elbazartcg:15993309823324",
+     "title": "Booster Bundle Dominio Delta(ESP)",
+     "price": 36.99,
+     "available": true,
+     "url": "https://elbazartcg.com/products/booster-bundle-dominio-deltaesp",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/DominioDeltaBoosterBundleesp.png?v=1794844645"
+    },
+    {
+     "store": "bimbacards",
+     "id": "bimbacards:63604",
+     "title": "Dominio Delta Booster Bundle",
+     "price": 39.9,
+     "available": true,
+     "url": "https://bimbacards.com/pokemon/dominio-delta-booster-bundle/",
+     "image": "https://bimbacards.com/wp-content/uploads/2026/11/delta-reign-booster-bundle-scaled.webp"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:dominio-delta-booster-bundle-espanol",
+     "title": "Dominio Delta Booster Bundle [Español]",
+     "price": 39.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/dominio-delta-booster-bundle-espanol/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-22-21-1.webp"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16769991999837",
+     "title": "BOOSTER BUNDLE - DOMINIO DELTA [ES]",
+     "price": 39.95,
+     "available": true,
+     "url": "https://unsobremas.com/products/booster-bundle-delta-reign-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/boosterbundleDELTA_12c1214f-6530-48bb-988f-2cf90f3b5451.webp?v=1794839758"
+    },
+    {
+     "store": "otakuya",
+     "id": "otakuya:16063349588345",
+     "title": "Booster Bundle Dominio Delta Español",
+     "price": 36.9,
+     "available": false,
+     "url": "https://tcg.otakuya.es/products/booster-bundle-domio-delta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0965/4019/7241/files/IMG_7373.jpg?v=1797242332"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15434031038850",
+     "title": "BOOSTER BUNDLE POKEMON DOMINIO DELTA (ESPAÑOL)",
+     "price": 39.9,
+     "available": false,
+     "url": "https://sunnystore.es/products/booster-bundle-pokemon-dominio-delta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/dominio-delta-booster-bundle-spanish-espanol.webp?v=1795178999"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:16214240821592",
+     "title": "Booster Bundle Dominio Delta - Español",
+     "price": 39.95,
+     "available": false,
+     "url": "https://cardzone.es/products/booster-bundle-dominio-delta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-bundle-dominio-delta-reign-rayquaza-espanol-cartas-pokemon-tcg-cardzone_8dd586ac-d4e2-435a-926a-ee45764db60f.png?v=1793948896"
+    },
+    {
+     "store": "mazobueno",
+     "id": "mazobueno:239",
+     "title": "Booster bundle Dominio Delta – Español",
+     "price": 40.92,
+     "available": false,
+     "url": "https://mazobueno.es/producto/booster-bundle-dominio-delta-espanol/",
+     "image": "https://mazobueno.es/wp-content/uploads/2026/11/booster-bundle-delta-reing.webp"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:11362225160529",
+     "title": "Booster Bundle Dominio Delta | POKÉMON | Español",
+     "price": 42.99,
+     "available": false,
+     "url": "https://todohits.com/products/booster-bundle-dominio-delta-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobres_Dominio_Delta_POKEMON_Espa_ol.jpg?v=1794830217"
+    }
+   ]
+  },
+  {
    "title": "Sobre Pokémon Inferno X M2 - Japonés",
    "saving": 3.9,
    "offers": [
@@ -9035,93 +9122,6 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-pack-evoluciones-en-paldea-arte-aleatorio",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/1_eb21b055-a745-48a5-bdf9-aa4f8cd5c6fa.webp?v=1760527677"
-    }
-   ]
-  },
-  {
-   "title": "Ninja Spinner Sobre [Japonés]",
-   "saving": 1.6,
-   "offers": [
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:ninja-spinner-sobre-japones",
-     "title": "Ninja Spinner Sobre [Japonés]",
-     "price": 2.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/ninja-spinner-sobre-japones/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/03/Producto_600x600px-22-9-2.webp"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10715166343505",
-     "title": "Sobre Ninja Spinner | POKÉMON | Japonés",
-     "price": 2.99,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-ninja-spinner-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Ninja_Spinner_POKEMON_Japones.webp?v=1774104227"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15300589158786",
-     "title": "BOOSTER POKEMON NINJA SPINNER M4 - SOBRE JAPONÉS",
-     "price": 3.0,
-     "available": true,
-     "url": "https://sunnystore.es/products/booster-pokemon-ninja-spinner-m4-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/nihil_booster_box_m4_pokemon_jp-Photoroom_d6324cb3-2de6-488f-94dd-d76ff0962c73.png?v=1774340745"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:11934336450824",
-     "title": "Sobre Pokémon Ninja Spinner M4 - Japonés",
-     "price": 3.5,
-     "available": true,
-     "url": "https://latiendadelascartas.com/products/sobre-pokemon-ninja-spinner-m4-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon-tcg-sobre-ninja-spinner-booster-japones.jpg?v=1776973601"
-    },
-    {
-     "store": "tigercards",
-     "id": "tigercards:8460149588153",
-     "title": "Sobre Pokémon Ninja Spinner M4 Japonés | 5 Cartas TCG Coleccionables",
-     "price": 3.99,
-     "available": true,
-     "url": "https://www.tigercards.es/products/ninja-spinner-sobre-m4",
-     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/sobre-pokemon-ninja-spinner-m4-japones-tiger-cards.png?v=1776330687"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10671786525005",
-     "title": "Ninja Spinner Booster - Japanese",
-     "price": 4.5,
-     "available": true,
-     "url": "https://templarsarena.com/products/ninja-spinne-booster-box-japanese-copy",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Pokemon-TCG_-Mega-Expansion-M4-Ninja-Spinner-Booster-Box-JPN-M4-NINJA-1.jpg?v=1779383938"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15297521975619:54308848238915",
-     "title": "Sobre Ninja Spinner m4 – Japonés",
-     "price": 3.29,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobre-ninja-spinner-m4?variant=54308848238915",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2026-02-15_234213.png?v=1787902418"
-    },
-    {
-     "store": "masquesobres",
-     "id": "masquesobres:11143360643414",
-     "title": "Sobre Ninja Spinner M4 [JP]",
-     "price": 3.4,
-     "available": false,
-     "url": "https://masquesobres.com/products/sobre-ninja-spinner-m4-jp",
-     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/43.png?v=1784905939"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10581635826007",
-     "title": "Pokémon - Ninja Spinner Booster Pack - JPN",
-     "price": 3.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pok-mon-ninja-spinner-booster-pack-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Ninja_Spinner_Booster_Pack_-_JPN_81ea7023e6e79888.webp?v=1791206777"
     }
    ]
   }
