@@ -99,7 +99,7 @@
    "lang": "en",
    "reliability": 98,
    "price_index": 1.059,
-   "matched": 317,
+   "matched": 319,
    "products": 867,
    "score": 93
   },
@@ -139,10 +139,10 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.064,
-   "matched": 33,
+   "price_index": 1.054,
+   "matched": 31,
    "products": 267,
-   "score": 90
+   "score": 91
   },
   {
    "id": "sunnystore",
@@ -241,7 +241,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 277,
+   "matched": 279,
    "products": 773,
    "score": 87
   },
@@ -260,8 +260,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.036,
-   "matched": 201,
+   "price_index": 1.037,
+   "matched": 200,
    "products": 779,
    "score": 87
   },
@@ -403,7 +403,7 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.139,
+   "price_index": 1.141,
    "matched": 284,
    "products": 1680,
    "score": 78
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.083,
-   "matched": 38,
+   "price_index": 1.082,
+   "matched": 39,
    "products": 81,
    "score": 78
   },
@@ -469,6 +469,26 @@
    "score": 78
   },
   {
+   "id": "frikidenacimiento",
+   "name": "Friki de Nacimiento",
+   "url": "https://frikidenacimiento.es",
+   "platform": "woo_rss",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 153,
+    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 88,
+   "price_index": 1.152,
+   "matched": 155,
+   "products": 230,
+   "score": 78
+  },
+  {
    "id": "pokegeek",
    "name": "Poke-Geek",
    "url": "https://www.poke-geek.fr",
@@ -487,26 +507,6 @@
    "price_index": 1.136,
    "matched": 100,
    "products": 889,
-   "score": 77
-  },
-  {
-   "id": "frikidenacimiento",
-   "name": "Friki de Nacimiento",
-   "url": "https://frikidenacimiento.es",
-   "platform": "woo_rss",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 153,
-    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 88,
-   "price_index": 1.155,
-   "matched": 156,
-   "products": 230,
    "score": 77
   },
   {
@@ -669,8 +669,8 @@
    "country": "ES",
    "city": "",
    "reliability": 61,
-   "price_index": 1.165,
-   "matched": 95,
+   "price_index": 1.168,
+   "matched": 96,
    "products": 176,
    "score": 60
   },
@@ -778,27 +778,6 @@
    "score": 57
   },
   {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.345,
-   "matched": 197,
-   "products": 1002,
-   "score": 54
-  },
-  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -815,8 +794,45 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 201,
+   "matched": 202,
    "products": 655,
+   "score": 53
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.349,
+   "matched": 198,
+   "products": 1002,
+   "score": 53
+  },
+  {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.174,
+   "matched": 13,
+   "products": 25,
    "score": 53
   },
   {
@@ -852,22 +868,6 @@
    "score": 52
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
-   "products": 25,
-   "score": 50
-  },
-  {
    "id": "madridnorte",
    "name": "Madrid Norte TCG",
    "url": "https://madridnortetcg.com",
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.211,
-   "matched": 39,
+   "price_index": 1.221,
+   "matched": 40,
    "products": 66,
-   "score": 49
+   "score": 48
   },
   {
    "id": "templarsarena",
@@ -903,8 +903,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.426,
-   "matched": 185,
+   "price_index": 1.458,
+   "matched": 187,
    "products": 426,
    "score": 46
   },
