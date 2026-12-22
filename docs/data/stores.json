@@ -83,27 +83,6 @@
    "score": 93
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.062,
-   "matched": 317,
-   "products": 867,
-   "score": 93
-  },
-  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -122,6 +101,27 @@
    "price_index": 1.077,
    "matched": 80,
    "products": 631,
+   "score": 92
+  },
+  {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.064,
+   "matched": 317,
+   "products": 867,
    "score": 92
   },
   {
@@ -199,7 +199,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.052,
+   "price_index": 1.051,
    "matched": 40,
    "products": 203,
    "score": 88
@@ -240,7 +240,7 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.082,
+   "price_index": 1.083,
    "matched": 277,
    "products": 773,
    "score": 87
@@ -261,9 +261,30 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.037,
-   "matched": 200,
+   "matched": 201,
    "products": 779,
    "score": 87
+  },
+  {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 96,
+   "price_index": 1.121,
+   "matched": 116,
+   "products": 906,
+   "score": 86
   },
   {
    "id": "pikamon",
@@ -307,27 +328,6 @@
    "score": 85
   },
   {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 96,
-   "price_index": 1.13,
-   "matched": 115,
-   "products": 906,
-   "score": 85
-  },
-  {
    "id": "unsobremas",
    "name": "UNSOBREMAS",
    "url": "https://unsobremas.com",
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.067,
+   "price_index": 1.074,
    "matched": 134,
    "products": 276,
    "score": 82
@@ -484,8 +484,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.136,
-   "matched": 100,
+   "price_index": 1.138,
+   "matched": 99,
    "products": 889,
    "score": 77
   },
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.2,
+   "price_index": 1.225,
    "matched": 123,
    "products": 277,
-   "score": 69
+   "score": 66
   },
   {
    "id": "thepokeshop",
@@ -669,8 +669,8 @@
    "country": "ES",
    "city": "",
    "reliability": 61,
-   "price_index": 1.168,
-   "matched": 96,
+   "price_index": 1.165,
+   "matched": 95,
    "products": 176,
    "score": 60
   },
@@ -716,6 +716,27 @@
    "score": 59
   },
   {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.342,
+   "matched": 28,
+   "products": 439,
+   "score": 58
+  },
+  {
    "id": "canarypop",
    "name": "Canary Pop",
    "url": "https://canarypop.com",
@@ -734,27 +755,6 @@
    "matched": 76,
    "products": 280,
    "score": 58
-  },
-  {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.352,
-   "matched": 28,
-   "products": 439,
-   "score": 57
   },
   {
    "id": "universecards",
@@ -830,8 +830,8 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.349,
-   "matched": 198,
+   "price_index": 1.353,
+   "matched": 195,
    "products": 1002,
    "score": 53
   },
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.221,
-   "matched": 40,
+   "price_index": 1.211,
+   "matched": 41,
    "products": 66,
-   "score": 48
+   "score": 49
   },
   {
    "id": "templarsarena",
