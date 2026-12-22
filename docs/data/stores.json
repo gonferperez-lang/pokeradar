@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.062,
-   "matched": 317,
+   "price_index": 1.059,
+   "matched": 319,
    "products": 867,
    "score": 93
   },
@@ -220,7 +220,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 277,
+   "matched": 279,
    "products": 774,
    "score": 87
   },
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.083,
-   "matched": 40,
+   "price_index": 1.084,
+   "matched": 39,
    "products": 81,
    "score": 78
   },
@@ -778,22 +778,6 @@
    "score": 57
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.15,
-   "matched": 67,
-   "products": 147,
-   "score": 55
-  },
-  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -831,24 +815,24 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 201,
+   "matched": 203,
    "products": 655,
    "score": 53
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
    "trustpilot": {},
    "country": "ES",
-   "city": "Murcia",
+   "city": "Mungia (Bizkaia)",
    "reliability": 50,
-   "price_index": 1.174,
-   "matched": 13,
-   "products": 25,
+   "price_index": 1.172,
+   "matched": 67,
+   "products": 147,
    "score": 53
   },
   {
@@ -868,6 +852,22 @@
    "score": 52
   },
   {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.2,
+   "matched": 11,
+   "products": 25,
+   "score": 50
+  },
+  {
    "id": "madridnorte",
    "name": "Madrid Norte TCG",
    "url": "https://madridnortetcg.com",
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.221,
-   "matched": 40,
+   "price_index": 1.211,
+   "matched": 39,
    "products": 66,
-   "score": 48
+   "score": 49
   },
   {
    "id": "templarsarena",
@@ -903,8 +903,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.426,
-   "matched": 185,
+   "price_index": 1.431,
+   "matched": 187,
    "products": 426,
    "score": 46
   },
