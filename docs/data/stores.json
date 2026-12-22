@@ -104,6 +104,26 @@
    "score": 93
   },
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.042,
+   "matched": 30,
+   "products": 267,
+   "score": 92
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -123,26 +143,6 @@
    "matched": 80,
    "products": 631,
    "score": 92
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.064,
-   "matched": 33,
-   "products": 267,
-   "score": 90
   },
   {
    "id": "sunnystore",
@@ -205,27 +205,6 @@
    "score": 88
   },
   {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.017,
-   "matched": 123,
-   "products": 442,
-   "score": 88
-  },
-  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -260,9 +239,30 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.036,
-   "matched": 201,
+   "price_index": 1.037,
+   "matched": 200,
    "products": 779,
+   "score": 87
+  },
+  {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.026,
+   "matched": 123,
+   "products": 442,
    "score": 87
   },
   {
@@ -389,26 +389,6 @@
    "score": 80
   },
   {
-   "id": "pokemillon",
-   "name": "Pokemillon",
-   "url": "https://www.pokemillon.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Algunas reseñas mencionan precios altos en preventas: compara antes de reservar.",
-   "trustpilot": {
-    "score": 4.3,
-    "reviews": 1070,
-    "url": "https://es.trustpilot.com/review/pokemillon.com"
-   },
-   "country": "ES",
-   "city": "Salou (Tarragona)",
-   "reliability": 86,
-   "price_index": 1.136,
-   "matched": 284,
-   "products": 1680,
-   "score": 78
-  },
-  {
    "id": "todohits",
    "name": "TodoHits",
    "url": "https://todohits.com",
@@ -510,6 +490,26 @@
    "score": 77
   },
   {
+   "id": "pokemillon",
+   "name": "Pokemillon",
+   "url": "https://www.pokemillon.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Algunas reseñas mencionan precios altos en preventas: compara antes de reservar.",
+   "trustpilot": {
+    "score": 4.3,
+    "reviews": 1070,
+    "url": "https://es.trustpilot.com/review/pokemillon.com"
+   },
+   "country": "ES",
+   "city": "Salou (Tarragona)",
+   "reliability": 86,
+   "price_index": 1.152,
+   "matched": 284,
+   "products": 1680,
+   "score": 76
+  },
+  {
    "id": "tigercards",
    "name": "Tiger Cards",
    "url": "https://www.tigercards.es",
@@ -603,26 +603,6 @@
    "score": 63
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.25,
-   "matched": 37,
-   "products": 71,
-   "score": 62
-  },
-  {
    "id": "noraku",
    "name": "Noraku",
    "url": "https://noraku.es",
@@ -669,8 +649,8 @@
    "country": "ES",
    "city": "",
    "reliability": 61,
-   "price_index": 1.165,
-   "matched": 95,
+   "price_index": 1.168,
+   "matched": 96,
    "products": 176,
    "score": 60
   },
@@ -714,6 +694,26 @@
    "matched": 24,
    "products": 35,
    "score": 59
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.293,
+   "matched": 36,
+   "products": 71,
+   "score": 58
   },
   {
    "id": "canarypop",
@@ -831,7 +831,7 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 200,
+   "matched": 201,
    "products": 655,
    "score": 53
   },
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.211,
-   "matched": 39,
+   "price_index": 1.221,
+   "matched": 40,
    "products": 66,
-   "score": 49
+   "score": 48
   },
   {
    "id": "templarsarena",
@@ -903,7 +903,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.431,
+   "price_index": 1.458,
    "matched": 185,
    "products": 426,
    "score": 46
