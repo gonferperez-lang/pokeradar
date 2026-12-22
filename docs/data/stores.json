@@ -98,30 +98,10 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.062,
+   "price_index": 1.059,
    "matched": 317,
    "products": 867,
    "score": 93
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.042,
-   "matched": 30,
-   "products": 267,
-   "score": 92
   },
   {
    "id": "baruzcard",
@@ -145,6 +125,26 @@
    "score": 92
   },
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.059,
+   "matched": 34,
+   "products": 267,
+   "score": 90
+  },
+  {
    "id": "sunnystore",
    "name": "SunnyStore",
    "url": "https://sunnystore.es",
@@ -159,8 +159,8 @@
    "country": "ES",
    "city": "Burgos",
    "reliability": 88,
-   "price_index": 1.041,
-   "matched": 238,
+   "price_index": 1.04,
+   "matched": 237,
    "products": 457,
    "score": 89
   },
@@ -205,6 +205,27 @@
    "score": 88
   },
   {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.017,
+   "matched": 123,
+   "products": 442,
+   "score": 88
+  },
+  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -242,27 +263,6 @@
    "price_index": 1.037,
    "matched": 200,
    "products": 779,
-   "score": 87
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.026,
-   "matched": 123,
-   "products": 442,
    "score": 87
   },
   {
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.067,
+   "price_index": 1.074,
    "matched": 134,
    "products": 276,
    "score": 82
@@ -387,6 +387,26 @@
    "matched": 1,
    "products": 38,
    "score": 80
+  },
+  {
+   "id": "pokemillon",
+   "name": "Pokemillon",
+   "url": "https://www.pokemillon.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Algunas reseñas mencionan precios altos en preventas: compara antes de reservar.",
+   "trustpilot": {
+    "score": 4.3,
+    "reviews": 1070,
+    "url": "https://es.trustpilot.com/review/pokemillon.com"
+   },
+   "country": "ES",
+   "city": "Salou (Tarragona)",
+   "reliability": 86,
+   "price_index": 1.136,
+   "matched": 284,
+   "products": 1680,
+   "score": 78
   },
   {
    "id": "todohits",
@@ -490,26 +510,6 @@
    "score": 77
   },
   {
-   "id": "pokemillon",
-   "name": "Pokemillon",
-   "url": "https://www.pokemillon.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Algunas reseñas mencionan precios altos en preventas: compara antes de reservar.",
-   "trustpilot": {
-    "score": 4.3,
-    "reviews": 1070,
-    "url": "https://es.trustpilot.com/review/pokemillon.com"
-   },
-   "country": "ES",
-   "city": "Salou (Tarragona)",
-   "reliability": 86,
-   "price_index": 1.152,
-   "matched": 284,
-   "products": 1680,
-   "score": 76
-  },
-  {
    "id": "tigercards",
    "name": "Tiger Cards",
    "url": "https://www.tigercards.es",
@@ -561,8 +561,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.2,
-   "matched": 123,
+   "price_index": 1.198,
+   "matched": 125,
    "products": 277,
    "score": 69
   },
@@ -601,6 +601,26 @@
    "matched": 8,
    "products": 32,
    "score": 63
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.25,
+   "matched": 37,
+   "products": 71,
+   "score": 62
   },
   {
    "id": "noraku",
@@ -696,26 +716,6 @@
    "score": 59
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.293,
-   "matched": 36,
-   "products": 71,
-   "score": 58
-  },
-  {
    "id": "canarypop",
    "name": "Canary Pop",
    "url": "https://canarypop.com",
@@ -730,8 +730,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.188,
-   "matched": 76,
+   "price_index": 1.19,
+   "matched": 77,
    "products": 280,
    "score": 58
   },
@@ -778,22 +778,6 @@
    "score": 57
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.15,
-   "matched": 67,
-   "products": 147,
-   "score": 55
-  },
-  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -833,6 +817,22 @@
    "price_index": 1.5,
    "matched": 201,
    "products": 655,
+   "score": 53
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.172,
+   "matched": 67,
+   "products": 147,
    "score": 53
   },
   {
@@ -903,8 +903,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.458,
-   "matched": 185,
+   "price_index": 1.429,
+   "matched": 186,
    "products": 426,
    "score": 46
   },
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.363,
-   "matched": 90,
+   "price_index": 1.358,
+   "matched": 92,
    "products": 344,
    "score": 46
   },
@@ -1522,6 +1522,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Sobre_Dominio_Delta_POK_MON_Espa_ol.jpg?v=1793883112"
     },
     {
+     "store": "sunnystore",
+     "id": "sunnystore:15434027041154",
+     "title": "CAJA POKEMON 36 SOBRES DOMINIO DELTA (ESPAÑOL)",
+     "price": 199.9,
+     "available": true,
+     "url": "https://sunnystore.es/products/caja-pokemon-dominio-delta-36-sobres-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/61FhspmdysL._AC_UF894_1000_QL80__2x_1.jpg?v=1794997828"
+    },
+    {
      "store": "noraku",
      "id": "noraku:16231655833925:59597745324357",
      "title": "Caja 36 sobres Dominio Delta (Delta Reign) – Pokémon TCG – Español",
@@ -1592,15 +1601,6 @@
      "available": false,
      "url": "https://cardzone.es/products/caja-de-36-sobres-de-dominio-delta-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/booster-box-caja-de-36-sobres-dominio-delta-reign-cartas-pokemon-tcg-cardzone.png?v=1793949274"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15434027041154",
-     "title": "CAJA POKEMON 36 SOBRES DOMINIO DELTA (ESPAÑOL)",
-     "price": 199.9,
-     "available": false,
-     "url": "https://sunnystore.es/products/caja-pokemon-dominio-delta-36-sobres-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/61FhspmdysL._AC_UF894_1000_QL80__2x_1.jpg?v=1794997828"
     },
     {
      "store": "unsobremas",
