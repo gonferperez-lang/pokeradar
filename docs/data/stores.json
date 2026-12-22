@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.062,
-   "matched": 317,
+   "price_index": 1.059,
+   "matched": 319,
    "products": 867,
    "score": 93
   },
@@ -140,8 +140,8 @@
    "city": "Valladolid",
    "reliability": 94,
    "price_index": 1.059,
-   "matched": 32,
-   "products": 257,
+   "matched": 34,
+   "products": 254,
    "score": 90
   },
   {
@@ -159,8 +159,8 @@
    "country": "ES",
    "city": "Burgos",
    "reliability": 88,
-   "price_index": 1.042,
-   "matched": 239,
+   "price_index": 1.041,
+   "matched": 238,
    "products": 458,
    "score": 89
   },
@@ -220,7 +220,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 277,
+   "matched": 279,
    "products": 774,
    "score": 87
   },
@@ -245,27 +245,6 @@
    "score": 87
   },
   {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.026,
-   "matched": 123,
-   "products": 442,
-   "score": 87
-  },
-  {
    "id": "pikamon",
    "name": "Pikamon",
    "url": "https://pikamon.eu",
@@ -284,6 +263,27 @@
    "price_index": 1.069,
    "matched": 63,
    "products": 268,
+   "score": 86
+  },
+  {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.036,
+   "matched": 123,
+   "products": 442,
    "score": 86
   },
   {
@@ -342,10 +342,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.066,
+   "price_index": 1.067,
    "matched": 135,
    "products": 277,
-   "score": 83
+   "score": 82
   },
   {
    "id": "cartadia",
@@ -403,7 +403,7 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.138,
+   "price_index": 1.134,
    "matched": 285,
    "products": 1680,
    "score": 78
@@ -449,6 +449,26 @@
    "score": 78
   },
   {
+   "id": "frikidenacimiento",
+   "name": "Friki de Nacimiento",
+   "url": "https://frikidenacimiento.es",
+   "platform": "woo_rss",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 153,
+    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 88,
+   "price_index": 1.152,
+   "matched": 155,
+   "products": 230,
+   "score": 78
+  },
+  {
    "id": "pokegeek",
    "name": "Poke-Geek",
    "url": "https://www.poke-geek.fr",
@@ -487,26 +507,6 @@
    "price_index": 1.005,
    "matched": 33,
    "products": 74,
-   "score": 77
-  },
-  {
-   "id": "frikidenacimiento",
-   "name": "Friki de Nacimiento",
-   "url": "https://frikidenacimiento.es",
-   "platform": "woo_rss",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 153,
-    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 88,
-   "price_index": 1.155,
-   "matched": 156,
-   "products": 230,
    "score": 77
   },
   {
@@ -561,8 +561,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.2,
-   "matched": 123,
+   "price_index": 1.198,
+   "matched": 125,
    "products": 277,
    "score": 69
   },
@@ -601,26 +601,6 @@
    "matched": 109,
    "products": 178,
    "score": 63
-  },
-  {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.25,
-   "matched": 37,
-   "products": 71,
-   "score": 62
   },
   {
    "id": "noraku",
@@ -716,6 +696,26 @@
    "score": 59
   },
   {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.293,
+   "matched": 36,
+   "products": 71,
+   "score": 58
+  },
+  {
    "id": "canarypop",
    "name": "Canary Pop",
    "url": "https://canarypop.com",
@@ -730,8 +730,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.188,
-   "matched": 76,
+   "price_index": 1.19,
+   "matched": 77,
    "products": 280,
    "score": 58
   },
@@ -778,22 +778,6 @@
    "score": 57
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.15,
-   "matched": 67,
-   "products": 147,
-   "score": 55
-  },
-  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -809,8 +793,8 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.345,
-   "matched": 199,
+   "price_index": 1.339,
+   "matched": 198,
    "products": 1005,
    "score": 54
   },
@@ -831,7 +815,7 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 201,
+   "matched": 202,
    "products": 655,
    "score": 53
   },
@@ -866,6 +850,22 @@
    "matched": 54,
    "products": 212,
    "score": 53
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.175,
+   "matched": 67,
+   "products": 147,
+   "score": 52
   },
   {
    "id": "madridnorte",
@@ -903,8 +903,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.431,
-   "matched": 185,
+   "price_index": 1.458,
+   "matched": 188,
    "products": 434,
    "score": 46
   },
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.363,
-   "matched": 90,
+   "price_index": 1.358,
+   "matched": 92,
    "products": 344,
    "score": 46
   },
@@ -3271,15 +3271,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/booster_box.jpg?v=1795000199"
     },
     {
-     "store": "bescards",
-     "id": "bescards:16237215973720",
-     "title": "Pokemon Delta Reign Booster Box",
-     "price": 219.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-delta-reign-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16237215973720-353a6415d12834376a467365b091d6b3d3ca63cb.webp?v=1794584614"
-    },
-    {
      "store": "elbazartcg",
      "id": "elbazartcg:15993336562012",
      "title": "Booster Box 36 Delta Reign (ENG)",
@@ -3341,6 +3332,15 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-box-delta-reign-en",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/boosterdelta.webp?v=1793891741"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:16237215973720",
+     "title": "Pokemon Delta Reign Booster Box",
+     "price": 219.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-delta-reign-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16237215973720-353a6415d12834376a467365b091d6b3d3ca63cb.webp?v=1794584614"
     }
    ]
   },
