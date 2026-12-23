@@ -98,30 +98,10 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.058,
-   "matched": 317,
+   "price_index": 1.06,
+   "matched": 318,
    "products": 867,
    "score": 93
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.042,
-   "matched": 30,
-   "products": 281,
-   "score": 92
   },
   {
    "id": "baruzcard",
@@ -143,6 +123,26 @@
    "matched": 108,
    "products": 844,
    "score": 92
+  },
+  {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.064,
+   "matched": 33,
+   "products": 281,
+   "score": 90
   },
   {
    "id": "sunnystore",
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.134,
+   "price_index": 1.127,
    "matched": 285,
    "products": 1682,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -655,6 +655,27 @@
    "score": 62
   },
   {
+   "id": "godofcards",
+   "name": "God of Cards",
+   "url": "https://godofcards.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1370,
+    "url": "https://es.trustpilot.com/review/godofcards.com"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 96,
+   "price_index": 1.374,
+   "matched": 61,
+   "products": 297,
+   "score": 60
+  },
+  {
    "id": "bimbacards",
    "name": "Bimba Cards",
    "url": "https://bimbacards.com",
@@ -673,27 +694,6 @@
    "matched": 95,
    "products": 176,
    "score": 60
-  },
-  {
-   "id": "godofcards",
-   "name": "God of Cards",
-   "url": "https://godofcards.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1370,
-    "url": "https://es.trustpilot.com/review/godofcards.com"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 96,
-   "price_index": 1.382,
-   "matched": 60,
-   "products": 297,
-   "score": 59
   },
   {
    "id": "mazobueno",
@@ -793,8 +793,8 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.339,
-   "matched": 198,
+   "price_index": 1.345,
+   "matched": 199,
    "products": 1006,
    "score": 54
   },
@@ -830,7 +830,7 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.498,
+   "price_index": 1.5,
    "matched": 201,
    "products": 636,
    "score": 53
@@ -903,7 +903,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.458,
+   "price_index": 1.431,
    "matched": 185,
    "products": 439,
    "score": 46
