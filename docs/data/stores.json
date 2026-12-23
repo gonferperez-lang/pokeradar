@@ -139,8 +139,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.059,
-   "matched": 34,
+   "price_index": 1.064,
+   "matched": 33,
    "products": 281,
    "score": 90
   },
@@ -160,7 +160,7 @@
    "city": "Burgos",
    "reliability": 88,
    "price_index": 1.053,
-   "matched": 238,
+   "matched": 239,
    "products": 458,
    "score": 88
   },
@@ -219,8 +219,8 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.082,
-   "matched": 279,
+   "price_index": 1.083,
+   "matched": 277,
    "products": 774,
    "score": 87
   },
@@ -266,6 +266,27 @@
    "score": 87
   },
   {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 96,
+   "price_index": 1.121,
+   "matched": 116,
+   "products": 906,
+   "score": 86
+  },
+  {
    "id": "amazon",
    "name": "Amazon.es",
    "url": "https://www.amazon.es",
@@ -286,27 +307,6 @@
    "score": 85
   },
   {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 96,
-   "price_index": 1.13,
-   "matched": 115,
-   "products": 906,
-   "score": 85
-  },
-  {
    "id": "unsobremas",
    "name": "UNSOBREMAS",
    "url": "https://unsobremas.com",
@@ -321,10 +321,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.067,
+   "price_index": 1.066,
    "matched": 135,
    "products": 277,
-   "score": 82
+   "score": 83
   },
   {
    "id": "pikamon",
@@ -484,8 +484,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.13,
-   "matched": 100,
+   "price_index": 1.133,
+   "matched": 99,
    "products": 889,
    "score": 77
   },
@@ -716,26 +716,6 @@
    "score": 59
   },
   {
-   "id": "canarypop",
-   "name": "Canary Pop",
-   "url": "https://canarypop.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Tenerife: los envíos a la Península pasan por aduana (DUA). Revisa impuestos y gastos de envío antes de comprar. Solo 1 reseña en Trustpilot.",
-   "trustpilot": {
-    "score": 3.7,
-    "reviews": 1,
-    "url": "https://es.trustpilot.com/review/canarypop.com"
-   },
-   "country": "ES",
-   "city": "Arona (Tenerife)",
-   "reliability": 61,
-   "price_index": 1.19,
-   "matched": 77,
-   "products": 280,
-   "score": 58
-  },
-  {
    "id": "dracaugames",
    "name": "Dracau Games",
    "url": "https://www.dracaugames.com",
@@ -751,10 +731,30 @@
    "city": "",
    "lang": "fr",
    "reliability": 87,
-   "price_index": 1.352,
+   "price_index": 1.342,
    "matched": 28,
    "products": 439,
-   "score": 57
+   "score": 58
+  },
+  {
+   "id": "canarypop",
+   "name": "Canary Pop",
+   "url": "https://canarypop.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Con sede en Tenerife: los envíos a la Península pasan por aduana (DUA). Revisa impuestos y gastos de envío antes de comprar. Solo 1 reseña en Trustpilot.",
+   "trustpilot": {
+    "score": 3.7,
+    "reviews": 1,
+    "url": "https://es.trustpilot.com/review/canarypop.com"
+   },
+   "country": "ES",
+   "city": "Arona (Tenerife)",
+   "reliability": 61,
+   "price_index": 1.188,
+   "matched": 76,
+   "products": 280,
+   "score": 58
   },
   {
    "id": "universecards",
@@ -793,9 +793,25 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.339,
-   "matched": 198,
+   "price_index": 1.345,
+   "matched": 199,
    "products": 1006,
+   "score": 54
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.158,
+   "matched": 67,
+   "products": 147,
    "score": 54
   },
   {
@@ -814,8 +830,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 201,
+   "price_index": 1.499,
+   "matched": 202,
    "products": 636,
    "score": 53
   },
@@ -850,22 +866,6 @@
    "matched": 54,
    "products": 212,
    "score": 53
-  },
-  {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.175,
-   "matched": 67,
-   "products": 147,
-   "score": 52
   },
   {
    "id": "madridnorte",
@@ -903,8 +903,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.443,
-   "matched": 186,
+   "price_index": 1.426,
+   "matched": 185,
    "products": 439,
    "score": 46
   },
