@@ -77,8 +77,8 @@
    "city": "",
    "lang": "it",
    "reliability": 89,
-   "price_index": 1.001,
-   "matched": 96,
+   "price_index": 1.0,
+   "matched": 97,
    "products": 313,
    "score": 93
   },
@@ -98,10 +98,30 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.059,
+   "price_index": 1.058,
    "matched": 317,
    "products": 867,
    "score": 93
+  },
+  {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.042,
+   "matched": 30,
+   "products": 281,
+   "score": 92
   },
   {
    "id": "baruzcard",
@@ -120,29 +140,9 @@
    "lang": "it",
    "reliability": 100,
    "price_index": 1.077,
-   "matched": 81,
-   "products": 632,
+   "matched": 108,
+   "products": 844,
    "score": 92
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.064,
-   "matched": 33,
-   "products": 281,
-   "score": 90
   },
   {
    "id": "sunnystore",
@@ -199,7 +199,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.051,
+   "price_index": 1.052,
    "matched": 40,
    "products": 203,
    "score": 88
@@ -219,8 +219,8 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.083,
-   "matched": 277,
+   "price_index": 1.082,
+   "matched": 279,
    "products": 774,
    "score": 87
   },
@@ -240,7 +240,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.037,
-   "matched": 201,
+   "matched": 202,
    "products": 779,
    "score": 87
   },
@@ -321,10 +321,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.067,
+   "price_index": 1.066,
    "matched": 135,
    "products": 277,
-   "score": 82
+   "score": 83
   },
   {
    "id": "pikamon",
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.13,
+   "price_index": 1.134,
    "matched": 285,
    "products": 1682,
-   "score": 79
+   "score": 78
   },
   {
    "id": "todohits",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.083,
-   "matched": 40,
+   "price_index": 1.084,
+   "matched": 39,
    "products": 81,
    "score": 78
   },
@@ -484,8 +484,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.13,
-   "matched": 100,
+   "price_index": 1.138,
+   "matched": 101,
    "products": 889,
    "score": 77
   },
@@ -690,8 +690,8 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.389,
-   "matched": 61,
+   "price_index": 1.382,
+   "matched": 60,
    "products": 297,
    "score": 59
   },
@@ -730,7 +730,7 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.188,
+   "price_index": 1.181,
    "matched": 76,
    "products": 280,
    "score": 58
@@ -794,7 +794,7 @@
    "lang": "en",
    "reliability": 80,
    "price_index": 1.345,
-   "matched": 199,
+   "matched": 197,
    "products": 1006,
    "score": 54
   },
@@ -830,25 +830,9 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 200,
+   "price_index": 1.498,
+   "matched": 201,
    "products": 636,
-   "score": 53
-  },
-  {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.174,
-   "matched": 13,
-   "products": 25,
    "score": 53
   },
   {
@@ -868,6 +852,22 @@
    "score": 53
   },
   {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.2,
+   "matched": 11,
+   "products": 25,
+   "score": 50
+  },
+  {
    "id": "madridnorte",
    "name": "Madrid Norte TCG",
    "url": "https://madridnortetcg.com",
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.226,
-   "matched": 40,
+   "price_index": 1.222,
+   "matched": 39,
    "products": 66,
-   "score": 47
+   "score": 48
   },
   {
    "id": "templarsarena",
@@ -903,7 +903,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.431,
+   "price_index": 1.458,
    "matched": 185,
    "products": 439,
    "score": 46
@@ -6447,6 +6447,93 @@
    ]
   },
   {
+   "title": "Celebration 30th Premium Set Umbreon & Espeon",
+   "saving": 142.0,
+   "offers": [
+    {
+     "store": "ryucards",
+     "id": "ryucards:11192491639123",
+     "title": "Celebration 30th Premium Set Umbreon & Espeon",
+     "price": 107.9,
+     "available": true,
+     "url": "https://ryucardstcg.com/products/celebration-30th-premium-set-umbreon-espeon",
+     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS-2026-12-03T111716.921.png?v=1796293108"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:11186822512983",
+     "title": "Pokémon - 30th Celebration Premium Deck Set Espeon & Umbreon - JPN",
+     "price": 139.9,
+     "available": true,
+     "url": "https://cardcosmos.de/products/pokemon-30th-celebration-premium-deck-set-espeon-umbreon-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_30th_Celebration_Premium_Deck_Set_Espeon_Umbreon_-_JPN_426d24c1e3fe376d.webp?v=1795023740"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:16016479682904",
+     "title": "Pokemon 30th Anniversary Celebration Premium Deck Set Espeon & Umbreon (Japanese)",
+     "price": 149.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-30th-anniversary-celebration-premium-deck-set-espeon-umbreon-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16016479682904-85acce4e31ede6e140cd1df6ac367f6fa51ef81d.webp?v=1789716782"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15400664826242",
+     "title": "PREMIUM DECK SET ESPEON & UMBREON 30TH CELEBRATION (JAPONÉS)",
+     "price": 159.9,
+     "available": true,
+     "url": "https://sunnystore.es/products/premium-deck-set-espeon-umbreon-30th-celebration-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/71RQY_K9JzL._AC_SL1500.jpg?v=1789717078"
+    },
+    {
+     "store": "masquesobres",
+     "id": "masquesobres:11229817635158",
+     "title": "Pokémon Card Game MEGA 30th Celebration Premium Deck Set Espeon & Umbreon [JP]",
+     "price": 159.9,
+     "available": true,
+     "url": "https://masquesobres.com/products/pokemon-card-game-mega-30th-celebration-premium-deck-set-espeon-umbreon-jp",
+     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/premium-deck-set-espeon-umbreon-30th-japones.png?v=1788688280"
+    },
+    {
+     "store": "todosaintseiya",
+     "id": "todosaintseiya:421325",
+     "title": "PREMIUM DECK SET ESPEON & UMBREON 30TH CELEBRATION (JAPONÉS)",
+     "price": 170.0,
+     "available": true,
+     "url": "https://www.todosaintseiya.com/productos/421325-premium-deck-set-espeon-umbreon-30th-celebration-japones.html",
+     "image": "https://www.todosaintseiya.com/629984-square_large_default/premium-deck-set-espeon-umbreon-30th-celebration-japones.jpg"
+    },
+    {
+     "store": "cardverse",
+     "id": "cardverse:10870090203478",
+     "title": "Pokémon - 30th Celebration Premium Set Espeon & Umbreon (JP)",
+     "price": 249.9,
+     "available": true,
+     "url": "https://cardverse.it/products/pokemon-30th-celebration-premium-set-espeon-umbreon-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/PKM-CLB-JP-00002.png?v=1781745117"
+    },
+    {
+     "store": "baruzcard",
+     "id": "baruzcard:11115348853003",
+     "title": "Pokémon 30th CELEBRATION Premium Deck Set Espeon & Umbreon JAP",
+     "price": 114.9,
+     "available": false,
+     "url": "https://baruzcard.it/products/pokemon-30th-celebration-premium-deck-set-espeon-umbreon-jap",
+     "image": "https://cdn.shopify.com/s/files/1/0701/5360/1291/files/mondojap-c4-0_800x800_b19bab0e-b2c9-4d43-a349-c6e90a719090.webp?v=1798035206"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:30th-celebration-premium-set-umbreon-y-espeon-japones",
+     "title": "30th Celebration Premium Set Umbreon y Espeon [Japonés]",
+     "price": 119.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/30th-celebration-premium-set-umbreon-y-espeon-japones/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/10/Producto_600x600px-22-5.webp"
+    }
+   ]
+  },
+  {
    "title": "Display Pokémon Raging Surf SV3a – Japonais",
    "saving": 74.96,
    "offers": [
@@ -9053,93 +9140,6 @@
      "available": false,
      "url": "https://www.bescards.com/products/pokemon-scarlet-ex-booster-pack-jp",
      "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831794811224-43562fa9ec64debcd132a211924be74d186ad882.jpg?v=1782437051"
-    }
-   ]
-  },
-  {
-   "title": "Pokemon TCG: Wild Force Booster - Japanese",
-   "saving": 2.0,
-   "offers": [
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10681519178061",
-     "title": "Pokemon TCG: Wild Force Booster - Japanese",
-     "price": 3.9,
-     "available": true,
-     "url": "https://templarsarena.com/products/pokemon-tcg-wild-force-booster-japanese-copy",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Pokemon-Scarlet-Violet-Wild_Force-Booster-Pack-Japanese.avif?v=1780065639"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10758675792209",
-     "title": "Sobre Wild Force | POKÉMON | Japonés",
-     "price": 3.99,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-wild-force-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Wild_Force_POKeMON_Japones.png?v=1776414803"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:9048255168835",
-     "title": "Pokémon Wild Force Booster Pack",
-     "price": 2.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-wild-force-sv5k-booster-pack",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-wild-force-booster-pack-2843743.webp?v=1755460740"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15277503578435:54244597498179",
-     "title": "Sobre Wild Force sv5K – Japonés",
-     "price": 3.47,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobre-wild-force-sv5k?variant=54244597498179",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Wild_Force_Sobre_Pokemillon.png?v=1772529912"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:9464854380841",
-     "title": "BOOSTER POKEMON SV5K WILD FORCE - SOBRE JAPONÉS",
-     "price": 4.0,
-     "available": false,
-     "url": "https://sunnystore.es/products/booster-pokemon-sv5k-wild-force-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/WILDFORCESOBRE-1-Photoroom.jpg?v=1725005940"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:9915929133399",
-     "title": "Pokémon - Wild Force (SV5K) Booster Pack - JPN",
-     "price": 4.59,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-wild-force-sv5k-booster-pack-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Wild_Force_SV5K_Booster_Pack_-_JPN_ead8809548df9404.webp?v=1791208156"
-    },
-    {
-     "store": "pokegeek",
-     "id": "pokegeek:14782215192908",
-     "title": "Booster Pokémon SV5K Wild Force – Japonais",
-     "price": 4.9,
-     "available": false,
-     "url": "https://www.poke-geek.fr/products/booster-pokemon-wild-force-sv5k",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-sv5k-wild-force-japonais-118.webp?v=1778717593"
-    },
-    {
-     "store": "hikaru",
-     "id": "hikaru:9976663212365",
-     "title": "Booster Wild Force - SV5K - Japonais",
-     "price": 4.9,
-     "available": false,
-     "url": "https://hikarudistribution.com/products/booster-wild-force-sv5k-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-sv5K.png?v=1740413066"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831807000920",
-     "title": "Pokemon Wild Force Booster Pack [JP]",
-     "price": 4.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-wild-force-booster-pack-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831807000920-6ac34b00d6cf818906192d10fe345e1ad4042a6d.jpg?v=1782437599"
     }
    ]
   }
