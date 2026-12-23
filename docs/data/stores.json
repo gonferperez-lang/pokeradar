@@ -83,24 +83,25 @@
    "score": 93
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
    "trustpilot": {
     "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
    },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.042,
-   "matched": 30,
-   "products": 281,
-   "score": 92
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.06,
+   "matched": 318,
+   "products": 867,
+   "score": 93
   },
   {
    "id": "baruzcard",
@@ -124,25 +125,24 @@
    "score": 92
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "note": "",
    "trustpilot": {
     "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
    },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
    "price_index": 1.064,
-   "matched": 318,
-   "products": 867,
-   "score": 92
+   "matched": 33,
+   "products": 281,
+   "score": 90
   },
   {
    "id": "sunnystore",
@@ -199,7 +199,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.051,
+   "price_index": 1.052,
    "matched": 40,
    "products": 203,
    "score": 88
@@ -240,7 +240,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.037,
-   "matched": 201,
+   "matched": 200,
    "products": 779,
    "score": 87
   },
@@ -342,10 +342,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.067,
+   "price_index": 1.066,
    "matched": 135,
    "products": 277,
-   "score": 82
+   "score": 83
   },
   {
    "id": "cartadia",
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.134,
+   "price_index": 1.127,
    "matched": 285,
-   "products": 1681,
-   "score": 78
+   "products": 1682,
+   "score": 79
   },
   {
    "id": "todohits",
@@ -617,7 +617,7 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.243,
+   "price_index": 1.249,
    "matched": 38,
    "products": 72,
    "score": 62
@@ -670,7 +670,7 @@
    "city": "",
    "reliability": 61,
    "price_index": 1.164,
-   "matched": 95,
+   "matched": 96,
    "products": 176,
    "score": 60
   },
@@ -778,27 +778,6 @@
    "score": 57
   },
   {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.339,
-   "matched": 198,
-   "products": 1005,
-   "score": 54
-  },
-  {
    "id": "ryucards",
    "name": "RyuCards",
    "url": "https://ryucardstcg.com",
@@ -833,6 +812,27 @@
    "price_index": 1.5,
    "matched": 200,
    "products": 636,
+   "score": 53
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.349,
+   "matched": 196,
+   "products": 1005,
    "score": 53
   },
   {
@@ -903,7 +903,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.458,
+   "price_index": 1.426,
    "matched": 185,
    "products": 439,
    "score": 46
@@ -1486,6 +1486,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-dominio-delta-booster-box-espanol.png?v=1796644023"
     },
     {
+     "store": "sunnystore",
+     "id": "sunnystore:15434027041154",
+     "title": "CAJA POKEMON 36 SOBRES DOMINIO DELTA (ESPAÑOL)",
+     "price": 189.9,
+     "available": true,
+     "url": "https://sunnystore.es/products/caja-pokemon-dominio-delta-36-sobres-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/61FhspmdysL._AC_UF894_1000_QL80__2x_1.jpg?v=1794997828"
+    },
+    {
      "store": "frikidenacimiento",
      "id": "frikidenacimiento:pokemon-delta-reign-booster-box-36-sobres-espanol",
      "title": "Dominio Delta Booster Box [Español]",
@@ -1529,15 +1538,6 @@
      "available": true,
      "url": "https://todohits.com/products/booster-box-dominio-delta-pokemon-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Sobre_Dominio_Delta_POK_MON_Espa_ol.jpg?v=1793883112"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15434027041154",
-     "title": "CAJA POKEMON 36 SOBRES DOMINIO DELTA (ESPAÑOL)",
-     "price": 199.9,
-     "available": true,
-     "url": "https://sunnystore.es/products/caja-pokemon-dominio-delta-36-sobres-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/61FhspmdysL._AC_UF894_1000_QL80__2x_1.jpg?v=1794997828"
     },
     {
      "store": "noraku",
@@ -3577,15 +3577,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS-2026-11-26T163059.036.png?v=1795707220"
     },
     {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:aura-seeker-booster-box-japones-2",
-     "title": "Aura Seeker Booster Box [Japonés]",
-     "price": 59.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/aura-seeker-booster-box-japones-2/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-22-9.webp"
-    },
-    {
      "store": "bimbacards",
      "id": "bimbacards:63526",
      "title": "Aura Seeker Booster Box Japonés",
@@ -3620,6 +3611,15 @@
      "available": false,
      "url": "https://pikamon.eu/products/pokemon-tcg-aura-seeker-booster-box-japanese?variant=56413244391753",
      "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/Aura-Seeker-Booster-Box.webp?v=1797611481"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:aura-seeker-booster-box-japones-2",
+     "title": "Aura Seeker Booster Box [Japonés]",
+     "price": 59.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/aura-seeker-booster-box-japones-2/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-22-9.webp"
     },
     {
      "store": "pokemillon",
@@ -5016,18 +5016,9 @@
    ]
   },
   {
-   "title": "30th Celebration Booster Box [Japonés]",
+   "title": "30th CELEBRATION Japanese Booster Box",
    "saving": 135.05,
    "offers": [
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:30th-celebration-booster-box-japones",
-     "title": "30th Celebration Booster Box [Japonés]",
-     "price": 154.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/30th-celebration-booster-box-japones/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/09/Producto_600x600px-4-42.webp"
-    },
     {
      "store": "pokezilla",
      "id": "pokezilla:8128169148506",
@@ -5063,6 +5054,15 @@
      "available": false,
      "url": "https://pikamon.eu/products/pokemon-tcg-30th-celebration-booster-box-japanese?variant=56041367830857",
      "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/0001-6227875081239757182.png?v=1795116821"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:30th-celebration-booster-box-japones",
+     "title": "30th Celebration Booster Box [Japonés]",
+     "price": 154.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/30th-celebration-booster-box-japones/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/09/Producto_600x600px-4-42.webp"
     },
     {
      "store": "jjcollection",
@@ -6634,15 +6634,6 @@
      "image": "https://bimbacards.com/wp-content/uploads/2026/03/heroes-ascendentes-etb.webp"
     },
     {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:ascended-heroes-etb-espanol",
-     "title": "Heroes Ascendentes ETB [Español]",
-     "price": 129.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/ascended-heroes-etb-espanol/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2025/11/PK-2601-ASC-ETB-ES.webp"
-    },
-    {
      "store": "latiendadelascartas",
      "id": "latiendadelascartas:10754871656712",
      "title": "ETB Pokémon Caja De Entrenador Elite Heroes Ascendentes - Español",
@@ -6704,6 +6695,15 @@
      "available": false,
      "url": "https://kadoplay.com/products/pokemon-tcg-caja-de-entrenador-elite-etb-heroes-ascendentes-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-caja-de-entrenador-elite-etb-heroes-ascendentes-espanol.png?v=1773082175"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:ascended-heroes-etb-espanol",
+     "title": "Heroes Ascendentes ETB [Español]",
+     "price": 129.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/ascended-heroes-etb-espanol/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2025/11/PK-2601-ASC-ETB-ES.webp"
     }
    ]
   },
