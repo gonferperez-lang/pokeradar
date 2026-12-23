@@ -99,7 +99,7 @@
    "lang": "en",
    "reliability": 98,
    "price_index": 1.058,
-   "matched": 318,
+   "matched": 317,
    "products": 867,
    "score": 93
   },
@@ -240,7 +240,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.037,
-   "matched": 201,
+   "matched": 202,
    "products": 779,
    "score": 87
   },
@@ -260,10 +260,10 @@
    "city": "",
    "lang": "it",
    "reliability": 82,
-   "price_index": 1.026,
+   "price_index": 1.036,
    "matched": 123,
    "products": 438,
-   "score": 87
+   "score": 86
   },
   {
    "id": "amazon",
@@ -403,7 +403,7 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.13,
+   "price_index": 1.127,
    "matched": 285,
    "products": 1682,
    "score": 79
@@ -617,8 +617,8 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.243,
-   "matched": 38,
+   "price_index": 1.25,
+   "matched": 37,
    "products": 72,
    "score": 62
   },
@@ -830,25 +830,9 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.498,
-   "matched": 201,
+   "price_index": 1.5,
+   "matched": 200,
    "products": 636,
-   "score": 53
-  },
-  {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.174,
-   "matched": 13,
-   "products": 25,
    "score": 53
   },
   {
@@ -866,6 +850,22 @@
    "matched": 54,
    "products": 212,
    "score": 53
+  },
+  {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.178,
+   "matched": 12,
+   "products": 25,
+   "score": 52
   },
   {
    "id": "madridnorte",
@@ -903,7 +903,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.431,
+   "price_index": 1.455,
    "matched": 185,
    "products": 438,
    "score": 46
@@ -3577,6 +3577,15 @@
      "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-22-9.webp"
     },
     {
+     "store": "pokemillon",
+     "id": "pokemillon:15464528642371:54968349393219",
+     "title": "Caja 30 Sobres Aura Seeker m7 – Japonés",
+     "price": 64.91,
+     "available": true,
+     "url": "https://www.pokemillon.com/products/caja-30-sobres-aura-seeker-m7?variant=54968349393219",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20261027_113045_X.jpg?v=1793233162"
+    },
+    {
      "store": "bimbacards",
      "id": "bimbacards:63526",
      "title": "Aura Seeker Booster Box Japonés",
@@ -3629,15 +3638,6 @@
      "available": false,
      "url": "https://pokeca.nl/products/pokemon-aura-seeker-booster-box",
      "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/1000032300.jpg?v=1794077503"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15464528642371:54968349393219",
-     "title": "Caja 30 Sobres Aura Seeker m7 – Japonés",
-     "price": 64.91,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-30-sobres-aura-seeker-m7?variant=54968349393219",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20261027_113045_X.jpg?v=1793233162"
     },
     {
      "store": "elduelista",
