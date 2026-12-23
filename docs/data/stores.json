@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.056,
-   "matched": 320,
+   "price_index": 1.055,
+   "matched": 317,
    "products": 867,
    "score": 93
   },
@@ -139,8 +139,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.059,
-   "matched": 34,
+   "price_index": 1.064,
+   "matched": 33,
    "products": 281,
    "score": 90
   },
@@ -160,7 +160,7 @@
    "city": "Burgos",
    "reliability": 88,
    "price_index": 1.053,
-   "matched": 238,
+   "matched": 239,
    "products": 458,
    "score": 88
   },
@@ -220,7 +220,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 279,
+   "matched": 277,
    "products": 774,
    "score": 87
   },
@@ -264,27 +264,6 @@
    "matched": 123,
    "products": 438,
    "score": 87
-  },
-  {
-   "id": "pikamon",
-   "name": "Pikamon",
-   "url": "https://pikamon.eu",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 330,
-    "url": "https://es.trustpilot.com/review/pikamon.eu"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 89,
-   "price_index": 1.069,
-   "matched": 63,
-   "products": 268,
-   "score": 86
   },
   {
    "id": "amazon",
@@ -342,9 +321,30 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.067,
+   "price_index": 1.066,
    "matched": 135,
    "products": 277,
+   "score": 83
+  },
+  {
+   "id": "pikamon",
+   "name": "Pikamon",
+   "url": "https://pikamon.eu",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 330,
+    "url": "https://es.trustpilot.com/review/pikamon.eu"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 89,
+   "price_index": 1.111,
+   "matched": 63,
+   "products": 268,
    "score": 82
   },
   {
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
    "score": 78
   },
@@ -561,8 +561,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.217,
-   "matched": 123,
+   "price_index": 1.22,
+   "matched": 124,
    "products": 277,
    "score": 67
   },
@@ -670,7 +670,7 @@
    "city": "",
    "reliability": 61,
    "price_index": 1.164,
-   "matched": 95,
+   "matched": 96,
    "products": 176,
    "score": 60
   },
@@ -730,8 +730,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.19,
-   "matched": 77,
+   "price_index": 1.188,
+   "matched": 76,
    "products": 280,
    "score": 58
   },
@@ -778,27 +778,6 @@
    "score": 57
   },
   {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.339,
-   "matched": 198,
-   "products": 1006,
-   "score": 54
-  },
-  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -814,9 +793,46 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
+   "price_index": 1.498,
    "matched": 201,
    "products": 636,
+   "score": 53
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.349,
+   "matched": 198,
+   "products": 1006,
+   "score": 53
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.167,
+   "matched": 67,
+   "products": 147,
    "score": 53
   },
   {
@@ -836,22 +852,6 @@
    "score": 53
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.175,
-   "matched": 67,
-   "products": 147,
-   "score": 52
-  },
-  {
    "id": "laescotilla",
    "name": "La Escotilla",
    "url": "https://laescotillajuegos.com",
@@ -862,10 +862,10 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
+   "price_index": 1.178,
+   "matched": 12,
    "products": 25,
-   "score": 50
+   "score": 52
   },
   {
    "id": "madridnorte",
@@ -903,8 +903,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.458,
-   "matched": 188,
+   "price_index": 1.426,
+   "matched": 185,
    "products": 439,
    "score": 46
   },
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.365,
-   "matched": 90,
+   "price_index": 1.364,
+   "matched": 91,
    "products": 344,
    "score": 46
   },
@@ -1473,9 +1473,18 @@
    ]
   },
   {
-   "title": "Pokémon TCG Dominio Delta Booster Box - Español",
-   "saving": 36.1,
+   "title": "Caja Dominio Delta en español | 36 sobres Pokémon",
+   "saving": 36.11,
    "offers": [
+    {
+     "store": "reinodecartas",
+     "id": "reinodecartas:5361",
+     "title": "Caja Dominio Delta en español | 36 sobres Pokémon",
+     "price": 179.89,
+     "available": true,
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/caja-dominio-delta-en-espanol-36-sobres-pokemon/",
+     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/dominio-delta-caja-36-sobres-es.jpg"
+    },
     {
      "store": "kadoplay",
      "id": "kadoplay:12540104245512",
@@ -1484,15 +1493,6 @@
      "available": true,
      "url": "https://kadoplay.com/products/pokemon-tcg-dominio-delta-booster-box-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-dominio-delta-booster-box-espanol.png?v=1796644023"
-    },
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:5361",
-     "title": "Caja Dominio Delta en español | 36 sobres Pokémon",
-     "price": 189.89,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/caja-dominio-delta-en-espanol-36-sobres-pokemon/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/dominio-delta-caja-36-sobres-es.jpg"
     },
     {
      "store": "sunnystore",
@@ -3577,6 +3577,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS-2026-11-26T163059.036.png?v=1795707220"
     },
     {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:aura-seeker-booster-box-japones-2",
+     "title": "Aura Seeker Booster Box [Japonés]",
+     "price": 59.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/aura-seeker-booster-box-japones-2/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-22-9.webp"
+    },
+    {
      "store": "bimbacards",
      "id": "bimbacards:63526",
      "title": "Aura Seeker Booster Box Japonés",
@@ -3611,15 +3620,6 @@
      "available": false,
      "url": "https://pikamon.eu/products/pokemon-tcg-aura-seeker-booster-box-japanese?variant=56413244391753",
      "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/Aura-Seeker-Booster-Box.webp?v=1797611481"
-    },
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:aura-seeker-booster-box-japones-2",
-     "title": "Aura Seeker Booster Box [Japonés]",
-     "price": 59.9,
-     "available": false,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/aura-seeker-booster-box-japones-2/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-22-9.webp"
     },
     {
      "store": "pokemillon",
