@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.056,
-   "matched": 318,
+   "price_index": 1.055,
+   "matched": 317,
    "products": 867,
    "score": 93
   },
@@ -240,7 +240,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.037,
-   "matched": 201,
+   "matched": 202,
    "products": 779,
    "score": 87
   },
@@ -266,6 +266,27 @@
    "score": 87
   },
   {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 96,
+   "price_index": 1.121,
+   "matched": 116,
+   "products": 906,
+   "score": 86
+  },
+  {
    "id": "amazon",
    "name": "Amazon.es",
    "url": "https://www.amazon.es",
@@ -283,27 +304,6 @@
    "price_index": null,
    "matched": 0,
    "products": 0,
-   "score": 85
-  },
-  {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 96,
-   "price_index": 1.13,
-   "matched": 115,
-   "products": 906,
    "score": 85
   },
   {
@@ -469,27 +469,6 @@
    "score": 78
   },
   {
-   "id": "pokegeek",
-   "name": "Poke-Geek",
-   "url": "https://www.poke-geek.fr",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 184,
-    "url": "https://es.trustpilot.com/review/poke-geek.fr"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 84,
-   "price_index": 1.138,
-   "matched": 101,
-   "products": 889,
-   "score": 77
-  },
-  {
    "id": "darizard9",
    "name": "Darizard9",
    "url": "https://darizard9.com",
@@ -530,6 +509,27 @@
    "score": 76
   },
   {
+   "id": "pokegeek",
+   "name": "Poke-Geek",
+   "url": "https://www.poke-geek.fr",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 184,
+    "url": "https://es.trustpilot.com/review/poke-geek.fr"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 84,
+   "price_index": 1.139,
+   "matched": 100,
+   "products": 889,
+   "score": 76
+  },
+  {
    "id": "beastland",
    "name": "Beastland",
    "url": "https://beastland.eu",
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.2,
+   "price_index": 1.223,
    "matched": 125,
    "products": 277,
-   "score": 69
+   "score": 66
   },
   {
    "id": "gamebros",
@@ -670,7 +670,7 @@
    "city": "",
    "reliability": 61,
    "price_index": 1.164,
-   "matched": 96,
+   "matched": 95,
    "products": 176,
    "score": 60
   },
@@ -716,6 +716,27 @@
    "score": 59
   },
   {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.342,
+   "matched": 28,
+   "products": 439,
+   "score": 58
+  },
+  {
    "id": "canarypop",
    "name": "Canary Pop",
    "url": "https://canarypop.com",
@@ -734,27 +755,6 @@
    "matched": 76,
    "products": 280,
    "score": 58
-  },
-  {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.352,
-   "matched": 28,
-   "products": 439,
-   "score": 57
   },
   {
    "id": "universecards",
@@ -778,27 +778,6 @@
    "score": 57
   },
   {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.339,
-   "matched": 198,
-   "products": 1006,
-   "score": 54
-  },
-  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -814,9 +793,46 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 200,
+   "price_index": 1.498,
+   "matched": 201,
    "products": 636,
+   "score": 53
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.349,
+   "matched": 196,
+   "products": 1006,
+   "score": 53
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.172,
+   "matched": 67,
+   "products": 147,
    "score": 53
   },
   {
@@ -852,22 +868,6 @@
    "score": 53
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.175,
-   "matched": 67,
-   "products": 147,
-   "score": 52
-  },
-  {
    "id": "madridnorte",
    "name": "Madrid Norte TCG",
    "url": "https://madridnortetcg.com",
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.226,
-   "matched": 40,
+   "price_index": 1.222,
+   "matched": 41,
    "products": 66,
-   "score": 47
+   "score": 48
   },
   {
    "id": "templarsarena",
@@ -903,7 +903,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.455,
+   "price_index": 1.431,
    "matched": 185,
    "products": 436,
    "score": 46
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.363,
-   "matched": 92,
+   "price_index": 1.365,
+   "matched": 90,
    "products": 344,
    "score": 46
   },
@@ -1513,15 +1513,6 @@
      "image": "https://frikidenacimiento.es/wp-content/uploads/2026/04/Producto_600x600px-4-55.webp"
     },
     {
-     "store": "unsobremas",
-     "id": "unsobremas:16685289144669",
-     "title": "BOOSTER BOX - DOMINIO DELTA [ES]",
-     "price": 189.95,
-     "available": true,
-     "url": "https://unsobremas.com/products/booster-box-dominio-delta-es",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/boosterdelta.webp?v=1793891741"
-    },
-    {
      "store": "jjcollection",
      "id": "jjcollection:10525319233865",
      "title": "Pokémon TCG - Dominio Delta - Booster Box (Español)",
@@ -1592,6 +1583,15 @@
      "available": true,
      "url": "https://laescotillajuegos.com/products/pokemon-tcg-dominio-delta-caja-de-sobres-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0354/4688/2440/files/pokemon-tcg-delta-reign-booster-box-esp.png?v=1793896001"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16685289144669",
+     "title": "BOOSTER BOX - DOMINIO DELTA [ES]",
+     "price": 189.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-box-dominio-delta-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/boosterdelta.webp?v=1793891741"
     },
     {
      "store": "canarypop",
@@ -6072,18 +6072,9 @@
    ]
   },
   {
-   "title": "BOOSTER POKEMON ABYSS EYE M5 - SOBRE JAPONÉS",
+   "title": "Abyss Eye Sobre [Japonés]",
    "saving": 2.2,
    "offers": [
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15346804425090",
-     "title": "BOOSTER POKEMON ABYSS EYE M5 - SOBRE JAPONÉS",
-     "price": 2.8,
-     "available": true,
-     "url": "https://sunnystore.es/products/booster-pokemon-abyss-eye-m5-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/transparent-Photoroom_-_2026-05-15T130312.424_3489fae6-088b-4f18-ae26-4b94b05ce054.png?v=1780644973"
-    },
     {
      "store": "frikidenacimiento",
      "id": "frikidenacimiento:abyss-eye-sobre-japones",
@@ -6146,6 +6137,15 @@
      "available": true,
      "url": "https://tcg.otakuya.es/products/sobre-pokemon-abyss-eye-japones",
      "image": "https://cdn.shopify.com/s/files/1/0965/4019/7241/files/Sobre-Pokemon-Abyss-Eye-Japones-otakuya-tcg.webp?v=1779435681"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15346804425090",
+     "title": "BOOSTER POKEMON ABYSS EYE M5 - SOBRE JAPONÉS",
+     "price": 2.8,
+     "available": false,
+     "url": "https://sunnystore.es/products/booster-pokemon-abyss-eye-m5-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/transparent-Photoroom_-_2026-05-15T130312.424_3489fae6-088b-4f18-ae26-4b94b05ce054.png?v=1780644973"
     },
     {
      "store": "hikaru",
