@@ -98,10 +98,30 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.062,
+   "price_index": 1.059,
    "matched": 317,
    "products": 867,
    "score": 93
+  },
+  {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.042,
+   "matched": 30,
+   "products": 281,
+   "score": 92
   },
   {
    "id": "baruzcard",
@@ -125,26 +145,6 @@
    "score": 92
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.054,
-   "matched": 31,
-   "products": 281,
-   "score": 91
-  },
-  {
    "id": "sunnystore",
    "name": "SunnyStore",
    "url": "https://sunnystore.es",
@@ -159,7 +159,7 @@
    "country": "ES",
    "city": "Burgos",
    "reliability": 88,
-   "price_index": 1.051,
+   "price_index": 1.053,
    "matched": 239,
    "products": 458,
    "score": 88
@@ -240,7 +240,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.037,
-   "matched": 201,
+   "matched": 200,
    "products": 779,
    "score": 87
   },
@@ -809,8 +809,8 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.345,
-   "matched": 197,
+   "price_index": 1.339,
+   "matched": 198,
    "products": 1005,
    "score": 54
   },
@@ -862,10 +862,10 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
+   "price_index": 1.187,
+   "matched": 12,
    "products": 25,
-   "score": 50
+   "score": 51
   },
   {
    "id": "madridnorte",
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.211,
-   "matched": 39,
+   "price_index": 1.221,
+   "matched": 40,
    "products": 66,
-   "score": 49
+   "score": 48
   },
   {
    "id": "templarsarena",
@@ -903,7 +903,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.455,
+   "price_index": 1.458,
    "matched": 185,
    "products": 439,
    "score": 46
@@ -8983,6 +8983,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/POKEMON_SOBRE_VIOLET_EX.jpg?v=1770836578"
     },
     {
+     "store": "sunnystore",
+     "id": "sunnystore:9464934498601",
+     "title": "BOOSTER POKEMON SV1V SCARLET VIOLET EX - SOBRE JAPONÉS",
+     "price": 3.5,
+     "available": true,
+     "url": "https://sunnystore.es/products/booster-pokemon-sv1v-scarlet-violet-ex-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/s-l1200-1.jpg?v=1725019916"
+    },
+    {
      "store": "todohits",
      "id": "todohits:10758843236689",
      "title": "Sobre Violet EX | POKÉMON | Japonés",
@@ -9017,15 +9026,6 @@
      "available": false,
      "url": "https://pokeca.nl/products/pokemon-sv1s-scarlet-ex-booster-pack",
      "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/products/pokemon-scarlet-ex-booster-pack-7740412.webp?v=1755460896"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:9464934498601",
-     "title": "BOOSTER POKEMON SV1V SCARLET VIOLET EX - SOBRE JAPONÉS",
-     "price": 3.0,
-     "available": false,
-     "url": "https://sunnystore.es/products/booster-pokemon-sv1v-scarlet-violet-ex-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/s-l1200-1.jpg?v=1725019916"
     },
     {
      "store": "pokemillon",
