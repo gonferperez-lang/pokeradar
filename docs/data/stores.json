@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.06,
-   "matched": 318,
+   "price_index": 1.058,
+   "matched": 317,
    "products": 867,
    "score": 93
   },
@@ -266,6 +266,27 @@
    "score": 87
   },
   {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 96,
+   "price_index": 1.121,
+   "matched": 116,
+   "products": 906,
+   "score": 86
+  },
+  {
    "id": "pikamon",
    "name": "Pikamon",
    "url": "https://pikamon.eu",
@@ -304,27 +325,6 @@
    "price_index": null,
    "matched": 0,
    "products": 0,
-   "score": 85
-  },
-  {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 96,
-   "price_index": 1.13,
-   "matched": 115,
-   "products": 906,
    "score": 85
   },
   {
@@ -403,7 +403,7 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.127,
+   "price_index": 1.13,
    "matched": 285,
    "products": 1682,
    "score": 79
@@ -484,8 +484,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.13,
-   "matched": 100,
+   "price_index": 1.133,
+   "matched": 99,
    "products": 889,
    "score": 77
   },
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.223,
+   "price_index": 1.217,
    "matched": 123,
    "products": 277,
-   "score": 66
+   "score": 67
   },
   {
    "id": "gamebros",
@@ -617,7 +617,7 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.249,
+   "price_index": 1.243,
    "matched": 38,
    "products": 72,
    "score": 62
@@ -716,6 +716,27 @@
    "score": 59
   },
   {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.342,
+   "matched": 28,
+   "products": 439,
+   "score": 58
+  },
+  {
    "id": "canarypop",
    "name": "Canary Pop",
    "url": "https://canarypop.com",
@@ -734,27 +755,6 @@
    "matched": 76,
    "products": 280,
    "score": 58
-  },
-  {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.352,
-   "matched": 28,
-   "products": 439,
-   "score": 57
   },
   {
    "id": "universecards",
@@ -776,6 +776,27 @@
    "matched": 15,
    "products": 66,
    "score": 57
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.345,
+   "matched": 199,
+   "products": 1005,
+   "score": 54
   },
   {
    "id": "ryucards",
@@ -809,30 +830,9 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 200,
+   "price_index": 1.498,
+   "matched": 201,
    "products": 636,
-   "score": 53
-  },
-  {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.349,
-   "matched": 196,
-   "products": 1005,
    "score": 53
   },
   {
@@ -1354,6 +1354,15 @@
      "image": "https://frikidenacimiento.es/wp-content/uploads/2025/07/Producto_600x600px-4-46.webp"
     },
     {
+     "store": "bescards",
+     "id": "bescards:15831820861784",
+     "title": "Pokemon Mega Symphonia (M1S) Booster box [JP]",
+     "price": 79.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-japanese-mega-symphonia-m1s-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831820861784-f34b298efa3afb9fd42fc28a1a8321ea821636b9.jpg?v=1782438193"
+    },
+    {
      "store": "templarsarena",
      "id": "templarsarena:10213277532493",
      "title": "Mega Evolution - Mega Symphonia Booster Box (Japanese)",
@@ -1379,15 +1388,6 @@
      "available": true,
      "url": "https://cardverse.it/products/pokemon-mega-symphonia-booster-box-jp",
      "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/MegaSymphonyaFullBox.png?v=1750807135"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831820861784",
-     "title": "Pokemon Mega Symphonia (M1S) Booster box [JP]",
-     "price": 99.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-japanese-mega-symphonia-m1s-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831820861784-f34b298efa3afb9fd42fc28a1a8321ea821636b9.jpg?v=1782438193"
     },
     {
      "store": "reinodecartas",
@@ -1486,6 +1486,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-dominio-delta-booster-box-espanol.png?v=1796644023"
     },
     {
+     "store": "reinodecartas",
+     "id": "reinodecartas:5361",
+     "title": "Caja Dominio Delta en español | 36 sobres Pokémon",
+     "price": 189.89,
+     "available": true,
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/caja-dominio-delta-en-espanol-36-sobres-pokemon/",
+     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/dominio-delta-caja-36-sobres-es.jpg"
+    },
+    {
      "store": "sunnystore",
      "id": "sunnystore:15434027041154",
      "title": "CAJA POKEMON 36 SOBRES DOMINIO DELTA (ESPAÑOL)",
@@ -1556,15 +1565,6 @@
      "available": true,
      "url": "https://bimbacards.com/pokemon/dominio-delta-booster-box-booster-pack/",
      "image": "https://bimbacards.com/wp-content/uploads/2026/10/delta-reign-booster-scaled.webp"
-    },
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:5361",
-     "title": "Caja Dominio Delta en español | 36 sobres Pokémon",
-     "price": 199.99,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/caja-dominio-delta-en-espanol-36-sobres-pokemon/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/dominio-delta-caja-36-sobres-es.jpg"
     },
     {
      "store": "pokemillon",
