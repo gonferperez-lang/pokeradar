@@ -42,26 +42,6 @@
    "score": 94
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.03,
-   "matched": 33,
-   "products": 281,
-   "score": 93
-  },
-  {
    "id": "pokewoke",
    "name": "Pokewoke",
    "url": "https://pokewoke.store",
@@ -118,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.059,
-   "matched": 317,
+   "price_index": 1.056,
+   "matched": 320,
    "products": 867,
    "score": 93
   },
@@ -145,6 +125,26 @@
    "score": 92
   },
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.059,
+   "matched": 34,
+   "products": 281,
+   "score": 90
+  },
+  {
    "id": "sunnystore",
    "name": "SunnyStore",
    "url": "https://sunnystore.es",
@@ -160,7 +160,7 @@
    "city": "Burgos",
    "reliability": 88,
    "price_index": 1.053,
-   "matched": 239,
+   "matched": 238,
    "products": 458,
    "score": 88
   },
@@ -199,7 +199,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.051,
+   "price_index": 1.052,
    "matched": 40,
    "products": 203,
    "score": 88
@@ -219,8 +219,8 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.083,
-   "matched": 277,
+   "price_index": 1.082,
+   "matched": 279,
    "products": 774,
    "score": 87
   },
@@ -245,6 +245,27 @@
    "score": 87
   },
   {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.026,
+   "matched": 123,
+   "products": 438,
+   "score": 87
+  },
+  {
    "id": "pikamon",
    "name": "Pikamon",
    "url": "https://pikamon.eu",
@@ -263,27 +284,6 @@
    "price_index": 1.069,
    "matched": 63,
    "products": 268,
-   "score": 86
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.036,
-   "matched": 123,
-   "products": 438,
    "score": 86
   },
   {
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.134,
+   "price_index": 1.127,
    "matched": 285,
    "products": 1682,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.083,
-   "matched": 40,
+   "price_index": 1.084,
+   "matched": 39,
    "products": 81,
    "score": 78
   },
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.2,
+   "price_index": 1.217,
    "matched": 123,
    "products": 277,
-   "score": 69
+   "score": 67
   },
   {
    "id": "gamebros",
@@ -617,8 +617,8 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.25,
-   "matched": 37,
+   "price_index": 1.243,
+   "matched": 38,
    "products": 72,
    "score": 62
   },
@@ -730,8 +730,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.188,
-   "matched": 76,
+   "price_index": 1.19,
+   "matched": 77,
    "products": 280,
    "score": 58
   },
@@ -793,25 +793,9 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.345,
-   "matched": 199,
+   "price_index": 1.339,
+   "matched": 198,
    "products": 1006,
-   "score": 54
-  },
-  {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.158,
-   "matched": 67,
-   "products": 147,
    "score": 54
   },
   {
@@ -836,22 +820,6 @@
    "score": 53
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.174,
-   "matched": 13,
-   "products": 25,
-   "score": 53
-  },
-  {
    "id": "otakuya",
    "name": "Otakuya",
    "url": "https://tcg.otakuya.es",
@@ -868,6 +836,38 @@
    "score": 53
   },
   {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.175,
+   "matched": 67,
+   "products": 147,
+   "score": 52
+  },
+  {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.2,
+   "matched": 11,
+   "products": 25,
+   "score": 50
+  },
+  {
    "id": "madridnorte",
    "name": "Madrid Norte TCG",
    "url": "https://madridnortetcg.com",
@@ -882,8 +882,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.221,
-   "matched": 40,
+   "price_index": 1.222,
+   "matched": 39,
    "products": 66,
    "score": 48
   },
@@ -903,8 +903,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.455,
-   "matched": 185,
+   "price_index": 1.458,
+   "matched": 188,
    "products": 439,
    "score": 46
   },
@@ -3241,7 +3241,7 @@
   },
   {
    "title": "Delta Reign Booster Box Inglés",
-   "saving": 95.04,
+   "saving": 94.94,
    "offers": [
     {
      "store": "otakuya",
@@ -3292,7 +3292,7 @@
      "store": "reinodecartas",
      "id": "reinodecartas:5611",
      "title": "Caja Delta Reign en inglés | 36 sobres Pokémon TCG",
-     "price": 294.99,
+     "price": 294.89,
      "available": true,
      "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/caja-delta-reign-en-ingles-36-sobres-pokemon-tcg/",
      "image": "https://reinodecartas.com/wp-content/uploads/2026/12/f78bb6ee3522cb73.png"
@@ -4815,9 +4815,18 @@
    ]
   },
   {
-   "title": "Sobre Dominio Delta | POKÉMON | Español",
-   "saving": 1.06,
+   "title": "Sobre Dominio Delta en español | Pokémon Sleeved",
+   "saving": 1.17,
    "offers": [
+    {
+     "store": "reinodecartas",
+     "id": "reinodecartas:5377",
+     "title": "Sobre Dominio Delta en español | Pokémon Sleeved",
+     "price": 5.28,
+     "available": true,
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/sobre-dominio-delta-en-espanol-pokemon-sleeved/",
+     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/195849_A.JPG.jpg"
+    },
     {
      "store": "todohits",
      "id": "todohits:11248464298321",
@@ -4835,15 +4844,6 @@
      "available": true,
      "url": "https://elbazartcg.com/products/sobre-dominio-delta-esp",
      "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/delta_sobre.png?v=1797618168"
-    },
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:5377",
-     "title": "Sobre Dominio Delta en español | Pokémon Sleeved",
-     "price": 5.49,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/dominio-delta/sobre-dominio-delta-en-espanol-pokemon-sleeved/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/195849_A.JPG.jpg"
     },
     {
      "store": "bimbacards",
