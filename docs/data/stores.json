@@ -42,6 +42,26 @@
    "score": 95
   },
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.03,
+   "matched": 31,
+   "products": 291,
+   "score": 93
+  },
+  {
    "id": "pokewoke",
    "name": "Pokewoke",
    "url": "https://pokewoke.store",
@@ -83,27 +103,6 @@
    "score": 93
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.055,
-   "matched": 319,
-   "products": 867,
-   "score": 93
-  },
-  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -125,24 +124,25 @@
    "score": 92
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
    "trustpilot": {
     "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
    },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.054,
-   "matched": 35,
-   "products": 291,
-   "score": 91
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.064,
+   "matched": 318,
+   "products": 867,
+   "score": 92
   },
   {
    "id": "sunnystore",
@@ -160,7 +160,7 @@
    "city": "Burgos",
    "reliability": 88,
    "price_index": 1.053,
-   "matched": 237,
+   "matched": 238,
    "products": 458,
    "score": 88
   },
@@ -199,7 +199,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.052,
+   "price_index": 1.051,
    "matched": 40,
    "products": 203,
    "score": 88
@@ -219,8 +219,8 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.082,
-   "matched": 281,
+   "price_index": 1.083,
+   "matched": 279,
    "products": 775,
    "score": 87
   },
@@ -239,7 +239,7 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.037,
+   "price_index": 1.038,
    "matched": 201,
    "products": 779,
    "score": 87
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.127,
+   "price_index": 1.132,
    "matched": 285,
    "products": 1680,
-   "score": 79
+   "score": 78
   },
   {
    "id": "todohits",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
    "score": 78
   },
@@ -463,8 +463,8 @@
    "country": "ES",
    "city": "",
    "reliability": 88,
-   "price_index": 1.152,
-   "matched": 155,
+   "price_index": 1.153,
+   "matched": 156,
    "products": 230,
    "score": 78
   },
@@ -547,26 +547,6 @@
    "score": 70
   },
   {
-   "id": "kadoplay",
-   "name": "Kadoplay",
-   "url": "https://kadoplay.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 70,
-    "url": "https://es.trustpilot.com/review/kadoplay.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 81,
-   "price_index": 1.209,
-   "matched": 126,
-   "products": 277,
-   "score": 68
-  },
-  {
    "id": "gamebros",
    "name": "Game Bros Collection",
    "url": "https://www.gamebroscollection.com",
@@ -581,6 +561,26 @@
    "matched": 9,
    "products": 36,
    "score": 67
+  },
+  {
+   "id": "kadoplay",
+   "name": "Kadoplay",
+   "url": "https://kadoplay.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 70,
+    "url": "https://es.trustpilot.com/review/kadoplay.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 81,
+   "price_index": 1.223,
+   "matched": 124,
+   "products": 277,
+   "score": 66
   },
   {
    "id": "thepokeshop",
@@ -670,7 +670,7 @@
    "city": "",
    "reliability": 61,
    "price_index": 1.164,
-   "matched": 95,
+   "matched": 96,
    "products": 176,
    "score": 60
   },
@@ -730,8 +730,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.187,
-   "matched": 77,
+   "price_index": 1.181,
+   "matched": 76,
    "products": 280,
    "score": 58
   },
@@ -778,6 +778,22 @@
    "score": 57
   },
   {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.154,
+   "matched": 68,
+   "products": 148,
+   "score": 55
+  },
+  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -793,10 +809,10 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.333,
-   "matched": 199,
+   "price_index": 1.339,
+   "matched": 200,
    "products": 983,
-   "score": 55
+   "score": 54
   },
   {
    "id": "bescards",
@@ -814,25 +830,25 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.496,
-   "matched": 204,
+   "price_index": 1.5,
+   "matched": 200,
    "products": 636,
    "score": 53
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
    "trustpilot": {},
    "country": "ES",
-   "city": "Mungia (Bizkaia)",
+   "city": "Murcia",
    "reliability": 50,
    "price_index": 1.174,
-   "matched": 68,
-   "products": 148,
+   "matched": 13,
+   "products": 25,
    "score": 53
   },
   {
@@ -852,22 +868,6 @@
    "score": 52
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
-   "products": 25,
-   "score": 50
-  },
-  {
    "id": "madridnorte",
    "name": "Madrid Norte TCG",
    "url": "https://madridnortetcg.com",
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.222,
-   "matched": 39,
+   "price_index": 1.226,
+   "matched": 40,
    "products": 66,
-   "score": 48
+   "score": 47
   },
   {
    "id": "templarsarena",
@@ -904,7 +904,7 @@
    "lang": "en",
    "reliability": 76,
    "price_index": 1.458,
-   "matched": 188,
+   "matched": 185,
    "products": 436,
    "score": 46
   },
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.363,
-   "matched": 92,
+   "price_index": 1.365,
+   "matched": 90,
    "products": 344,
    "score": 46
   },
