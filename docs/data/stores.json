@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.217,
-   "matched": 123,
+   "price_index": 1.223,
+   "matched": 125,
    "products": 277,
-   "score": 67
+   "score": 66
   },
   {
    "id": "gamebros",
@@ -655,26 +655,6 @@
    "score": 62
   },
   {
-   "id": "bimbacards",
-   "name": "Bimba Cards",
-   "url": "https://bimbacards.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "Pocas reseñas en Trustpilot (4), alguna por producto roto y reembolso solo parcial.",
-   "trustpilot": {
-    "score": 3.3,
-    "reviews": 4,
-    "url": "https://es.trustpilot.com/review/bimbacards.com"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 61,
-   "price_index": 1.164,
-   "matched": 96,
-   "products": 176,
-   "score": 60
-  },
-  {
    "id": "godofcards",
    "name": "God of Cards",
    "url": "https://godofcards.com",
@@ -690,10 +670,30 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.382,
-   "matched": 60,
+   "price_index": 1.374,
+   "matched": 61,
    "products": 297,
-   "score": 59
+   "score": 60
+  },
+  {
+   "id": "bimbacards",
+   "name": "Bimba Cards",
+   "url": "https://bimbacards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "Pocas reseñas en Trustpilot (4), alguna por producto roto y reembolso solo parcial.",
+   "trustpilot": {
+    "score": 3.3,
+    "reviews": 4,
+    "url": "https://es.trustpilot.com/review/bimbacards.com"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 61,
+   "price_index": 1.164,
+   "matched": 95,
+   "products": 176,
+   "score": 60
   },
   {
    "id": "mazobueno",
@@ -778,43 +778,6 @@
    "score": 57
   },
   {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.339,
-   "matched": 198,
-   "products": 1006,
-   "score": 54
-  },
-  {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.158,
-   "matched": 67,
-   "products": 147,
-   "score": 54
-  },
-  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -830,25 +793,46 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.498,
-   "matched": 201,
+   "price_index": 1.499,
+   "matched": 202,
    "products": 636,
    "score": 53
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.353,
+   "matched": 197,
+   "products": 1006,
+   "score": 53
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
    "trustpilot": {},
    "country": "ES",
-   "city": "Murcia",
+   "city": "Mungia (Bizkaia)",
    "reliability": 50,
-   "price_index": 1.174,
-   "matched": 13,
-   "products": 25,
+   "price_index": 1.172,
+   "matched": 67,
+   "products": 147,
    "score": 53
   },
   {
@@ -868,6 +852,22 @@
    "score": 53
   },
   {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.178,
+   "matched": 12,
+   "products": 25,
+   "score": 52
+  },
+  {
    "id": "madridnorte",
    "name": "Madrid Norte TCG",
    "url": "https://madridnortetcg.com",
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.226,
+   "price_index": 1.216,
    "matched": 40,
    "products": 66,
-   "score": 47
+   "score": 48
   },
   {
    "id": "templarsarena",
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.365,
-   "matched": 90,
+   "price_index": 1.363,
+   "matched": 92,
    "products": 344,
    "score": 46
   },
