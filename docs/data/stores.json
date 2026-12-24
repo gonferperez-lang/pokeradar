@@ -99,7 +99,7 @@
    "lang": "en",
    "reliability": 98,
    "price_index": 1.058,
-   "matched": 320,
+   "matched": 317,
    "products": 867,
    "score": 93
   },
@@ -220,7 +220,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 281,
+   "matched": 279,
    "products": 774,
    "score": 87
   },
@@ -240,7 +240,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.037,
-   "matched": 202,
+   "matched": 201,
    "products": 779,
    "score": 87
   },
@@ -403,7 +403,7 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.13,
+   "price_index": 1.127,
    "matched": 285,
    "products": 1680,
    "score": 79
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.2,
-   "matched": 125,
+   "price_index": 1.217,
+   "matched": 123,
    "products": 277,
-   "score": 69
+   "score": 67
   },
   {
    "id": "gamebros",
@@ -670,7 +670,7 @@
    "city": "",
    "reliability": 61,
    "price_index": 1.164,
-   "matched": 95,
+   "matched": 96,
    "products": 176,
    "score": 60
   },
@@ -793,9 +793,25 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.345,
-   "matched": 199,
+   "price_index": 1.339,
+   "matched": 198,
    "products": 1006,
+   "score": 54
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.158,
+   "matched": 67,
+   "products": 147,
    "score": 54
   },
   {
@@ -814,7 +830,7 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
+   "price_index": 1.498,
    "matched": 201,
    "products": 636,
    "score": 53
@@ -852,22 +868,6 @@
    "score": 53
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.175,
-   "matched": 67,
-   "products": 147,
-   "score": 52
-  },
-  {
    "id": "madridnorte",
    "name": "Madrid Norte TCG",
    "url": "https://madridnortetcg.com",
@@ -903,8 +903,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.461,
-   "matched": 187,
+   "price_index": 1.431,
+   "matched": 185,
    "products": 436,
    "score": 46
   },
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.363,
-   "matched": 92,
+   "price_index": 1.365,
+   "matched": 90,
    "products": 344,
    "score": 46
   },
