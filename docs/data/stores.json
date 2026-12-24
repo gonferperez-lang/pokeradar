@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.058,
-   "matched": 317,
+   "price_index": 1.055,
+   "matched": 319,
    "products": 867,
    "score": 93
   },
@@ -139,10 +139,10 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.059,
-   "matched": 34,
+   "price_index": 1.054,
+   "matched": 35,
    "products": 289,
-   "score": 90
+   "score": 91
   },
   {
    "id": "sunnystore",
@@ -160,7 +160,7 @@
    "city": "Burgos",
    "reliability": 88,
    "price_index": 1.053,
-   "matched": 238,
+   "matched": 237,
    "products": 458,
    "score": 88
   },
@@ -220,7 +220,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 279,
+   "matched": 281,
    "products": 774,
    "score": 87
   },
@@ -240,7 +240,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.037,
-   "matched": 202,
+   "matched": 201,
    "products": 779,
    "score": 87
   },
@@ -260,10 +260,10 @@
    "city": "",
    "lang": "it",
    "reliability": 82,
-   "price_index": 1.036,
+   "price_index": 1.026,
    "matched": 123,
    "products": 438,
-   "score": 86
+   "score": 87
   },
   {
    "id": "amazon",
@@ -321,10 +321,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.066,
+   "price_index": 1.067,
    "matched": 135,
    "products": 277,
-   "score": 83
+   "score": 82
   },
   {
    "id": "pikamon",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.083,
-   "matched": 40,
+   "price_index": 1.084,
+   "matched": 39,
    "products": 81,
    "score": 78
   },
@@ -463,8 +463,8 @@
    "country": "ES",
    "city": "",
    "reliability": 88,
-   "price_index": 1.153,
-   "matched": 156,
+   "price_index": 1.152,
+   "matched": 155,
    "products": 230,
    "score": 78
   },
@@ -547,22 +547,6 @@
    "score": 70
   },
   {
-   "id": "gamebros",
-   "name": "Game Bros Collection",
-   "url": "https://www.gamebroscollection.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 50,
-   "price_index": 1.029,
-   "matched": 9,
-   "products": 34,
-   "score": 67
-  },
-  {
    "id": "kadoplay",
    "name": "Kadoplay",
    "url": "https://kadoplay.com",
@@ -577,10 +561,26 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.224,
-   "matched": 124,
+   "price_index": 1.209,
+   "matched": 126,
    "products": 277,
-   "score": 66
+   "score": 68
+  },
+  {
+   "id": "gamebros",
+   "name": "Game Bros Collection",
+   "url": "https://www.gamebroscollection.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 50,
+   "price_index": 1.029,
+   "matched": 9,
+   "products": 34,
+   "score": 67
   },
   {
    "id": "thepokeshop",
@@ -601,6 +601,26 @@
    "matched": 109,
    "products": 178,
    "score": 63
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.25,
+   "matched": 37,
+   "products": 71,
+   "score": 62
   },
   {
    "id": "noraku",
@@ -696,26 +716,6 @@
    "score": 59
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.293,
-   "matched": 36,
-   "products": 71,
-   "score": 58
-  },
-  {
    "id": "canarypop",
    "name": "Canary Pop",
    "url": "https://canarypop.com",
@@ -730,8 +730,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.181,
-   "matched": 76,
+   "price_index": 1.187,
+   "matched": 77,
    "products": 280,
    "score": 58
   },
@@ -793,26 +793,10 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.345,
-   "matched": 197,
+   "price_index": 1.333,
+   "matched": 199,
    "products": 983,
-   "score": 54
-  },
-  {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.158,
-   "matched": 67,
-   "products": 147,
-   "score": 54
+   "score": 55
   },
   {
    "id": "bescards",
@@ -831,24 +815,24 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.496,
-   "matched": 202,
+   "matched": 204,
    "products": 636,
    "score": 53
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
    "trustpilot": {},
    "country": "ES",
-   "city": "Murcia",
+   "city": "Mungia (Bizkaia)",
    "reliability": 50,
    "price_index": 1.174,
-   "matched": 13,
-   "products": 25,
+   "matched": 68,
+   "products": 148,
    "score": 53
   },
   {
@@ -868,6 +852,22 @@
    "score": 52
   },
   {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.2,
+   "matched": 11,
+   "products": 25,
+   "score": 50
+  },
+  {
    "id": "madridnorte",
    "name": "Madrid Norte TCG",
    "url": "https://madridnortetcg.com",
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.226,
-   "matched": 40,
+   "price_index": 1.222,
+   "matched": 39,
    "products": 66,
-   "score": 47
+   "score": 48
   },
   {
    "id": "templarsarena",
@@ -903,8 +903,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.431,
-   "matched": 185,
+   "price_index": 1.458,
+   "matched": 188,
    "products": 436,
    "score": 46
   },
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.365,
-   "matched": 90,
+   "price_index": 1.363,
+   "matched": 92,
    "products": 344,
    "score": 46
   },
@@ -1173,6 +1173,165 @@
    ]
   },
   {
+   "title": "Pokémon - Mega Symphonia 30er Display - JPN",
+   "saving": 65.09,
+   "offers": [
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10200859017559",
+     "title": "Pokémon - Mega Symphonia 30er Display - JPN",
+     "price": 54.9,
+     "available": true,
+     "url": "https://cardcosmos.de/products/pokemon-mega-symphonia-30er-display-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Mega_Symphonia_30er_Display_-_JPN_c9fc05134bafe5f1.webp?v=1791207722"
+    },
+    {
+     "store": "ryucards",
+     "id": "ryucards:10304267845971",
+     "title": "Mega Symphonia Booster Box Japonés",
+     "price": 59.9,
+     "available": true,
+     "url": "https://ryucardstcg.com/products/mega-symphonia-booster-box-jap",
+     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/Mega_Symphonia_Booster_Box_Japon_s.png?v=1765726493"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:15024197763395",
+     "title": "Pokémon Mega Symphonia Booster Box",
+     "price": 64.99,
+     "available": true,
+     "url": "https://pokeca.nl/products/pokemon-mega-symphonia-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-mega-symphonia-booster-box-2055659.webp?v=1755459619"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:pokemon-caja-mega-symphonia-japon",
+     "title": "Mega Symphonia Booster Box [Japonés]",
+     "price": 69.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/ofertas-navidad-tcg/pokemon-caja-mega-symphonia-japon/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2025/07/Producto_600x600px-4-46.webp"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831820861784",
+     "title": "Pokemon Mega Symphonia (M1S) Booster box [JP]",
+     "price": 79.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-japanese-mega-symphonia-m1s-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831820861784-f34b298efa3afb9fd42fc28a1a8321ea821636b9.jpg?v=1782438193"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10213277532493",
+     "title": "Mega Evolution - Mega Symphonia Booster Box (Japanese)",
+     "price": 89.9,
+     "available": true,
+     "url": "https://templarsarena.com/products/mega-evolutions-mega-symphonia-booster-box-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/mega-symphonia-booster-box-jp-4637628.webp?v=1754930201"
+    },
+    {
+     "store": "pokezilla",
+     "id": "pokezilla:7532835438682",
+     "title": "Mega Evolutions - Mega Symphonia Japanese Booster Box",
+     "price": 94.95,
+     "available": true,
+     "url": "https://pokezilla.com/products/mega-evolutions-mega-symphonia-japanese-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/imgi_52_Capturadepantalla2025-06-27212005.png?v=1754253659"
+    },
+    {
+     "store": "cardverse",
+     "id": "cardverse:9675584504150",
+     "title": "Pokémon - Mega Symphonia Booster Box (JP)",
+     "price": 99.9,
+     "available": true,
+     "url": "https://cardverse.it/products/pokemon-mega-symphonia-booster-box-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/MegaSymphonyaFullBox.png?v=1750807135"
+    },
+    {
+     "store": "reinodecartas",
+     "id": "reinodecartas:3644",
+     "title": "Pokémon Mega Symphonia | Caja de Sobres (Japonés)",
+     "price": 110.99,
+     "available": true,
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/mega-symphonia-caja-pokemon-tcg-japones/",
+     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/1b338d08f7ec9ed74f481cd6feea0a55e4d4ad2d400d20835622621cb2300cfa.jpg"
+    },
+    {
+     "store": "otakuya",
+     "id": "otakuya:15316087898489",
+     "title": "Caja 30 Sobres Mega Symphonia Pokemon",
+     "price": 119.99,
+     "available": true,
+     "url": "https://tcg.otakuya.es/products/caja-30-sobres-mega-symphonia",
+     "image": "https://cdn.shopify.com/s/files/1/0965/4019/7241/files/Caja-30-Sobres-Mega-Symphonia-Pokemon-67132710617465.webp?v=1771960126"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15026529468739:53378475327811",
+     "title": "Caja 30 Sobres Mega Symphonia m1S – Japonés",
+     "price": 67.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/caja-mega-symphonia?variant=53378475327811",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_30_Sobres_Mega_Symphonia_Sin_Fondo_Pokemillon.png?v=1764623815"
+    },
+    {
+     "store": "universecards",
+     "id": "universecards:10302650122570",
+     "title": "Display Pokémon Japonais – Mega Symphonia",
+     "price": 69.9,
+     "available": false,
+     "url": "https://universecards00.com/products/mega-symphonia-30-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_10.png?v=1764550439"
+    },
+    {
+     "store": "jjcollection",
+     "id": "jjcollection:9948467102025",
+     "title": "Pokémon TCG - Booster Box Mega Symphonia (Japonés)",
+     "price": 69.99,
+     "available": false,
+     "url": "https://www.jjcollection.es/products/pokemon-tcg-booster-box-mega-symphonia-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/megasynphoniabbjp-Photoroom.png?v=1764456886"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:15581346136413",
+     "title": "BOOSTER BOX - MEGA SYMPHONIA [JP]",
+     "price": 75.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-box-mega-symphonia",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/5_663892d2-8cec-4b6d-85bd-e54e12e2b48e.webp?v=1756678095"
+    },
+    {
+     "store": "masquesobres",
+     "id": "masquesobres:11143359988054",
+     "title": "Booster Box Mega Symphonia M1S [JP]",
+     "price": 82.9,
+     "available": false,
+     "url": "https://masquesobres.com/products/booster-box-mega-symphonia-m1s-jp",
+     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/30.png?v=1784909634"
+    },
+    {
+     "store": "tigercards",
+     "id": "tigercards:8458648322233",
+     "title": "Booster Box Mega Symphonia M1S Japonés | Caja sellada 30 sobres Pokémon TCG",
+     "price": 87.95,
+     "available": false,
+     "url": "https://www.tigercards.es/products/mega-symphonia-m1s-booster-box-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/booster-box-mega-symphonia-m1s-japones.png?v=1775891830"
+    },
+    {
+     "store": "canarypop",
+     "id": "canarypop:10057435414875",
+     "title": "Booster Box - Mega Symphonia M1S Pokemon JAPONÉS 🇯🇵",
+     "price": 94.95,
+     "available": false,
+     "url": "https://canarypop.com/products/booster-box-mega-symphonia-ms1-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/Mega-Symphonia.webp?v=1755596083"
+    }
+   ]
+  },
+  {
    "title": "Pokémon - Mega Brave 30er Display - JPN",
    "saving": 75.1,
    "offers": [
@@ -1319,156 +1478,6 @@
      "available": false,
      "url": "https://www.bescards.com/products/pokemon-japanese-mega-brave-m1l-booster-box",
      "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831779770712-346e4000518ba9bb1581e1023ead4ab3f234968f.jpg?v=1782436278"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon - Mega Symphonia 30er Display - JPN",
-   "saving": 65.09,
-   "offers": [
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10200859017559",
-     "title": "Pokémon - Mega Symphonia 30er Display - JPN",
-     "price": 54.9,
-     "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-mega-symphonia-30er-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Mega_Symphonia_30er_Display_-_JPN_c9fc05134bafe5f1.webp?v=1791207722"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15024197763395",
-     "title": "Pokémon Mega Symphonia Booster Box",
-     "price": 64.99,
-     "available": true,
-     "url": "https://pokeca.nl/products/pokemon-mega-symphonia-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-mega-symphonia-booster-box-2055659.webp?v=1755459619"
-    },
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:pokemon-caja-mega-symphonia-japon",
-     "title": "Mega Symphonia Booster Box [Japonés]",
-     "price": 69.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/ofertas-navidad-tcg/pokemon-caja-mega-symphonia-japon/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2025/07/Producto_600x600px-4-46.webp"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831820861784",
-     "title": "Pokemon Mega Symphonia (M1S) Booster box [JP]",
-     "price": 79.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-japanese-mega-symphonia-m1s-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831820861784-f34b298efa3afb9fd42fc28a1a8321ea821636b9.jpg?v=1782438193"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10213277532493",
-     "title": "Mega Evolution - Mega Symphonia Booster Box (Japanese)",
-     "price": 89.9,
-     "available": true,
-     "url": "https://templarsarena.com/products/mega-evolutions-mega-symphonia-booster-box-japanese",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/mega-symphonia-booster-box-jp-4637628.webp?v=1754930201"
-    },
-    {
-     "store": "pokezilla",
-     "id": "pokezilla:7532835438682",
-     "title": "Mega Evolutions - Mega Symphonia Japanese Booster Box",
-     "price": 94.95,
-     "available": true,
-     "url": "https://pokezilla.com/products/mega-evolutions-mega-symphonia-japanese-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/imgi_52_Capturadepantalla2025-06-27212005.png?v=1754253659"
-    },
-    {
-     "store": "cardverse",
-     "id": "cardverse:9675584504150",
-     "title": "Pokémon - Mega Symphonia Booster Box (JP)",
-     "price": 99.9,
-     "available": true,
-     "url": "https://cardverse.it/products/pokemon-mega-symphonia-booster-box-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/MegaSymphonyaFullBox.png?v=1750807135"
-    },
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:3644",
-     "title": "Pokémon Mega Symphonia | Caja de Sobres (Japonés)",
-     "price": 110.99,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/mega-symphonia-caja-pokemon-tcg-japones/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/1b338d08f7ec9ed74f481cd6feea0a55e4d4ad2d400d20835622621cb2300cfa.jpg"
-    },
-    {
-     "store": "otakuya",
-     "id": "otakuya:15316087898489",
-     "title": "Caja 30 Sobres Mega Symphonia Pokemon",
-     "price": 119.99,
-     "available": true,
-     "url": "https://tcg.otakuya.es/products/caja-30-sobres-mega-symphonia",
-     "image": "https://cdn.shopify.com/s/files/1/0965/4019/7241/files/Caja-30-Sobres-Mega-Symphonia-Pokemon-67132710617465.webp?v=1771960126"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15026529468739:53378475327811",
-     "title": "Caja 30 Sobres Mega Symphonia m1S – Japonés",
-     "price": 67.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-mega-symphonia?variant=53378475327811",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_30_Sobres_Mega_Symphonia_Sin_Fondo_Pokemillon.png?v=1764623815"
-    },
-    {
-     "store": "universecards",
-     "id": "universecards:10302650122570",
-     "title": "Display Pokémon Japonais – Mega Symphonia",
-     "price": 69.9,
-     "available": false,
-     "url": "https://universecards00.com/products/mega-symphonia-30-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_10.png?v=1764550439"
-    },
-    {
-     "store": "jjcollection",
-     "id": "jjcollection:9948467102025",
-     "title": "Pokémon TCG - Booster Box Mega Symphonia (Japonés)",
-     "price": 69.99,
-     "available": false,
-     "url": "https://www.jjcollection.es/products/pokemon-tcg-booster-box-mega-symphonia-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/megasynphoniabbjp-Photoroom.png?v=1764456886"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15581346136413",
-     "title": "BOOSTER BOX - MEGA SYMPHONIA [JP]",
-     "price": 75.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-box-mega-symphonia",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/5_663892d2-8cec-4b6d-85bd-e54e12e2b48e.webp?v=1756678095"
-    },
-    {
-     "store": "masquesobres",
-     "id": "masquesobres:11143359988054",
-     "title": "Booster Box Mega Symphonia M1S [JP]",
-     "price": 82.9,
-     "available": false,
-     "url": "https://masquesobres.com/products/booster-box-mega-symphonia-m1s-jp",
-     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/30.png?v=1784909634"
-    },
-    {
-     "store": "tigercards",
-     "id": "tigercards:8458648322233",
-     "title": "Booster Box Mega Symphonia M1S Japonés | Caja sellada 30 sobres Pokémon TCG",
-     "price": 87.95,
-     "available": false,
-     "url": "https://www.tigercards.es/products/mega-symphonia-m1s-booster-box-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/booster-box-mega-symphonia-m1s-japones.png?v=1775891830"
-    },
-    {
-     "store": "canarypop",
-     "id": "canarypop:10057435414875",
-     "title": "Booster Box - Mega Symphonia M1S Pokemon JAPONÉS 🇯🇵",
-     "price": 94.95,
-     "available": false,
-     "url": "https://canarypop.com/products/booster-box-mega-symphonia-ms1-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/Mega-Symphonia.webp?v=1755596083"
     }
    ]
   },
