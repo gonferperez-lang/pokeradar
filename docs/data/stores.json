@@ -98,30 +98,10 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.055,
-   "matched": 319,
+   "price_index": 1.059,
+   "matched": 317,
    "products": 867,
    "score": 93
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.042,
-   "matched": 30,
-   "products": 294,
-   "score": 92
   },
   {
    "id": "baruzcard",
@@ -143,6 +123,26 @@
    "matched": 108,
    "products": 874,
    "score": 92
+  },
+  {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.064,
+   "matched": 33,
+   "products": 294,
+   "score": 90
   },
   {
    "id": "sunnystore",
@@ -199,7 +199,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.052,
+   "price_index": 1.051,
    "matched": 40,
    "products": 203,
    "score": 88
@@ -219,7 +219,7 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.082,
+   "price_index": 1.083,
    "matched": 279,
    "products": 774,
    "score": 87
@@ -239,7 +239,7 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.037,
+   "price_index": 1.038,
    "matched": 202,
    "products": 779,
    "score": 87
@@ -321,10 +321,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.066,
+   "price_index": 1.067,
    "matched": 135,
    "products": 277,
-   "score": 83
+   "score": 82
   },
   {
    "id": "pikamon",
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.134,
+   "price_index": 1.13,
    "matched": 285,
    "products": 1680,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.083,
-   "matched": 40,
+   "price_index": 1.084,
+   "matched": 39,
    "products": 81,
    "score": 78
   },
@@ -562,7 +562,7 @@
    "city": "Madrid",
    "reliability": 81,
    "price_index": 1.223,
-   "matched": 125,
+   "matched": 123,
    "products": 277,
    "score": 66
   },
@@ -778,27 +778,6 @@
    "score": 57
   },
   {
-   "id": "bescards",
-   "name": "Bescards",
-   "url": "https://www.bescards.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 6125,
-    "url": "https://es.trustpilot.com/review/bescards.com"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 88,
-   "price_index": 1.498,
-   "matched": 201,
-   "products": 636,
-   "score": 53
-  },
-  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -814,10 +793,10 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.349,
-   "matched": 196,
+   "price_index": 1.339,
+   "matched": 198,
    "products": 1006,
-   "score": 53
+   "score": 54
   },
   {
    "id": "ryucards",
@@ -830,25 +809,30 @@
    "country": "ES",
    "city": "Mungia (Bizkaia)",
    "reliability": 50,
-   "price_index": 1.172,
+   "price_index": 1.158,
    "matched": 67,
    "products": 147,
-   "score": 53
+   "score": 54
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
+   "id": "bescards",
+   "name": "Bescards",
+   "url": "https://www.bescards.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.174,
-   "matched": 13,
-   "products": 25,
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 6125,
+    "url": "https://es.trustpilot.com/review/bescards.com"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 88,
+   "price_index": 1.5,
+   "matched": 200,
+   "products": 636,
    "score": 53
   },
   {
@@ -866,6 +850,22 @@
    "matched": 54,
    "products": 212,
    "score": 53
+  },
+  {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.187,
+   "matched": 12,
+   "products": 25,
+   "score": 51
   },
   {
    "id": "madridnorte",
@@ -903,7 +903,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.458,
+   "price_index": 1.455,
    "matched": 185,
    "products": 436,
    "score": 46
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.363,
-   "matched": 92,
+   "price_index": 1.365,
+   "matched": 90,
    "products": 344,
    "score": 46
   },
