@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.083,
-   "matched": 40,
+   "price_index": 1.084,
+   "matched": 39,
    "products": 81,
    "score": 78
   },
@@ -793,8 +793,8 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.339,
-   "matched": 198,
+   "price_index": 1.345,
+   "matched": 199,
    "products": 1006,
    "score": 54
   },
@@ -836,22 +836,6 @@
    "score": 53
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.174,
-   "matched": 13,
-   "products": 25,
-   "score": 53
-  },
-  {
    "id": "otakuya",
    "name": "Otakuya",
    "url": "https://tcg.otakuya.es",
@@ -868,6 +852,22 @@
    "score": 53
   },
   {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.2,
+   "matched": 11,
+   "products": 25,
+   "score": 50
+  },
+  {
    "id": "madridnorte",
    "name": "Madrid Norte TCG",
    "url": "https://madridnortetcg.com",
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.226,
-   "matched": 40,
+   "price_index": 1.222,
+   "matched": 39,
    "products": 66,
-   "score": 47
+   "score": 48
   },
   {
    "id": "templarsarena",
