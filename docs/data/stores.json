@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.06,
-   "matched": 320,
+   "price_index": 1.058,
+   "matched": 317,
    "products": 867,
    "score": 93
   },
@@ -139,8 +139,8 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.059,
-   "matched": 34,
+   "price_index": 1.064,
+   "matched": 33,
    "products": 294,
    "score": 90
   },
@@ -160,7 +160,7 @@
    "city": "Burgos",
    "reliability": 88,
    "price_index": 1.053,
-   "matched": 237,
+   "matched": 238,
    "products": 458,
    "score": 88
   },
@@ -199,7 +199,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.051,
+   "price_index": 1.052,
    "matched": 40,
    "products": 203,
    "score": 88
@@ -220,7 +220,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 281,
+   "matched": 279,
    "products": 774,
    "score": 87
   },
@@ -239,8 +239,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.038,
-   "matched": 202,
+   "price_index": 1.037,
+   "matched": 201,
    "products": 779,
    "score": 87
   },
@@ -321,10 +321,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.071,
+   "price_index": 1.066,
    "matched": 135,
    "products": 277,
-   "score": 82
+   "score": 83
   },
   {
    "id": "pikamon",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
    "score": 78
   },
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.223,
+   "price_index": 1.217,
    "matched": 123,
    "products": 277,
-   "score": 66
+   "score": 67
   },
   {
    "id": "gamebros",
@@ -670,7 +670,7 @@
    "city": "",
    "reliability": 61,
    "price_index": 1.164,
-   "matched": 95,
+   "matched": 96,
    "products": 176,
    "score": 60
   },
@@ -730,8 +730,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.187,
-   "matched": 77,
+   "price_index": 1.181,
+   "matched": 76,
    "products": 280,
    "score": 58
   },
@@ -793,9 +793,25 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.339,
-   "matched": 198,
+   "price_index": 1.345,
+   "matched": 199,
    "products": 1006,
+   "score": 54
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.158,
+   "matched": 67,
+   "products": 147,
    "score": 54
   },
   {
@@ -814,25 +830,25 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.501,
-   "matched": 201,
+   "price_index": 1.5,
+   "matched": 200,
    "products": 636,
    "score": 53
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
    "trustpilot": {},
    "country": "ES",
-   "city": "Mungia (Bizkaia)",
+   "city": "Murcia",
    "reliability": 50,
-   "price_index": 1.172,
-   "matched": 67,
-   "products": 147,
+   "price_index": 1.174,
+   "matched": 13,
+   "products": 25,
    "score": 53
   },
   {
@@ -850,22 +866,6 @@
    "matched": 54,
    "products": 212,
    "score": 53
-  },
-  {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.187,
-   "matched": 12,
-   "products": 25,
-   "score": 51
   },
   {
    "id": "madridnorte",
@@ -903,8 +903,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.458,
-   "matched": 186,
+   "price_index": 1.455,
+   "matched": 185,
    "products": 436,
    "score": 46
   },
