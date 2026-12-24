@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.06,
-   "matched": 318,
+   "price_index": 1.058,
+   "matched": 317,
    "products": 867,
    "score": 93
   },
@@ -221,7 +221,7 @@
    "reliability": 92,
    "price_index": 1.082,
    "matched": 279,
-   "products": 774,
+   "products": 775,
    "score": 87
   },
   {
@@ -240,7 +240,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.037,
-   "matched": 202,
+   "matched": 201,
    "products": 779,
    "score": 87
   },
@@ -260,10 +260,10 @@
    "city": "",
    "lang": "it",
    "reliability": 82,
-   "price_index": 1.036,
+   "price_index": 1.026,
    "matched": 123,
    "products": 438,
-   "score": 86
+   "score": 87
   },
   {
    "id": "amazon",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.083,
-   "matched": 40,
+   "price_index": 1.084,
+   "matched": 39,
    "products": 81,
    "score": 78
   },
@@ -547,22 +547,6 @@
    "score": 70
   },
   {
-   "id": "gamebros",
-   "name": "Game Bros Collection",
-   "url": "https://www.gamebroscollection.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 50,
-   "price_index": 1.029,
-   "matched": 9,
-   "products": 34,
-   "score": 67
-  },
-  {
    "id": "kadoplay",
    "name": "Kadoplay",
    "url": "https://kadoplay.com",
@@ -577,10 +561,26 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.224,
+   "price_index": 1.22,
    "matched": 124,
    "products": 277,
-   "score": 66
+   "score": 67
+  },
+  {
+   "id": "gamebros",
+   "name": "Game Bros Collection",
+   "url": "https://www.gamebroscollection.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 50,
+   "price_index": 1.029,
+   "matched": 9,
+   "products": 34,
+   "score": 67
   },
   {
    "id": "thepokeshop",
@@ -601,6 +601,26 @@
    "matched": 109,
    "products": 178,
    "score": 63
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.25,
+   "matched": 37,
+   "products": 71,
+   "score": 62
   },
   {
    "id": "noraku",
@@ -650,7 +670,7 @@
    "city": "",
    "reliability": 61,
    "price_index": 1.164,
-   "matched": 95,
+   "matched": 96,
    "products": 176,
    "score": 60
   },
@@ -694,26 +714,6 @@
    "matched": 24,
    "products": 39,
    "score": 59
-  },
-  {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.293,
-   "matched": 36,
-   "products": 71,
-   "score": 58
   },
   {
    "id": "canarypop",
@@ -778,22 +778,6 @@
    "score": 57
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.154,
-   "matched": 68,
-   "products": 148,
-   "score": 55
-  },
-  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -809,10 +793,26 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.345,
-   "matched": 197,
+   "price_index": 1.333,
+   "matched": 199,
    "products": 983,
-   "score": 54
+   "score": 55
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.154,
+   "matched": 68,
+   "products": 148,
+   "score": 55
   },
   {
    "id": "bescards",
@@ -830,25 +830,9 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.495,
-   "matched": 203,
+   "price_index": 1.496,
+   "matched": 202,
    "products": 636,
-   "score": 53
-  },
-  {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.174,
-   "matched": 13,
-   "products": 25,
    "score": 53
   },
   {
@@ -868,6 +852,22 @@
    "score": 52
   },
   {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.2,
+   "matched": 11,
+   "products": 25,
+   "score": 50
+  },
+  {
    "id": "madridnorte",
    "name": "Madrid Norte TCG",
    "url": "https://madridnortetcg.com",
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.226,
-   "matched": 40,
+   "price_index": 1.222,
+   "matched": 39,
    "products": 66,
-   "score": 47
+   "score": 48
   },
   {
    "id": "templarsarena",
@@ -959,8 +959,8 @@
    "country": "ES",
    "city": "Mollet del Vallès",
    "reliability": 50,
-   "price_index": 1.418,
-   "matched": 42,
+   "price_index": 1.429,
+   "matched": 43,
    "products": 149,
    "score": 30
   },
@@ -3564,9 +3564,18 @@
    ]
   },
   {
-   "title": "Aura Seeker Booster Box Japonés",
+   "title": "Pokémon Aura Seeker Booster Box",
    "saving": 67.02,
    "offers": [
+    {
+     "store": "pokeca",
+     "id": "pokeca:15479993434435",
+     "title": "Pokémon Aura Seeker Booster Box",
+     "price": 59.89,
+     "available": true,
+     "url": "https://pokeca.nl/products/pokemon-aura-seeker-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/1000032300.jpg?v=1794077503"
+    },
     {
      "store": "ryucards",
      "id": "ryucards:11168922468691",
@@ -3638,15 +3647,6 @@
      "available": false,
      "url": "https://pikamon.eu/products/pokemon-tcg-aura-seeker-booster-box-japanese?variant=56413244391753",
      "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/Aura-Seeker-Booster-Box.webp?v=1797611481"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15479993434435",
-     "title": "Pokémon Aura Seeker Booster Box",
-     "price": 59.89,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-aura-seeker-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/1000032300.jpg?v=1794077503"
     },
     {
      "store": "elduelista",
