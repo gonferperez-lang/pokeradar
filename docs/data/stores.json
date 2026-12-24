@@ -98,10 +98,30 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.055,
-   "matched": 319,
+   "price_index": 1.058,
+   "matched": 317,
    "products": 867,
    "score": 93
+  },
+  {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.042,
+   "matched": 32,
+   "products": 291,
+   "score": 92
   },
   {
    "id": "baruzcard",
@@ -123,26 +143,6 @@
    "matched": 108,
    "products": 895,
    "score": 92
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.059,
-   "matched": 34,
-   "products": 291,
-   "score": 90
   },
   {
    "id": "sunnystore",
@@ -220,7 +220,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 281,
+   "matched": 279,
    "products": 775,
    "score": 87
   },
@@ -240,7 +240,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.037,
-   "matched": 202,
+   "matched": 201,
    "products": 779,
    "score": 87
   },
@@ -266,6 +266,27 @@
    "score": 87
   },
   {
+   "id": "hikaru",
+   "name": "Hikaru Distribution",
+   "url": "https://hikarudistribution.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1452,
+    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 96,
+   "price_index": 1.121,
+   "matched": 116,
+   "products": 904,
+   "score": 86
+  },
+  {
    "id": "amazon",
    "name": "Amazon.es",
    "url": "https://www.amazon.es",
@@ -283,27 +304,6 @@
    "price_index": null,
    "matched": 0,
    "products": 0,
-   "score": 85
-  },
-  {
-   "id": "hikaru",
-   "name": "Hikaru Distribution",
-   "url": "https://hikarudistribution.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1452,
-    "url": "https://es.trustpilot.com/review/hikarudistribution.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 96,
-   "price_index": 1.13,
-   "matched": 115,
-   "products": 904,
    "score": 85
   },
   {
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.127,
+   "price_index": 1.131,
    "matched": 285,
    "products": 1680,
-   "score": 79
+   "score": 78
   },
   {
    "id": "todohits",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
    "score": 78
   },
@@ -463,31 +463,10 @@
    "country": "ES",
    "city": "",
    "reliability": 88,
-   "price_index": 1.152,
-   "matched": 155,
+   "price_index": 1.153,
+   "matched": 156,
    "products": 230,
    "score": 78
-  },
-  {
-   "id": "pokegeek",
-   "name": "Poke-Geek",
-   "url": "https://www.poke-geek.fr",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 184,
-    "url": "https://es.trustpilot.com/review/poke-geek.fr"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 84,
-   "price_index": 1.138,
-   "matched": 101,
-   "products": 889,
-   "score": 77
   },
   {
    "id": "darizard9",
@@ -530,6 +509,27 @@
    "score": 76
   },
   {
+   "id": "pokegeek",
+   "name": "Poke-Geek",
+   "url": "https://www.poke-geek.fr",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 184,
+    "url": "https://es.trustpilot.com/review/poke-geek.fr"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 84,
+   "price_index": 1.139,
+   "matched": 100,
+   "products": 889,
+   "score": 76
+  },
+  {
    "id": "beastland",
    "name": "Beastland",
    "url": "https://beastland.eu",
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.209,
-   "matched": 126,
+   "price_index": 1.22,
+   "matched": 124,
    "products": 277,
-   "score": 68
+   "score": 67
   },
   {
    "id": "gamebros",
@@ -670,7 +670,7 @@
    "city": "",
    "reliability": 61,
    "price_index": 1.164,
-   "matched": 95,
+   "matched": 96,
    "products": 176,
    "score": 60
   },
@@ -716,6 +716,27 @@
    "score": 59
   },
   {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.342,
+   "matched": 28,
+   "products": 442,
+   "score": 58
+  },
+  {
    "id": "canarypop",
    "name": "Canary Pop",
    "url": "https://canarypop.com",
@@ -734,27 +755,6 @@
    "matched": 76,
    "products": 280,
    "score": 58
-  },
-  {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.352,
-   "matched": 28,
-   "products": 442,
-   "score": 57
   },
   {
    "id": "universecards",
@@ -799,6 +799,22 @@
    "score": 55
   },
   {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.154,
+   "matched": 68,
+   "products": 148,
+   "score": 55
+  },
+  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -815,24 +831,24 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.496,
-   "matched": 204,
+   "matched": 202,
    "products": 636,
    "score": 53
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
    "trustpilot": {},
    "country": "ES",
-   "city": "Mungia (Bizkaia)",
+   "city": "Murcia",
    "reliability": 50,
    "price_index": 1.174,
-   "matched": 68,
-   "products": 148,
+   "matched": 13,
+   "products": 25,
    "score": 53
   },
   {
@@ -852,22 +868,6 @@
    "score": 52
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
-   "products": 25,
-   "score": 50
-  },
-  {
    "id": "madridnorte",
    "name": "Madrid Norte TCG",
    "url": "https://madridnortetcg.com",
@@ -883,7 +883,7 @@
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
    "price_index": 1.222,
-   "matched": 39,
+   "matched": 41,
    "products": 66,
    "score": 48
   },
@@ -903,8 +903,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.455,
-   "matched": 187,
+   "price_index": 1.458,
+   "matched": 185,
    "products": 436,
    "score": 46
   },
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.363,
-   "matched": 92,
+   "price_index": 1.365,
+   "matched": 90,
    "products": 344,
    "score": 46
   },
