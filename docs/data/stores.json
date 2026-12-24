@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.059,
-   "matched": 317,
+   "price_index": 1.058,
+   "matched": 319,
    "products": 867,
    "score": 93
   },
@@ -140,7 +140,7 @@
    "city": "Valladolid",
    "reliability": 94,
    "price_index": 1.059,
-   "matched": 32,
+   "matched": 34,
    "products": 294,
    "score": 90
   },
@@ -160,7 +160,7 @@
    "city": "Burgos",
    "reliability": 88,
    "price_index": 1.053,
-   "matched": 238,
+   "matched": 237,
    "products": 458,
    "score": 88
   },
@@ -219,8 +219,8 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.083,
-   "matched": 279,
+   "price_index": 1.082,
+   "matched": 281,
    "products": 774,
    "score": 87
   },
@@ -321,7 +321,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.067,
+   "price_index": 1.071,
    "matched": 135,
    "products": 277,
    "score": 82
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.131,
+   "price_index": 1.127,
    "matched": 285,
    "products": 1680,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -463,8 +463,8 @@
    "country": "ES",
    "city": "",
    "reliability": 88,
-   "price_index": 1.153,
-   "matched": 156,
+   "price_index": 1.152,
+   "matched": 155,
    "products": 230,
    "score": 78
   },
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.223,
-   "matched": 123,
+   "price_index": 1.217,
+   "matched": 125,
    "products": 277,
-   "score": 66
+   "score": 67
   },
   {
    "id": "gamebros",
@@ -730,8 +730,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.181,
-   "matched": 76,
+   "price_index": 1.187,
+   "matched": 77,
    "products": 280,
    "score": 58
   },
@@ -799,22 +799,6 @@
    "score": 54
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.158,
-   "matched": 67,
-   "products": 147,
-   "score": 54
-  },
-  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -831,7 +815,7 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 201,
+   "matched": 202,
    "products": 636,
    "score": 53
   },
@@ -866,6 +850,22 @@
    "matched": 54,
    "products": 212,
    "score": 53
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.175,
+   "matched": 67,
+   "products": 147,
+   "score": 52
   },
   {
    "id": "madridnorte",
@@ -903,8 +903,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.455,
-   "matched": 185,
+   "price_index": 1.461,
+   "matched": 188,
    "products": 436,
    "score": 46
   },
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.365,
-   "matched": 90,
+   "price_index": 1.363,
+   "matched": 92,
    "products": 344,
    "score": 46
   },
