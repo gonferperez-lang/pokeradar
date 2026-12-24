@@ -42,6 +42,26 @@
    "score": 95
   },
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.03,
+   "matched": 31,
+   "products": 291,
+   "score": 93
+  },
+  {
    "id": "pokewoke",
    "name": "Pokewoke",
    "url": "https://pokewoke.store",
@@ -123,26 +143,6 @@
    "matched": 108,
    "products": 895,
    "score": 92
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.059,
-   "matched": 34,
-   "products": 291,
-   "score": 90
   },
   {
    "id": "sunnystore",
@@ -260,10 +260,10 @@
    "city": "",
    "lang": "it",
    "reliability": 82,
-   "price_index": 1.026,
+   "price_index": 1.036,
    "matched": 123,
    "products": 438,
-   "score": 87
+   "score": 86
   },
   {
    "id": "amazon",
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.127,
+   "price_index": 1.132,
    "matched": 285,
    "products": 1680,
-   "score": 79
+   "score": 78
   },
   {
    "id": "todohits",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
    "score": 78
   },
@@ -603,26 +603,6 @@
    "score": 63
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.25,
-   "matched": 37,
-   "products": 71,
-   "score": 62
-  },
-  {
    "id": "noraku",
    "name": "Noraku",
    "url": "https://noraku.es",
@@ -716,6 +696,26 @@
    "score": 59
   },
   {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.293,
+   "matched": 36,
+   "products": 71,
+   "score": 58
+  },
+  {
    "id": "canarypop",
    "name": "Canary Pop",
    "url": "https://canarypop.com",
@@ -778,6 +778,22 @@
    "score": 57
   },
   {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.154,
+   "matched": 68,
+   "products": 148,
+   "score": 55
+  },
+  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -793,26 +809,10 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.333,
-   "matched": 199,
+   "price_index": 1.339,
+   "matched": 200,
    "products": 983,
-   "score": 55
-  },
-  {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.154,
-   "matched": 68,
-   "products": 148,
-   "score": 55
+   "score": 54
   },
   {
    "id": "bescards",
@@ -836,6 +836,22 @@
    "score": 53
   },
   {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.174,
+   "matched": 13,
+   "products": 25,
+   "score": 53
+  },
+  {
    "id": "otakuya",
    "name": "Otakuya",
    "url": "https://tcg.otakuya.es",
@@ -852,22 +868,6 @@
    "score": 52
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
-   "products": 25,
-   "score": 50
-  },
-  {
    "id": "madridnorte",
    "name": "Madrid Norte TCG",
    "url": "https://madridnortetcg.com",
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.222,
-   "matched": 39,
+   "price_index": 1.226,
+   "matched": 40,
    "products": 66,
-   "score": 48
+   "score": 47
   },
   {
    "id": "templarsarena",
@@ -903,7 +903,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.431,
+   "price_index": 1.458,
    "matched": 185,
    "products": 436,
    "score": 46
