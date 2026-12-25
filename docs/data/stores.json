@@ -78,8 +78,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.055,
-   "matched": 319,
+   "price_index": 1.058,
+   "matched": 318,
    "products": 867,
    "score": 93
   },
@@ -119,10 +119,10 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.059,
-   "matched": 34,
+   "price_index": 1.054,
+   "matched": 35,
    "products": 291,
-   "score": 90
+   "score": 91
   },
   {
    "id": "sunnystore",
@@ -140,7 +140,7 @@
    "city": "Burgos",
    "reliability": 88,
    "price_index": 1.053,
-   "matched": 238,
+   "matched": 237,
    "products": 458,
    "score": 88
   },
@@ -220,7 +220,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 281,
+   "matched": 279,
    "products": 775,
    "score": 87
   },
@@ -240,7 +240,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.037,
-   "matched": 201,
+   "matched": 200,
    "products": 778,
    "score": 87
   },
@@ -307,26 +307,6 @@
    "score": 85
   },
   {
-   "id": "unsobremas",
-   "name": "UNSOBREMAS",
-   "url": "https://unsobremas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 122,
-    "url": "https://es.trustpilot.com/review/unsobremas.com"
-   },
-   "country": "ES",
-   "city": "Barcelona",
-   "reliability": 82,
-   "price_index": 1.066,
-   "matched": 135,
-   "products": 277,
-   "score": 83
-  },
-  {
    "id": "pikamon",
    "name": "Pikamon",
    "url": "https://pikamon.eu",
@@ -346,6 +326,26 @@
    "matched": 63,
    "products": 268,
    "score": 83
+  },
+  {
+   "id": "unsobremas",
+   "name": "UNSOBREMAS",
+   "url": "https://unsobremas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 122,
+    "url": "https://es.trustpilot.com/review/unsobremas.com"
+   },
+   "country": "ES",
+   "city": "Barcelona",
+   "reliability": 82,
+   "price_index": 1.067,
+   "matched": 135,
+   "products": 277,
+   "score": 82
   },
   {
    "id": "cartadia",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
    "score": 78
   },
@@ -655,26 +655,6 @@
    "score": 62
   },
   {
-   "id": "bimbacards",
-   "name": "Bimba Cards",
-   "url": "https://bimbacards.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "Pocas reseñas en Trustpilot (4), alguna por producto roto y reembolso solo parcial.",
-   "trustpilot": {
-    "score": 3.3,
-    "reviews": 4,
-    "url": "https://es.trustpilot.com/review/bimbacards.com"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 61,
-   "price_index": 1.164,
-   "matched": 95,
-   "products": 176,
-   "score": 60
-  },
-  {
    "id": "godofcards",
    "name": "God of Cards",
    "url": "https://godofcards.com",
@@ -690,10 +670,30 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.382,
-   "matched": 60,
+   "price_index": 1.374,
+   "matched": 61,
    "products": 297,
-   "score": 59
+   "score": 60
+  },
+  {
+   "id": "bimbacards",
+   "name": "Bimba Cards",
+   "url": "https://bimbacards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "Pocas reseñas en Trustpilot (4), alguna por producto roto y reembolso solo parcial.",
+   "trustpilot": {
+    "score": 3.3,
+    "reviews": 4,
+    "url": "https://es.trustpilot.com/review/bimbacards.com"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 61,
+   "price_index": 1.164,
+   "matched": 96,
+   "products": 176,
+   "score": 60
   },
   {
    "id": "mazobueno",
@@ -730,8 +730,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.181,
-   "matched": 76,
+   "price_index": 1.187,
+   "matched": 77,
    "products": 280,
    "score": 58
   },
@@ -799,6 +799,22 @@
    "score": 55
   },
   {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.154,
+   "matched": 68,
+   "products": 148,
+   "score": 55
+  },
+  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -814,25 +830,25 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.496,
-   "matched": 204,
+   "price_index": 1.498,
+   "matched": 203,
    "products": 636,
    "score": 53
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
    "trustpilot": {},
    "country": "ES",
-   "city": "Mungia (Bizkaia)",
+   "city": "Murcia",
    "reliability": 50,
-   "price_index": 1.17,
-   "matched": 68,
-   "products": 148,
+   "price_index": 1.174,
+   "matched": 13,
+   "products": 25,
    "score": 53
   },
   {
@@ -850,22 +866,6 @@
    "matched": 55,
    "products": 212,
    "score": 52
-  },
-  {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.187,
-   "matched": 12,
-   "products": 25,
-   "score": 51
   },
   {
    "id": "madridnorte",
