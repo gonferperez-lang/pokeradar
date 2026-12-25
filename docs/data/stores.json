@@ -78,10 +78,30 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.058,
-   "matched": 317,
+   "price_index": 1.06,
+   "matched": 318,
    "products": 867,
    "score": 93
+  },
+  {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.042,
+   "matched": 32,
+   "products": 291,
+   "score": 92
   },
   {
    "id": "baruzcard",
@@ -103,26 +123,6 @@
    "matched": 108,
    "products": 894,
    "score": 92
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.054,
-   "matched": 33,
-   "products": 291,
-   "score": 91
   },
   {
    "id": "sunnystore",
@@ -179,7 +179,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.052,
+   "price_index": 1.051,
    "matched": 40,
    "products": 202,
    "score": 88
@@ -219,7 +219,7 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.082,
+   "price_index": 1.083,
    "matched": 279,
    "products": 702,
    "score": 87
@@ -307,26 +307,6 @@
    "score": 85
   },
   {
-   "id": "unsobremas",
-   "name": "UNSOBREMAS",
-   "url": "https://unsobremas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 122,
-    "url": "https://es.trustpilot.com/review/unsobremas.com"
-   },
-   "country": "ES",
-   "city": "Barcelona",
-   "reliability": 82,
-   "price_index": 1.066,
-   "matched": 135,
-   "products": 276,
-   "score": 83
-  },
-  {
    "id": "pikamon",
    "name": "Pikamon",
    "url": "https://pikamon.eu",
@@ -346,6 +326,26 @@
    "matched": 63,
    "products": 268,
    "score": 83
+  },
+  {
+   "id": "unsobremas",
+   "name": "UNSOBREMAS",
+   "url": "https://unsobremas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 122,
+    "url": "https://es.trustpilot.com/review/unsobremas.com"
+   },
+   "country": "ES",
+   "city": "Barcelona",
+   "reliability": 82,
+   "price_index": 1.067,
+   "matched": 135,
+   "products": 276,
+   "score": 82
   },
   {
    "id": "cartadia",
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.13,
+   "price_index": 1.131,
    "matched": 285,
    "products": 1680,
-   "score": 79
+   "score": 78
   },
   {
    "id": "todohits",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.083,
-   "matched": 40,
+   "price_index": 1.084,
+   "matched": 39,
    "products": 81,
    "score": 78
   },
@@ -547,26 +547,6 @@
    "score": 70
   },
   {
-   "id": "kadoplay",
-   "name": "Kadoplay",
-   "url": "https://kadoplay.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 70,
-    "url": "https://es.trustpilot.com/review/kadoplay.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 81,
-   "price_index": 1.209,
-   "matched": 126,
-   "products": 277,
-   "score": 68
-  },
-  {
    "id": "gamebros",
    "name": "Game Bros Collection",
    "url": "https://www.gamebroscollection.com",
@@ -581,6 +561,26 @@
    "matched": 9,
    "products": 36,
    "score": 67
+  },
+  {
+   "id": "kadoplay",
+   "name": "Kadoplay",
+   "url": "https://kadoplay.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 70,
+    "url": "https://es.trustpilot.com/review/kadoplay.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 81,
+   "price_index": 1.223,
+   "matched": 124,
+   "products": 277,
+   "score": 66
   },
   {
    "id": "thepokeshop",
@@ -799,6 +799,22 @@
    "score": 55
   },
   {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.154,
+   "matched": 68,
+   "products": 148,
+   "score": 55
+  },
+  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -814,41 +830,9 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.496,
-   "matched": 202,
+   "price_index": 1.5,
+   "matched": 201,
    "products": 636,
-   "score": 53
-  },
-  {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.17,
-   "matched": 68,
-   "products": 148,
-   "score": 53
-  },
-  {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.174,
-   "matched": 13,
-   "products": 25,
    "score": 53
   },
   {
@@ -868,6 +852,22 @@
    "score": 52
   },
   {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.187,
+   "matched": 12,
+   "products": 25,
+   "score": 51
+  },
+  {
    "id": "templarsarena",
    "name": "Templars Arena",
    "url": "https://templarsarena.com",
@@ -883,7 +883,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.455,
+   "price_index": 1.458,
    "matched": 185,
    "products": 436,
    "score": 46
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.363,
-   "matched": 92,
+   "price_index": 1.365,
+   "matched": 90,
    "products": 344,
    "score": 46
   },
@@ -3577,15 +3577,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS-2026-11-26T163059.036.png?v=1795707220"
     },
     {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:aura-seeker-booster-box-japones-2",
-     "title": "Aura Seeker Booster Box [Japonés]",
-     "price": 59.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/aura-seeker-booster-box-japones-2/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-22-9.webp"
-    },
-    {
      "store": "pokemillon",
      "id": "pokemillon:15464528642371:54968349393219",
      "title": "Caja 30 Sobres Aura Seeker m7 – Japonés",
@@ -3638,6 +3629,15 @@
      "available": false,
      "url": "https://pikamon.eu/products/pokemon-tcg-aura-seeker-booster-box-japanese?variant=56413244391753",
      "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/Aura-Seeker-Booster-Box.webp?v=1797611481"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:aura-seeker-booster-box-japones-2",
+     "title": "Aura Seeker Booster Box [Japonés]",
+     "price": 59.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/aura-seeker-booster-box-japones-2/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-22-9.webp"
     },
     {
      "store": "elduelista",
