@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.131,
+   "price_index": 1.129,
    "matched": 286,
    "products": 1681,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -655,26 +655,6 @@
    "score": 62
   },
   {
-   "id": "bimbacards",
-   "name": "Bimba Cards",
-   "url": "https://bimbacards.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "Pocas reseñas en Trustpilot (4), alguna por producto roto y reembolso solo parcial.",
-   "trustpilot": {
-    "score": 3.3,
-    "reviews": 4,
-    "url": "https://es.trustpilot.com/review/bimbacards.com"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 61,
-   "price_index": 1.164,
-   "matched": 95,
-   "products": 176,
-   "score": 60
-  },
-  {
    "id": "godofcards",
    "name": "God of Cards",
    "url": "https://godofcards.com",
@@ -690,10 +670,30 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.382,
-   "matched": 60,
+   "price_index": 1.374,
+   "matched": 61,
    "products": 297,
-   "score": 59
+   "score": 60
+  },
+  {
+   "id": "bimbacards",
+   "name": "Bimba Cards",
+   "url": "https://bimbacards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "Pocas reseñas en Trustpilot (4), alguna por producto roto y reembolso solo parcial.",
+   "trustpilot": {
+    "score": 3.3,
+    "reviews": 4,
+    "url": "https://es.trustpilot.com/review/bimbacards.com"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 61,
+   "price_index": 1.164,
+   "matched": 96,
+   "products": 176,
+   "score": 60
   },
   {
    "id": "mazobueno",
@@ -831,7 +831,7 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 201,
+   "matched": 203,
    "products": 636,
    "score": 53
   },
@@ -883,7 +883,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.455,
+   "price_index": 1.431,
    "matched": 185,
    "products": 436,
    "score": 46
