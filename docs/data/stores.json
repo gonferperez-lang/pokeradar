@@ -42,26 +42,6 @@
    "score": 95
   },
   {
-   "id": "pokewoke",
-   "name": "Pokewoke",
-   "url": "https://pokewoke.store",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 161,
-    "url": "https://es.trustpilot.com/review/pokewoke.store"
-   },
-   "country": "ES",
-   "city": "Barcelona",
-   "reliability": 88,
-   "price_index": 1.0,
-   "matched": 9,
-   "products": 66,
-   "score": 93
-  },
-  {
    "id": "otakura",
    "name": "Otakura",
    "url": "https://otakura.com",
@@ -98,8 +78,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.058,
-   "matched": 320,
+   "price_index": 1.055,
+   "matched": 319,
    "products": 867,
    "score": 93
   },
@@ -139,10 +119,10 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.054,
-   "matched": 35,
+   "price_index": 1.059,
+   "matched": 34,
    "products": 291,
-   "score": 91
+   "score": 90
   },
   {
    "id": "sunnystore",
@@ -160,7 +140,7 @@
    "city": "Burgos",
    "reliability": 88,
    "price_index": 1.053,
-   "matched": 237,
+   "matched": 238,
    "products": 458,
    "score": 88
   },
@@ -201,7 +181,27 @@
    "reliability": 89,
    "price_index": 1.052,
    "matched": 40,
-   "products": 203,
+   "products": 202,
+   "score": 88
+  },
+  {
+   "id": "pokewoke",
+   "name": "Pokewoke",
+   "url": "https://pokewoke.store",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 161,
+    "url": "https://es.trustpilot.com/review/pokewoke.store"
+   },
+   "country": "ES",
+   "city": "Barcelona",
+   "reliability": 88,
+   "price_index": 1.046,
+   "matched": 8,
+   "products": 65,
    "score": 88
   },
   {
@@ -240,8 +240,8 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.037,
-   "matched": 202,
-   "products": 779,
+   "matched": 201,
+   "products": 778,
    "score": 87
   },
   {
@@ -307,6 +307,26 @@
    "score": 85
   },
   {
+   "id": "unsobremas",
+   "name": "UNSOBREMAS",
+   "url": "https://unsobremas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 122,
+    "url": "https://es.trustpilot.com/review/unsobremas.com"
+   },
+   "country": "ES",
+   "city": "Barcelona",
+   "reliability": 82,
+   "price_index": 1.066,
+   "matched": 135,
+   "products": 277,
+   "score": 83
+  },
+  {
    "id": "pikamon",
    "name": "Pikamon",
    "url": "https://pikamon.eu",
@@ -326,26 +346,6 @@
    "matched": 63,
    "products": 268,
    "score": 83
-  },
-  {
-   "id": "unsobremas",
-   "name": "UNSOBREMAS",
-   "url": "https://unsobremas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 122,
-    "url": "https://es.trustpilot.com/review/unsobremas.com"
-   },
-   "country": "ES",
-   "city": "Barcelona",
-   "reliability": 82,
-   "price_index": 1.067,
-   "matched": 135,
-   "products": 277,
-   "score": 82
   },
   {
    "id": "cartadia",
@@ -463,8 +463,8 @@
    "country": "ES",
    "city": "",
    "reliability": 88,
-   "price_index": 1.152,
-   "matched": 155,
+   "price_index": 1.153,
+   "matched": 156,
    "products": 230,
    "score": 78
   },
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.209,
-   "matched": 126,
+   "price_index": 1.22,
+   "matched": 124,
    "products": 277,
-   "score": 68
+   "score": 67
   },
   {
    "id": "gamebros",
@@ -618,8 +618,8 @@
    "city": "Sevilla",
    "reliability": 78,
    "price_index": 1.25,
-   "matched": 37,
-   "products": 71,
+   "matched": 35,
+   "products": 69,
    "score": 62
   },
   {
@@ -730,8 +730,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.187,
-   "matched": 77,
+   "price_index": 1.181,
+   "matched": 76,
    "products": 280,
    "score": 58
   },
@@ -814,8 +814,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.498,
-   "matched": 203,
+   "price_index": 1.496,
+   "matched": 204,
    "products": 636,
    "score": 53
   },
@@ -830,7 +830,7 @@
    "country": "ES",
    "city": "Mungia (Bizkaia)",
    "reliability": 50,
-   "price_index": 1.174,
+   "price_index": 1.17,
    "matched": 68,
    "products": 148,
    "score": 53
@@ -862,10 +862,10 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
+   "price_index": 1.187,
+   "matched": 12,
    "products": 25,
-   "score": 50
+   "score": 51
   },
   {
    "id": "madridnorte",
@@ -882,10 +882,10 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.222,
-   "matched": 39,
+   "price_index": 1.226,
+   "matched": 40,
    "products": 66,
-   "score": 48
+   "score": 47
   },
   {
    "id": "templarsarena",
@@ -903,8 +903,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.458,
-   "matched": 188,
+   "price_index": 1.443,
+   "matched": 186,
    "products": 436,
    "score": 46
   },
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.363,
-   "matched": 92,
+   "price_index": 1.365,
+   "matched": 90,
    "products": 344,
    "score": 46
   },
@@ -1764,147 +1764,6 @@
    ]
   },
   {
-   "title": "Elite Trainer Box Oscuridad Absoluta",
-   "saving": 14.91,
-   "offers": [
-    {
-     "store": "darizard9",
-     "id": "darizard9:15644165275974",
-     "title": "Elite Trainer Box Oscuridad Absoluta",
-     "price": 56.99,
-     "available": true,
-     "url": "https://darizard9.com/products/elite-trainer-box-oscuridad-absoluta",
-     "image": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/ETB_Oscuridad_Absoluta_Elite_Trainer_Box_POKEMON_Espa_ol.webp?v=1783761264"
-    },
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:oscuridad-absoluta-etb-danada-espanol",
-     "title": "Oscuridad Absoluta ETB *DAÑADA* [Español]",
-     "price": 59.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/oscuridad-absoluta-etb-danada-espanol/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/12/Producto_600x600px-2026-12-16T145450.244.webp"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10935277191505:54479423635793",
-     "title": "ETB Oscuridad Absoluta | Elite Trainer Box | POKÉMON | Español – x1 Unidad",
-     "price": 59.99,
-     "available": true,
-     "url": "https://todohits.com/products/etb-oscuridad-absoluta-elite-trainer-box-pokemon-espanol?variant=54479423635793",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Oscuridad_Absoluta_Elite_Trainer_Box_POKEMON_Espa_ol.jpg?v=1783695686"
-    },
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:4402",
-     "title": "Pokémon TCG: Oscuridad Absoluta | Caja de Entrenador Élite ETB (Español)",
-     "price": 59.99,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/pokemon-tcg-oscuridad-absoluta-caja-de-entrenador-elite-etb-espanol/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/11/Caja-de-Entrenador-Elite-Pokemon-TCG-ETB-Oscuridad-Absoluta-Espanol.webp"
-    },
-    {
-     "store": "madridnorte",
-     "id": "madridnorte:15332108304770",
-     "title": "Elite Trainer Box Oscuridad Absoluta Español - Pokémon TCG",
-     "price": 60.0,
-     "available": true,
-     "url": "https://madridnortetcg.com/products/elite-trainer-box-oscuridad-absoluta-espanol-pokemon-tcg",
-     "image": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/elite-trainer-box-oscuridad-absoluta-espanol-pokemon-tcg.png?v=1778307320"
-    },
-    {
-     "store": "elbazartcg",
-     "id": "elbazartcg:15670471852380",
-     "title": "ETB Oscuridad Absoluta (ESP)",
-     "price": 62.99,
-     "available": true,
-     "url": "https://elbazartcg.com/products/etb-oscuridad-absoluta-esp",
-     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/OscuridadAbsolutaETBespanol.png?v=1783791658"
-    },
-    {
-     "store": "bimbacards",
-     "id": "bimbacards:60314",
-     "title": "Oscuridad Absoluta ETB",
-     "price": 69.9,
-     "available": true,
-     "url": "https://bimbacards.com/pokemon/etb-oscuridad-absoluta/",
-     "image": "https://bimbacards.com/wp-content/uploads/2026/07/oscuridad-absoluta-etb.webp"
-    },
-    {
-     "store": "mazobueno",
-     "id": "mazobueno:156",
-     "title": "ETB Oscuridad Absoluta – Español",
-     "price": 71.9,
-     "available": true,
-     "url": "https://mazobueno.es/producto/etb-caja-de-entrenador-elite-oscuridad-absoluta-espanol/",
-     "image": "https://mazobueno.es/wp-content/uploads/2026/10/ETB-OSCURIDAD-ABSOLUTA-scaled.png.webp"
-    },
-    {
-     "store": "cartadia",
-     "id": "cartadia:15626258121044",
-     "title": "ETB Caja de Entrenador Elite Oscuridad Absoluta - Español",
-     "price": 59.9,
-     "available": false,
-     "url": "https://cartadia.com/products/etb-caja-de-entrenador-elite-oscuridad-absoluta-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/1007/1077/7172/files/etb-caja-de-entrenador-elite-oscuridad-absoluta-pitch-black-cartas-pokemon-tcg-cardzone.webp?v=1784587469"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16320083132765",
-     "title": "ELITE TRAINER BOX - OSCURIDAD ABSOLUTA [ES]",
-     "price": 59.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/elite-trainer-box-oscuridad-absoluta-es",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/pitchetb.webp?v=1784198535"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:12089219121416",
-     "title": "ETB Pokémon Caja De Entrenador Elite Oscuridad Absoluta - Español",
-     "price": 59.95,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/etb-pokemon-caja-de-entrenador-elite-oscuridad-absoluta-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/MegaEvolucion_Oscuridad_Absoluta_ETB_Espanol.jpg?v=1783447090"
-    },
-    {
-     "store": "gracianocards",
-     "id": "gracianocards:40556",
-     "title": "ETB Oscuridad Absoluta | Cartas Pokémon | 2026",
-     "price": 64.9,
-     "available": false,
-     "url": "https://gracianocards.com/producto/etb-oscuridad-absoluta-cartas-pokemon-2026/",
-     "image": "https://gracianocards.com/wp-content/uploads/2026/07/ETB-OA.jpg"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15366040650114",
-     "title": "ETB POKEMON OSCURIDAD ABSOLUTA ELITE TRAINER BOX (ESPAÑOL)",
-     "price": 64.9,
-     "available": false,
-     "url": "https://sunnystore.es/products/etb-pokemon-oscuridad-absoluta-elite-trainer-box-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/IMG-3038.jpg?v=1783752219"
-    },
-    {
-     "store": "thepokeshop",
-     "id": "thepokeshop:2021",
-     "title": "ETB Oscuridad Absoluta – Pokémon TCG español",
-     "price": 67.99,
-     "available": false,
-     "url": "https://thepoke.shop/comprar/etb-oscuridad-absoluta/",
-     "image": "https://thepoke.shop/wp-content/uploads/2026/07/etb-caja-de-entrenador-elite-oscuridad-absoluta-pitch-black-cartas-pokemon.webp"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15873916764504",
-     "title": "ETB Caja de Entrenador Elite Oscuridad Absoluta - Español",
-     "price": 69.95,
-     "available": false,
-     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-oscuridad-absoluta-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/etb-caja-de-entrenador-elite-oscuridad-absoluta-pitch-black-cartas-pokemon-tcg-cardzone.png?v=1784019795"
-    }
-   ]
-  },
-  {
    "title": "Caja de 36 Sobres Escarlata y Púrpura – Chispas Fulgurantes – JCC Pokémon (Español)",
    "saving": 44.95,
    "offers": [
@@ -2165,6 +2024,138 @@
      "available": false,
      "url": "https://ryucardstcg.com/products/blister-3-sobres-dominio-delta",
      "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS_82_6d51acef-c212-47e9-b1ee-741b5a0a3fd6.png?v=1793872617"
+    }
+   ]
+  },
+  {
+   "title": "Elite Trainer Box Oscuridad Absoluta",
+   "saving": 14.91,
+   "offers": [
+    {
+     "store": "darizard9",
+     "id": "darizard9:15644165275974",
+     "title": "Elite Trainer Box Oscuridad Absoluta",
+     "price": 56.99,
+     "available": true,
+     "url": "https://darizard9.com/products/elite-trainer-box-oscuridad-absoluta",
+     "image": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/ETB_Oscuridad_Absoluta_Elite_Trainer_Box_POKEMON_Espa_ol.webp?v=1783761264"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:oscuridad-absoluta-etb-danada-espanol",
+     "title": "Oscuridad Absoluta ETB *DAÑADA* [Español]",
+     "price": 59.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/oscuridad-absoluta-etb-danada-espanol/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/12/Producto_600x600px-2026-12-16T145450.244.webp"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10935277191505:54479423635793",
+     "title": "ETB Oscuridad Absoluta | Elite Trainer Box | POKÉMON | Español – x1 Unidad",
+     "price": 59.99,
+     "available": true,
+     "url": "https://todohits.com/products/etb-oscuridad-absoluta-elite-trainer-box-pokemon-espanol?variant=54479423635793",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Oscuridad_Absoluta_Elite_Trainer_Box_POKEMON_Espa_ol.jpg?v=1783695686"
+    },
+    {
+     "store": "madridnorte",
+     "id": "madridnorte:15332108304770",
+     "title": "Elite Trainer Box Oscuridad Absoluta Español - Pokémon TCG",
+     "price": 60.0,
+     "available": true,
+     "url": "https://madridnortetcg.com/products/elite-trainer-box-oscuridad-absoluta-espanol-pokemon-tcg",
+     "image": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/elite-trainer-box-oscuridad-absoluta-espanol-pokemon-tcg.png?v=1778307320"
+    },
+    {
+     "store": "elbazartcg",
+     "id": "elbazartcg:15670471852380",
+     "title": "ETB Oscuridad Absoluta (ESP)",
+     "price": 62.99,
+     "available": true,
+     "url": "https://elbazartcg.com/products/etb-oscuridad-absoluta-esp",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/OscuridadAbsolutaETBespanol.png?v=1783791658"
+    },
+    {
+     "store": "bimbacards",
+     "id": "bimbacards:60314",
+     "title": "Oscuridad Absoluta ETB",
+     "price": 69.9,
+     "available": true,
+     "url": "https://bimbacards.com/pokemon/etb-oscuridad-absoluta/",
+     "image": "https://bimbacards.com/wp-content/uploads/2026/07/oscuridad-absoluta-etb.webp"
+    },
+    {
+     "store": "mazobueno",
+     "id": "mazobueno:156",
+     "title": "ETB Oscuridad Absoluta – Español",
+     "price": 71.9,
+     "available": true,
+     "url": "https://mazobueno.es/producto/etb-caja-de-entrenador-elite-oscuridad-absoluta-espanol/",
+     "image": "https://mazobueno.es/wp-content/uploads/2026/10/ETB-OSCURIDAD-ABSOLUTA-scaled.png.webp"
+    },
+    {
+     "store": "cartadia",
+     "id": "cartadia:15626258121044",
+     "title": "ETB Caja de Entrenador Elite Oscuridad Absoluta - Español",
+     "price": 59.9,
+     "available": false,
+     "url": "https://cartadia.com/products/etb-caja-de-entrenador-elite-oscuridad-absoluta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/1007/1077/7172/files/etb-caja-de-entrenador-elite-oscuridad-absoluta-pitch-black-cartas-pokemon-tcg-cardzone.webp?v=1784587469"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16320083132765",
+     "title": "ELITE TRAINER BOX - OSCURIDAD ABSOLUTA [ES]",
+     "price": 59.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/elite-trainer-box-oscuridad-absoluta-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/pitchetb.webp?v=1784198535"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:12089219121416",
+     "title": "ETB Pokémon Caja De Entrenador Elite Oscuridad Absoluta - Español",
+     "price": 59.95,
+     "available": false,
+     "url": "https://latiendadelascartas.com/products/etb-pokemon-caja-de-entrenador-elite-oscuridad-absoluta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/MegaEvolucion_Oscuridad_Absoluta_ETB_Espanol.jpg?v=1783447090"
+    },
+    {
+     "store": "gracianocards",
+     "id": "gracianocards:40556",
+     "title": "ETB Oscuridad Absoluta | Cartas Pokémon | 2026",
+     "price": 64.9,
+     "available": false,
+     "url": "https://gracianocards.com/producto/etb-oscuridad-absoluta-cartas-pokemon-2026/",
+     "image": "https://gracianocards.com/wp-content/uploads/2026/07/ETB-OA.jpg"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15366040650114",
+     "title": "ETB POKEMON OSCURIDAD ABSOLUTA ELITE TRAINER BOX (ESPAÑOL)",
+     "price": 64.9,
+     "available": false,
+     "url": "https://sunnystore.es/products/etb-pokemon-oscuridad-absoluta-elite-trainer-box-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/IMG-3038.jpg?v=1783752219"
+    },
+    {
+     "store": "thepokeshop",
+     "id": "thepokeshop:2021",
+     "title": "ETB Oscuridad Absoluta – Pokémon TCG español",
+     "price": 67.99,
+     "available": false,
+     "url": "https://thepoke.shop/comprar/etb-oscuridad-absoluta/",
+     "image": "https://thepoke.shop/wp-content/uploads/2026/07/etb-caja-de-entrenador-elite-oscuridad-absoluta-pitch-black-cartas-pokemon.webp"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:15873916764504",
+     "title": "ETB Caja de Entrenador Elite Oscuridad Absoluta - Español",
+     "price": 69.95,
+     "available": false,
+     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-oscuridad-absoluta-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/etb-caja-de-entrenador-elite-oscuridad-absoluta-pitch-black-cartas-pokemon-tcg-cardzone.png?v=1784019795"
     }
    ]
   },
