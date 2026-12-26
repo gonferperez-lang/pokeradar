@@ -78,7 +78,7 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.059,
+   "price_index": 1.058,
    "matched": 317,
    "products": 867,
    "score": 93
@@ -119,10 +119,10 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.059,
-   "matched": 34,
+   "price_index": 1.054,
+   "matched": 35,
    "products": 275,
-   "score": 90
+   "score": 91
   },
   {
    "id": "sunnystore",
@@ -140,7 +140,7 @@
    "city": "Burgos",
    "reliability": 88,
    "price_index": 1.053,
-   "matched": 238,
+   "matched": 237,
    "products": 458,
    "score": 88
   },
@@ -179,7 +179,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.051,
+   "price_index": 1.052,
    "matched": 40,
    "products": 202,
    "score": 88
@@ -219,8 +219,8 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.083,
-   "matched": 279,
+   "price_index": 1.082,
+   "matched": 281,
    "products": 702,
    "score": 87
   },
@@ -239,8 +239,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.038,
-   "matched": 200,
+   "price_index": 1.037,
+   "matched": 201,
    "products": 778,
    "score": 87
   },
@@ -260,10 +260,10 @@
    "city": "",
    "lang": "it",
    "reliability": 82,
-   "price_index": 1.026,
+   "price_index": 1.036,
    "matched": 123,
    "products": 438,
-   "score": 87
+   "score": 86
   },
   {
    "id": "amazon",
@@ -547,22 +547,6 @@
    "score": 70
   },
   {
-   "id": "gamebros",
-   "name": "Game Bros Collection",
-   "url": "https://www.gamebroscollection.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 50,
-   "price_index": 1.029,
-   "matched": 9,
-   "products": 36,
-   "score": 67
-  },
-  {
    "id": "kadoplay",
    "name": "Kadoplay",
    "url": "https://kadoplay.com",
@@ -577,10 +561,26 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.223,
+   "price_index": 1.22,
    "matched": 124,
    "products": 277,
-   "score": 66
+   "score": 67
+  },
+  {
+   "id": "gamebros",
+   "name": "Game Bros Collection",
+   "url": "https://www.gamebroscollection.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 50,
+   "price_index": 1.029,
+   "matched": 9,
+   "products": 36,
+   "score": 67
   },
   {
    "id": "thepokeshop",
@@ -601,26 +601,6 @@
    "matched": 109,
    "products": 178,
    "score": 64
-  },
-  {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.25,
-   "matched": 35,
-   "products": 69,
-   "score": 62
   },
   {
    "id": "noraku",
@@ -716,6 +696,26 @@
    "score": 59
   },
   {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.293,
+   "matched": 34,
+   "products": 69,
+   "score": 58
+  },
+  {
    "id": "canarypop",
    "name": "Canary Pop",
    "url": "https://canarypop.com",
@@ -730,8 +730,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.181,
-   "matched": 76,
+   "price_index": 1.187,
+   "matched": 77,
    "products": 280,
    "score": 58
   },
@@ -778,22 +778,6 @@
    "score": 57
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.154,
-   "matched": 68,
-   "products": 148,
-   "score": 55
-  },
-  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -830,9 +814,25 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.499,
+   "price_index": 1.496,
    "matched": 202,
    "products": 636,
+   "score": 53
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.174,
+   "matched": 68,
+   "products": 148,
    "score": 53
   },
   {
@@ -846,10 +846,10 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 50,
-   "price_index": 1.174,
-   "matched": 13,
+   "price_index": 1.178,
+   "matched": 12,
    "products": 25,
-   "score": 53
+   "score": 52
   },
   {
    "id": "otakuya",
@@ -868,6 +868,26 @@
    "score": 52
   },
   {
+   "id": "madridnorte",
+   "name": "Madrid Norte TCG",
+   "url": "https://madridnortetcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Ojo: sus 4 reseñas en Trustpilot son de 1 estrella (preventas canceladas meses después y sin respuesta). Paga con un método que te proteja.",
+   "trustpilot": {
+    "score": 2.6,
+    "reviews": 4,
+    "url": "https://es.trustpilot.com/review/madridnortetcg.com"
+   },
+   "country": "ES",
+   "city": "San Sebastián de los Reyes (Madrid)",
+   "reliability": 50,
+   "price_index": 1.231,
+   "matched": 39,
+   "products": 66,
+   "score": 47
+  },
+  {
    "id": "templarsarena",
    "name": "Templars Arena",
    "url": "https://templarsarena.com",
@@ -883,8 +903,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.431,
-   "matched": 185,
+   "price_index": 1.443,
+   "matched": 186,
    "products": 436,
    "score": 46
   },
@@ -906,26 +926,6 @@
    "price_index": 1.365,
    "matched": 90,
    "products": 344,
-   "score": 46
-  },
-  {
-   "id": "madridnorte",
-   "name": "Madrid Norte TCG",
-   "url": "https://madridnortetcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Ojo: sus 4 reseñas en Trustpilot son de 1 estrella (preventas canceladas meses después y sin respuesta). Paga con un método que te proteja.",
-   "trustpilot": {
-    "score": 2.6,
-    "reviews": 4,
-    "url": "https://es.trustpilot.com/review/madridnortetcg.com"
-   },
-   "country": "ES",
-   "city": "San Sebastián de los Reyes (Madrid)",
-   "reliability": 50,
-   "price_index": 1.237,
-   "matched": 40,
-   "products": 66,
    "score": 46
   },
   {
@@ -3187,7 +3187,7 @@
      "store": "reinodecartas",
      "id": "reinodecartas:5153",
      "title": "Caja Abyss Eye japonés | Pokémon M5 — 30 sobres",
-     "price": 99.0,
+     "price": 104.79,
      "available": true,
      "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/caja-abyss-eye-japones/",
      "image": "https://reinodecartas.com/wp-content/uploads/2026/11/abyss-eye-japones-caja-30-sobres.png"
