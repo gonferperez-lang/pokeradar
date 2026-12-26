@@ -78,8 +78,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.059,
-   "matched": 317,
+   "price_index": 1.055,
+   "matched": 319,
    "products": 867,
    "score": 93
   },
@@ -120,8 +120,8 @@
    "city": "Valladolid",
    "reliability": 94,
    "price_index": 1.054,
-   "matched": 33,
-   "products": 280,
+   "matched": 35,
+   "products": 288,
    "score": 91
   },
   {
@@ -140,7 +140,7 @@
    "city": "Burgos",
    "reliability": 88,
    "price_index": 1.053,
-   "matched": 238,
+   "matched": 237,
    "products": 458,
    "score": 88
   },
@@ -179,7 +179,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.051,
+   "price_index": 1.052,
    "matched": 40,
    "products": 202,
    "score": 88
@@ -219,8 +219,8 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.083,
-   "matched": 279,
+   "price_index": 1.082,
+   "matched": 281,
    "products": 702,
    "score": 87
   },
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.131,
+   "price_index": 1.129,
    "matched": 286,
    "products": 1681,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.083,
-   "matched": 40,
+   "price_index": 1.084,
+   "matched": 39,
    "products": 81,
    "score": 78
   },
@@ -547,22 +547,6 @@
    "score": 70
   },
   {
-   "id": "gamebros",
-   "name": "Game Bros Collection",
-   "url": "https://www.gamebroscollection.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 50,
-   "price_index": 1.029,
-   "matched": 9,
-   "products": 36,
-   "score": 67
-  },
-  {
    "id": "kadoplay",
    "name": "Kadoplay",
    "url": "https://kadoplay.com",
@@ -577,10 +561,26 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.223,
-   "matched": 124,
+   "price_index": 1.209,
+   "matched": 126,
    "products": 277,
-   "score": 66
+   "score": 68
+  },
+  {
+   "id": "gamebros",
+   "name": "Game Bros Collection",
+   "url": "https://www.gamebroscollection.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 50,
+   "price_index": 1.029,
+   "matched": 9,
+   "products": 36,
+   "score": 67
   },
   {
    "id": "thepokeshop",
@@ -655,27 +655,6 @@
    "score": 62
   },
   {
-   "id": "godofcards",
-   "name": "God of Cards",
-   "url": "https://godofcards.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1370,
-    "url": "https://es.trustpilot.com/review/godofcards.com"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 96,
-   "price_index": 1.374,
-   "matched": 61,
-   "products": 297,
-   "score": 60
-  },
-  {
    "id": "bimbacards",
    "name": "Bimba Cards",
    "url": "https://bimbacards.com",
@@ -694,6 +673,27 @@
    "matched": 95,
    "products": 176,
    "score": 60
+  },
+  {
+   "id": "godofcards",
+   "name": "God of Cards",
+   "url": "https://godofcards.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1370,
+    "url": "https://es.trustpilot.com/review/godofcards.com"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 96,
+   "price_index": 1.382,
+   "matched": 60,
+   "products": 297,
+   "score": 59
   },
   {
    "id": "mazobueno",
@@ -730,8 +730,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.181,
-   "matched": 76,
+   "price_index": 1.187,
+   "matched": 77,
    "products": 280,
    "score": 58
   },
@@ -793,26 +793,10 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.333,
-   "matched": 199,
+   "price_index": 1.339,
+   "matched": 200,
    "products": 983,
-   "score": 55
-  },
-  {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.154,
-   "matched": 68,
-   "products": 147,
-   "score": 55
+   "score": 54
   },
   {
    "id": "bescards",
@@ -830,25 +814,25 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 203,
+   "price_index": 1.496,
+   "matched": 204,
    "products": 636,
    "score": 53
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
    "trustpilot": {},
    "country": "ES",
-   "city": "Murcia",
+   "city": "Mungia (Bizkaia)",
    "reliability": 50,
    "price_index": 1.174,
-   "matched": 13,
-   "products": 25,
+   "matched": 68,
+   "products": 147,
    "score": 53
   },
   {
@@ -868,24 +852,20 @@
    "score": 52
   },
   {
-   "id": "madridnorte",
-   "name": "Madrid Norte TCG",
-   "url": "https://madridnortetcg.com",
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Ojo: sus 4 reseñas en Trustpilot son de 1 estrella (preventas canceladas meses después y sin respuesta). Paga con un método que te proteja.",
-   "trustpilot": {
-    "score": 2.6,
-    "reviews": 4,
-    "url": "https://es.trustpilot.com/review/madridnortetcg.com"
-   },
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
    "country": "ES",
-   "city": "San Sebastián de los Reyes (Madrid)",
+   "city": "Murcia",
    "reliability": 50,
-   "price_index": 1.231,
-   "matched": 41,
-   "products": 66,
-   "score": 47
+   "price_index": 1.187,
+   "matched": 12,
+   "products": 25,
+   "score": 51
   },
   {
    "id": "templarsarena",
@@ -903,8 +883,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.455,
-   "matched": 185,
+   "price_index": 1.458,
+   "matched": 188,
    "products": 436,
    "score": 46
   },
@@ -923,9 +903,29 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.365,
-   "matched": 90,
+   "price_index": 1.363,
+   "matched": 92,
    "products": 344,
+   "score": 46
+  },
+  {
+   "id": "madridnorte",
+   "name": "Madrid Norte TCG",
+   "url": "https://madridnortetcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Ojo: sus 4 reseñas en Trustpilot son de 1 estrella (preventas canceladas meses después y sin respuesta). Paga con un método que te proteja.",
+   "trustpilot": {
+    "score": 2.6,
+    "reviews": 4,
+    "url": "https://es.trustpilot.com/review/madridnortetcg.com"
+   },
+   "country": "ES",
+   "city": "San Sebastián de los Reyes (Madrid)",
+   "reliability": 50,
+   "price_index": 1.237,
+   "matched": 40,
+   "products": 66,
    "score": 46
   },
   {
@@ -7056,93 +7056,6 @@
    ]
   },
   {
-   "title": "Pokemon Charizard ex Super-Premium Collection",
-   "saving": 52.01,
-   "offers": [
-    {
-     "store": "bescards",
-     "id": "bescards:15831766532440",
-     "title": "Pokemon Charizard ex Super-Premium Collection",
-     "price": 89.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-charizard-ex-super-premium-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831766532440-34e3ee6fd5f57b8dd7a1fbb96e587825079383de.jpg?v=1782435486"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320893772113",
-     "title": "Charizard EX Premium Collection | POKÉMON | Inglés",
-     "price": 46.99,
-     "available": false,
-     "url": "https://todohits.com/products/coleccion-premium-charizard-ex-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/1024-x-1024-tienda-nube-2024-05-09t173409-778-677ec423e05d4e97a017152869824328-640-0.png?v=1756573830"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:15928888197465",
-     "title": "Charizard EX Premium Collection",
-     "price": 47.42,
-     "available": false,
-     "url": "https://beamcardshop.com/products/charizard-ex-premium-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/Charizard-EX-Premium-Collection-Box_1.webp?v=1778670886"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:8706719285571:53935969239363",
-     "title": "Charizard ex Premium Collection – Inglés",
-     "price": 69.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/pokemon-caja-charizard-ex-premium-collection-ingles-2023?variant=53935969239363",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/P8977_3D_Charizard_Premium_Coll_Left_EN-2085x2000-1478e37.jpg?v=1754154282"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:9894418284888",
-     "title": "Caja Charizard EX Super Premium Collection - Ingles",
-     "price": 69.95,
-     "available": false,
-     "url": "https://cardzone.es/products/reserva-caja-charizard-ex-super-premium-collection-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/siguemeeninstagram_1920x1920px_-2024-08-01T155534.911_bfe96751-ea40-436d-8d58-260d0b63e0b3.png?v=1722520730"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:10748145172744",
-     "title": "Pokémon TCG: Charizard ex Super-Premium Collection – Inglés [CAJA DAÑADA]",
-     "price": 76.9,
-     "available": false,
-     "url": "https://kadoplay.com/products/pokemon-tcg-charizard-ex-super-premium-collection-ingles-caja-danada",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/charizard-ex-super-premium-collection-cajas-pokemon.png?v=1771348596"
-    },
-    {
-     "store": "thepokeshop",
-     "id": "thepokeshop:781",
-     "title": "Super-Premium Collection: Charizard EX – Inglés",
-     "price": 82.95,
-     "available": false,
-     "url": "https://thepoke.shop/comprar/super-premium-collection-charizard-ex/",
-     "image": "https://thepoke.shop/wp-content/uploads/2025/01/pokemon-charizard-ex.webp"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:9571376300355",
-     "title": "Pokémon Charizard EX Super Premium Collection",
-     "price": 89.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/charizard-ex-super-premium-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-charizard-ex-super-premium-collection-2102423.webp?v=1755460176"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10139050934605",
-     "title": "Charizard ex Super-Premium Collection",
-     "price": 99.0,
-     "available": false,
-     "url": "https://templarsarena.com/products/charizard-ex-super-premium-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Charizard1__38050.webp?v=1750927521"
-    }
-   ]
-  },
-  {
    "title": "Cyber Judge Booster Box Japonés",
    "saving": 50.05,
    "offers": [
@@ -9140,6 +9053,93 @@
      "available": false,
      "url": "https://www.bescards.com/products/pokemon-scarlet-ex-booster-pack-jp",
      "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831794811224-43562fa9ec64debcd132a211924be74d186ad882.jpg?v=1782437051"
+    }
+   ]
+  },
+  {
+   "title": "Pokemon TCG: Wild Force Booster - Japanese",
+   "saving": 2.0,
+   "offers": [
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10681519178061",
+     "title": "Pokemon TCG: Wild Force Booster - Japanese",
+     "price": 3.9,
+     "available": true,
+     "url": "https://templarsarena.com/products/pokemon-tcg-wild-force-booster-japanese-copy",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Pokemon-Scarlet-Violet-Wild_Force-Booster-Pack-Japanese.avif?v=1780065639"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10758675792209",
+     "title": "Sobre Wild Force | POKÉMON | Japonés",
+     "price": 3.99,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-wild-force-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Wild_Force_POKeMON_Japones.png?v=1776414803"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:9048255168835",
+     "title": "Pokémon Wild Force Booster Pack",
+     "price": 2.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-wild-force-sv5k-booster-pack",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-wild-force-booster-pack-2843743.webp?v=1755460740"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15277503578435:54244597498179",
+     "title": "Sobre Wild Force sv5K – Japonés",
+     "price": 3.47,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobre-wild-force-sv5k?variant=54244597498179",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Wild_Force_Sobre_Pokemillon.png?v=1772529912"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:9464854380841",
+     "title": "BOOSTER POKEMON SV5K WILD FORCE - SOBRE JAPONÉS",
+     "price": 4.0,
+     "available": false,
+     "url": "https://sunnystore.es/products/booster-pokemon-sv5k-wild-force-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/WILDFORCESOBRE-1-Photoroom.jpg?v=1725005940"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:9915929133399",
+     "title": "Pokémon - Wild Force (SV5K) Booster Pack - JPN",
+     "price": 4.59,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-wild-force-sv5k-booster-pack-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Wild_Force_SV5K_Booster_Pack_-_JPN_ead8809548df9404.webp?v=1791208156"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:14782215192908",
+     "title": "Booster Pokémon SV5K Wild Force – Japonais",
+     "price": 4.9,
+     "available": false,
+     "url": "https://www.poke-geek.fr/products/booster-pokemon-wild-force-sv5k",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-sv5k-wild-force-japonais-118.webp?v=1778717593"
+    },
+    {
+     "store": "hikaru",
+     "id": "hikaru:9976663212365",
+     "title": "Booster Wild Force - SV5K - Japonais",
+     "price": 4.9,
+     "available": false,
+     "url": "https://hikarudistribution.com/products/booster-wild-force-sv5k-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-sv5K.png?v=1740413066"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831807000920",
+     "title": "Pokemon Wild Force Booster Pack [JP]",
+     "price": 4.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-wild-force-booster-pack-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831807000920-6ac34b00d6cf818906192d10fe345e1ad4042a6d.jpg?v=1782437599"
     }
    ]
   }
