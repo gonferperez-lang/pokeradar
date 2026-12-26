@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.056,
-   "matched": 318,
+   "price_index": 1.058,
+   "matched": 317,
    "products": 867,
    "score": 93
   },
@@ -220,7 +220,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 280,
+   "matched": 279,
    "products": 702,
    "score": 87
   },
@@ -240,7 +240,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.037,
-   "matched": 200,
+   "matched": 201,
    "products": 778,
    "score": 87
   },
@@ -561,8 +561,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.217,
-   "matched": 125,
+   "price_index": 1.22,
+   "matched": 124,
    "products": 277,
    "score": 67
   },
@@ -655,27 +655,6 @@
    "score": 62
   },
   {
-   "id": "godofcards",
-   "name": "God of Cards",
-   "url": "https://godofcards.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1370,
-    "url": "https://es.trustpilot.com/review/godofcards.com"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 96,
-   "price_index": 1.374,
-   "matched": 61,
-   "products": 297,
-   "score": 60
-  },
-  {
    "id": "bimbacards",
    "name": "Bimba Cards",
    "url": "https://bimbacards.com",
@@ -694,6 +673,27 @@
    "matched": 95,
    "products": 176,
    "score": 60
+  },
+  {
+   "id": "godofcards",
+   "name": "God of Cards",
+   "url": "https://godofcards.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1370,
+    "url": "https://es.trustpilot.com/review/godofcards.com"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 96,
+   "price_index": 1.382,
+   "matched": 60,
+   "products": 297,
+   "score": 59
   },
   {
    "id": "mazobueno",
@@ -793,10 +793,10 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.339,
-   "matched": 200,
+   "price_index": 1.333,
+   "matched": 199,
    "products": 983,
-   "score": 54
+   "score": 55
   },
   {
    "id": "ryucards",
@@ -809,10 +809,10 @@
    "country": "ES",
    "city": "Mungia (Bizkaia)",
    "reliability": 50,
-   "price_index": 1.163,
+   "price_index": 1.154,
    "matched": 68,
-   "products": 148,
-   "score": 54
+   "products": 147,
+   "score": 55
   },
   {
    "id": "bescards",
@@ -830,8 +830,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 203,
+   "price_index": 1.496,
+   "matched": 202,
    "products": 636,
    "score": 53
   },
@@ -883,8 +883,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.46,
-   "matched": 186,
+   "price_index": 1.458,
+   "matched": 185,
    "products": 436,
    "score": 46
   },
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.364,
-   "matched": 91,
+   "price_index": 1.365,
+   "matched": 90,
    "products": 344,
    "score": 46
   },
