@@ -78,8 +78,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.056,
-   "matched": 320,
+   "price_index": 1.058,
+   "matched": 317,
    "products": 867,
    "score": 93
   },
@@ -220,7 +220,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 281,
+   "matched": 279,
    "products": 702,
    "score": 87
   },
@@ -240,7 +240,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.037,
-   "matched": 201,
+   "matched": 200,
    "products": 778,
    "score": 87
   },
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.131,
+   "price_index": 1.129,
    "matched": 286,
    "products": 1681,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
    "score": 78
   },
@@ -670,7 +670,7 @@
    "city": "",
    "reliability": 61,
    "price_index": 1.164,
-   "matched": 95,
+   "matched": 96,
    "products": 176,
    "score": 60
   },
@@ -799,6 +799,22 @@
    "score": 55
   },
   {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.154,
+   "matched": 68,
+   "products": 147,
+   "score": 55
+  },
+  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -814,25 +830,25 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.498,
-   "matched": 203,
+   "price_index": 1.5,
+   "matched": 201,
    "products": 636,
    "score": 53
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
    "trustpilot": {},
    "country": "ES",
-   "city": "Mungia (Bizkaia)",
+   "city": "Murcia",
    "reliability": 50,
    "price_index": 1.174,
-   "matched": 68,
-   "products": 147,
+   "matched": 13,
+   "products": 25,
    "score": 53
   },
   {
@@ -852,42 +868,6 @@
    "score": 52
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
-   "products": 25,
-   "score": 50
-  },
-  {
-   "id": "madridnorte",
-   "name": "Madrid Norte TCG",
-   "url": "https://madridnortetcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Ojo: sus 4 reseñas en Trustpilot son de 1 estrella (preventas canceladas meses después y sin respuesta). Paga con un método que te proteja.",
-   "trustpilot": {
-    "score": 2.6,
-    "reviews": 4,
-    "url": "https://es.trustpilot.com/review/madridnortetcg.com"
-   },
-   "country": "ES",
-   "city": "San Sebastián de los Reyes (Madrid)",
-   "reliability": 50,
-   "price_index": 1.231,
-   "matched": 39,
-   "products": 66,
-   "score": 47
-  },
-  {
    "id": "templarsarena",
    "name": "Templars Arena",
    "url": "https://templarsarena.com",
@@ -904,7 +884,7 @@
    "lang": "en",
    "reliability": 76,
    "price_index": 1.458,
-   "matched": 188,
+   "matched": 186,
    "products": 436,
    "score": 46
   },
@@ -926,6 +906,26 @@
    "price_index": 1.365,
    "matched": 90,
    "products": 344,
+   "score": 46
+  },
+  {
+   "id": "madridnorte",
+   "name": "Madrid Norte TCG",
+   "url": "https://madridnortetcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Ojo: sus 4 reseñas en Trustpilot son de 1 estrella (preventas canceladas meses después y sin respuesta). Paga con un método que te proteja.",
+   "trustpilot": {
+    "score": 2.6,
+    "reviews": 4,
+    "url": "https://es.trustpilot.com/review/madridnortetcg.com"
+   },
+   "country": "ES",
+   "city": "San Sebastián de los Reyes (Madrid)",
+   "reliability": 50,
+   "price_index": 1.237,
+   "matched": 40,
+   "products": 66,
    "score": 46
   },
   {
