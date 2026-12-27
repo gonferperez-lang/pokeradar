@@ -78,8 +78,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.058,
-   "matched": 317,
+   "price_index": 1.06,
+   "matched": 318,
    "products": 867,
    "score": 93
   },
@@ -670,7 +670,7 @@
    "city": "",
    "reliability": 61,
    "price_index": 1.164,
-   "matched": 95,
+   "matched": 96,
    "products": 176,
    "score": 60
   },
@@ -753,7 +753,7 @@
    "reliability": 87,
    "price_index": 1.352,
    "matched": 28,
-   "products": 442,
+   "products": 440,
    "score": 57
   },
   {
@@ -778,6 +778,22 @@
    "score": 57
   },
   {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.154,
+   "matched": 68,
+   "products": 147,
+   "score": 55
+  },
+  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -793,26 +809,10 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.332,
-   "matched": 199,
+   "price_index": 1.339,
+   "matched": 200,
    "products": 983,
-   "score": 55
-  },
-  {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.154,
-   "matched": 68,
-   "products": 147,
-   "score": 55
+   "score": 54
   },
   {
    "id": "bescards",
@@ -830,7 +830,7 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
+   "price_index": 1.498,
    "matched": 201,
    "products": 636,
    "score": 53
@@ -883,7 +883,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.455,
+   "price_index": 1.431,
    "matched": 185,
    "products": 436,
    "score": 46
@@ -1252,7 +1252,7 @@
      "store": "reinodecartas",
      "id": "reinodecartas:3644",
      "title": "Pokémon Mega Symphonia | Caja de Sobres (Japonés)",
-     "price": 110.99,
+     "price": 119.69,
      "available": true,
      "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/mega-symphonia-caja-pokemon-tcg-japones/",
      "image": "https://reinodecartas.com/wp-content/uploads/2026/11/1b338d08f7ec9ed74f481cd6feea0a55e4d4ad2d400d20835622621cb2300cfa.jpg"
