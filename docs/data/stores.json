@@ -42,25 +42,24 @@
    "score": 95
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "note": "",
    "trustpilot": {
     "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
    },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.053,
-   "matched": 319,
-   "products": 867,
-   "score": 94
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.03,
+   "matched": 31,
+   "products": 268,
+   "score": 93
   },
   {
    "id": "otakura",
@@ -84,6 +83,27 @@
    "score": 93
   },
   {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.055,
+   "matched": 317,
+   "products": 867,
+   "score": 93
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -103,26 +123,6 @@
    "matched": 108,
    "products": 746,
    "score": 92
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.059,
-   "matched": 34,
-   "products": 268,
-   "score": 90
   },
   {
    "id": "sunnystore",
@@ -220,7 +220,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 282,
+   "matched": 280,
    "products": 704,
    "score": 87
   },
@@ -239,8 +239,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.037,
-   "matched": 200,
+   "price_index": 1.036,
+   "matched": 201,
    "products": 778,
    "score": 87
   },
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.127,
+   "price_index": 1.131,
    "matched": 286,
    "products": 1683,
-   "score": 79
+   "score": 78
   },
   {
    "id": "todohits",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
    "score": 78
   },
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.22,
-   "matched": 124,
+   "price_index": 1.209,
+   "matched": 126,
    "products": 277,
-   "score": 67
+   "score": 68
   },
   {
    "id": "gamebros",
@@ -814,8 +814,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.479,
-   "matched": 204,
+   "price_index": 1.496,
+   "matched": 202,
    "products": 636,
    "score": 53
   },
@@ -836,6 +836,22 @@
    "score": 53
   },
   {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.178,
+   "matched": 12,
+   "products": 24,
+   "score": 52
+  },
+  {
    "id": "otakuya",
    "name": "Otakuya",
    "url": "https://tcg.otakuya.es",
@@ -850,22 +866,6 @@
    "matched": 55,
    "products": 211,
    "score": 52
-  },
-  {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
-   "products": 24,
-   "score": 50
   },
   {
    "id": "templarsarena",
@@ -883,8 +883,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.455,
-   "matched": 187,
+   "price_index": 1.458,
+   "matched": 185,
    "products": 443,
    "score": 46
   },
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.365,
-   "matched": 90,
+   "price_index": 1.363,
+   "matched": 92,
    "products": 344,
    "score": 46
   },
