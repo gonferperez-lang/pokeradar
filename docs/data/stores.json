@@ -239,8 +239,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.036,
-   "matched": 201,
+   "price_index": 1.037,
+   "matched": 200,
    "products": 778,
    "score": 87
   },
@@ -260,10 +260,10 @@
    "city": "",
    "lang": "it",
    "reliability": 82,
-   "price_index": 1.036,
+   "price_index": 1.026,
    "matched": 123,
    "products": 438,
-   "score": 86
+   "score": 87
   },
   {
    "id": "amazon",
@@ -547,26 +547,6 @@
    "score": 70
   },
   {
-   "id": "kadoplay",
-   "name": "Kadoplay",
-   "url": "https://kadoplay.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 70,
-    "url": "https://es.trustpilot.com/review/kadoplay.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 81,
-   "price_index": 1.22,
-   "matched": 124,
-   "products": 277,
-   "score": 67
-  },
-  {
    "id": "gamebros",
    "name": "Game Bros Collection",
    "url": "https://www.gamebroscollection.com",
@@ -581,6 +561,26 @@
    "matched": 9,
    "products": 36,
    "score": 67
+  },
+  {
+   "id": "kadoplay",
+   "name": "Kadoplay",
+   "url": "https://kadoplay.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 70,
+    "url": "https://es.trustpilot.com/review/kadoplay.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 81,
+   "price_index": 1.224,
+   "matched": 124,
+   "products": 277,
+   "score": 66
   },
   {
    "id": "thepokeshop",
@@ -601,6 +601,26 @@
    "matched": 109,
    "products": 178,
    "score": 64
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.25,
+   "matched": 35,
+   "products": 69,
+   "score": 62
   },
   {
    "id": "noraku",
@@ -650,7 +670,7 @@
    "city": "",
    "reliability": 61,
    "price_index": 1.164,
-   "matched": 95,
+   "matched": 96,
    "products": 176,
    "score": 60
   },
@@ -694,26 +714,6 @@
    "matched": 24,
    "products": 39,
    "score": 59
-  },
-  {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.293,
-   "matched": 34,
-   "products": 69,
-   "score": 58
   },
   {
    "id": "canarypop",
@@ -774,29 +774,8 @@
    "reliability": 80,
    "price_index": 1.314,
    "matched": 15,
-   "products": 69,
+   "products": 71,
    "score": 57
-  },
-  {
-   "id": "cardcosmos",
-   "name": "CardCosmos",
-   "url": "https://cardcosmos.de",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 128,
-    "url": "https://es.trustpilot.com/review/cardcosmos.de"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 80,
-   "price_index": 1.332,
-   "matched": 199,
-   "products": 983,
-   "score": 55
   },
   {
    "id": "ryucards",
@@ -830,9 +809,30 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 201,
+   "price_index": 1.496,
+   "matched": 202,
    "products": 636,
+   "score": 53
+  },
+  {
+   "id": "cardcosmos",
+   "name": "CardCosmos",
+   "url": "https://cardcosmos.de",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 128,
+    "url": "https://es.trustpilot.com/review/cardcosmos.de"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 80,
+   "price_index": 1.349,
+   "matched": 198,
+   "products": 983,
    "score": 53
   },
   {
@@ -883,7 +883,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.455,
+   "price_index": 1.431,
    "matched": 185,
    "products": 443,
    "score": 46
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.242,
-   "matched": 41,
+   "price_index": 1.237,
+   "matched": 42,
    "products": 66,
    "score": 46
   },
@@ -6264,9 +6264,18 @@
    ]
   },
   {
-   "title": "Sobre Rivales Predestinados | POKÉMON | Español",
+   "title": "Sobre Rivales Predestinados (ESP)",
    "saving": 1.37,
    "offers": [
+    {
+     "store": "elbazartcg",
+     "id": "elbazartcg:15020527944028",
+     "title": "Sobre Rivales Predestinados (ESP)",
+     "price": 5.59,
+     "available": true,
+     "url": "https://elbazartcg.com/products/sobre-rivales-predestinados",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/sobres_rivales_3066dbbe-81b8-4367-a2ea-eca6cf4d4812.png?v=1780679479"
+    },
     {
      "store": "todohits",
      "id": "todohits:10320890102097",
@@ -6302,15 +6311,6 @@
      "available": false,
      "url": "https://www.jjcollection.es/products/sobre-emblistado-rivales-predestinados-espanol-pokemon-tcg",
      "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/sleevs-booster-destined-Photoroom.png?v=1770590575"
-    },
-    {
-     "store": "elbazartcg",
-     "id": "elbazartcg:15020527944028",
-     "title": "Sobre Rivales Predestinados (ESP)",
-     "price": 5.59,
-     "available": false,
-     "url": "https://elbazartcg.com/products/sobre-rivales-predestinados",
-     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/sobres_rivales_3066dbbe-81b8-4367-a2ea-eca6cf4d4812.png?v=1780679479"
     },
     {
      "store": "latiendadelascartas",
