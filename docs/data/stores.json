@@ -42,26 +42,6 @@
    "score": 95
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.03,
-   "matched": 31,
-   "products": 268,
-   "score": 93
-  },
-  {
    "id": "otakura",
    "name": "Otakura",
    "url": "https://otakura.com",
@@ -98,7 +78,7 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.055,
+   "price_index": 1.058,
    "matched": 317,
    "products": 867,
    "score": 93
@@ -123,6 +103,26 @@
    "matched": 108,
    "products": 746,
    "score": 92
+  },
+  {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.059,
+   "matched": 34,
+   "products": 268,
+   "score": 90
   },
   {
    "id": "sunnystore",
@@ -239,8 +239,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.036,
-   "matched": 201,
+   "price_index": 1.037,
+   "matched": 200,
    "products": 778,
    "score": 87
   },
@@ -260,10 +260,10 @@
    "city": "",
    "lang": "it",
    "reliability": 82,
-   "price_index": 1.036,
+   "price_index": 1.026,
    "matched": 123,
    "products": 438,
-   "score": 86
+   "score": 87
   },
   {
    "id": "amazon",
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.131,
+   "price_index": 1.127,
    "matched": 286,
    "products": 1683,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -449,26 +449,6 @@
    "score": 78
   },
   {
-   "id": "frikidenacimiento",
-   "name": "Friki de Nacimiento",
-   "url": "https://frikidenacimiento.es",
-   "platform": "woo_rss",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 153,
-    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 88,
-   "price_index": 1.152,
-   "matched": 157,
-   "products": 231,
-   "score": 78
-  },
-  {
    "id": "pokegeek",
    "name": "Poke-Geek",
    "url": "https://www.poke-geek.fr",
@@ -507,6 +487,26 @@
    "price_index": 1.005,
    "matched": 33,
    "products": 79,
+   "score": 77
+  },
+  {
+   "id": "frikidenacimiento",
+   "name": "Friki de Nacimiento",
+   "url": "https://frikidenacimiento.es",
+   "platform": "woo_rss",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 153,
+    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 88,
+   "price_index": 1.155,
+   "matched": 157,
+   "products": 231,
    "score": 77
   },
   {
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.209,
-   "matched": 126,
+   "price_index": 1.22,
+   "matched": 124,
    "products": 277,
-   "score": 68
+   "score": 67
   },
   {
    "id": "gamebros",
@@ -601,6 +601,26 @@
    "matched": 109,
    "products": 178,
    "score": 64
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.25,
+   "matched": 35,
+   "products": 69,
+   "score": 62
   },
   {
    "id": "noraku",
@@ -650,7 +670,7 @@
    "city": "",
    "reliability": 61,
    "price_index": 1.164,
-   "matched": 95,
+   "matched": 96,
    "products": 176,
    "score": 60
   },
@@ -694,26 +714,6 @@
    "matched": 24,
    "products": 39,
    "score": 59
-  },
-  {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.293,
-   "matched": 34,
-   "products": 69,
-   "score": 58
   },
   {
    "id": "canarypop",
@@ -778,6 +778,22 @@
    "score": 57
   },
   {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.154,
+   "matched": 68,
+   "products": 147,
+   "score": 55
+  },
+  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -793,10 +809,10 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.332,
-   "matched": 199,
+   "price_index": 1.339,
+   "matched": 200,
    "products": 983,
-   "score": 55
+   "score": 54
   },
   {
    "id": "bescards",
@@ -820,22 +836,6 @@
    "score": 53
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.174,
-   "matched": 68,
-   "products": 147,
-   "score": 53
-  },
-  {
    "id": "laescotilla",
    "name": "La Escotilla",
    "url": "https://laescotillajuegos.com",
@@ -846,10 +846,10 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 50,
-   "price_index": 1.178,
-   "matched": 12,
+   "price_index": 1.174,
+   "matched": 13,
    "products": 24,
-   "score": 52
+   "score": 53
   },
   {
    "id": "otakuya",
@@ -883,7 +883,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.458,
+   "price_index": 1.431,
    "matched": 185,
    "products": 443,
    "score": 46
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.363,
-   "matched": 92,
+   "price_index": 1.365,
+   "matched": 90,
    "products": 344,
    "score": 46
   },
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.237,
-   "matched": 40,
+   "price_index": 1.242,
+   "matched": 41,
    "products": 66,
    "score": 46
   },
@@ -5016,18 +5016,9 @@
    ]
   },
   {
-   "title": "30th Celebration Booster Box [Japonés]",
+   "title": "30th CELEBRATION Japanese Booster Box",
    "saving": 135.05,
    "offers": [
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:30th-celebration-booster-box-japones",
-     "title": "30th Celebration Booster Box [Japonés]",
-     "price": 154.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/30th-celebration-booster-box-japones/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/09/Producto_600x600px-4-42.webp"
-    },
     {
      "store": "pokezilla",
      "id": "pokezilla:8128169148506",
@@ -5063,6 +5054,15 @@
      "available": false,
      "url": "https://pikamon.eu/products/pokemon-tcg-30th-celebration-booster-box-japanese?variant=56041367830857",
      "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/0001-6227875081239757182.png?v=1795116821"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:30th-celebration-booster-box-japones",
+     "title": "30th Celebration Booster Box [Japonés]",
+     "price": 154.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/30th-celebration-booster-box-japones/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/09/Producto_600x600px-4-42.webp"
     },
     {
      "store": "jjcollection",
@@ -8044,6 +8044,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/bundle_delta_reing_pokemon_ingles.jpg?v=1795178894"
     },
     {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:delta-reign-booster-bundle-ingles",
+     "title": "Delta Reign Booster Bundle [Inglés]",
+     "price": 44.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/ofertas-navidad-tcg/delta-reign-booster-bundle-ingles/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-22-22.webp"
+    },
+    {
      "store": "todohits",
      "id": "todohits:11377524506961",
      "title": "Booster Bundle Delta Reign | POKÉMON | Inglés",
@@ -8078,15 +8087,6 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-bundle-delta-reign-en",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/boosterbundleDELTA_12c1214f-6530-48bb-988f-2cf90f3b5451.webp?v=1794839758"
-    },
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:delta-reign-booster-bundle-ingles",
-     "title": "Delta Reign Booster Bundle [Inglés]",
-     "price": 41.9,
-     "available": false,
-     "url": "https://frikidenacimiento.es/ofertas-navidad-tcg/delta-reign-booster-bundle-ingles/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-22-22.webp"
     },
     {
      "store": "cardzone",
