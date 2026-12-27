@@ -63,6 +63,47 @@
    "score": 93
   },
   {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.058,
+   "matched": 317,
+   "products": 867,
+   "score": 93
+  },
+  {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.042,
+   "matched": 32,
+   "products": 268,
+   "score": 92
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -84,47 +125,6 @@
    "score": 92
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.064,
-   "matched": 318,
-   "products": 867,
-   "score": 92
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.054,
-   "matched": 35,
-   "products": 268,
-   "score": 91
-  },
-  {
    "id": "sunnystore",
    "name": "SunnyStore",
    "url": "https://sunnystore.es",
@@ -140,7 +140,7 @@
    "city": "Burgos",
    "reliability": 88,
    "price_index": 1.053,
-   "matched": 237,
+   "matched": 238,
    "products": 458,
    "score": 88
   },
@@ -179,7 +179,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.05,
+   "price_index": 1.052,
    "matched": 41,
    "products": 207,
    "score": 88
@@ -219,7 +219,7 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.083,
+   "price_index": 1.082,
    "matched": 280,
    "products": 704,
    "score": 87
@@ -260,10 +260,10 @@
    "city": "",
    "lang": "it",
    "reliability": 82,
-   "price_index": 1.036,
+   "price_index": 1.026,
    "matched": 123,
    "products": 438,
-   "score": 86
+   "score": 87
   },
   {
    "id": "amazon",
@@ -307,6 +307,26 @@
    "score": 85
   },
   {
+   "id": "unsobremas",
+   "name": "UNSOBREMAS",
+   "url": "https://unsobremas.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 122,
+    "url": "https://es.trustpilot.com/review/unsobremas.com"
+   },
+   "country": "ES",
+   "city": "Barcelona",
+   "reliability": 82,
+   "price_index": 1.066,
+   "matched": 135,
+   "products": 276,
+   "score": 83
+  },
+  {
    "id": "pikamon",
    "name": "Pikamon",
    "url": "https://pikamon.eu",
@@ -326,26 +346,6 @@
    "matched": 63,
    "products": 268,
    "score": 83
-  },
-  {
-   "id": "unsobremas",
-   "name": "UNSOBREMAS",
-   "url": "https://unsobremas.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 122,
-    "url": "https://es.trustpilot.com/review/unsobremas.com"
-   },
-   "country": "ES",
-   "city": "Barcelona",
-   "reliability": 82,
-   "price_index": 1.071,
-   "matched": 135,
-   "products": 276,
-   "score": 82
   },
   {
    "id": "cartadia",
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.127,
+   "price_index": 1.131,
    "matched": 286,
    "products": 1683,
-   "score": 79
+   "score": 78
   },
   {
    "id": "todohits",
@@ -547,22 +547,6 @@
    "score": 70
   },
   {
-   "id": "gamebros",
-   "name": "Game Bros Collection",
-   "url": "https://www.gamebroscollection.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 50,
-   "price_index": 1.029,
-   "matched": 9,
-   "products": 36,
-   "score": 67
-  },
-  {
    "id": "kadoplay",
    "name": "Kadoplay",
    "url": "https://kadoplay.com",
@@ -577,10 +561,26 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.223,
+   "price_index": 1.217,
    "matched": 125,
    "products": 277,
-   "score": 66
+   "score": 67
+  },
+  {
+   "id": "gamebros",
+   "name": "Game Bros Collection",
+   "url": "https://www.gamebroscollection.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 50,
+   "price_index": 1.029,
+   "matched": 9,
+   "products": 36,
+   "score": 67
   },
   {
    "id": "thepokeshop",
@@ -601,6 +601,26 @@
    "matched": 109,
    "products": 178,
    "score": 64
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.25,
+   "matched": 35,
+   "products": 69,
+   "score": 62
   },
   {
    "id": "noraku",
@@ -696,26 +716,6 @@
    "score": 59
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.293,
-   "matched": 34,
-   "products": 69,
-   "score": 58
-  },
-  {
    "id": "canarypop",
    "name": "Canary Pop",
    "url": "https://canarypop.com",
@@ -730,8 +730,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.187,
-   "matched": 77,
+   "price_index": 1.181,
+   "matched": 76,
    "products": 280,
    "score": 58
   },
@@ -793,10 +793,10 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.332,
-   "matched": 199,
+   "price_index": 1.339,
+   "matched": 200,
    "products": 983,
-   "score": 55
+   "score": 54
   },
   {
    "id": "ryucards",
@@ -830,8 +830,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 201,
+   "price_index": 1.496,
+   "matched": 202,
    "products": 636,
    "score": 53
   },
@@ -883,8 +883,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.443,
-   "matched": 186,
+   "price_index": 1.458,
+   "matched": 185,
    "products": 443,
    "score": 46
   },
@@ -6882,93 +6882,6 @@
    ]
   },
   {
-   "title": "Pokemon Terapagos ex Ultra-Premium Collection",
-   "saving": 62.04,
-   "offers": [
-    {
-     "store": "bescards",
-     "id": "bescards:15831802872152",
-     "title": "Pokemon Terapagos ex Ultra-Premium Collection",
-     "price": 179.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-terapagos-ex-ultra-premium-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831802872152-fb58477c5d1c9ffe6a549c80f8eaab97ea7234ba.jpg?v=1782437382"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:9629139861768",
-     "title": "Ultra Premium Collection Terapagos EX - Inglés",
-     "price": 117.95,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/ultra-premium-colletion-terapagos-ex",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon_TCG_Scarlet_Violet_Stellar_Crown_Ultra_Premium_Collection_Ex_png.jpg?v=1737417539"
-    },
-    {
-     "store": "godofcards",
-     "id": "godofcards:8950755393803",
-     "title": "Pokemon Ultra-Premium Collection Terapagos ex",
-     "price": 119.95,
-     "available": false,
-     "url": "https://godofcards.com/products/pokemon-ultra-premium-collection-terapagos-ex",
-     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/Ultra-PremiumCollectionTerapagosexKomprimiert.jpg?v=1741636503"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:9515914920279",
-     "title": "Pokémon - Terapagos ex Ultra Premium Collection - EN",
-     "price": 119.99,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-terapagos-ex-ultra-premium-collection-englisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Terapagos_ex_Ultra_Premium_Collection_-_EN_f78e85e66e05210f.webp?v=1791208519"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320896950609",
-     "title": "Ultra Premium Collection Terapagos EX | POKÉMON | Inglés",
-     "price": 119.99,
-     "available": false,
-     "url": "https://todohits.com/products/ultra-premium-collection-terapagos-ex-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Ultra_Premium_Collection_Terapagos_EX_POK_MON_Espa_ol_ab85ce98-4fff-483b-9ebe-2b02384b5c3a.jpg?v=1756573927"
-    },
-    {
-     "store": "cardverse",
-     "id": "cardverse:9603386114390",
-     "title": "Pokémon - Ultra Premium Collection Terapagos Ex (ENG)",
-     "price": 129.9,
-     "available": false,
-     "url": "https://cardverse.it/products/pokemon-ultra-premium-collection-terapagos-ex-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/TerapagosExUPCENG1.png?v=1746602137"
-    },
-    {
-     "store": "baruzcard",
-     "id": "baruzcard:8778839195915",
-     "title": "Pokemon Ultra Premium Collection Terapagos ex ENG",
-     "price": 139.9,
-     "available": false,
-     "url": "https://baruzcard.it/products/pokemon-ultra-premium-collection-terapagos-ex-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0701/5360/1291/files/pokemon-ultra-premium-collection-terapagos-ex-ita-28899.png?v=1771095345"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10009335038285",
-     "title": "Terapagos ex Ultra-Premium Collection",
-     "price": 175.0,
-     "available": false,
-     "url": "https://templarsarena.com/products/terapagos-ex-ultra-premium-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/pkm-terapagos-ex-ultra-premium-collection.png?v=1748083813"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:9586917146888",
-     "title": "Pokémon TCG Terapagos ex Ultra-Premium Collection – Inglés",
-     "price": 179.9,
-     "available": false,
-     "url": "https://kadoplay.com/products/pokemon-tcg-terapagos-ex-ultra-premium-collection-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-terapagos-ex-ultra-premium-collection.png?v=1768860102"
-    }
-   ]
-  },
-  {
    "title": "Pokemon White Flare Booster Bundle",
    "saving": 55.0,
    "offers": [
@@ -9140,6 +9053,93 @@
      "available": false,
      "url": "https://www.bescards.com/products/pokemon-wild-force-booster-pack-jp",
      "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831807000920-6ac34b00d6cf818906192d10fe345e1ad4042a6d.jpg?v=1782437599"
+    }
+   ]
+  },
+  {
+   "title": "Sobre Evoluciones en Paldea (ESP)",
+   "saving": 1.88,
+   "offers": [
+    {
+     "store": "elbazartcg",
+     "id": "elbazartcg:16079609790812",
+     "title": "Sobre Evoluciones en Paldea (ESP)",
+     "price": 5.99,
+     "available": true,
+     "url": "https://elbazartcg.com/products/sobre-evoluciones-en-paldea-esp",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/paldeasobreesp_4b7f0e07-aada-4f25-a94a-d3449a310618.png?v=1797096370"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10320894263633",
+     "title": "Sobre Evoluciones en Paldea | POKÉMON | Español",
+     "price": 6.69,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-evoluciones-en-paldea-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/display-sobres-cartas-pokemon-escarlata-y-violeta-evolved_14c44bcb-0243-43b6-a3fa-625e43350df1.jpg?v=1756573842"
+    },
+    {
+     "store": "bimbacards",
+     "id": "bimbacards:63828",
+     "title": "Evoluciones en Paldea Booster Pack",
+     "price": 6.9,
+     "available": true,
+     "url": "https://bimbacards.com/pokemon/evoluciones-en-paldea-booster-pack/",
+     "image": "https://bimbacards.com/wp-content/uploads/2026/11/evoluciones-paldea-booster-packs.webp"
+    },
+    {
+     "store": "madridnorte",
+     "id": "madridnorte:15339272601986",
+     "title": "Sobre Evoluciones de Paldea Español - Pokémon TCG",
+     "price": 7.08,
+     "available": true,
+     "url": "https://madridnortetcg.com/products/sobre-evoluciones-de-paldea-espanol-pokemon-tcg",
+     "image": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/sobre-evoluciones-de-paldea-espanol-pokemon-tcg.png?v=1779524132"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15040296059266",
+     "title": "SOBRE POKEMON SV2 EVOLUCIONES DE PALDEA (ESPAÑOL)",
+     "price": 5.2,
+     "available": false,
+     "url": "https://sunnystore.es/products/sobre-pokemon-sv2-evoluciones-de-paldea-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/PANDEA-SOBRES-1-Photoroom.jpg?v=1753115583"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15297378058563:54308405051715",
+     "title": "Sobre Evoluciones de Paldea | Paldea Evolved Booster – Español",
+     "price": 5.33,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/paldea-evolved-sobre?variant=54308405051715",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/products/Pokemon_TCG_Scarlet_Violet_Paldea_Evolved_Booster_Wrap_Chien_Pao_pokemillon.png?v=1775561980"
+    },
+    {
+     "store": "canarypop",
+     "id": "canarypop:9702865043803",
+     "title": "Sobre juego cartas coleccionables Evoluciones en Paldea Pokemon surtido español",
+     "price": 5.95,
+     "available": false,
+     "url": "https://canarypop.com/products/148436",
+     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/img_308537_2ab83e4a6a18c1f73d432a99ab735919_1.jpg?v=1739473871"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:10762691379464",
+     "title": "Sobre Pokémon Evoluciones En Paldea - Español",
+     "price": 6.5,
+     "available": false,
+     "url": "https://latiendadelascartas.com/products/sobre-pokemon-evoluciones-en-paldea-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/sobre-pokemon-evoluciones-en-pladea-crocalor_6e1a3dcd-1a55-47a8-8e1a-d4d233762c6e.jpg?v=1771542811"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:15692685640029",
+     "title": "BOOSTER PACK - EVOLUCIONES EN PALDEA [ES]",
+     "price": 6.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-pack-evoluciones-en-paldea-arte-aleatorio",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/1_eb21b055-a745-48a5-bdf9-aa4f8cd5c6fa.webp?v=1760527677"
     }
    ]
   }
