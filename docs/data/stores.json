@@ -84,6 +84,26 @@
    "score": 93
   },
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.042,
+   "matched": 32,
+   "products": 268,
+   "score": 92
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -103,26 +123,6 @@
    "matched": 108,
    "products": 746,
    "score": 92
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.059,
-   "matched": 34,
-   "products": 268,
-   "score": 90
   },
   {
    "id": "sunnystore",
@@ -221,7 +221,7 @@
    "reliability": 92,
    "price_index": 1.082,
    "matched": 280,
-   "products": 702,
+   "products": 704,
    "score": 87
   },
   {
@@ -240,7 +240,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.037,
-   "matched": 201,
+   "matched": 200,
    "products": 778,
    "score": 87
   },
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.127,
+   "price_index": 1.131,
    "matched": 286,
    "products": 1683,
-   "score": 79
+   "score": 78
   },
   {
    "id": "todohits",
@@ -562,7 +562,7 @@
    "city": "Madrid",
    "reliability": 81,
    "price_index": 1.22,
-   "matched": 124,
+   "matched": 126,
    "products": 277,
    "score": 67
   },
@@ -670,7 +670,7 @@
    "city": "",
    "reliability": 61,
    "price_index": 1.164,
-   "matched": 95,
+   "matched": 96,
    "products": 176,
    "score": 60
   },
@@ -793,26 +793,10 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.332,
+   "price_index": 1.345,
    "matched": 199,
    "products": 983,
-   "score": 55
-  },
-  {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.154,
-   "matched": 68,
-   "products": 147,
-   "score": 55
+   "score": 54
   },
   {
    "id": "bescards",
@@ -833,6 +817,22 @@
    "price_index": 1.496,
    "matched": 202,
    "products": 636,
+   "score": 53
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.17,
+   "matched": 68,
+   "products": 147,
    "score": 53
   },
   {
@@ -862,10 +862,10 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
+   "price_index": 1.187,
+   "matched": 12,
    "products": 25,
-   "score": 50
+   "score": 51
   },
   {
    "id": "templarsarena",
@@ -883,9 +883,9 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.431,
+   "price_index": 1.458,
    "matched": 185,
-   "products": 436,
+   "products": 443,
    "score": 46
   },
   {
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.365,
-   "matched": 90,
+   "price_index": 1.363,
+   "matched": 92,
    "products": 344,
    "score": 46
   },
