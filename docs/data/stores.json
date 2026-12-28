@@ -1,6 +1,26 @@
 {
  "stores": [
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.002,
+   "matched": 36,
+   "products": 268,
+   "score": 96
+  },
+  {
    "id": "pokemoncenter",
    "name": "Pokémon Center",
    "url": "https://www.pokemoncenter.com/en-gb",
@@ -42,6 +62,27 @@
    "score": 95
   },
   {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.053,
+   "matched": 319,
+   "products": 867,
+   "score": 94
+  },
+  {
    "id": "otakura",
    "name": "Otakura",
    "url": "https://otakura.com",
@@ -61,47 +102,6 @@
    "matched": 98,
    "products": 313,
    "score": 93
-  },
-  {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.058,
-   "matched": 318,
-   "products": 867,
-   "score": 93
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.042,
-   "matched": 36,
-   "products": 268,
-   "score": 92
   },
   {
    "id": "baruzcard",
@@ -179,7 +179,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.05,
+   "price_index": 1.052,
    "matched": 41,
    "products": 207,
    "score": 88
@@ -219,9 +219,9 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.083,
-   "matched": 280,
-   "products": 704,
+   "price_index": 1.082,
+   "matched": 283,
+   "products": 705,
    "score": 87
   },
   {
@@ -239,7 +239,7 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.037,
+   "price_index": 1.036,
    "matched": 201,
    "products": 778,
    "score": 87
@@ -342,10 +342,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.067,
+   "price_index": 1.066,
    "matched": 135,
    "products": 276,
-   "score": 82
+   "score": 83
   },
   {
    "id": "cartadia",
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.127,
+   "price_index": 1.131,
    "matched": 286,
    "products": 1683,
-   "score": 79
+   "score": 78
   },
   {
    "id": "todohits",
@@ -464,7 +464,7 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.138,
+   "price_index": 1.133,
    "matched": 101,
    "products": 885,
    "score": 77
@@ -547,22 +547,6 @@
    "score": 70
   },
   {
-   "id": "gamebros",
-   "name": "Game Bros Collection",
-   "url": "https://www.gamebroscollection.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 50,
-   "price_index": 1.029,
-   "matched": 9,
-   "products": 36,
-   "score": 67
-  },
-  {
    "id": "kadoplay",
    "name": "Kadoplay",
    "url": "https://kadoplay.com",
@@ -577,10 +561,26 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.223,
-   "matched": 121,
+   "price_index": 1.196,
+   "matched": 123,
    "products": 273,
-   "score": 66
+   "score": 69
+  },
+  {
+   "id": "gamebros",
+   "name": "Game Bros Collection",
+   "url": "https://www.gamebroscollection.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 50,
+   "price_index": 1.029,
+   "matched": 9,
+   "products": 36,
+   "score": 67
   },
   {
    "id": "thepokeshop",
@@ -799,22 +799,6 @@
    "score": 55
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.154,
-   "matched": 68,
-   "products": 147,
-   "score": 55
-  },
-  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -833,6 +817,22 @@
    "price_index": 1.499,
    "matched": 202,
    "products": 636,
+   "score": 53
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.174,
+   "matched": 68,
+   "products": 147,
    "score": 53
   },
   {
@@ -883,8 +883,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.426,
-   "matched": 187,
+   "price_index": 1.458,
+   "matched": 188,
    "products": 443,
    "score": 46
   },
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.365,
-   "matched": 90,
+   "price_index": 1.363,
+   "matched": 92,
    "products": 344,
    "score": 46
   },
