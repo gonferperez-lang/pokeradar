@@ -1,6 +1,26 @@
 {
  "stores": [
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.003,
+   "matched": 33,
+   "products": 324,
+   "score": 96
+  },
+  {
    "id": "pokemoncenter",
    "name": "Pokémon Center",
    "url": "https://www.pokemoncenter.com/en-gb",
@@ -78,30 +98,10 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.058,
-   "matched": 319,
+   "price_index": 1.056,
+   "matched": 318,
    "products": 867,
    "score": 93
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.042,
-   "matched": 36,
-   "products": 324,
-   "score": 92
   },
   {
    "id": "baruzcard",
@@ -121,7 +121,7 @@
    "reliability": 100,
    "price_index": 1.077,
    "matched": 121,
-   "products": 770,
+   "products": 771,
    "score": 92
   },
   {
@@ -239,8 +239,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.036,
-   "matched": 201,
+   "price_index": 1.037,
+   "matched": 200,
    "products": 778,
    "score": 87
   },
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.127,
+   "price_index": 1.131,
    "matched": 286,
    "products": 1683,
-   "score": 79
+   "score": 78
   },
   {
    "id": "todohits",
@@ -547,26 +547,6 @@
    "score": 70
   },
   {
-   "id": "kadoplay",
-   "name": "Kadoplay",
-   "url": "https://kadoplay.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 70,
-    "url": "https://es.trustpilot.com/review/kadoplay.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 81,
-   "price_index": 1.22,
-   "matched": 122,
-   "products": 273,
-   "score": 67
-  },
-  {
    "id": "gamebros",
    "name": "Game Bros Collection",
    "url": "https://www.gamebroscollection.com",
@@ -581,6 +561,26 @@
    "matched": 9,
    "products": 36,
    "score": 67
+  },
+  {
+   "id": "kadoplay",
+   "name": "Kadoplay",
+   "url": "https://kadoplay.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 70,
+    "url": "https://es.trustpilot.com/review/kadoplay.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 81,
+   "price_index": 1.223,
+   "matched": 121,
+   "products": 273,
+   "score": 66
   },
   {
    "id": "thepokeshop",
@@ -653,26 +653,6 @@
    "matched": 95,
    "products": 176,
    "score": 60
-  },
-  {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.282,
-   "matched": 35,
-   "products": 69,
-   "score": 59
   },
   {
    "id": "godofcards",
@@ -809,10 +789,30 @@
    "country": "ES",
    "city": "Mungia (Bizkaia)",
    "reliability": 50,
-   "price_index": 1.163,
+   "price_index": 1.154,
    "matched": 68,
    "products": 147,
-   "score": 54
+   "score": 55
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.336,
+   "matched": 35,
+   "products": 69,
+   "score": 53
   },
   {
    "id": "bescards",
@@ -830,8 +830,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.498,
-   "matched": 201,
+   "price_index": 1.496,
+   "matched": 202,
    "products": 638,
    "score": 53
   },
@@ -883,7 +883,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.426,
+   "price_index": 1.458,
    "matched": 187,
    "products": 443,
    "score": 46
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.363,
-   "matched": 92,
+   "price_index": 1.365,
+   "matched": 90,
    "products": 344,
    "score": 46
   },
