@@ -119,10 +119,10 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.054,
-   "matched": 33,
+   "price_index": 1.059,
+   "matched": 34,
    "products": 268,
-   "score": 91
+   "score": 90
   },
   {
    "id": "sunnystore",
@@ -403,7 +403,7 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.129,
+   "price_index": 1.127,
    "matched": 286,
    "products": 1683,
    "score": 79
@@ -655,6 +655,27 @@
    "score": 62
   },
   {
+   "id": "godofcards",
+   "name": "God of Cards",
+   "url": "https://godofcards.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.8,
+    "reviews": 1370,
+    "url": "https://es.trustpilot.com/review/godofcards.com"
+   },
+   "country": "DE",
+   "city": "",
+   "lang": "en",
+   "reliability": 96,
+   "price_index": 1.374,
+   "matched": 61,
+   "products": 297,
+   "score": 60
+  },
+  {
    "id": "bimbacards",
    "name": "Bimba Cards",
    "url": "https://bimbacards.com",
@@ -673,27 +694,6 @@
    "matched": 95,
    "products": 176,
    "score": 60
-  },
-  {
-   "id": "godofcards",
-   "name": "God of Cards",
-   "url": "https://godofcards.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Alemania (UE, sin aduanas). Mucho producto japonés. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.8,
-    "reviews": 1370,
-    "url": "https://es.trustpilot.com/review/godofcards.com"
-   },
-   "country": "DE",
-   "city": "",
-   "lang": "en",
-   "reliability": 96,
-   "price_index": 1.382,
-   "matched": 60,
-   "products": 297,
-   "score": 59
   },
   {
    "id": "mazobueno",
@@ -830,8 +830,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.499,
-   "matched": 202,
+   "price_index": 1.5,
+   "matched": 203,
    "products": 636,
    "score": 53
   },
@@ -883,7 +883,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.455,
+   "price_index": 1.431,
    "matched": 185,
    "products": 443,
    "score": 46
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.364,
-   "matched": 91,
+   "price_index": 1.365,
+   "matched": 90,
    "products": 344,
    "score": 46
   },
