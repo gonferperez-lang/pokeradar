@@ -42,26 +42,6 @@
    "score": 95
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.03,
-   "matched": 35,
-   "products": 324,
-   "score": 93
-  },
-  {
    "id": "otakura",
    "name": "Otakura",
    "url": "https://otakura.com",
@@ -78,7 +58,7 @@
    "lang": "it",
    "reliability": 89,
    "price_index": 1.001,
-   "matched": 98,
+   "matched": 99,
    "products": 313,
    "score": 93
   },
@@ -98,10 +78,30 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.054,
-   "matched": 320,
+   "price_index": 1.059,
+   "matched": 319,
    "products": 867,
    "score": 93
+  },
+  {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.042,
+   "matched": 36,
+   "products": 324,
+   "score": 92
   },
   {
    "id": "baruzcard",
@@ -120,7 +120,7 @@
    "lang": "it",
    "reliability": 100,
    "price_index": 1.077,
-   "matched": 121,
+   "matched": 123,
    "products": 771,
    "score": 92
   },
@@ -179,7 +179,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.052,
+   "price_index": 1.05,
    "matched": 41,
    "products": 207,
    "score": 88
@@ -220,7 +220,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.083,
-   "matched": 283,
+   "matched": 281,
    "products": 723,
    "score": 87
   },
@@ -239,30 +239,9 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.036,
-   "matched": 201,
+   "price_index": 1.037,
+   "matched": 200,
    "products": 778,
-   "score": 87
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.021,
-   "matched": 124,
-   "products": 439,
    "score": 87
   },
   {
@@ -281,8 +260,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 96,
-   "price_index": 1.121,
-   "matched": 116,
+   "price_index": 1.112,
+   "matched": 117,
    "products": 903,
    "score": 86
   },
@@ -305,6 +284,27 @@
    "price_index": 1.069,
    "matched": 65,
    "products": 268,
+   "score": 86
+  },
+  {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.031,
+   "matched": 126,
+   "products": 439,
    "score": 86
   },
   {
@@ -342,10 +342,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.066,
-   "matched": 135,
+   "price_index": 1.067,
+   "matched": 136,
    "products": 276,
-   "score": 83
+   "score": 82
   },
   {
    "id": "cartadia",
@@ -404,8 +404,8 @@
    "city": "Salou (Tarragona)",
    "reliability": 86,
    "price_index": 1.127,
-   "matched": 286,
-   "products": 1683,
+   "matched": 288,
+   "products": 1684,
    "score": 79
   },
   {
@@ -424,7 +424,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.114,
-   "matched": 393,
+   "matched": 396,
    "products": 854,
    "score": 78
   },
@@ -449,6 +449,26 @@
    "score": 78
   },
   {
+   "id": "frikidenacimiento",
+   "name": "Friki de Nacimiento",
+   "url": "https://frikidenacimiento.es",
+   "platform": "woo_rss",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 153,
+    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 88,
+   "price_index": 1.153,
+   "matched": 158,
+   "products": 237,
+   "score": 78
+  },
+  {
    "id": "pokegeek",
    "name": "Poke-Geek",
    "url": "https://www.poke-geek.fr",
@@ -464,8 +484,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.133,
-   "matched": 101,
+   "price_index": 1.136,
+   "matched": 100,
    "products": 885,
    "score": 77
   },
@@ -490,26 +510,6 @@
    "score": 77
   },
   {
-   "id": "frikidenacimiento",
-   "name": "Friki de Nacimiento",
-   "url": "https://frikidenacimiento.es",
-   "platform": "woo_rss",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 153,
-    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 88,
-   "price_index": 1.155,
-   "matched": 157,
-   "products": 237,
-   "score": 77
-  },
-  {
    "id": "tigercards",
    "name": "Tiger Cards",
    "url": "https://www.tigercards.es",
@@ -524,10 +524,10 @@
    "country": "ES",
    "city": "Sagunto (Valencia)",
    "reliability": 80,
-   "price_index": 1.12,
-   "matched": 24,
+   "price_index": 1.14,
+   "matched": 25,
    "products": 204,
-   "score": 76
+   "score": 74
   },
   {
    "id": "beastland",
@@ -577,10 +577,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.223,
+   "price_index": 1.247,
    "matched": 121,
    "products": 273,
-   "score": 66
+   "score": 64
   },
   {
    "id": "thepokeshop",
@@ -597,10 +597,10 @@
    "country": "ES",
    "city": "",
    "reliability": 68,
-   "price_index": 1.171,
-   "matched": 109,
+   "price_index": 1.175,
+   "matched": 110,
    "products": 178,
-   "score": 64
+   "score": 63
   },
   {
    "id": "noraku",
@@ -696,26 +696,6 @@
    "score": 59
   },
   {
-   "id": "canarypop",
-   "name": "Canary Pop",
-   "url": "https://canarypop.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Tenerife: los envíos a la Península pasan por aduana (DUA). Revisa impuestos y gastos de envío antes de comprar. Solo 1 reseña en Trustpilot.",
-   "trustpilot": {
-    "score": 3.7,
-    "reviews": 1,
-    "url": "https://es.trustpilot.com/review/canarypop.com"
-   },
-   "country": "ES",
-   "city": "Arona (Tenerife)",
-   "reliability": 61,
-   "price_index": 1.181,
-   "matched": 76,
-   "products": 280,
-   "score": 58
-  },
-  {
    "id": "dracaugames",
    "name": "Dracau Games",
    "url": "https://www.dracaugames.com",
@@ -731,10 +711,30 @@
    "city": "",
    "lang": "fr",
    "reliability": 87,
-   "price_index": 1.352,
+   "price_index": 1.342,
    "matched": 28,
    "products": 440,
-   "score": 57
+   "score": 58
+  },
+  {
+   "id": "canarypop",
+   "name": "Canary Pop",
+   "url": "https://canarypop.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Con sede en Tenerife: los envíos a la Península pasan por aduana (DUA). Revisa impuestos y gastos de envío antes de comprar. Solo 1 reseña en Trustpilot.",
+   "trustpilot": {
+    "score": 3.7,
+    "reviews": 1,
+    "url": "https://es.trustpilot.com/review/canarypop.com"
+   },
+   "country": "ES",
+   "city": "Arona (Tenerife)",
+   "reliability": 61,
+   "price_index": 1.181,
+   "matched": 78,
+   "products": 280,
+   "score": 58
   },
   {
    "id": "universecards",
@@ -774,29 +774,25 @@
    "lang": "en",
    "reliability": 80,
    "price_index": 1.332,
-   "matched": 200,
+   "matched": 201,
    "products": 983,
    "score": 55
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
    "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
    "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.336,
-   "matched": 35,
-   "products": 69,
-   "score": 53
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.154,
+   "matched": 70,
+   "products": 147,
+   "score": 55
   },
   {
    "id": "bescards",
@@ -814,25 +810,9 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.495,
+   "price_index": 1.498,
    "matched": 203,
    "products": 638,
-   "score": 53
-  },
-  {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.17,
-   "matched": 68,
-   "products": 147,
    "score": 53
   },
   {
@@ -852,6 +832,26 @@
    "score": 53
   },
   {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.351,
+   "matched": 34,
+   "products": 69,
+   "score": 52
+  },
+  {
    "id": "otakuya",
    "name": "Otakuya",
    "url": "https://tcg.otakuya.es",
@@ -862,8 +862,8 @@
    "country": "ES",
    "city": "Gandia (Valencia)",
    "reliability": 50,
-   "price_index": 1.18,
-   "matched": 55,
+   "price_index": 1.181,
+   "matched": 56,
    "products": 209,
    "score": 52
   },
@@ -883,29 +883,9 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.455,
-   "matched": 189,
-   "products": 443,
-   "score": 46
-  },
-  {
-   "id": "pokezilla",
-   "name": "Pokezilla",
-   "url": "https://pokezilla.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Algunas reseñas mencionan retrasos en la entrega y preventas canceladas por falta de stock.",
-   "trustpilot": {
-    "score": 3.8,
-    "reviews": 81,
-    "url": "https://es.trustpilot.com/review/pokezilla.com"
-   },
-   "country": "ES",
-   "city": "Cambrils (Tarragona)",
-   "reliability": 70,
-   "price_index": 1.365,
-   "matched": 90,
-   "products": 344,
+   "price_index": 1.429,
+   "matched": 188,
+   "products": 447,
    "score": 46
   },
   {
@@ -923,10 +903,30 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.242,
-   "matched": 41,
+   "price_index": 1.237,
+   "matched": 42,
    "products": 66,
    "score": 46
+  },
+  {
+   "id": "pokezilla",
+   "name": "Pokezilla",
+   "url": "https://pokezilla.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Algunas reseñas mencionan retrasos en la entrega y preventas canceladas por falta de stock.",
+   "trustpilot": {
+    "score": 3.8,
+    "reviews": 81,
+    "url": "https://es.trustpilot.com/review/pokezilla.com"
+   },
+   "country": "ES",
+   "city": "Cambrils (Tarragona)",
+   "reliability": 70,
+   "price_index": 1.366,
+   "matched": 93,
+   "products": 344,
+   "score": 45
   },
   {
    "id": "masquesobres",
@@ -1742,6 +1742,138 @@
      "available": false,
      "url": "https://thepoke.shop/comprar/booster-box-chispas-fulgurantes/",
      "image": "https://thepoke.shop/wp-content/uploads/2026/06/chispas2-1.webp"
+    }
+   ]
+  },
+  {
+   "title": "Pokémon - Battle Partners 30er Display - JPN",
+   "saving": 41.95,
+   "offers": [
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:9837633143127",
+     "title": "Pokémon - Battle Partners 30er Display - JPN",
+     "price": 84.9,
+     "available": true,
+     "url": "https://cardcosmos.de/products/pokemon-battle-partners-30er-display-jpn",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Battle_Partners_30er_Display_-_JPN_aeed8fdc14bdf80d.webp?v=1795018607"
+    },
+    {
+     "store": "ryucards",
+     "id": "ryucards:10310951633235",
+     "title": "Battle Partners Booster Box Japonés",
+     "price": 88.9,
+     "available": true,
+     "url": "https://ryucardstcg.com/products/battle-partners-booster-box-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/Battle_Partners_Booster_Box_Japon_s.png?v=1765721914"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831762469208",
+     "title": "Pokemon Battle Partners Booster Box [JP]",
+     "price": 89.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-battle-partners-booster-box-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831762469208-f9a6904bd7567eb94ec45bf31718ae5855297e99.jpg?v=1782435302"
+    },
+    {
+     "store": "cardverse",
+     "id": "cardverse:9364441891158",
+     "title": "Pokémon - Battle Partners Booster Box (JP)",
+     "price": 99.9,
+     "available": true,
+     "url": "https://cardverse.it/products/pokemon-battle-partners-booster-box-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/Battle_Partners_Box.png?v=1734971599"
+    },
+    {
+     "store": "pokezilla",
+     "id": "pokezilla:7532834619482:42133396750426",
+     "title": "Scarlet & Violet - Battle Partners Japanese Booster Box – Japonés",
+     "price": 104.95,
+     "available": true,
+     "url": "https://pokezilla.com/products/scarlet-violet-battle-partners-japanese-booster-box?variant=42133396750426",
+     "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/Scarlet_Violet-BattlePartnersJapaneseBoosterBox-2.avif?v=1754082113"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10320888922449",
+     "title": "Booster Box Battle Partners | POKÉMON | Japonés",
+     "price": 107.99,
+     "available": true,
+     "url": "https://todohits.com/products/booster-box-battle-partners-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Battle_Partners_POK_MON_Japon_s.jpg?v=1776404961"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:15597367689565",
+     "title": "BOOSTER BOX - BATTLE PARTNERS [JP]",
+     "price": 77.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-box-the-glory-of-team-rocket-copia",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/8_def26a5a-224d-4145-b06d-9e961342eaeb.webp?v=1757109189"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:pokemon-battle-partners-sv9-japones-30-sobres",
+     "title": "Battle Partners Booster Box [Japonés]",
+     "price": 84.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/pokemon-battle-partners-sv9-japones-30-sobres/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2025/04/Producto_600x600px-11.webp"
+    },
+    {
+     "store": "tigercards",
+     "id": "tigercards:8662753116345",
+     "title": "Booster Box SV9-Battle Partners Pokémon Japonés | Caja sellada 30 sobres Pokémon TCG",
+     "price": 88.9,
+     "available": false,
+     "url": "https://www.tigercards.es/products/booster-box-sv9-battle-partners-pokemon-japones-caja-sellada-30-sobres-pokemon-tcg-copia",
+     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/etb-pokemon-chaos-rising-ingles-tiger-cards_24.png?v=1787585198"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:14686524965187",
+     "title": "Pokémon Battle Partners Booster Box",
+     "price": 89.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-battle-partners-booster-box-sv9",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-battle-partners-booster-box-2650446.jpg?v=1755460351"
+    },
+    {
+     "store": "thepokeshop",
+     "id": "thepokeshop:1126",
+     "title": "Pokemon Battle Partners Caja 30 sobres – Japonés",
+     "price": 94.95,
+     "available": false,
+     "url": "https://thepoke.shop/comprar/pokemon-battle-partners/",
+     "image": "https://thepoke.shop/wp-content/uploads/2025/04/battle-partners.webp"
+    },
+    {
+     "store": "baruzcard",
+     "id": "baruzcard:9037074465035",
+     "title": "Pokemon Display Box Battle Partners Display 30 Buste JAP",
+     "price": 99.9,
+     "available": false,
+     "url": "https://baruzcard.it/products/pokemon-display-box-battle-partners-display-30-buste-jap",
+     "image": "https://cdn.shopify.com/s/files/1/0701/5360/1291/files/pokemon-display-box-battle-partners-display-30-buste-jap-75896.jpg?v=1771096696"
+    },
+    {
+     "store": "canarypop",
+     "id": "canarypop:10309188878683",
+     "title": "Booster Box - Battle Partners sv9 Pokemon JAPONÉS 🇯🇵",
+     "price": 99.95,
+     "available": false,
+     "url": "https://canarypop.com/products/booster-box-battle-partners-sv9-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/Caja-POKEMON-SV9-BATTLE-PARTNERS-JAPONES.png?v=1769598408"
+    },
+    {
+     "store": "otakura",
+     "id": "otakura:10075559919950",
+     "title": "Battle Partners - Display da 30 Buste (JP)",
+     "price": 119.9,
+     "available": false,
+     "url": "https://otakura.com/products/battle-partners-display-da-30-buste-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/BattlePartnersDisplay30Buste_JAP.jpg?v=1736431338"
     }
    ]
   },
@@ -3537,111 +3669,6 @@
    ]
   },
   {
-   "title": "Aura Seeker Booster Box Japonés",
-   "saving": 67.02,
-   "offers": [
-    {
-     "store": "ryucards",
-     "id": "ryucards:11168922468691",
-     "title": "Aura Seeker Booster Box Japonés",
-     "price": 59.9,
-     "available": true,
-     "url": "https://ryucardstcg.com/products/aura-seeker-booster-box-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS-2026-11-26T163059.036.png?v=1795707220"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15479993434435",
-     "title": "Pokémon Aura Seeker Booster Box",
-     "price": 59.99,
-     "available": true,
-     "url": "https://pokeca.nl/products/pokemon-aura-seeker-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/1000032300.jpg?v=1794077503"
-    },
-    {
-     "store": "bimbacards",
-     "id": "bimbacards:63526",
-     "title": "Aura Seeker Booster Box Japonés",
-     "price": 71.9,
-     "available": true,
-     "url": "https://bimbacards.com/pokemon/aura-seeker-booster-box-japones/",
-     "image": "https://bimbacards.com/wp-content/uploads/2026/11/aura-seeker-booster-box-jap-scaled.webp"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:11390880383313",
-     "title": "Booster Box Aura Seeker | POKÉMON | Japonés",
-     "price": 72.99,
-     "available": true,
-     "url": "https://todohits.com/products/booster-box-aura-seeke-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Aura_Seeke_POKEMON_Japones.webp?v=1795599594"
-    },
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:5582",
-     "title": "Aura Seeker japonés | Caja Pokémon M7 de 30 sobres",
-     "price": 89.99,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/aura-seeker-japones-caja-pokemon-m7-de-30-sobres/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/12/pokemon_m7_aura_seeker_japones_caja.jpg"
-    },
-    {
-     "store": "universetcg",
-     "id": "universetcg:11913876177237:56377479463253",
-     "title": "Pokémon TCG Aura Seeker (M7) Booster Box – Japanese",
-     "price": 120.0,
-     "available": true,
-     "url": "https://www.universetcg.com/products/pokemon-tcg-aura-seeker-m7-booster-box?variant=56377479463253",
-     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/pokemon-tcg-aura-seeker-m7-booster-box-japanese-open.jpg?v=1797411859"
-    },
-    {
-     "store": "pikamon",
-     "id": "pikamon:10615722344777:56413244391753",
-     "title": "Pokémon TCG: Aura Seeker - Booster Box - Japanese – Sealed",
-     "price": 52.98,
-     "available": false,
-     "url": "https://pikamon.eu/products/pokemon-tcg-aura-seeker-booster-box-japanese?variant=56413244391753",
-     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/Aura-Seeker-Booster-Box.webp?v=1797611481"
-    },
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:aura-seeker-booster-box-japones-2",
-     "title": "Aura Seeker Booster Box [Japonés]",
-     "price": 59.9,
-     "available": false,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/aura-seeker-booster-box-japones-2/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-22-9.webp"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15464528642371:54968349393219",
-     "title": "Caja 30 Sobres Aura Seeker m7 – Japonés",
-     "price": 59.91,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-30-sobres-aura-seeker-m7?variant=54968349393219",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20261027_113045_X.jpg?v=1793233162"
-    },
-    {
-     "store": "elduelista",
-     "id": "elduelista:16275427033419",
-     "title": "Pokémon Aura Seeker Booster Box [M7]",
-     "price": 80.0,
-     "available": false,
-     "url": "https://www.elduelista.com/products/aura-seeker-booster-box-aura-seeker-918805",
-     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/catalogo-original-16275427033419.webp?v=1796933982"
-    },
-    {
-     "store": "cardverse",
-     "id": "cardverse:11441391141206",
-     "title": "Pokémon - Aura Seeker Booster Box 30 Buste (JP)",
-     "price": 89.9,
-     "available": false,
-     "url": "https://cardverse.it/products/pokemon-aura-seeker-booster-box-30-buste-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/POK-BBX-ASR-JP-00001.png?v=1793726527"
-    }
-   ]
-  },
-  {
    "title": "Pokemon Ascended Heroes Booster Bundle",
    "saving": 61.95,
    "offers": [
@@ -5277,6 +5304,102 @@
    ]
   },
   {
+   "title": "Aura Seeker Booster Box Japonés",
+   "saving": 67.02,
+   "offers": [
+    {
+     "store": "ryucards",
+     "id": "ryucards:11168922468691",
+     "title": "Aura Seeker Booster Box Japonés",
+     "price": 59.9,
+     "available": true,
+     "url": "https://ryucardstcg.com/products/aura-seeker-booster-box-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS-2026-11-26T163059.036.png?v=1795707220"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:15479993434435",
+     "title": "Pokémon Aura Seeker Booster Box",
+     "price": 59.99,
+     "available": true,
+     "url": "https://pokeca.nl/products/pokemon-aura-seeker-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/1000032300.jpg?v=1794077503"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:11390880383313",
+     "title": "Booster Box Aura Seeker | POKÉMON | Japonés",
+     "price": 72.99,
+     "available": true,
+     "url": "https://todohits.com/products/booster-box-aura-seeke-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Aura_Seeke_POKEMON_Japones.webp?v=1795599594"
+    },
+    {
+     "store": "reinodecartas",
+     "id": "reinodecartas:5582",
+     "title": "Aura Seeker japonés | Caja Pokémon M7 de 30 sobres",
+     "price": 89.99,
+     "available": true,
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/aura-seeker-japones-caja-pokemon-m7-de-30-sobres/",
+     "image": "https://reinodecartas.com/wp-content/uploads/2026/12/pokemon_m7_aura_seeker_japones_caja.jpg"
+    },
+    {
+     "store": "universetcg",
+     "id": "universetcg:11913876177237:56377479463253",
+     "title": "Pokémon TCG Aura Seeker (M7) Booster Box – Japanese",
+     "price": 120.0,
+     "available": true,
+     "url": "https://www.universetcg.com/products/pokemon-tcg-aura-seeker-m7-booster-box?variant=56377479463253",
+     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/pokemon-tcg-aura-seeker-m7-booster-box-japanese-open.jpg?v=1797411859"
+    },
+    {
+     "store": "pikamon",
+     "id": "pikamon:10615722344777:56413244391753",
+     "title": "Pokémon TCG: Aura Seeker - Booster Box - Japanese – Sealed",
+     "price": 52.98,
+     "available": false,
+     "url": "https://pikamon.eu/products/pokemon-tcg-aura-seeker-booster-box-japanese?variant=56413244391753",
+     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/Aura-Seeker-Booster-Box.webp?v=1797611481"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:aura-seeker-booster-box-japones-2",
+     "title": "Aura Seeker Booster Box [Japonés]",
+     "price": 59.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/aura-seeker-booster-box-japones-2/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-22-9.webp"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15464528642371:54968349393219",
+     "title": "Caja 30 Sobres Aura Seeker m7 – Japonés",
+     "price": 59.91,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/caja-30-sobres-aura-seeker-m7?variant=54968349393219",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20261027_113045_X.jpg?v=1793233162"
+    },
+    {
+     "store": "elduelista",
+     "id": "elduelista:16275427033419",
+     "title": "Pokémon Aura Seeker Booster Box [M7]",
+     "price": 80.0,
+     "available": false,
+     "url": "https://www.elduelista.com/products/aura-seeker-booster-box-aura-seeker-918805",
+     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/catalogo-original-16275427033419.webp?v=1796933982"
+    },
+    {
+     "store": "cardverse",
+     "id": "cardverse:11441391141206",
+     "title": "Pokémon - Aura Seeker Booster Box 30 Buste (JP)",
+     "price": 89.9,
+     "available": false,
+     "url": "https://cardverse.it/products/pokemon-aura-seeker-booster-box-30-buste-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/POK-BBX-ASR-JP-00001.png?v=1793726527"
+    }
+   ]
+  },
+  {
    "title": "Pokemon Shrouded Fable Elite Trainer Box",
    "saving": 52.36,
    "offers": [
@@ -6233,93 +6356,6 @@
      "available": false,
      "url": "https://kadoplay.com/products/pokemon-tcg-rivales-predestinados-sleeved-booster-pack-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-rivales-predestinados-sleeved-booster-pack-espanol.png?v=1768865261"
-    }
-   ]
-  },
-  {
-   "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
-   "saving": 224.91,
-   "offers": [
-    {
-     "store": "hikaru",
-     "id": "hikaru:9704948957517:53964564824397",
-     "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
-     "price": 379.9,
-     "available": true,
-     "url": "https://hikarudistribution.com/products/display-pokemon-151-sv2a-japonais?variant=53964564824397",
-     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/display-pokemon-151-sv2A.png?v=1729122336"
-    },
-    {
-     "store": "pokegeek",
-     "id": "pokegeek:8626302583116",
-     "title": "Display Pokémon 151 SV2a – Japonais",
-     "price": 455.9,
-     "available": true,
-     "url": "https://www.poke-geek.fr/products/display-pokemon-151-sv2a-booster-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/display-pokemon-151-sv2a-japonais-414.webp?v=1774525208"
-    },
-    {
-     "store": "baruzcard",
-     "id": "baruzcard:11115457773835",
-     "title": "Pokémon Pokemon 151 sv2a Booster Box JAP",
-     "price": 474.9,
-     "available": true,
-     "url": "https://baruzcard.it/products/pkm-sv2a-boxord-jap-dal-giappone",
-     "image": "https://cdn.shopify.com/s/files/1/0701/5360/1291/files/imageName1759819077375.jpg?v=1798066764"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:8588045222211",
-     "title": "Pokémon 151 sv2a Booster Box",
-     "price": 249.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-151-sv2a-booster-box-japans",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-151-sv2a-booster-box-4304531.webp?v=1755461158"
-    },
-    {
-     "store": "universecards",
-     "id": "universecards:15216850993482",
-     "title": "Display Pokémon Japonais – Pokémon 151 SV2a",
-     "price": 265.0,
-     "available": false,
-     "url": "https://universecards00.com/products/display-pokemon-151-sv2a",
-     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_8.png?v=1764545893"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:11394722922839",
-     "title": "Pokémon - SV2A 151 20er Display - JPN",
-     "price": 379.9,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-sv2a-151-20er-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_151_20er_Display_-_JPN_11685b28edf210ec.webp?v=1795018227"
-    },
-    {
-     "store": "masquesobres",
-     "id": "masquesobres:11143359529302",
-     "title": "Booster Box 151 SV2a [JP]",
-     "price": 399.9,
-     "available": false,
-     "url": "https://masquesobres.com/products/booster-box-151-sv2a-jp",
-     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/26.png?v=1784910232"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831758045528",
-     "title": "Pokemon 151 Booster BOX [sv2a-JP]",
-     "price": 459.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-151-booster-box-sv2a-jap",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831758045528-ff2aef62607230f7b762cb7aa9d4297c5101d61a.jpg?v=1782435043"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:8658472665411:53406859460931",
-     "title": "Caja 20 Sobres Pokémon 151 sv2a – Japonés",
-     "price": 469.99,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-pokemon-151?variant=53406859460931",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_151_Pokemon_Sin_Fondo_Pokemillon.png?v=1759863544"
     }
    ]
   },
