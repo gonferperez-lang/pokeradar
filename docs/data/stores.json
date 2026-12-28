@@ -42,6 +42,26 @@
    "score": 95
   },
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.03,
+   "matched": 31,
+   "products": 268,
+   "score": 93
+  },
+  {
    "id": "otakura",
    "name": "Otakura",
    "url": "https://otakura.com",
@@ -78,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.058,
-   "matched": 317,
+   "price_index": 1.06,
+   "matched": 318,
    "products": 867,
    "score": 93
   },
@@ -103,26 +123,6 @@
    "matched": 108,
    "products": 746,
    "score": 92
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.054,
-   "matched": 33,
-   "products": 268,
-   "score": 91
   },
   {
    "id": "sunnystore",
@@ -239,8 +239,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.037,
-   "matched": 200,
+   "price_index": 1.036,
+   "matched": 201,
    "products": 778,
    "score": 87
   },
@@ -260,10 +260,10 @@
    "city": "",
    "lang": "it",
    "reliability": 82,
-   "price_index": 1.026,
+   "price_index": 1.036,
    "matched": 123,
    "products": 438,
-   "score": 87
+   "score": 86
   },
   {
    "id": "amazon",
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.127,
+   "price_index": 1.131,
    "matched": 286,
    "products": 1683,
-   "score": 79
+   "score": 78
   },
   {
    "id": "todohits",
@@ -603,26 +603,6 @@
    "score": 64
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.25,
-   "matched": 35,
-   "products": 69,
-   "score": 62
-  },
-  {
    "id": "noraku",
    "name": "Noraku",
    "url": "https://noraku.es",
@@ -670,7 +650,7 @@
    "city": "",
    "reliability": 61,
    "price_index": 1.164,
-   "matched": 96,
+   "matched": 95,
    "products": 176,
    "score": 60
   },
@@ -714,6 +694,26 @@
    "matched": 24,
    "products": 39,
    "score": 59
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.293,
+   "matched": 34,
+   "products": 69,
+   "score": 58
   },
   {
    "id": "canarypop",
@@ -830,8 +830,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.496,
-   "matched": 202,
+   "price_index": 1.5,
+   "matched": 200,
    "products": 636,
    "score": 53
   },
@@ -883,7 +883,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.455,
+   "price_index": 1.458,
    "matched": 185,
    "products": 443,
    "score": 46
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.237,
-   "matched": 42,
+   "price_index": 1.242,
+   "matched": 41,
    "products": 66,
    "score": 46
   },
@@ -4163,111 +4163,6 @@
      "available": false,
      "url": "https://thepoke.shop/comprar/booster-box-evoluciones-en-paldea-pokemon-espanol/",
      "image": "https://thepoke.shop/wp-content/uploads/2026/09/paldeaevolvedespanol.webp"
-    }
-   ]
-  },
-  {
-   "title": "Pokemon Prismatic Evolutions Poster Collection",
-   "saving": 25.01,
-   "offers": [
-    {
-     "store": "bescards",
-     "id": "bescards:15829639430488",
-     "title": "Pokemon Prismatic Evolutions Poster Collection",
-     "price": 44.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-prismatic-evolutions-poster-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15829639430488-14b61e80fa9321045ef6395adaaff3d16d707bd5.webp?v=1782322640"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:15579694596441",
-     "title": "Pokémon Scarlet & Violet – Prismatic Evolutions Poster Collection",
-     "price": 20.99,
-     "available": false,
-     "url": "https://beamcardshop.com/products/pokemon-scarlet-violet-prismatic-evolutions-poster-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/POC1126_1.png?v=1751974357"
-    },
-    {
-     "store": "cardverse",
-     "id": "cardverse:9270253912406",
-     "title": "Pokémon - Poster Collection Prismatic Evolutions (ENG)",
-     "price": 24.9,
-     "available": false,
-     "url": "https://cardverse.it/products/pokemon-poster-collection-prismatic-evolutions-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/Pokemon_1500x1500px_4_5f033547-8d1b-44fb-bf45-a659cb6d19d1.png?v=1730561339"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320894755153",
-     "title": "Poster Collection Prismatic Evolutions | POKÉMON | Inglés",
-     "price": 29.99,
-     "available": false,
-     "url": "https://todohits.com/products/poster-collection-prismatic-evolutions-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/pokemon-sv85-poster-collection_b7ffec65-7ff6-43e2-83bb-cffc3fcb2d94.png?v=1756573859"
-    },
-    {
-     "store": "baruzcard",
-     "id": "baruzcard:8897405911307",
-     "title": "Pokemon Prismatic Evolutions - Poster Collection ENG",
-     "price": 34.9,
-     "available": false,
-     "url": "https://baruzcard.it/products/pokemon-prismatic-evolutions-poster-collection-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0701/5360/1291/files/pokemon-prismatic-evolutions-poster-collection-eng-92912.jpg?v=1771194666"
-    },
-    {
-     "store": "universetcg",
-     "id": "universetcg:9729518534997:55616506069333",
-     "title": "Pokémon TCG: Prismatic Evolutions Poster Collection – English",
-     "price": 34.9,
-     "available": false,
-     "url": "https://www.universetcg.com/products/pokemon-poster-collection-prismatic-evolutions-sv08-5?variant=55616506069333",
-     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/P10459_SV8pt5_3D_Poster_Collection_Box_Front_EN-3544x3292-8854455.jpg?v=1797329081"
-    },
-    {
-     "store": "otakura",
-     "id": "otakura:10094380122446",
-     "title": "Prismatic Evolutions - Poster Collection (ENG)",
-     "price": 34.9,
-     "available": false,
-     "url": "https://otakura.com/products/prismatic-evolutions-poster-collection-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/PrismaticEvolutionENGPoster_d91d4afe-f60f-4856-a06b-5951a3a748a1.webp?v=1737400253"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:9686371696963",
-     "title": "Pokémon Prismatic Evolutions Poster Collection Box",
-     "price": 34.95,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-prismatic-evolutions-poster-collection-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-prismatic-evolutions-poster-collection-box-5493437.webp?v=1755460019"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:9769582559575",
-     "title": "Pokémon - Scarlet & Violet - Prismatic Evolutions Poster Collection - EN",
-     "price": 34.99,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-prismatic-evolutions-poster-collection-en",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_-_Prismatic_Evolutions_Poster_Collection_-_EN_16db858a03bddcb8.webp?v=1791208358"
-    },
-    {
-     "store": "pokezilla",
-     "id": "pokezilla:7445342486618",
-     "title": "Scarlet & Violet-Prismatic Evolutions Poster Collection",
-     "price": 39.95,
-     "available": false,
-     "url": "https://pokezilla.com/products/scarlet-violet-prismatic-evolutions-poster-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/P10459_10-10024-101_01.jpg?v=1744316491"
-    },
-    {
-     "store": "pikamon",
-     "id": "pikamon:10279681917257",
-     "title": "Pokémon TCG: Prismatic Evolutions Poster Collection - English",
-     "price": 46.0,
-     "available": false,
-     "url": "https://pikamon.eu/products/pokemon-tcg-prismatic-evolutions-poster-collection-english",
-     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/0001-337152803183413508.png?v=1783413803"
     }
    ]
   },
@@ -9039,18 +8934,9 @@
    ]
   },
   {
-   "title": "Sobre Evoluciones en Paldea (ESP)",
+   "title": "Sobre Evoluciones en Paldea | POKÉMON | Español",
    "saving": 1.88,
    "offers": [
-    {
-     "store": "elbazartcg",
-     "id": "elbazartcg:16079609790812",
-     "title": "Sobre Evoluciones en Paldea (ESP)",
-     "price": 5.99,
-     "available": true,
-     "url": "https://elbazartcg.com/products/sobre-evoluciones-en-paldea-esp",
-     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/paldeasobreesp_4b7f0e07-aada-4f25-a94a-d3449a310618.png?v=1797096370"
-    },
     {
      "store": "todohits",
      "id": "todohits:10320894263633",
@@ -9106,6 +8992,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/img_308537_2ab83e4a6a18c1f73d432a99ab735919_1.jpg?v=1739473871"
     },
     {
+     "store": "elbazartcg",
+     "id": "elbazartcg:16079609790812",
+     "title": "Sobre Evoluciones en Paldea (ESP)",
+     "price": 5.99,
+     "available": false,
+     "url": "https://elbazartcg.com/products/sobre-evoluciones-en-paldea-esp",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/paldeasobreesp_4b7f0e07-aada-4f25-a94a-d3449a310618.png?v=1797096370"
+    },
+    {
      "store": "latiendadelascartas",
      "id": "latiendadelascartas:10762691379464",
      "title": "Sobre Pokémon Evoluciones En Paldea - Español",
@@ -9122,6 +9017,93 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-pack-evoluciones-en-paldea-arte-aleatorio",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/1_eb21b055-a745-48a5-bdf9-aa4f8cd5c6fa.webp?v=1760527677"
+    }
+   ]
+  },
+  {
+   "title": "Ninja Spinner Sobre [Japonés]",
+   "saving": 1.6,
+   "offers": [
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:ninja-spinner-sobre-japones",
+     "title": "Ninja Spinner Sobre [Japonés]",
+     "price": 2.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/ninja-spinner-sobre-japones/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/03/Producto_600x600px-22-9-2.webp"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10715166343505",
+     "title": "Sobre Ninja Spinner | POKÉMON | Japonés",
+     "price": 2.99,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-ninja-spinner-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Ninja_Spinner_POKEMON_Japones.webp?v=1774104227"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15300589158786",
+     "title": "BOOSTER POKEMON NINJA SPINNER M4 - SOBRE JAPONÉS",
+     "price": 3.0,
+     "available": true,
+     "url": "https://sunnystore.es/products/booster-pokemon-ninja-spinner-m4-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/nihil_booster_box_m4_pokemon_jp-Photoroom_d6324cb3-2de6-488f-94dd-d76ff0962c73.png?v=1774340745"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:11934336450824",
+     "title": "Sobre Pokémon Ninja Spinner M4 - Japonés",
+     "price": 3.5,
+     "available": true,
+     "url": "https://latiendadelascartas.com/products/sobre-pokemon-ninja-spinner-m4-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon-tcg-sobre-ninja-spinner-booster-japones.jpg?v=1776973601"
+    },
+    {
+     "store": "tigercards",
+     "id": "tigercards:8460149588153",
+     "title": "Sobre Pokémon Ninja Spinner M4 Japonés | 5 Cartas TCG Coleccionables",
+     "price": 3.99,
+     "available": true,
+     "url": "https://www.tigercards.es/products/ninja-spinner-sobre-m4",
+     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/sobre-pokemon-ninja-spinner-m4-japones-tiger-cards.png?v=1776330687"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10671786525005",
+     "title": "Ninja Spinner Booster - Japanese",
+     "price": 4.5,
+     "available": true,
+     "url": "https://templarsarena.com/products/ninja-spinne-booster-box-japanese-copy",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Pokemon-TCG_-Mega-Expansion-M4-Ninja-Spinner-Booster-Box-JPN-M4-NINJA-1.jpg?v=1779383938"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15297521975619:54308848238915",
+     "title": "Sobre Ninja Spinner m4 – Japonés",
+     "price": 3.29,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobre-ninja-spinner-m4?variant=54308848238915",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2026-02-15_234213.png?v=1787902418"
+    },
+    {
+     "store": "masquesobres",
+     "id": "masquesobres:11143360643414",
+     "title": "Sobre Ninja Spinner M4 [JP]",
+     "price": 3.4,
+     "available": false,
+     "url": "https://masquesobres.com/products/sobre-ninja-spinner-m4-jp",
+     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/43.png?v=1784905939"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10581635826007",
+     "title": "Pokémon - Ninja Spinner Booster Pack - JPN",
+     "price": 3.9,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pok-mon-ninja-spinner-booster-pack-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Ninja_Spinner_Booster_Pack_-_JPN_81ea7023e6e79888.webp?v=1791206777"
     }
    ]
   }
