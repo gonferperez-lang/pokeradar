@@ -78,8 +78,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.062,
-   "matched": 319,
+   "price_index": 1.056,
+   "matched": 318,
    "products": 867,
    "score": 93
   },
@@ -140,8 +140,8 @@
    "city": "Burgos",
    "reliability": 88,
    "price_index": 1.053,
-   "matched": 238,
-   "products": 458,
+   "matched": 239,
+   "products": 459,
    "score": 88
   },
   {
@@ -179,7 +179,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.05,
+   "price_index": 1.052,
    "matched": 41,
    "products": 207,
    "score": 88
@@ -240,7 +240,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.037,
-   "matched": 201,
+   "matched": 200,
    "products": 778,
    "score": 87
   },
@@ -342,10 +342,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.067,
+   "price_index": 1.066,
    "matched": 135,
    "products": 276,
-   "score": 82
+   "score": 83
   },
   {
    "id": "cartadia",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
    "score": 78
   },
@@ -635,26 +635,6 @@
    "score": 62
   },
   {
-   "id": "bimbacards",
-   "name": "Bimba Cards",
-   "url": "https://bimbacards.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "Pocas reseñas en Trustpilot (4), alguna por producto roto y reembolso solo parcial.",
-   "trustpilot": {
-    "score": 3.3,
-    "reviews": 4,
-    "url": "https://es.trustpilot.com/review/bimbacards.com"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 61,
-   "price_index": 1.164,
-   "matched": 95,
-   "products": 176,
-   "score": 60
-  },
-  {
    "id": "godofcards",
    "name": "God of Cards",
    "url": "https://godofcards.com",
@@ -670,9 +650,49 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.382,
-   "matched": 60,
+   "price_index": 1.374,
+   "matched": 61,
    "products": 297,
+   "score": 60
+  },
+  {
+   "id": "bimbacards",
+   "name": "Bimba Cards",
+   "url": "https://bimbacards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "Pocas reseñas en Trustpilot (4), alguna por producto roto y reembolso solo parcial.",
+   "trustpilot": {
+    "score": 3.3,
+    "reviews": 4,
+    "url": "https://es.trustpilot.com/review/bimbacards.com"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 61,
+   "price_index": 1.164,
+   "matched": 96,
+   "products": 176,
+   "score": 60
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.282,
+   "matched": 35,
+   "products": 69,
    "score": 59
   },
   {
@@ -795,26 +815,6 @@
    "score": 55
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.336,
-   "matched": 35,
-   "products": 69,
-   "score": 53
-  },
-  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -831,8 +831,24 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.5,
-   "matched": 200,
+   "matched": 202,
    "products": 636,
+   "score": 53
+  },
+  {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.174,
+   "matched": 13,
+   "products": 24,
    "score": 53
   },
   {
@@ -850,22 +866,6 @@
    "matched": 55,
    "products": 211,
    "score": 52
-  },
-  {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
-   "products": 24,
-   "score": 50
   },
   {
    "id": "templarsarena",
@@ -923,8 +923,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.237,
-   "matched": 40,
+   "price_index": 1.242,
+   "matched": 41,
    "products": 66,
    "score": 46
   },
@@ -6237,6 +6237,93 @@
    ]
   },
   {
+   "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
+   "saving": 230.91,
+   "offers": [
+    {
+     "store": "hikaru",
+     "id": "hikaru:9704948957517:53964564824397",
+     "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
+     "price": 379.9,
+     "available": true,
+     "url": "https://hikarudistribution.com/products/display-pokemon-151-sv2a-japonais?variant=53964564824397",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/display-pokemon-151-sv2A.png?v=1729122336"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:8626302583116",
+     "title": "Display Pokémon 151 SV2a – Japonais",
+     "price": 455.9,
+     "available": true,
+     "url": "https://www.poke-geek.fr/products/display-pokemon-151-sv2a-booster-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/display-pokemon-151-sv2a-japonais-414.webp?v=1774525208"
+    },
+    {
+     "store": "baruzcard",
+     "id": "baruzcard:11115457773835",
+     "title": "Pokémon Pokemon 151 sv2a Booster Box JAP",
+     "price": 480.9,
+     "available": true,
+     "url": "https://baruzcard.it/products/pkm-sv2a-boxord-jap-dal-giappone",
+     "image": "https://cdn.shopify.com/s/files/1/0701/5360/1291/files/imageName1759819077375.jpg?v=1798066764"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:8588045222211",
+     "title": "Pokémon 151 sv2a Booster Box",
+     "price": 249.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-151-sv2a-booster-box-japans",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-151-sv2a-booster-box-4304531.webp?v=1755461158"
+    },
+    {
+     "store": "universecards",
+     "id": "universecards:15216850993482",
+     "title": "Display Pokémon Japonais – Pokémon 151 SV2a",
+     "price": 265.0,
+     "available": false,
+     "url": "https://universecards00.com/products/display-pokemon-151-sv2a",
+     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_8.png?v=1764545893"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:11394722922839",
+     "title": "Pokémon - SV2A 151 20er Display - JPN",
+     "price": 379.9,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-sv2a-151-20er-display-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_151_20er_Display_-_JPN_11685b28edf210ec.webp?v=1795018227"
+    },
+    {
+     "store": "masquesobres",
+     "id": "masquesobres:11143359529302",
+     "title": "Booster Box 151 SV2a [JP]",
+     "price": 399.9,
+     "available": false,
+     "url": "https://masquesobres.com/products/booster-box-151-sv2a-jp",
+     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/26.png?v=1784910232"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831758045528",
+     "title": "Pokemon 151 Booster BOX [sv2a-JP]",
+     "price": 459.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-151-booster-box-sv2a-jap",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831758045528-ff2aef62607230f7b762cb7aa9d4297c5101d61a.jpg?v=1782435043"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:8658472665411:53406859460931",
+     "title": "Caja 20 Sobres Pokémon 151 sv2a – Japonés",
+     "price": 469.99,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/caja-pokemon-151?variant=53406859460931",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_151_Pokemon_Sin_Fondo_Pokemillon.png?v=1759863544"
+    }
+   ]
+  },
+  {
    "title": "Pokémon TCG Mega Charizard X ex Ultra Premium Collection – Inglés",
    "saving": 160.1,
    "offers": [
@@ -9017,93 +9104,6 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-pack-evoluciones-en-paldea-arte-aleatorio",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/1_eb21b055-a745-48a5-bdf9-aa4f8cd5c6fa.webp?v=1760527677"
-    }
-   ]
-  },
-  {
-   "title": "Ninja Spinner Sobre [Japonés]",
-   "saving": 1.6,
-   "offers": [
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:ninja-spinner-sobre-japones",
-     "title": "Ninja Spinner Sobre [Japonés]",
-     "price": 2.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/ninja-spinner-sobre-japones/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/03/Producto_600x600px-22-9-2.webp"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10715166343505",
-     "title": "Sobre Ninja Spinner | POKÉMON | Japonés",
-     "price": 2.99,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-ninja-spinner-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Ninja_Spinner_POKEMON_Japones.webp?v=1774104227"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15300589158786",
-     "title": "BOOSTER POKEMON NINJA SPINNER M4 - SOBRE JAPONÉS",
-     "price": 3.0,
-     "available": true,
-     "url": "https://sunnystore.es/products/booster-pokemon-ninja-spinner-m4-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/nihil_booster_box_m4_pokemon_jp-Photoroom_d6324cb3-2de6-488f-94dd-d76ff0962c73.png?v=1774340745"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:11934336450824",
-     "title": "Sobre Pokémon Ninja Spinner M4 - Japonés",
-     "price": 3.5,
-     "available": true,
-     "url": "https://latiendadelascartas.com/products/sobre-pokemon-ninja-spinner-m4-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon-tcg-sobre-ninja-spinner-booster-japones.jpg?v=1776973601"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10581635826007",
-     "title": "Pokémon - Ninja Spinner Booster Pack - JPN",
-     "price": 3.9,
-     "available": true,
-     "url": "https://cardcosmos.de/products/pok-mon-ninja-spinner-booster-pack-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Ninja_Spinner_Booster_Pack_-_JPN_81ea7023e6e79888.webp?v=1791206777"
-    },
-    {
-     "store": "tigercards",
-     "id": "tigercards:8460149588153",
-     "title": "Sobre Pokémon Ninja Spinner M4 Japonés | 5 Cartas TCG Coleccionables",
-     "price": 3.99,
-     "available": true,
-     "url": "https://www.tigercards.es/products/ninja-spinner-sobre-m4",
-     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/sobre-pokemon-ninja-spinner-m4-japones-tiger-cards.png?v=1776330687"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10671786525005",
-     "title": "Ninja Spinner Booster - Japanese",
-     "price": 4.5,
-     "available": true,
-     "url": "https://templarsarena.com/products/ninja-spinne-booster-box-japanese-copy",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Pokemon-TCG_-Mega-Expansion-M4-Ninja-Spinner-Booster-Box-JPN-M4-NINJA-1.jpg?v=1779383938"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15297521975619:54308848238915",
-     "title": "Sobre Ninja Spinner m4 – Japonés",
-     "price": 3.29,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobre-ninja-spinner-m4?variant=54308848238915",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2026-02-15_234213.png?v=1787902418"
-    },
-    {
-     "store": "masquesobres",
-     "id": "masquesobres:11143360643414",
-     "title": "Sobre Ninja Spinner M4 [JP]",
-     "price": 3.4,
-     "available": false,
-     "url": "https://masquesobres.com/products/sobre-ninja-spinner-m4-jp",
-     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/43.png?v=1784905939"
     }
    ]
   }
