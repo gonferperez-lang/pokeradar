@@ -78,8 +78,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.055,
-   "matched": 319,
+   "price_index": 1.058,
+   "matched": 317,
    "products": 867,
    "score": 93
   },
@@ -220,7 +220,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.082,
-   "matched": 282,
+   "matched": 280,
    "products": 704,
    "score": 87
   },
@@ -239,8 +239,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.036,
-   "matched": 201,
+   "price_index": 1.037,
+   "matched": 200,
    "products": 778,
    "score": 87
   },
@@ -260,10 +260,10 @@
    "city": "",
    "lang": "it",
    "reliability": 82,
-   "price_index": 1.026,
+   "price_index": 1.036,
    "matched": 123,
    "products": 438,
-   "score": 87
+   "score": 86
   },
   {
    "id": "amazon",
@@ -547,26 +547,6 @@
    "score": 70
   },
   {
-   "id": "kadoplay",
-   "name": "Kadoplay",
-   "url": "https://kadoplay.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 70,
-    "url": "https://es.trustpilot.com/review/kadoplay.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 81,
-   "price_index": 1.22,
-   "matched": 124,
-   "products": 277,
-   "score": 67
-  },
-  {
    "id": "gamebros",
    "name": "Game Bros Collection",
    "url": "https://www.gamebroscollection.com",
@@ -581,6 +561,26 @@
    "matched": 9,
    "products": 36,
    "score": 67
+  },
+  {
+   "id": "kadoplay",
+   "name": "Kadoplay",
+   "url": "https://kadoplay.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 70,
+    "url": "https://es.trustpilot.com/review/kadoplay.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 81,
+   "price_index": 1.223,
+   "matched": 121,
+   "products": 273,
+   "score": 66
   },
   {
    "id": "thepokeshop",
@@ -601,26 +601,6 @@
    "matched": 109,
    "products": 178,
    "score": 64
-  },
-  {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.25,
-   "matched": 35,
-   "products": 69,
-   "score": 62
   },
   {
    "id": "noraku",
@@ -710,10 +690,30 @@
    "country": "ES",
    "city": "",
    "reliability": 67,
-   "price_index": 1.208,
+   "price_index": 1.207,
    "matched": 24,
    "products": 39,
    "score": 59
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.293,
+   "matched": 34,
+   "products": 69,
+   "score": 58
   },
   {
    "id": "canarypop",
@@ -778,6 +778,22 @@
    "score": 57
   },
   {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.154,
+   "matched": 68,
+   "products": 147,
+   "score": 55
+  },
+  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -793,8 +809,8 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.339,
-   "matched": 200,
+   "price_index": 1.345,
+   "matched": 199,
    "products": 983,
    "score": 54
   },
@@ -814,25 +830,9 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.498,
-   "matched": 203,
+   "price_index": 1.496,
+   "matched": 202,
    "products": 636,
-   "score": 53
-  },
-  {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.17,
-   "matched": 68,
-   "products": 147,
    "score": 53
   },
   {
@@ -883,8 +883,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.461,
-   "matched": 188,
+   "price_index": 1.443,
+   "matched": 186,
    "products": 443,
    "score": 46
   },
@@ -1097,15 +1097,6 @@
      "available": false,
      "url": "https://www.jjcollection.es/products/pokemon-tcg-elite-trainer-box-destined-rivals-ingles?variant=55582827970889",
      "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/etb-rivales-Photoroom.png?v=1770590521"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:12560634577160",
-     "title": "Pokémon TCG Destined Rivals Elite Trainer Box – Inglés",
-     "price": 119.9,
-     "available": false,
-     "url": "https://kadoplay.com/products/pokemon-tcg-destined-rivals-elite-trainer-box-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-destined-rivals-elite-trainer-box-ingles.png?v=1796645981"
     },
     {
      "store": "canarypop",
@@ -1623,147 +1614,6 @@
    ]
   },
   {
-   "title": "Elite Trainer Box Chaos Rising",
-   "saving": 21.09,
-   "offers": [
-    {
-     "store": "ryucards",
-     "id": "ryucards:10887246578003",
-     "title": "Elite Trainer Box Chaos Rising",
-     "price": 79.9,
-     "available": true,
-     "url": "https://ryucardstcg.com/products/elite-trainer-box-chaos-rising",
-     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS_65.png?v=1790594618"
-    },
-    {
-     "store": "tigercards",
-     "id": "tigercards:8532083441849",
-     "title": "ETB Chaos Rising Pokémon Inglés | Elite Trainer Box",
-     "price": 79.95,
-     "available": true,
-     "url": "https://www.tigercards.es/products/etb-chaos-rising-pokemon-ingles-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/etb-pokemon-chaos-rising-ingles-tiger-cards_2.png?v=1780068374"
-    },
-    {
-     "store": "thepokeshop",
-     "id": "thepokeshop:1938",
-     "title": "ETB Chaos Rising – Pokemon TCG inglés",
-     "price": 79.99,
-     "available": true,
-     "url": "https://thepoke.shop/comprar/etb-chaos-rising-pokemon-tcg-ingles/",
-     "image": "https://thepoke.shop/wp-content/uploads/2026/05/CHAOSETB.webp"
-    },
-    {
-     "store": "mazobueno",
-     "id": "mazobueno:273",
-     "title": "ETB Chaos Rising – Inglés",
-     "price": 84.5,
-     "available": true,
-     "url": "https://mazobueno.es/producto/etb-chaos-rising-ingles/",
-     "image": "https://mazobueno.es/wp-content/uploads/2026/11/etb-chaos-rising-ingles-sin-fondo.png.webp"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15337329918338",
-     "title": "ELITE TRAINER BOX POKEMON TCG CHAOS RISING ETB (INGLÉS)",
-     "price": 84.9,
-     "available": true,
-     "url": "https://sunnystore.es/products/elite-trainer-box-pokemon-tcg-chaos-rising-etb-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/Pokemon-TCG-Mega-Evolution_Chaos-Rising-Elite-Trainer-Box_EN-1024x976.jpg?v=1779203772"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:12560595616008",
-     "title": "Pokémon TCG Elite Trainer Box ETB Chaos Rising - Inglés",
-     "price": 69.9,
-     "available": false,
-     "url": "https://kadoplay.com/products/pokemon-tcg-elite-trainer-box-etb-chaos-rising-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-elite-trainer-box-etb-chaos-rising-ingles.png?v=1796645583"
-    },
-    {
-     "store": "elduelista",
-     "id": "elduelista:15745170080075",
-     "title": "Pokémon Chaos Rising Elite Trainer Box [CRI]",
-     "price": 70.0,
-     "available": false,
-     "url": "https://www.elduelista.com/products/chaos-rising-elite-trainer-box-chaos-rising-877294",
-     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/etb-caja-de-entrenador-elite-caos-creciente-chaos-rising-cartas-pokemon-tcg-cardzone.webp?v=1779740890"
-    },
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:caos-creciente-etb-ingles",
-     "title": "Chaos Rising ETB [Inglés]",
-     "price": 79.9,
-     "available": false,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/caos-creciente-etb-ingles/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/05/Producto_600x600px-22-7.webp"
-    },
-    {
-     "store": "cartadia",
-     "id": "cartadia:15480545935700",
-     "title": "ETB Caja de Entrenador Elite Chaos Rising - Ingles",
-     "price": 79.9,
-     "available": false,
-     "url": "https://cartadia.com/products/etb-caja-de-entrenador-elite-caos-creciente-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/1007/1077/7172/files/etb-caja-de-entrenador-elite-chaos-rising-cartas-pokemon-tcg-cardzone.webp?v=1779961988"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:11952466526472",
-     "title": "ETB Pokémon Caja De Entrenador Elite Chaos Rising - Inglés",
-     "price": 79.95,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/etb-pokemon-caja-de-entrenador-elite-chaos-rising-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/ETB_Pokemon_TCG_Mega_Evolution_Chaos_Rising_Elite_Trainer_box.jpg?v=1777832278"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831766204760",
-     "title": "Pokemon Chaos Rising Elite Trainer Box",
-     "price": 79.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-chaos-rising-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831766204760-b2ce7ea020e31122c937e68e4040e307681c6243.webp?v=1782435512"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10816279773521",
-     "title": "ETB Chaos Rising | Elite Trainer Box | POKÉMON | Inglés",
-     "price": 82.99,
-     "available": false,
-     "url": "https://todohits.com/products/etb-chaos-rising-elite-trainer-box-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Chaos_Rising_Elite_Trainer_Box_POKEMON_Ingles.jpg?v=1779200078"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16238816854365",
-     "title": "ELITE TRAINER BOX - CHAOS RISING [EN]",
-     "price": 84.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/elite-trainer-box-chaos-rising-en",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/etbchaos.webp?v=1779813909"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15760634773848",
-     "title": "ETB Caja de Entrenador Elite Chaos Rising - Ingles",
-     "price": 84.95,
-     "available": false,
-     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-chaos-rising-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/etb-caja-de-entrenador-elite-chaos-rising-cartas-pokemon-tcg-cardzone.png?v=1779106282"
-    },
-    {
-     "store": "otakuya",
-     "id": "otakuya:15515598586233",
-     "title": "ETB Chaos Rising Inglés",
-     "price": 90.99,
-     "available": false,
-     "url": "https://tcg.otakuya.es/products/etb-chaos-rising-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0965/4019/7241/files/etb-caja-de-entrenador-elite-chaos-rising-cartas-pokemon-tcg-otakuya.webp?v=1779787809"
-    }
-   ]
-  },
-  {
    "title": "Caja de 36 Sobres Escarlata y Púrpura – Chispas Fulgurantes – JCC Pokémon (Español)",
    "saving": 44.95,
    "offers": [
@@ -1892,6 +1742,138 @@
      "available": false,
      "url": "https://thepoke.shop/comprar/booster-box-chispas-fulgurantes/",
      "image": "https://thepoke.shop/wp-content/uploads/2026/06/chispas2-1.webp"
+    }
+   ]
+  },
+  {
+   "title": "Elite Trainer Box Chaos Rising",
+   "saving": 20.99,
+   "offers": [
+    {
+     "store": "ryucards",
+     "id": "ryucards:10887246578003",
+     "title": "Elite Trainer Box Chaos Rising",
+     "price": 79.9,
+     "available": true,
+     "url": "https://ryucardstcg.com/products/elite-trainer-box-chaos-rising",
+     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS_65.png?v=1790594618"
+    },
+    {
+     "store": "tigercards",
+     "id": "tigercards:8532083441849",
+     "title": "ETB Chaos Rising Pokémon Inglés | Elite Trainer Box",
+     "price": 79.95,
+     "available": true,
+     "url": "https://www.tigercards.es/products/etb-chaos-rising-pokemon-ingles-elite-trainer-box",
+     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/etb-pokemon-chaos-rising-ingles-tiger-cards_2.png?v=1780068374"
+    },
+    {
+     "store": "thepokeshop",
+     "id": "thepokeshop:1938",
+     "title": "ETB Chaos Rising – Pokemon TCG inglés",
+     "price": 79.99,
+     "available": true,
+     "url": "https://thepoke.shop/comprar/etb-chaos-rising-pokemon-tcg-ingles/",
+     "image": "https://thepoke.shop/wp-content/uploads/2026/05/CHAOSETB.webp"
+    },
+    {
+     "store": "mazobueno",
+     "id": "mazobueno:273",
+     "title": "ETB Chaos Rising – Inglés",
+     "price": 84.5,
+     "available": true,
+     "url": "https://mazobueno.es/producto/etb-chaos-rising-ingles/",
+     "image": "https://mazobueno.es/wp-content/uploads/2026/11/etb-chaos-rising-ingles-sin-fondo.png.webp"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15337329918338",
+     "title": "ELITE TRAINER BOX POKEMON TCG CHAOS RISING ETB (INGLÉS)",
+     "price": 84.9,
+     "available": true,
+     "url": "https://sunnystore.es/products/elite-trainer-box-pokemon-tcg-chaos-rising-etb-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/Pokemon-TCG-Mega-Evolution_Chaos-Rising-Elite-Trainer-Box_EN-1024x976.jpg?v=1779203772"
+    },
+    {
+     "store": "elduelista",
+     "id": "elduelista:15745170080075",
+     "title": "Pokémon Chaos Rising Elite Trainer Box [CRI]",
+     "price": 70.0,
+     "available": false,
+     "url": "https://www.elduelista.com/products/chaos-rising-elite-trainer-box-chaos-rising-877294",
+     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/etb-caja-de-entrenador-elite-caos-creciente-chaos-rising-cartas-pokemon-tcg-cardzone.webp?v=1779740890"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:caos-creciente-etb-ingles",
+     "title": "Chaos Rising ETB [Inglés]",
+     "price": 79.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/caos-creciente-etb-ingles/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/05/Producto_600x600px-22-7.webp"
+    },
+    {
+     "store": "cartadia",
+     "id": "cartadia:15480545935700",
+     "title": "ETB Caja de Entrenador Elite Chaos Rising - Ingles",
+     "price": 79.9,
+     "available": false,
+     "url": "https://cartadia.com/products/etb-caja-de-entrenador-elite-caos-creciente-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/1007/1077/7172/files/etb-caja-de-entrenador-elite-chaos-rising-cartas-pokemon-tcg-cardzone.webp?v=1779961988"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:11952466526472",
+     "title": "ETB Pokémon Caja De Entrenador Elite Chaos Rising - Inglés",
+     "price": 79.95,
+     "available": false,
+     "url": "https://latiendadelascartas.com/products/etb-pokemon-caja-de-entrenador-elite-chaos-rising-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/ETB_Pokemon_TCG_Mega_Evolution_Chaos_Rising_Elite_Trainer_box.jpg?v=1777832278"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831766204760",
+     "title": "Pokemon Chaos Rising Elite Trainer Box",
+     "price": 79.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-chaos-rising-elite-trainer-box",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831766204760-b2ce7ea020e31122c937e68e4040e307681c6243.webp?v=1782435512"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10816279773521",
+     "title": "ETB Chaos Rising | Elite Trainer Box | POKÉMON | Inglés",
+     "price": 82.99,
+     "available": false,
+     "url": "https://todohits.com/products/etb-chaos-rising-elite-trainer-box-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Chaos_Rising_Elite_Trainer_Box_POKEMON_Ingles.jpg?v=1779200078"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16238816854365",
+     "title": "ELITE TRAINER BOX - CHAOS RISING [EN]",
+     "price": 84.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/elite-trainer-box-chaos-rising-en",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/etbchaos.webp?v=1779813909"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:15760634773848",
+     "title": "ETB Caja de Entrenador Elite Chaos Rising - Ingles",
+     "price": 84.95,
+     "available": false,
+     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-chaos-rising-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/etb-caja-de-entrenador-elite-chaos-rising-cartas-pokemon-tcg-cardzone.png?v=1779106282"
+    },
+    {
+     "store": "otakuya",
+     "id": "otakuya:15515598586233",
+     "title": "ETB Chaos Rising Inglés",
+     "price": 90.99,
+     "available": false,
+     "url": "https://tcg.otakuya.es/products/etb-chaos-rising-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0965/4019/7241/files/etb-caja-de-entrenador-elite-chaos-rising-cartas-pokemon-tcg-otakuya.webp?v=1779787809"
     }
    ]
   },
@@ -7852,15 +7834,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/2_f74949cb-6d57-4522-85cf-5f3bb9ad72b6.webp?v=1778005752"
     },
     {
-     "store": "pokemillon",
-     "id": "pokemillon:15268173087043:54205071884611",
-     "title": "Mega Zygarde ex Premium Collection – Español",
-     "price": 44.9,
-     "available": true,
-     "url": "https://www.pokemillon.com/products/mega-zygarde-ex-premium?variant=54205071884611",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Mega_Zygarde_ex_Premium_Collection_Sin_Fondo_Pokemillon.png?v=1773672424"
-    },
-    {
      "store": "darizard9",
      "id": "darizard9:15545889816902",
      "title": "Colección Premium Mega Zygarde ex",
@@ -7904,6 +7877,15 @@
      "available": true,
      "url": "https://canarypop.com/products/caja-mega-ex-premium-collection-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/Pokemon-TCG-Mega-Zygarde-ex-Premium-Collection_EN-2500x1860-d20f079-1.jpg?v=1771242941"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15268173087043:54205071884611",
+     "title": "Mega Zygarde ex Premium Collection – Español",
+     "price": 44.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/mega-zygarde-ex-premium?variant=54205071884611",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Mega_Zygarde_ex_Premium_Collection_Sin_Fondo_Pokemillon.png?v=1773672424"
     },
     {
      "store": "pokezilla",
