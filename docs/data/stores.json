@@ -1,26 +1,6 @@
 {
  "stores": [
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.003,
-   "matched": 33,
-   "products": 324,
-   "score": 96
-  },
-  {
    "id": "pokemoncenter",
    "name": "Pokémon Center",
    "url": "https://www.pokemoncenter.com/en-gb",
@@ -98,10 +78,30 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.059,
-   "matched": 323,
+   "price_index": 1.06,
+   "matched": 322,
    "products": 868,
    "score": 93
+  },
+  {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.042,
+   "matched": 36,
+   "products": 324,
+   "score": 92
   },
   {
    "id": "baruzcard",
@@ -241,7 +241,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.083,
-   "matched": 283,
+   "matched": 281,
    "products": 723,
    "score": 87
   },
@@ -281,8 +281,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 96,
-   "price_index": 1.112,
-   "matched": 117,
+   "price_index": 1.121,
+   "matched": 116,
    "products": 903,
    "score": 86
   },
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.131,
+   "price_index": 1.127,
    "matched": 291,
    "products": 1684,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -464,8 +464,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.136,
-   "matched": 100,
+   "price_index": 1.133,
+   "matched": 101,
    "products": 884,
    "score": 77
   },
@@ -547,27 +547,6 @@
    "score": 70
   },
   {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.25,
-   "matched": 28,
-   "products": 440,
-   "score": 67
-  },
-  {
    "id": "kadoplay",
    "name": "Kadoplay",
    "url": "https://kadoplay.com",
@@ -582,7 +561,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.225,
+   "price_index": 1.223,
    "matched": 121,
    "products": 273,
    "score": 66
@@ -621,6 +600,27 @@
    "price_index": 1.175,
    "matched": 110,
    "products": 178,
+   "score": 63
+  },
+  {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.292,
+   "matched": 28,
+   "products": 440,
    "score": 63
   },
   {
@@ -758,26 +758,6 @@
    "score": 57
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.309,
-   "matched": 36,
-   "products": 67,
-   "score": 56
-  },
-  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -793,10 +773,26 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.329,
-   "matched": 202,
+   "price_index": 1.323,
+   "matched": 204,
    "products": 985,
-   "score": 55
+   "score": 56
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.158,
+   "matched": 71,
+   "products": 147,
+   "score": 54
   },
   {
    "id": "bescards",
@@ -814,26 +810,30 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.496,
-   "matched": 204,
+   "price_index": 1.495,
+   "matched": 203,
    "products": 639,
    "score": 53
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
    "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
    "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.172,
-   "matched": 71,
-   "products": 147,
-   "score": 53
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.351,
+   "matched": 36,
+   "products": 67,
+   "score": 52
   },
   {
    "id": "otakuya",
@@ -868,26 +868,6 @@
    "score": 50
   },
   {
-   "id": "madridnorte",
-   "name": "Madrid Norte TCG",
-   "url": "https://madridnortetcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Ojo: sus 4 reseñas en Trustpilot son de 1 estrella (preventas canceladas meses después y sin respuesta). Paga con un método que te proteja.",
-   "trustpilot": {
-    "score": 2.6,
-    "reviews": 4,
-    "url": "https://es.trustpilot.com/review/madridnortetcg.com"
-   },
-   "country": "ES",
-   "city": "San Sebastián de los Reyes (Madrid)",
-   "reliability": 50,
-   "price_index": 1.231,
-   "matched": 41,
-   "products": 66,
-   "score": 47
-  },
-  {
    "id": "templarsarena",
    "name": "Templars Arena",
    "url": "https://templarsarena.com",
@@ -903,9 +883,29 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.458,
-   "matched": 189,
+   "price_index": 1.429,
+   "matched": 188,
    "products": 447,
+   "score": 46
+  },
+  {
+   "id": "madridnorte",
+   "name": "Madrid Norte TCG",
+   "url": "https://madridnortetcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Ojo: sus 4 reseñas en Trustpilot son de 1 estrella (preventas canceladas meses después y sin respuesta). Paga con un método que te proteja.",
+   "trustpilot": {
+    "score": 2.6,
+    "reviews": 4,
+    "url": "https://es.trustpilot.com/review/madridnortetcg.com"
+   },
+   "country": "ES",
+   "city": "San Sebastián de los Reyes (Madrid)",
+   "reliability": 50,
+   "price_index": 1.237,
+   "matched": 40,
+   "products": 66,
    "score": 46
   },
   {
