@@ -78,8 +78,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.059,
-   "matched": 321,
+   "price_index": 1.06,
+   "matched": 322,
    "products": 867,
    "score": 93
   },
@@ -239,8 +239,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.036,
-   "matched": 201,
+   "price_index": 1.037,
+   "matched": 200,
    "products": 778,
    "score": 87
   },
@@ -404,7 +404,7 @@
    "city": "Salou (Tarragona)",
    "reliability": 86,
    "price_index": 1.127,
-   "matched": 290,
+   "matched": 291,
    "products": 1684,
    "score": 79
   },
@@ -619,26 +619,6 @@
    "score": 62
   },
   {
-   "id": "bimbacards",
-   "name": "Bimba Cards",
-   "url": "https://bimbacards.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "Pocas reseñas en Trustpilot (4), alguna por producto roto y reembolso solo parcial.",
-   "trustpilot": {
-    "score": 3.3,
-    "reviews": 4,
-    "url": "https://es.trustpilot.com/review/bimbacards.com"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 61,
-   "price_index": 1.148,
-   "matched": 94,
-   "products": 176,
-   "score": 62
-  },
-  {
    "id": "todosaintseiya",
    "name": "Todo Saint Seiya",
    "url": "https://www.todosaintseiya.com",
@@ -653,6 +633,26 @@
    "matched": 17,
    "products": 25,
    "score": 62
+  },
+  {
+   "id": "bimbacards",
+   "name": "Bimba Cards",
+   "url": "https://bimbacards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "Pocas reseñas en Trustpilot (4), alguna por producto roto y reembolso solo parcial.",
+   "trustpilot": {
+    "score": 3.3,
+    "reviews": 4,
+    "url": "https://es.trustpilot.com/review/bimbacards.com"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 61,
+   "price_index": 1.164,
+   "matched": 95,
+   "products": 176,
+   "score": 60
   },
   {
    "id": "godofcards",
@@ -670,10 +670,10 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.374,
-   "matched": 61,
+   "price_index": 1.382,
+   "matched": 60,
    "products": 297,
-   "score": 60
+   "score": 59
   },
   {
    "id": "mazobueno",
@@ -793,8 +793,8 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.325,
-   "matched": 203,
+   "price_index": 1.323,
+   "matched": 204,
    "products": 985,
    "score": 56
   },
@@ -830,7 +830,7 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
+   "price_index": 1.495,
    "matched": 203,
    "products": 638,
    "score": 53
@@ -883,7 +883,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.443,
+   "price_index": 1.429,
    "matched": 188,
    "products": 447,
    "score": 46
@@ -5304,18 +5304,9 @@
    ]
   },
   {
-   "title": "Pokémon Aura Seeker Booster Box",
+   "title": "Booster Box Aura Seeker | POKÉMON | Japonés",
    "saving": 67.02,
    "offers": [
-    {
-     "store": "pokeca",
-     "id": "pokeca:15479993434435",
-     "title": "Pokémon Aura Seeker Booster Box",
-     "price": 59.99,
-     "available": true,
-     "url": "https://pokeca.nl/products/pokemon-aura-seeker-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/1000032300.jpg?v=1794077503"
-    },
     {
      "store": "todohits",
      "id": "todohits:11390880383313",
@@ -5378,6 +5369,15 @@
      "available": false,
      "url": "https://www.pokemillon.com/products/caja-30-sobres-aura-seeker-m7?variant=54968349393219",
      "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20261027_113045_X.jpg?v=1793233162"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:15479993434435",
+     "title": "Pokémon Aura Seeker Booster Box",
+     "price": 59.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-aura-seeker-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/1000032300.jpg?v=1794077503"
     },
     {
      "store": "elduelista",
@@ -7852,6 +7852,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/2_f74949cb-6d57-4522-85cf-5f3bb9ad72b6.webp?v=1778005752"
     },
     {
+     "store": "pokemillon",
+     "id": "pokemillon:15268173087043:54205071884611",
+     "title": "Mega Zygarde ex Premium Collection – Español",
+     "price": 44.9,
+     "available": true,
+     "url": "https://www.pokemillon.com/products/mega-zygarde-ex-premium?variant=54205071884611",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Mega_Zygarde_ex_Premium_Collection_Sin_Fondo_Pokemillon.png?v=1773672424"
+    },
+    {
      "store": "darizard9",
      "id": "darizard9:15545889816902",
      "title": "Colección Premium Mega Zygarde ex",
@@ -7895,15 +7904,6 @@
      "available": true,
      "url": "https://canarypop.com/products/caja-mega-ex-premium-collection-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/Pokemon-TCG-Mega-Zygarde-ex-Premium-Collection_EN-2500x1860-d20f079-1.jpg?v=1771242941"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15268173087043:54205071884611",
-     "title": "Mega Zygarde ex Premium Collection – Español",
-     "price": 44.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/mega-zygarde-ex-premium?variant=54205071884611",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Mega_Zygarde_ex_Premium_Collection_Sin_Fondo_Pokemillon.png?v=1773672424"
     },
     {
      "store": "pokezilla",
