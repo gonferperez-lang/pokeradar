@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.058,
-   "matched": 323,
+   "price_index": 1.059,
+   "matched": 321,
    "products": 867,
    "score": 93
   },
@@ -220,7 +220,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.083,
-   "matched": 283,
+   "matched": 281,
    "products": 723,
    "score": 87
   },
@@ -443,29 +443,9 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
-   "score": 78
-  },
-  {
-   "id": "frikidenacimiento",
-   "name": "Friki de Nacimiento",
-   "url": "https://frikidenacimiento.es",
-   "platform": "woo_rss",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 153,
-    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 88,
-   "price_index": 1.153,
-   "matched": 158,
-   "products": 237,
    "score": 78
   },
   {
@@ -510,6 +490,26 @@
    "score": 77
   },
   {
+   "id": "frikidenacimiento",
+   "name": "Friki de Nacimiento",
+   "url": "https://frikidenacimiento.es",
+   "platform": "woo_rss",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 153,
+    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 88,
+   "price_index": 1.155,
+   "matched": 159,
+   "products": 237,
+   "score": 77
+  },
+  {
    "id": "tigercards",
    "name": "Tiger Cards",
    "url": "https://www.tigercards.es",
@@ -547,26 +547,6 @@
    "score": 70
   },
   {
-   "id": "kadoplay",
-   "name": "Kadoplay",
-   "url": "https://kadoplay.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 70,
-    "url": "https://es.trustpilot.com/review/kadoplay.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 81,
-   "price_index": 1.217,
-   "matched": 123,
-   "products": 273,
-   "score": 67
-  },
-  {
    "id": "gamebros",
    "name": "Game Bros Collection",
    "url": "https://www.gamebroscollection.com",
@@ -581,6 +561,26 @@
    "matched": 9,
    "products": 36,
    "score": 67
+  },
+  {
+   "id": "kadoplay",
+   "name": "Kadoplay",
+   "url": "https://kadoplay.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 70,
+    "url": "https://es.trustpilot.com/review/kadoplay.com"
+   },
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 81,
+   "price_index": 1.223,
+   "matched": 121,
+   "products": 273,
+   "score": 66
   },
   {
    "id": "thepokeshop",
@@ -799,6 +799,22 @@
    "score": 56
   },
   {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.158,
+   "matched": 71,
+   "products": 147,
+   "score": 54
+  },
+  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -814,25 +830,25 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.499,
-   "matched": 204,
+   "price_index": 1.495,
+   "matched": 203,
    "products": 638,
    "score": 53
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
    "trustpilot": {},
    "country": "ES",
-   "city": "Mungia (Bizkaia)",
+   "city": "Murcia",
    "reliability": 50,
-   "price_index": 1.175,
-   "matched": 71,
-   "products": 147,
+   "price_index": 1.178,
+   "matched": 12,
+   "products": 24,
    "score": 52
   },
   {
@@ -852,22 +868,6 @@
    "score": 52
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.187,
-   "matched": 12,
-   "products": 24,
-   "score": 51
-  },
-  {
    "id": "templarsarena",
    "name": "Templars Arena",
    "url": "https://templarsarena.com",
@@ -883,29 +883,9 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.461,
-   "matched": 191,
+   "price_index": 1.431,
+   "matched": 189,
    "products": 447,
-   "score": 46
-  },
-  {
-   "id": "pokezilla",
-   "name": "Pokezilla",
-   "url": "https://pokezilla.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Algunas reseñas mencionan retrasos en la entrega y preventas canceladas por falta de stock.",
-   "trustpilot": {
-    "score": 3.8,
-    "reviews": 81,
-    "url": "https://es.trustpilot.com/review/pokezilla.com"
-   },
-   "country": "ES",
-   "city": "Cambrils (Tarragona)",
-   "reliability": 70,
-   "price_index": 1.364,
-   "matched": 95,
-   "products": 344,
    "score": 46
   },
   {
@@ -924,9 +904,29 @@
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
    "price_index": 1.237,
-   "matched": 42,
+   "matched": 40,
    "products": 66,
    "score": 46
+  },
+  {
+   "id": "pokezilla",
+   "name": "Pokezilla",
+   "url": "https://pokezilla.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Algunas reseñas mencionan retrasos en la entrega y preventas canceladas por falta de stock.",
+   "trustpilot": {
+    "score": 3.8,
+    "reviews": 81,
+    "url": "https://es.trustpilot.com/review/pokezilla.com"
+   },
+   "country": "ES",
+   "city": "Cambrils (Tarragona)",
+   "reliability": 70,
+   "price_index": 1.366,
+   "matched": 93,
+   "products": 344,
+   "score": 45
   },
   {
    "id": "masquesobres",
