@@ -239,8 +239,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.037,
-   "matched": 200,
+   "price_index": 1.036,
+   "matched": 201,
    "products": 778,
    "score": 87
   },
@@ -281,8 +281,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 96,
-   "price_index": 1.121,
-   "matched": 116,
+   "price_index": 1.112,
+   "matched": 117,
    "products": 903,
    "score": 86
   },
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
    "score": 78
   },
@@ -464,8 +464,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.133,
-   "matched": 101,
+   "price_index": 1.136,
+   "matched": 100,
    "products": 885,
    "score": 77
   },
@@ -619,22 +619,6 @@
    "score": 62
   },
   {
-   "id": "todosaintseiya",
-   "name": "Todo Saint Seiya",
-   "url": "https://www.todosaintseiya.com",
-   "platform": "prestashop",
-   "tier": "especializada",
-   "note": "Tienda de merchandising con sección de cartas. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "",
-   "reliability": 50,
-   "price_index": 1.079,
-   "matched": 17,
-   "products": 25,
-   "score": 62
-  },
-  {
    "id": "bimbacards",
    "name": "Bimba Cards",
    "url": "https://bimbacards.com",
@@ -649,10 +633,26 @@
    "country": "ES",
    "city": "",
    "reliability": 61,
-   "price_index": 1.164,
-   "matched": 95,
+   "price_index": 1.148,
+   "matched": 94,
    "products": 176,
-   "score": 60
+   "score": 62
+  },
+  {
+   "id": "todosaintseiya",
+   "name": "Todo Saint Seiya",
+   "url": "https://www.todosaintseiya.com",
+   "platform": "prestashop",
+   "tier": "especializada",
+   "note": "Tienda de merchandising con sección de cartas. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "",
+   "reliability": 50,
+   "price_index": 1.079,
+   "matched": 17,
+   "products": 25,
+   "score": 62
   },
   {
    "id": "godofcards",
@@ -696,6 +696,27 @@
    "score": 59
   },
   {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.342,
+   "matched": 28,
+   "products": 440,
+   "score": 58
+  },
+  {
    "id": "canarypop",
    "name": "Canary Pop",
    "url": "https://canarypop.com",
@@ -714,27 +735,6 @@
    "matched": 78,
    "products": 280,
    "score": 58
-  },
-  {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.352,
-   "matched": 28,
-   "products": 440,
-   "score": 57
   },
   {
    "id": "universecards",
@@ -793,8 +793,8 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.329,
-   "matched": 204,
+   "price_index": 1.332,
+   "matched": 203,
    "products": 984,
    "score": 55
   },
@@ -836,6 +836,22 @@
    "score": 53
   },
   {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.174,
+   "matched": 13,
+   "products": 24,
+   "score": 53
+  },
+  {
    "id": "otakuya",
    "name": "Otakuya",
    "url": "https://tcg.otakuya.es",
@@ -850,22 +866,6 @@
    "matched": 56,
    "products": 209,
    "score": 52
-  },
-  {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
-   "products": 24,
-   "score": 50
   },
   {
    "id": "templarsarena",
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.237,
-   "matched": 40,
+   "price_index": 1.242,
+   "matched": 41,
    "products": 66,
    "score": 46
   },
@@ -6547,6 +6547,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS-2026-12-03T111716.921.png?v=1796293108"
     },
     {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:30th-celebration-premium-set-umbreon-y-espeon-japones",
+     "title": "30th Celebration Premium Set Umbreon y Espeon [Japonés]",
+     "price": 114.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/30th-celebration-premium-set-umbreon-y-espeon-japones/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/10/Producto_600x600px-22-5.webp"
+    },
+    {
      "store": "baruzcard",
      "id": "baruzcard:11115348853003",
      "title": "Pokémon 30th CELEBRATION Premium Deck Set Espeon & Umbreon JAP",
@@ -6554,15 +6563,6 @@
      "available": true,
      "url": "https://baruzcard.it/products/pokemon-30th-celebration-premium-deck-set-espeon-umbreon-jap",
      "image": "https://cdn.shopify.com/s/files/1/0701/5360/1291/files/mondojap-c4-0_800x800_b19bab0e-b2c9-4d43-a349-c6e90a719090.webp?v=1798035206"
-    },
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:30th-celebration-premium-set-umbreon-y-espeon-japones",
-     "title": "30th Celebration Premium Set Umbreon y Espeon [Japonés]",
-     "price": 119.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/30th-celebration-premium-set-umbreon-y-espeon-japones/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/10/Producto_600x600px-22-5.webp"
     },
     {
      "store": "cardcosmos",
