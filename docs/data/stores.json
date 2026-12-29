@@ -16,7 +16,7 @@
    "city": "Valladolid",
    "reliability": 94,
    "price_index": 1.003,
-   "matched": 33,
+   "matched": 35,
    "products": 324,
    "score": 96
   },
@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.06,
-   "matched": 322,
+   "price_index": 1.059,
+   "matched": 325,
    "products": 868,
    "score": 93
   },
@@ -205,27 +205,6 @@
    "score": 88
   },
   {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.017,
-   "matched": 127,
-   "products": 439,
-   "score": 88
-  },
-  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -240,8 +219,8 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.083,
-   "matched": 281,
+   "price_index": 1.082,
+   "matched": 283,
    "products": 723,
    "score": 87
   },
@@ -263,6 +242,27 @@
    "price_index": 1.036,
    "matched": 201,
    "products": 778,
+   "score": 87
+  },
+  {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.026,
+   "matched": 127,
+   "products": 439,
    "score": 87
   },
   {
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.083,
-   "matched": 40,
+   "price_index": 1.084,
+   "matched": 39,
    "products": 81,
    "score": 78
   },
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.223,
+   "price_index": 1.2,
    "matched": 121,
    "products": 273,
-   "score": 66
+   "score": 69
   },
   {
    "id": "gamebros",
@@ -691,10 +691,10 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.382,
-   "matched": 60,
+   "price_index": 1.374,
+   "matched": 61,
    "products": 297,
-   "score": 59
+   "score": 60
   },
   {
    "id": "mazobueno",
@@ -758,26 +758,6 @@
    "score": 57
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.309,
-   "matched": 36,
-   "products": 67,
-   "score": 56
-  },
-  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -793,26 +773,30 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.329,
-   "matched": 204,
+   "price_index": 1.325,
+   "matched": 205,
    "products": 985,
-   "score": 55
+   "score": 56
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
    "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
    "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.158,
-   "matched": 71,
-   "products": 147,
-   "score": 54
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.336,
+   "matched": 35,
+   "products": 67,
+   "score": 53
   },
   {
    "id": "bescards",
@@ -830,25 +814,25 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.499,
-   "matched": 202,
+   "price_index": 1.495,
+   "matched": 205,
    "products": 639,
    "score": 53
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
    "trustpilot": {},
    "country": "ES",
-   "city": "Murcia",
+   "city": "Mungia (Bizkaia)",
    "reliability": 50,
-   "price_index": 1.178,
-   "matched": 12,
-   "products": 24,
+   "price_index": 1.175,
+   "matched": 71,
+   "products": 147,
    "score": 52
   },
   {
@@ -868,6 +852,22 @@
    "score": 52
   },
   {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.2,
+   "matched": 11,
+   "products": 24,
+   "score": 50
+  },
+  {
    "id": "templarsarena",
    "name": "Templars Arena",
    "url": "https://templarsarena.com",
@@ -884,7 +884,7 @@
    "lang": "en",
    "reliability": 76,
    "price_index": 1.458,
-   "matched": 188,
+   "matched": 190,
    "products": 447,
    "score": 46
   },
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.242,
-   "matched": 41,
+   "price_index": 1.237,
+   "matched": 40,
    "products": 66,
    "score": 46
   },
