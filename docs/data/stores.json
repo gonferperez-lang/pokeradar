@@ -1,6 +1,26 @@
 {
  "stores": [
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.003,
+   "matched": 33,
+   "products": 324,
+   "score": 96
+  },
+  {
    "id": "pokemoncenter",
    "name": "Pokémon Center",
    "url": "https://www.pokemoncenter.com/en-gb",
@@ -78,30 +98,10 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.06,
-   "matched": 322,
+   "price_index": 1.059,
+   "matched": 323,
    "products": 868,
    "score": 93
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.042,
-   "matched": 36,
-   "products": 324,
-   "score": 92
   },
   {
    "id": "baruzcard",
@@ -119,9 +119,9 @@
    "city": "",
    "lang": "it",
    "reliability": 100,
-   "price_index": 1.077,
-   "matched": 123,
-   "products": 771,
+   "price_index": 1.079,
+   "matched": 124,
+   "products": 772,
    "score": 92
   },
   {
@@ -241,7 +241,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.083,
-   "matched": 281,
+   "matched": 283,
    "products": 723,
    "score": 87
   },
@@ -261,7 +261,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.036,
-   "matched": 200,
+   "matched": 201,
    "products": 778,
    "score": 87
   },
@@ -281,8 +281,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 96,
-   "price_index": 1.121,
-   "matched": 116,
+   "price_index": 1.112,
+   "matched": 117,
    "products": 903,
    "score": 86
   },
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.127,
+   "price_index": 1.131,
    "matched": 291,
    "products": 1684,
-   "score": 79
+   "score": 78
   },
   {
    "id": "todohits",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.083,
-   "matched": 40,
+   "price_index": 1.084,
+   "matched": 39,
    "products": 81,
    "score": 78
   },
@@ -464,8 +464,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.133,
-   "matched": 101,
+   "price_index": 1.136,
+   "matched": 100,
    "products": 884,
    "score": 77
   },
@@ -547,6 +547,27 @@
    "score": 70
   },
   {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.25,
+   "matched": 28,
+   "products": 440,
+   "score": 67
+  },
+  {
    "id": "kadoplay",
    "name": "Kadoplay",
    "url": "https://kadoplay.com",
@@ -561,7 +582,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.223,
+   "price_index": 1.225,
    "matched": 121,
    "products": 273,
    "score": 66
@@ -603,27 +624,6 @@
    "score": 63
   },
   {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.292,
-   "matched": 28,
-   "products": 440,
-   "score": 63
-  },
-  {
    "id": "noraku",
    "name": "Noraku",
    "url": "https://noraku.es",
@@ -636,22 +636,6 @@
    "reliability": 50,
    "price_index": 1.08,
    "matched": 14,
-   "products": 25,
-   "score": 62
-  },
-  {
-   "id": "todosaintseiya",
-   "name": "Todo Saint Seiya",
-   "url": "https://www.todosaintseiya.com",
-   "platform": "prestashop",
-   "tier": "especializada",
-   "note": "Tienda de merchandising con sección de cartas. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "",
-   "reliability": 50,
-   "price_index": 1.079,
-   "matched": 17,
    "products": 25,
    "score": 62
   },
@@ -670,10 +654,26 @@
    "country": "ES",
    "city": "",
    "reliability": 61,
-   "price_index": 1.164,
-   "matched": 95,
+   "price_index": 1.148,
+   "matched": 94,
    "products": 176,
-   "score": 60
+   "score": 62
+  },
+  {
+   "id": "todosaintseiya",
+   "name": "Todo Saint Seiya",
+   "url": "https://www.todosaintseiya.com",
+   "platform": "prestashop",
+   "tier": "especializada",
+   "note": "Tienda de merchandising con sección de cartas. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "",
+   "reliability": 50,
+   "price_index": 1.079,
+   "matched": 17,
+   "products": 25,
+   "score": 62
   },
   {
    "id": "godofcards",
@@ -758,6 +758,26 @@
    "score": 57
   },
   {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.309,
+   "matched": 36,
+   "products": 67,
+   "score": 56
+  },
+  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -773,26 +793,10 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.323,
-   "matched": 204,
+   "price_index": 1.329,
+   "matched": 202,
    "products": 985,
-   "score": 56
-  },
-  {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.158,
-   "matched": 71,
-   "products": 147,
-   "score": 54
+   "score": 55
   },
   {
    "id": "bescards",
@@ -810,46 +814,26 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.495,
-   "matched": 203,
+   "price_index": 1.496,
+   "matched": 204,
    "products": 639,
    "score": 53
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
    "trustpilot": {},
    "country": "ES",
-   "city": "Murcia",
+   "city": "Mungia (Bizkaia)",
    "reliability": 50,
-   "price_index": 1.174,
-   "matched": 13,
-   "products": 24,
+   "price_index": 1.172,
+   "matched": 71,
+   "products": 147,
    "score": 53
-  },
-  {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.351,
-   "matched": 36,
-   "products": 67,
-   "score": 52
   },
   {
    "id": "otakuya",
@@ -868,25 +852,20 @@
    "score": 52
   },
   {
-   "id": "templarsarena",
-   "name": "Templars Arena",
-   "url": "https://templarsarena.com",
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Portugal (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 45,
-    "url": "https://es.trustpilot.com/review/templarsarena.com"
-   },
-   "country": "PT",
-   "city": "",
-   "lang": "en",
-   "reliability": 76,
-   "price_index": 1.429,
-   "matched": 188,
-   "products": 447,
-   "score": 46
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.2,
+   "matched": 11,
+   "products": 24,
+   "score": 50
   },
   {
    "id": "madridnorte",
@@ -903,9 +882,30 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.242,
+   "price_index": 1.231,
    "matched": 41,
    "products": 66,
+   "score": 47
+  },
+  {
+   "id": "templarsarena",
+   "name": "Templars Arena",
+   "url": "https://templarsarena.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Portugal (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 45,
+    "url": "https://es.trustpilot.com/review/templarsarena.com"
+   },
+   "country": "PT",
+   "city": "",
+   "lang": "en",
+   "reliability": 76,
+   "price_index": 1.458,
+   "matched": 189,
+   "products": 447,
    "score": 46
   },
   {
@@ -3669,6 +3669,111 @@
    ]
   },
   {
+   "title": "Pokémon Aura Seeker M7 · Booster Box 30 buste JAP",
+   "saving": 67.02,
+   "offers": [
+    {
+     "store": "baruzcard",
+     "id": "baruzcard:11118680834315",
+     "title": "Pokémon Aura Seeker M7 · Booster Box 30 buste JAP",
+     "price": 69.9,
+     "available": true,
+     "url": "https://baruzcard.it/products/mondo-jap-pkm-m7-boxord-jap",
+     "image": "https://cdn.shopify.com/s/files/1/0701/5360/1291/files/mondo-jap-pkm-m7-boxord-jap.png?v=1798583061"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:11390880383313",
+     "title": "Booster Box Aura Seeker | POKÉMON | Japonés",
+     "price": 72.99,
+     "available": true,
+     "url": "https://todohits.com/products/booster-box-aura-seeke-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Aura_Seeke_POKEMON_Japones.webp?v=1795599594"
+    },
+    {
+     "store": "reinodecartas",
+     "id": "reinodecartas:5582",
+     "title": "Aura Seeker japonés | Caja Pokémon M7 de 30 sobres",
+     "price": 89.99,
+     "available": true,
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/aura-seeker-japones-caja-pokemon-m7-de-30-sobres/",
+     "image": "https://reinodecartas.com/wp-content/uploads/2026/12/pokemon_m7_aura_seeker_japones_caja.jpg"
+    },
+    {
+     "store": "universetcg",
+     "id": "universetcg:11913876177237:56377479463253",
+     "title": "Pokémon TCG Aura Seeker (M7) Booster Box – Japanese",
+     "price": 120.0,
+     "available": true,
+     "url": "https://www.universetcg.com/products/pokemon-tcg-aura-seeker-m7-booster-box?variant=56377479463253",
+     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/pokemon-tcg-aura-seeker-m7-booster-box-japanese-open.jpg?v=1797411859"
+    },
+    {
+     "store": "pikamon",
+     "id": "pikamon:10615722344777:56413244391753",
+     "title": "Pokémon TCG: Aura Seeker - Booster Box - Japanese – Sealed",
+     "price": 52.98,
+     "available": false,
+     "url": "https://pikamon.eu/products/pokemon-tcg-aura-seeker-booster-box-japanese?variant=56413244391753",
+     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/Aura-Seeker-Booster-Box.webp?v=1797611481"
+    },
+    {
+     "store": "ryucards",
+     "id": "ryucards:11168922468691",
+     "title": "Aura Seeker Booster Box Japonés",
+     "price": 59.9,
+     "available": false,
+     "url": "https://ryucardstcg.com/products/aura-seeker-booster-box-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS-2026-11-26T163059.036.png?v=1795707220"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:aura-seeker-booster-box-japones-2",
+     "title": "Aura Seeker Booster Box [Japonés]",
+     "price": 59.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/aura-seeker-booster-box-japones-2/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-22-9.webp"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15464528642371:54968349393219",
+     "title": "Caja 30 Sobres Aura Seeker m7 – Japonés",
+     "price": 59.91,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/caja-30-sobres-aura-seeker-m7?variant=54968349393219",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20261027_113045_X.jpg?v=1793233162"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:15479993434435",
+     "title": "Pokémon Aura Seeker Booster Box",
+     "price": 59.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-aura-seeker-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/1000032300.jpg?v=1794077503"
+    },
+    {
+     "store": "elduelista",
+     "id": "elduelista:16275427033419",
+     "title": "Pokémon Aura Seeker Booster Box [M7]",
+     "price": 80.0,
+     "available": false,
+     "url": "https://www.elduelista.com/products/aura-seeker-booster-box-aura-seeker-918805",
+     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/catalogo-original-16275427033419.webp?v=1796933982"
+    },
+    {
+     "store": "cardverse",
+     "id": "cardverse:11441391141206",
+     "title": "Pokémon - Aura Seeker Booster Box 30 Buste (JP)",
+     "price": 89.9,
+     "available": false,
+     "url": "https://cardverse.it/products/pokemon-aura-seeker-booster-box-30-buste-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/POK-BBX-ASR-JP-00001.png?v=1793726527"
+    }
+   ]
+  },
+  {
    "title": "Pokemon Ascended Heroes Booster Bundle",
    "saving": 61.95,
    "offers": [
@@ -4786,15 +4891,6 @@
      "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-28-1.webp"
     },
     {
-     "store": "unsobremas",
-     "id": "unsobremas:16690881429853",
-     "title": "BOOSTER PACK - DOMINIO DELTA [ES]",
-     "price": 5.95,
-     "available": true,
-     "url": "https://unsobremas.com/products/booster-pack-dominio-delta-es",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/deltareigpack.webp?v=1794265737"
-    },
-    {
      "store": "mazobueno",
      "id": "mazobueno:253",
      "title": "Sobre Dominio Delta – Español",
@@ -4820,6 +4916,15 @@
      "available": false,
      "url": "https://www.pokemillon.com/products/sobres-dominio-delta-delta-reign?variant=54759192854851",
      "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/caja-36-sobres-dominio-delta-delta-reign-2.webp?v=1788134377"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16690881429853",
+     "title": "BOOSTER PACK - DOMINIO DELTA [ES]",
+     "price": 5.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-pack-dominio-delta-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/deltareigpack.webp?v=1794265737"
     }
    ]
   },
@@ -5300,102 +5405,6 @@
      "available": false,
      "url": "https://mazobueno.es/producto/booster-box-mega-dream-ex-m2a-japones/",
      "image": "https://mazobueno.es/wp-content/uploads/2026/10/MegaDreamex_M2a.webp"
-    }
-   ]
-  },
-  {
-   "title": "Booster Box Aura Seeker | POKÉMON | Japonés",
-   "saving": 67.02,
-   "offers": [
-    {
-     "store": "todohits",
-     "id": "todohits:11390880383313",
-     "title": "Booster Box Aura Seeker | POKÉMON | Japonés",
-     "price": 72.99,
-     "available": true,
-     "url": "https://todohits.com/products/booster-box-aura-seeke-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Aura_Seeke_POKEMON_Japones.webp?v=1795599594"
-    },
-    {
-     "store": "reinodecartas",
-     "id": "reinodecartas:5582",
-     "title": "Aura Seeker japonés | Caja Pokémon M7 de 30 sobres",
-     "price": 89.99,
-     "available": true,
-     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/aura-seeker-japones-caja-pokemon-m7-de-30-sobres/",
-     "image": "https://reinodecartas.com/wp-content/uploads/2026/12/pokemon_m7_aura_seeker_japones_caja.jpg"
-    },
-    {
-     "store": "universetcg",
-     "id": "universetcg:11913876177237:56377479463253",
-     "title": "Pokémon TCG Aura Seeker (M7) Booster Box – Japanese",
-     "price": 120.0,
-     "available": true,
-     "url": "https://www.universetcg.com/products/pokemon-tcg-aura-seeker-m7-booster-box?variant=56377479463253",
-     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/pokemon-tcg-aura-seeker-m7-booster-box-japanese-open.jpg?v=1797411859"
-    },
-    {
-     "store": "pikamon",
-     "id": "pikamon:10615722344777:56413244391753",
-     "title": "Pokémon TCG: Aura Seeker - Booster Box - Japanese – Sealed",
-     "price": 52.98,
-     "available": false,
-     "url": "https://pikamon.eu/products/pokemon-tcg-aura-seeker-booster-box-japanese?variant=56413244391753",
-     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/Aura-Seeker-Booster-Box.webp?v=1797611481"
-    },
-    {
-     "store": "ryucards",
-     "id": "ryucards:11168922468691",
-     "title": "Aura Seeker Booster Box Japonés",
-     "price": 59.9,
-     "available": false,
-     "url": "https://ryucardstcg.com/products/aura-seeker-booster-box-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS-2026-11-26T163059.036.png?v=1795707220"
-    },
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:aura-seeker-booster-box-japones-2",
-     "title": "Aura Seeker Booster Box [Japonés]",
-     "price": 59.9,
-     "available": false,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/aura-seeker-booster-box-japones-2/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-22-9.webp"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15464528642371:54968349393219",
-     "title": "Caja 30 Sobres Aura Seeker m7 – Japonés",
-     "price": 59.91,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-30-sobres-aura-seeker-m7?variant=54968349393219",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Screenshot_20261027_113045_X.jpg?v=1793233162"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15479993434435",
-     "title": "Pokémon Aura Seeker Booster Box",
-     "price": 59.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-aura-seeker-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/1000032300.jpg?v=1794077503"
-    },
-    {
-     "store": "elduelista",
-     "id": "elduelista:16275427033419",
-     "title": "Pokémon Aura Seeker Booster Box [M7]",
-     "price": 80.0,
-     "available": false,
-     "url": "https://www.elduelista.com/products/aura-seeker-booster-box-aura-seeker-918805",
-     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/catalogo-original-16275427033419.webp?v=1796933982"
-    },
-    {
-     "store": "cardverse",
-     "id": "cardverse:11441391141206",
-     "title": "Pokémon - Aura Seeker Booster Box 30 Buste (JP)",
-     "price": 89.9,
-     "available": false,
-     "url": "https://cardverse.it/products/pokemon-aura-seeker-booster-box-30-buste-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/POK-BBX-ASR-JP-00001.png?v=1793726527"
     }
    ]
   },
