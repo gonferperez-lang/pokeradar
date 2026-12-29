@@ -42,6 +42,26 @@
    "score": 95
   },
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.03,
+   "matched": 37,
+   "products": 324,
+   "score": 93
+  },
+  {
    "id": "otakura",
    "name": "Otakura",
    "url": "https://otakura.com",
@@ -78,30 +98,10 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.059,
-   "matched": 323,
+   "price_index": 1.058,
+   "matched": 324,
    "products": 867,
    "score": 93
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.042,
-   "matched": 36,
-   "products": 324,
-   "score": 92
   },
   {
    "id": "baruzcard",
@@ -140,7 +140,7 @@
    "city": "Burgos",
    "reliability": 88,
    "price_index": 1.053,
-   "matched": 239,
+   "matched": 238,
    "products": 459,
    "score": 88
   },
@@ -220,7 +220,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.083,
-   "matched": 281,
+   "matched": 283,
    "products": 723,
    "score": 87
   },
@@ -239,9 +239,30 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.036,
-   "matched": 201,
+   "price_index": 1.037,
+   "matched": 200,
    "products": 778,
+   "score": 87
+  },
+  {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.026,
+   "matched": 127,
+   "products": 439,
    "score": 87
   },
   {
@@ -260,30 +281,9 @@
    "city": "",
    "lang": "fr",
    "reliability": 96,
-   "price_index": 1.112,
-   "matched": 117,
+   "price_index": 1.121,
+   "matched": 116,
    "products": 903,
-   "score": 86
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.036,
-   "matched": 127,
-   "products": 439,
    "score": 86
   },
   {
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.063,
+   "price_index": 1.066,
    "matched": 137,
    "products": 276,
    "score": 83
@@ -443,9 +443,29 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
+   "score": 78
+  },
+  {
+   "id": "frikidenacimiento",
+   "name": "Friki de Nacimiento",
+   "url": "https://frikidenacimiento.es",
+   "platform": "woo_rss",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 153,
+    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 88,
+   "price_index": 1.153,
+   "matched": 158,
+   "products": 237,
    "score": 78
   },
   {
@@ -464,8 +484,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.136,
-   "matched": 100,
+   "price_index": 1.133,
+   "matched": 101,
    "products": 884,
    "score": 77
   },
@@ -487,26 +507,6 @@
    "price_index": 1.005,
    "matched": 33,
    "products": 80,
-   "score": 77
-  },
-  {
-   "id": "frikidenacimiento",
-   "name": "Friki de Nacimiento",
-   "url": "https://frikidenacimiento.es",
-   "platform": "woo_rss",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 153,
-    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 88,
-   "price_index": 1.155,
-   "matched": 159,
-   "products": 237,
    "score": 77
   },
   {
@@ -619,26 +619,6 @@
    "score": 62
   },
   {
-   "id": "bimbacards",
-   "name": "Bimba Cards",
-   "url": "https://bimbacards.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "Pocas reseñas en Trustpilot (4), alguna por producto roto y reembolso solo parcial.",
-   "trustpilot": {
-    "score": 3.3,
-    "reviews": 4,
-    "url": "https://es.trustpilot.com/review/bimbacards.com"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 61,
-   "price_index": 1.148,
-   "matched": 94,
-   "products": 176,
-   "score": 62
-  },
-  {
    "id": "todosaintseiya",
    "name": "Todo Saint Seiya",
    "url": "https://www.todosaintseiya.com",
@@ -653,6 +633,26 @@
    "matched": 17,
    "products": 25,
    "score": 62
+  },
+  {
+   "id": "bimbacards",
+   "name": "Bimba Cards",
+   "url": "https://bimbacards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "Pocas reseñas en Trustpilot (4), alguna por producto roto y reembolso solo parcial.",
+   "trustpilot": {
+    "score": 3.3,
+    "reviews": 4,
+    "url": "https://es.trustpilot.com/review/bimbacards.com"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 61,
+   "price_index": 1.164,
+   "matched": 95,
+   "products": 176,
+   "score": 60
   },
   {
    "id": "godofcards",
@@ -696,6 +696,26 @@
    "score": 59
   },
   {
+   "id": "canarypop",
+   "name": "Canary Pop",
+   "url": "https://canarypop.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Con sede en Tenerife: los envíos a la Península pasan por aduana (DUA). Revisa impuestos y gastos de envío antes de comprar. Solo 1 reseña en Trustpilot.",
+   "trustpilot": {
+    "score": 3.7,
+    "reviews": 1,
+    "url": "https://es.trustpilot.com/review/canarypop.com"
+   },
+   "country": "ES",
+   "city": "Arona (Tenerife)",
+   "reliability": 61,
+   "price_index": 1.187,
+   "matched": 79,
+   "products": 280,
+   "score": 58
+  },
+  {
    "id": "dracaugames",
    "name": "Dracau Games",
    "url": "https://www.dracaugames.com",
@@ -711,30 +731,10 @@
    "city": "",
    "lang": "fr",
    "reliability": 87,
-   "price_index": 1.342,
+   "price_index": 1.352,
    "matched": 28,
    "products": 440,
-   "score": 58
-  },
-  {
-   "id": "canarypop",
-   "name": "Canary Pop",
-   "url": "https://canarypop.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Con sede en Tenerife: los envíos a la Península pasan por aduana (DUA). Revisa impuestos y gastos de envío antes de comprar. Solo 1 reseña en Trustpilot.",
-   "trustpilot": {
-    "score": 3.7,
-    "reviews": 1,
-    "url": "https://es.trustpilot.com/review/canarypop.com"
-   },
-   "country": "ES",
-   "city": "Arona (Tenerife)",
-   "reliability": 61,
-   "price_index": 1.181,
-   "matched": 78,
-   "products": 280,
-   "score": 58
+   "score": 57
   },
   {
    "id": "universecards",
@@ -758,6 +758,26 @@
    "score": 57
   },
   {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.309,
+   "matched": 36,
+   "products": 67,
+   "score": 56
+  },
+  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -779,26 +799,6 @@
    "score": 56
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.336,
-   "matched": 35,
-   "products": 67,
-   "score": 53
-  },
-  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -814,9 +814,25 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.496,
-   "matched": 204,
+   "price_index": 1.495,
+   "matched": 205,
    "products": 638,
+   "score": 53
+  },
+  {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.174,
+   "matched": 13,
+   "products": 24,
    "score": 53
   },
   {
@@ -830,10 +846,10 @@
    "country": "ES",
    "city": "Mungia (Bizkaia)",
    "reliability": 50,
-   "price_index": 1.172,
+   "price_index": 1.175,
    "matched": 71,
    "products": 147,
-   "score": 53
+   "score": 52
   },
   {
    "id": "otakuya",
@@ -852,22 +868,6 @@
    "score": 52
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.187,
-   "matched": 12,
-   "products": 24,
-   "score": 51
-  },
-  {
    "id": "templarsarena",
    "name": "Templars Arena",
    "url": "https://templarsarena.com",
@@ -883,8 +883,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.431,
-   "matched": 189,
+   "price_index": 1.455,
+   "matched": 191,
    "products": 447,
    "score": 46
   },
