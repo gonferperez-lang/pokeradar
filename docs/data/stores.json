@@ -119,8 +119,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.064,
-   "matched": 322,
+   "price_index": 1.067,
+   "matched": 323,
    "products": 868,
    "score": 92
   },
@@ -179,7 +179,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.05,
+   "price_index": 1.052,
    "matched": 41,
    "products": 207,
    "score": 88
@@ -260,8 +260,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.037,
-   "matched": 200,
+   "price_index": 1.036,
+   "matched": 201,
    "products": 778,
    "score": 87
   },
@@ -281,8 +281,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 96,
-   "price_index": 1.112,
-   "matched": 117,
+   "price_index": 1.121,
+   "matched": 116,
    "products": 903,
    "score": 86
   },
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.066,
+   "price_index": 1.063,
    "matched": 137,
    "products": 276,
    "score": 83
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
    "score": 78
   },
@@ -464,9 +464,9 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.136,
-   "matched": 100,
-   "products": 884,
+   "price_index": 1.133,
+   "matched": 101,
+   "products": 887,
    "score": 77
   },
   {
@@ -547,27 +547,6 @@
    "score": 70
   },
   {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.25,
-   "matched": 28,
-   "products": 440,
-   "score": 67
-  },
-  {
    "id": "kadoplay",
    "name": "Kadoplay",
    "url": "https://kadoplay.com",
@@ -582,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.224,
+   "price_index": 1.22,
    "matched": 120,
    "products": 273,
-   "score": 66
+   "score": 67
   },
   {
    "id": "gamebros",
@@ -624,6 +603,27 @@
    "score": 63
   },
   {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.292,
+   "matched": 28,
+   "products": 440,
+   "score": 63
+  },
+  {
    "id": "noraku",
    "name": "Noraku",
    "url": "https://noraku.es",
@@ -636,22 +636,6 @@
    "reliability": 50,
    "price_index": 1.08,
    "matched": 14,
-   "products": 25,
-   "score": 62
-  },
-  {
-   "id": "todosaintseiya",
-   "name": "Todo Saint Seiya",
-   "url": "https://www.todosaintseiya.com",
-   "platform": "prestashop",
-   "tier": "especializada",
-   "note": "Tienda de merchandising con sección de cartas. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "",
-   "reliability": 50,
-   "price_index": 1.079,
-   "matched": 17,
    "products": 25,
    "score": 62
   },
@@ -670,10 +654,26 @@
    "country": "ES",
    "city": "",
    "reliability": 61,
-   "price_index": 1.164,
-   "matched": 95,
+   "price_index": 1.148,
+   "matched": 94,
    "products": 176,
-   "score": 60
+   "score": 62
+  },
+  {
+   "id": "todosaintseiya",
+   "name": "Todo Saint Seiya",
+   "url": "https://www.todosaintseiya.com",
+   "platform": "prestashop",
+   "tier": "especializada",
+   "note": "Tienda de merchandising con sección de cartas. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "",
+   "reliability": 50,
+   "price_index": 1.079,
+   "matched": 17,
+   "products": 25,
+   "score": 62
   },
   {
    "id": "godofcards",
@@ -774,7 +774,7 @@
    "lang": "en",
    "reliability": 80,
    "price_index": 1.332,
-   "matched": 204,
+   "matched": 205,
    "products": 985,
    "score": 55
   },
@@ -810,8 +810,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.498,
-   "matched": 203,
+   "price_index": 1.496,
+   "matched": 202,
    "products": 639,
    "score": 53
   },
@@ -836,6 +836,22 @@
    "score": 52
   },
   {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.178,
+   "matched": 12,
+   "products": 24,
+   "score": 52
+  },
+  {
    "id": "otakuya",
    "name": "Otakuya",
    "url": "https://tcg.otakuya.es",
@@ -850,42 +866,6 @@
    "matched": 56,
    "products": 211,
    "score": 52
-  },
-  {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
-   "products": 24,
-   "score": 50
-  },
-  {
-   "id": "madridnorte",
-   "name": "Madrid Norte TCG",
-   "url": "https://madridnortetcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Ojo: sus 4 reseñas en Trustpilot son de 1 estrella (preventas canceladas meses después y sin respuesta). Paga con un método que te proteja.",
-   "trustpilot": {
-    "score": 2.6,
-    "reviews": 4,
-    "url": "https://es.trustpilot.com/review/madridnortetcg.com"
-   },
-   "country": "ES",
-   "city": "San Sebastián de los Reyes (Madrid)",
-   "reliability": 50,
-   "price_index": 1.231,
-   "matched": 41,
-   "products": 66,
-   "score": 47
   },
   {
    "id": "templarsarena",
@@ -906,6 +886,26 @@
    "price_index": 1.429,
    "matched": 188,
    "products": 447,
+   "score": 46
+  },
+  {
+   "id": "madridnorte",
+   "name": "Madrid Norte TCG",
+   "url": "https://madridnortetcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Ojo: sus 4 reseñas en Trustpilot son de 1 estrella (preventas canceladas meses después y sin respuesta). Paga con un método que te proteja.",
+   "trustpilot": {
+    "score": 2.6,
+    "reviews": 4,
+    "url": "https://es.trustpilot.com/review/madridnortetcg.com"
+   },
+   "country": "ES",
+   "city": "San Sebastián de los Reyes (Madrid)",
+   "reliability": 50,
+   "price_index": 1.237,
+   "matched": 40,
+   "products": 66,
    "score": 46
   },
   {
@@ -4435,15 +4435,6 @@
      "image": "https://gracianocards.com/wp-content/uploads/2026/04/ETB-PO.jpg"
     },
     {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:caja-entrenador-elite-pokemon-equilibrio-perfecto",
-     "title": "Equilibrio Perfecto ETB [Español]",
-     "price": 59.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/ofertas-navidad-tcg/caja-entrenador-elite-pokemon-equilibrio-perfecto/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/01/Producto_600x600px-4-7.webp"
-    },
-    {
      "store": "elbazartcg",
      "id": "elbazartcg:15538621251932",
      "title": "ETB Equilibrio Perfecto (ESP)",
@@ -4487,6 +4478,15 @@
      "available": false,
      "url": "https://latiendadelascartas.com/products/etb-pokemon-caja-de-entrenador-elite-equilibrio-perfecto-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon_TCG_Mega_Evolution_Perfect_Order_Elite_Trainer_Box_Espanoljpg.jpg?v=1775130922"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:caja-entrenador-elite-pokemon-equilibrio-perfecto",
+     "title": "Equilibrio Perfecto ETB [Español]",
+     "price": 59.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/ofertas-navidad-tcg/caja-entrenador-elite-pokemon-equilibrio-perfecto/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/01/Producto_600x600px-4-7.webp"
     },
     {
      "store": "cardzone",
