@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.058,
-   "matched": 324,
+   "price_index": 1.062,
+   "matched": 323,
    "products": 868,
    "score": 93
   },
@@ -241,7 +241,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.083,
-   "matched": 283,
+   "matched": 281,
    "products": 723,
    "score": 87
   },
@@ -261,7 +261,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.036,
-   "matched": 200,
+   "matched": 201,
    "products": 778,
    "score": 87
   },
@@ -443,29 +443,9 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.083,
-   "matched": 40,
+   "price_index": 1.084,
+   "matched": 39,
    "products": 81,
-   "score": 78
-  },
-  {
-   "id": "frikidenacimiento",
-   "name": "Friki de Nacimiento",
-   "url": "https://frikidenacimiento.es",
-   "platform": "woo_rss",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 153,
-    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 88,
-   "price_index": 1.153,
-   "matched": 158,
-   "products": 237,
    "score": 78
   },
   {
@@ -507,6 +487,26 @@
    "price_index": 1.005,
    "matched": 33,
    "products": 80,
+   "score": 77
+  },
+  {
+   "id": "frikidenacimiento",
+   "name": "Friki de Nacimiento",
+   "url": "https://frikidenacimiento.es",
+   "platform": "woo_rss",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 153,
+    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 88,
+   "price_index": 1.155,
+   "matched": 159,
+   "products": 237,
    "score": 77
   },
   {
@@ -640,22 +640,6 @@
    "score": 62
   },
   {
-   "id": "todosaintseiya",
-   "name": "Todo Saint Seiya",
-   "url": "https://www.todosaintseiya.com",
-   "platform": "prestashop",
-   "tier": "especializada",
-   "note": "Tienda de merchandising con sección de cartas. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "",
-   "reliability": 50,
-   "price_index": 1.079,
-   "matched": 17,
-   "products": 25,
-   "score": 62
-  },
-  {
    "id": "bimbacards",
    "name": "Bimba Cards",
    "url": "https://bimbacards.com",
@@ -670,10 +654,26 @@
    "country": "ES",
    "city": "",
    "reliability": 61,
-   "price_index": 1.164,
-   "matched": 95,
+   "price_index": 1.148,
+   "matched": 94,
    "products": 176,
-   "score": 60
+   "score": 62
+  },
+  {
+   "id": "todosaintseiya",
+   "name": "Todo Saint Seiya",
+   "url": "https://www.todosaintseiya.com",
+   "platform": "prestashop",
+   "tier": "especializada",
+   "note": "Tienda de merchandising con sección de cartas. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "",
+   "reliability": 50,
+   "price_index": 1.079,
+   "matched": 17,
+   "products": 25,
+   "score": 62
   },
   {
    "id": "godofcards",
@@ -795,24 +795,24 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.495,
-   "matched": 205,
+   "matched": 203,
    "products": 639,
    "score": 53
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
    "trustpilot": {},
    "country": "ES",
-   "city": "Murcia",
+   "city": "Mungia (Bizkaia)",
    "reliability": 50,
-   "price_index": 1.174,
-   "matched": 13,
-   "products": 24,
+   "price_index": 1.172,
+   "matched": 71,
+   "products": 147,
    "score": 53
   },
   {
@@ -836,22 +836,6 @@
    "score": 52
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.175,
-   "matched": 71,
-   "products": 147,
-   "score": 52
-  },
-  {
    "id": "otakuya",
    "name": "Otakuya",
    "url": "https://tcg.otakuya.es",
@@ -866,6 +850,22 @@
    "matched": 56,
    "products": 211,
    "score": 52
+  },
+  {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.187,
+   "matched": 12,
+   "products": 24,
+   "score": 51
   },
   {
    "id": "templarsarena",
@@ -883,8 +883,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.455,
-   "matched": 191,
+   "price_index": 1.431,
+   "matched": 189,
    "products": 447,
    "score": 46
   },
