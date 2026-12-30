@@ -42,6 +42,26 @@
    "score": 95
   },
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.03,
+   "matched": 37,
+   "products": 377,
+   "score": 93
+  },
+  {
    "id": "otakura",
    "name": "Otakura",
    "url": "https://otakura.com",
@@ -63,24 +83,25 @@
    "score": 93
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
    "trustpilot": {
     "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
    },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.042,
-   "matched": 36,
-   "products": 377,
-   "score": 92
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.058,
+   "matched": 325,
+   "products": 868,
+   "score": 93
   },
   {
    "id": "baruzcard",
@@ -104,25 +125,24 @@
    "score": 92
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
+   "id": "sunnystore",
+   "name": "SunnyStore",
+   "url": "https://sunnystore.es",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "note": "",
    "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
+    "score": 4.7,
+    "reviews": 294,
+    "url": "https://es.trustpilot.com/review/sunnystore.es"
    },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.067,
-   "matched": 323,
-   "products": 868,
-   "score": 92
+   "country": "ES",
+   "city": "Burgos",
+   "reliability": 88,
+   "price_index": 1.053,
+   "matched": 237,
+   "products": 459,
+   "score": 88
   },
   {
    "id": "jjcollection",
@@ -185,6 +205,27 @@
    "score": 88
   },
   {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.008,
+   "matched": 126,
+   "products": 439,
+   "score": 88
+  },
+  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -199,8 +240,8 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.083,
-   "matched": 281,
+   "price_index": 1.082,
+   "matched": 283,
    "products": 723,
    "score": 87
   },
@@ -222,47 +263,6 @@
    "price_index": 1.036,
    "matched": 201,
    "products": 778,
-   "score": 87
-  },
-  {
-   "id": "sunnystore",
-   "name": "SunnyStore",
-   "url": "https://sunnystore.es",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 294,
-    "url": "https://es.trustpilot.com/review/sunnystore.es"
-   },
-   "country": "ES",
-   "city": "Burgos",
-   "reliability": 88,
-   "price_index": 1.054,
-   "matched": 238,
-   "products": 459,
-   "score": 87
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.021,
-   "matched": 126,
-   "products": 439,
    "score": 87
   },
   {
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.063,
+   "price_index": 1.066,
    "matched": 137,
    "products": 276,
    "score": 83
@@ -424,7 +424,7 @@
    "city": "Murcia",
    "reliability": 83,
    "price_index": 1.114,
-   "matched": 394,
+   "matched": 395,
    "products": 851,
    "score": 78
   },
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
    "score": 78
   },
@@ -526,7 +526,7 @@
    "reliability": 80,
    "price_index": 1.14,
    "matched": 25,
-   "products": 204,
+   "products": 269,
    "score": 74
   },
   {
@@ -691,10 +691,10 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.382,
-   "matched": 60,
+   "price_index": 1.374,
+   "matched": 61,
    "products": 297,
-   "score": 59
+   "score": 60
   },
   {
    "id": "mazobueno",
@@ -731,8 +731,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.181,
-   "matched": 78,
+   "price_index": 1.187,
+   "matched": 79,
    "products": 280,
    "score": 58
   },
@@ -779,22 +779,6 @@
    "score": 55
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.163,
-   "matched": 70,
-   "products": 147,
-   "score": 54
-  },
-  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -810,10 +794,62 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.498,
-   "matched": 201,
+   "price_index": 1.495,
+   "matched": 205,
    "products": 639,
    "score": 53
+  },
+  {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.174,
+   "matched": 13,
+   "products": 24,
+   "score": 53
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.351,
+   "matched": 34,
+   "products": 65,
+   "score": 52
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.176,
+   "matched": 70,
+   "products": 147,
+   "score": 52
   },
   {
    "id": "otakuya",
@@ -832,42 +868,6 @@
    "score": 52
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.365,
-   "matched": 33,
-   "products": 65,
-   "score": 50
-  },
-  {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
-   "products": 24,
-   "score": 50
-  },
-  {
    "id": "templarsarena",
    "name": "Templars Arena",
    "url": "https://templarsarena.com",
@@ -883,8 +883,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.429,
-   "matched": 188,
+   "price_index": 1.455,
+   "matched": 191,
    "products": 448,
    "score": 46
   },
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.237,
-   "matched": 40,
+   "price_index": 1.242,
+   "matched": 41,
    "products": 66,
    "score": 46
   },
@@ -6099,6 +6099,102 @@
    ]
   },
   {
+   "title": "PREMIUM COLLECTION - MEGA-ZYGARDE EX [ES]",
+   "saving": 14.96,
+   "offers": [
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16177748803933",
+     "title": "PREMIUM COLLECTION - MEGA-ZYGARDE EX [ES]",
+     "price": 40.95,
+     "available": true,
+     "url": "https://unsobremas.com/products/premium-collection-mega-zygarde-ex-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/2_f74949cb-6d57-4522-85cf-5f3bb9ad72b6.webp?v=1778005752"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15268173087043:54205071884611",
+     "title": "Mega Zygarde ex Premium Collection – Español",
+     "price": 44.9,
+     "available": true,
+     "url": "https://www.pokemillon.com/products/mega-zygarde-ex-premium?variant=54205071884611",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Mega_Zygarde_ex_Premium_Collection_Sin_Fondo_Pokemillon.png?v=1773672424"
+    },
+    {
+     "store": "darizard9",
+     "id": "darizard9:15545889816902",
+     "title": "Colección Premium Mega Zygarde ex",
+     "price": 44.99,
+     "available": true,
+     "url": "https://darizard9.com/products/coleccion-premium-mega-zygarde-ex",
+     "image": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/caja-coleccion-premium-mega-zygarde-ex-equilibrio-perfecto-cartas-pokemon-tcg-cardzone.webp?v=1777965971"
+    },
+    {
+     "store": "madridnorte",
+     "id": "madridnorte:15330502443394",
+     "title": "Caja Colección Premium Mega-Zygarde ex Español - Pokémon TCG",
+     "price": 48.95,
+     "available": true,
+     "url": "https://madridnortetcg.com/products/coleccion-premium-mega-zygarde-ex-espanol-pokemon-tcg",
+     "image": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/coleccion-premium-mega-zygarde-ex-espanol-pokemon-tcg.png?v=1778081446"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15330508439938",
+     "title": "COLECCIÓN PREMIUM POKEMON MEGA ZYGARDE EX (ESPAÑOL)",
+     "price": 49.9,
+     "available": true,
+     "url": "https://sunnystore.es/products/coleccion-premium-pokemon-mega-zygarde-ex-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/caja-coleccion-premium-mega-zygarde-ex-equilibrio-perfecto-cartas-pokemon-tcg-cardzone.jpg?v=1778081834"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:15730571837784",
+     "title": "Caja Colección Premium Mega Zygarde EX - Español",
+     "price": 54.95,
+     "available": true,
+     "url": "https://cardzone.es/products/caja-coleccion-premium-mega-zygarde-ex-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/caja-coleccion-premium-mega-zygarde-ex-equilibrio-perfecto-cartas-pokemon-tcg-cardzone.png?v=1777277029"
+    },
+    {
+     "store": "canarypop",
+     "id": "canarypop:10297584681307",
+     "title": "Caja Mega Zygarde ex Premium Collection ESPAÑOL",
+     "price": 54.95,
+     "available": true,
+     "url": "https://canarypop.com/products/caja-mega-ex-premium-collection-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/Pokemon-TCG-Mega-Zygarde-ex-Premium-Collection_EN-2500x1860-d20f079-1.jpg?v=1771242941"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10773541421393",
+     "title": "Colección Premium Mega Zygarde EX | POKÉMON | Español",
+     "price": 39.99,
+     "available": false,
+     "url": "https://todohits.com/products/mega-zygarde-ex-premium-box-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Coleccion_Premium_Mega_Zygarde_EX_POKeMON_Espa_ol.png?v=1777326104"
+    },
+    {
+     "store": "pokezilla",
+     "id": "pokezilla:7888784523354:43286506209370",
+     "title": "Mega Zygarde ex Premium Collection – Español",
+     "price": 44.95,
+     "available": false,
+     "url": "https://pokezilla.com/products/mega-zygarde-ex-premium-collection?variant=43286506209370",
+     "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/mega-zygarde.jpg?v=1778770652"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:11968334364936",
+     "title": "Pokémon Coleccion Premium Mega Zygarde EX - Español",
+     "price": 49.5,
+     "available": false,
+     "url": "https://latiendadelascartas.com/products/pokemon-coleccion-premium-mega-zygarde-ex-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/caja-pokemon-coleccion-premium-mega-zygarde.jpg?v=1778616206"
+    }
+   ]
+  },
+  {
    "title": "Booster Pokémon SV9a Heat Wave Arena – Japonais",
    "saving": 4.01,
    "offers": [
@@ -8045,93 +8141,6 @@
      "available": false,
      "url": "https://www.elduelista.com/products/cbb6c-gem-pack-vol-6-booster-box-gem-pack-vol-6-898585",
      "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/IMG-3351.webp?v=1790765149"
-    }
-   ]
-  },
-  {
-   "title": "PREMIUM COLLECTION - MEGA-ZYGARDE EX [ES]",
-   "saving": 14.0,
-   "offers": [
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16177748803933",
-     "title": "PREMIUM COLLECTION - MEGA-ZYGARDE EX [ES]",
-     "price": 40.95,
-     "available": true,
-     "url": "https://unsobremas.com/products/premium-collection-mega-zygarde-ex-es",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/2_f74949cb-6d57-4522-85cf-5f3bb9ad72b6.webp?v=1778005752"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15268173087043:54205071884611",
-     "title": "Mega Zygarde ex Premium Collection – Español",
-     "price": 44.9,
-     "available": true,
-     "url": "https://www.pokemillon.com/products/mega-zygarde-ex-premium?variant=54205071884611",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Mega_Zygarde_ex_Premium_Collection_Sin_Fondo_Pokemillon.png?v=1773672424"
-    },
-    {
-     "store": "darizard9",
-     "id": "darizard9:15545889816902",
-     "title": "Colección Premium Mega Zygarde ex",
-     "price": 44.99,
-     "available": true,
-     "url": "https://darizard9.com/products/coleccion-premium-mega-zygarde-ex",
-     "image": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/caja-coleccion-premium-mega-zygarde-ex-equilibrio-perfecto-cartas-pokemon-tcg-cardzone.webp?v=1777965971"
-    },
-    {
-     "store": "madridnorte",
-     "id": "madridnorte:15330502443394",
-     "title": "Caja Colección Premium Mega-Zygarde ex Español - Pokémon TCG",
-     "price": 48.95,
-     "available": true,
-     "url": "https://madridnortetcg.com/products/coleccion-premium-mega-zygarde-ex-espanol-pokemon-tcg",
-     "image": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/coleccion-premium-mega-zygarde-ex-espanol-pokemon-tcg.png?v=1778081446"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15330508439938",
-     "title": "COLECCIÓN PREMIUM POKEMON MEGA ZYGARDE EX (ESPAÑOL)",
-     "price": 49.9,
-     "available": true,
-     "url": "https://sunnystore.es/products/coleccion-premium-pokemon-mega-zygarde-ex-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/caja-coleccion-premium-mega-zygarde-ex-equilibrio-perfecto-cartas-pokemon-tcg-cardzone.jpg?v=1778081834"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15730571837784",
-     "title": "Caja Colección Premium Mega Zygarde EX - Español",
-     "price": 54.95,
-     "available": true,
-     "url": "https://cardzone.es/products/caja-coleccion-premium-mega-zygarde-ex-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/caja-coleccion-premium-mega-zygarde-ex-equilibrio-perfecto-cartas-pokemon-tcg-cardzone.png?v=1777277029"
-    },
-    {
-     "store": "canarypop",
-     "id": "canarypop:10297584681307",
-     "title": "Caja Mega Zygarde ex Premium Collection ESPAÑOL",
-     "price": 54.95,
-     "available": true,
-     "url": "https://canarypop.com/products/caja-mega-ex-premium-collection-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/Pokemon-TCG-Mega-Zygarde-ex-Premium-Collection_EN-2500x1860-d20f079-1.jpg?v=1771242941"
-    },
-    {
-     "store": "pokezilla",
-     "id": "pokezilla:7888784523354:43286506209370",
-     "title": "Mega Zygarde ex Premium Collection – Español",
-     "price": 44.95,
-     "available": false,
-     "url": "https://pokezilla.com/products/mega-zygarde-ex-premium-collection?variant=43286506209370",
-     "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/mega-zygarde.jpg?v=1778770652"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:11968334364936",
-     "title": "Pokémon Coleccion Premium Mega Zygarde EX - Español",
-     "price": 49.5,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/pokemon-coleccion-premium-mega-zygarde-ex-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/caja-pokemon-coleccion-premium-mega-zygarde.jpg?v=1778616206"
     }
    ]
   },
