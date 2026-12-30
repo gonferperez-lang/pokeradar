@@ -1,26 +1,6 @@
 {
  "stores": [
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.003,
-   "matched": 35,
-   "products": 377,
-   "score": 96
-  },
-  {
    "id": "pokemoncenter",
    "name": "Pokémon Center",
    "url": "https://www.pokemoncenter.com/en-gb",
@@ -102,6 +82,26 @@
    "matched": 322,
    "products": 868,
    "score": 93
+  },
+  {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.042,
+   "matched": 36,
+   "products": 377,
+   "score": 92
   },
   {
    "id": "baruzcard",
@@ -281,8 +281,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 96,
-   "price_index": 1.121,
-   "matched": 116,
+   "price_index": 1.112,
+   "matched": 117,
    "products": 902,
    "score": 86
   },
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.131,
+   "price_index": 1.127,
    "matched": 291,
    "products": 1684,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
    "score": 78
   },
@@ -464,8 +464,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.133,
-   "matched": 101,
+   "price_index": 1.136,
+   "matched": 100,
    "products": 887,
    "score": 77
   },
@@ -547,6 +547,27 @@
    "score": 70
   },
   {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.25,
+   "matched": 28,
+   "products": 440,
+   "score": 67
+  },
+  {
    "id": "kadoplay",
    "name": "Kadoplay",
    "url": "https://kadoplay.com",
@@ -561,10 +582,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.22,
+   "price_index": 1.224,
    "matched": 120,
    "products": 273,
-   "score": 67
+   "score": 66
   },
   {
    "id": "todosaintseiya",
@@ -616,27 +637,6 @@
    "price_index": 1.175,
    "matched": 110,
    "products": 178,
-   "score": 63
-  },
-  {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.292,
-   "matched": 28,
-   "products": 440,
    "score": 63
   },
   {
@@ -773,10 +773,10 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.332,
-   "matched": 204,
+   "price_index": 1.339,
+   "matched": 202,
    "products": 985,
-   "score": 55
+   "score": 54
   },
   {
    "id": "ryucards",
@@ -810,8 +810,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.496,
-   "matched": 202,
+   "price_index": 1.5,
+   "matched": 201,
    "products": 639,
    "score": 53
   },
@@ -826,8 +826,8 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 50,
-   "price_index": 1.167,
-   "matched": 12,
+   "price_index": 1.174,
+   "matched": 13,
    "products": 24,
    "score": 53
   },
@@ -883,7 +883,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.458,
+   "price_index": 1.443,
    "matched": 188,
    "products": 448,
    "score": 46
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.242,
-   "matched": 41,
+   "price_index": 1.237,
+   "matched": 42,
    "products": 66,
    "score": 46
   },
@@ -959,8 +959,8 @@
    "country": "ES",
    "city": "Mollet del Vallès",
    "reliability": 50,
-   "price_index": 1.418,
-   "matched": 44,
+   "price_index": 1.407,
+   "matched": 43,
    "products": 174,
    "score": 30
   },
