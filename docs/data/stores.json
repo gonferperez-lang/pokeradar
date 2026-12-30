@@ -1,6 +1,26 @@
 {
  "stores": [
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.003,
+   "matched": 35,
+   "products": 377,
+   "score": 96
+  },
+  {
    "id": "pokemoncenter",
    "name": "Pokémon Center",
    "url": "https://www.pokemoncenter.com/en-gb",
@@ -42,26 +62,6 @@
    "score": 95
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.03,
-   "matched": 37,
-   "products": 377,
-   "score": 93
-  },
-  {
    "id": "otakura",
    "name": "Otakura",
    "url": "https://otakura.com",
@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.056,
-   "matched": 324,
+   "price_index": 1.06,
+   "matched": 322,
    "products": 868,
    "score": 93
   },
@@ -123,26 +123,6 @@
    "matched": 123,
    "products": 772,
    "score": 92
-  },
-  {
-   "id": "sunnystore",
-   "name": "SunnyStore",
-   "url": "https://sunnystore.es",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 294,
-    "url": "https://es.trustpilot.com/review/sunnystore.es"
-   },
-   "country": "ES",
-   "city": "Burgos",
-   "reliability": 88,
-   "price_index": 1.053,
-   "matched": 237,
-   "products": 459,
-   "score": 88
   },
   {
    "id": "jjcollection",
@@ -240,8 +220,8 @@
    "country": "ES",
    "city": "Bilbao",
    "reliability": 92,
-   "price_index": 1.082,
-   "matched": 283,
+   "price_index": 1.083,
+   "matched": 281,
    "products": 723,
    "score": 87
   },
@@ -263,6 +243,26 @@
    "price_index": 1.036,
    "matched": 200,
    "products": 778,
+   "score": 87
+  },
+  {
+   "id": "sunnystore",
+   "name": "SunnyStore",
+   "url": "https://sunnystore.es",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 294,
+    "url": "https://es.trustpilot.com/review/sunnystore.es"
+   },
+   "country": "ES",
+   "city": "Burgos",
+   "reliability": 88,
+   "price_index": 1.054,
+   "matched": 238,
+   "products": 459,
    "score": 87
   },
   {
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.066,
+   "price_index": 1.063,
    "matched": 137,
    "products": 276,
    "score": 83
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.127,
+   "price_index": 1.131,
    "matched": 291,
    "products": 1684,
-   "score": 79
+   "score": 78
   },
   {
    "id": "todohits",
@@ -731,8 +731,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.187,
-   "matched": 79,
+   "price_index": 1.181,
+   "matched": 78,
    "products": 280,
    "score": 58
   },
@@ -774,9 +774,25 @@
    "lang": "en",
    "reliability": 80,
    "price_index": 1.332,
-   "matched": 203,
+   "matched": 204,
    "products": 985,
    "score": 55
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.163,
+   "matched": 70,
+   "products": 147,
+   "score": 54
   },
   {
    "id": "bescards",
@@ -794,25 +810,45 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.498,
-   "matched": 203,
+   "price_index": 1.496,
+   "matched": 202,
    "products": 639,
    "score": 53
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
    "trustpilot": {},
    "country": "ES",
-   "city": "Mungia (Bizkaia)",
+   "city": "Murcia",
    "reliability": 50,
-   "price_index": 1.176,
-   "matched": 70,
-   "products": 147,
+   "price_index": 1.167,
+   "matched": 12,
+   "products": 24,
+   "score": 53
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.351,
+   "matched": 34,
+   "products": 65,
    "score": 52
   },
   {
@@ -832,42 +868,6 @@
    "score": 52
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.365,
-   "matched": 34,
-   "products": 65,
-   "score": 50
-  },
-  {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
-   "products": 24,
-   "score": 50
-  },
-  {
    "id": "templarsarena",
    "name": "Templars Arena",
    "url": "https://templarsarena.com",
@@ -883,8 +883,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.461,
-   "matched": 191,
+   "price_index": 1.458,
+   "matched": 188,
    "products": 448,
    "score": 46
   },
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.237,
-   "matched": 40,
+   "price_index": 1.242,
+   "matched": 41,
    "products": 66,
    "score": 46
   },
@@ -4381,7 +4381,7 @@
      "price": 34.99,
      "available": false,
      "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-prismatic-evolutions-poster-collection-en",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_-_Prismatic_Evolutions_Poster_Collection_-_EN_16db858a03bddcb8.webp?v=1791208358"
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_-_Prismatic_Evolutions_Poster_Collection_-_EN_16db858a03bddcb8.webp?v=1798656660"
     },
     {
      "store": "pokezilla",
@@ -6400,6 +6400,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/sobres_rivales_3066dbbe-81b8-4367-a2ea-eca6cf4d4812.png?v=1780679479"
     },
     {
+     "store": "todohits",
+     "id": "todohits:10320890102097",
+     "title": "Sobre Rivales Predestinados | POKÉMON | Español",
+     "price": 5.69,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-rivales-predestinados-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/sobre_Rivales_Predestinados_POK_MON_Espa_ol_4457e63c-4884-4a02-b032-6a9db93a6f7f.webp?v=1756573735"
+    },
+    {
      "store": "frikidenacimiento",
      "id": "frikidenacimiento:rivales-predestinados-sobre-espanol",
      "title": "Rivales Predestinados Sobre [Español]",
@@ -6425,15 +6434,6 @@
      "available": false,
      "url": "https://www.jjcollection.es/products/sobre-emblistado-rivales-predestinados-espanol-pokemon-tcg",
      "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/sleevs-booster-destined-Photoroom.png?v=1770590575"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320890102097",
-     "title": "Sobre Rivales Predestinados | POKÉMON | Español",
-     "price": 5.69,
-     "available": false,
-     "url": "https://todohits.com/products/sobre-rivales-predestinados-pokemon-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/sobre_Rivales_Predestinados_POK_MON_Espa_ol_4457e63c-4884-4a02-b032-6a9db93a6f7f.webp?v=1756573735"
     },
     {
      "store": "latiendadelascartas",
@@ -6479,6 +6479,93 @@
      "available": false,
      "url": "https://kadoplay.com/products/pokemon-tcg-rivales-predestinados-sleeved-booster-pack-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-rivales-predestinados-sleeved-booster-pack-espanol.png?v=1768865261"
+    }
+   ]
+  },
+  {
+   "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
+   "saving": 228.91,
+   "offers": [
+    {
+     "store": "hikaru",
+     "id": "hikaru:9704948957517:53964564824397",
+     "title": "Display Pokémon 151 - SV2A - Japonais – Collection",
+     "price": 379.9,
+     "available": true,
+     "url": "https://hikarudistribution.com/products/display-pokemon-151-sv2a-japonais?variant=53964564824397",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/display-pokemon-151-sv2A.png?v=1729122336"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:8626302583116",
+     "title": "Display Pokémon 151 SV2a – Japonais",
+     "price": 455.9,
+     "available": true,
+     "url": "https://www.poke-geek.fr/products/display-pokemon-151-sv2a-booster-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/display-pokemon-151-sv2a-japonais-414.webp?v=1774525208"
+    },
+    {
+     "store": "baruzcard",
+     "id": "baruzcard:11115457773835",
+     "title": "Pokémon Pokemon 151 sv2a Booster Box JAP",
+     "price": 478.9,
+     "available": true,
+     "url": "https://baruzcard.it/products/pkm-sv2a-boxord-jap-dal-giappone",
+     "image": "https://cdn.shopify.com/s/files/1/0701/5360/1291/files/imageName1759819077375.jpg?v=1798066764"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:8588045222211",
+     "title": "Pokémon 151 sv2a Booster Box",
+     "price": 249.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-151-sv2a-booster-box-japans",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-151-sv2a-booster-box-4304531.webp?v=1755461158"
+    },
+    {
+     "store": "universecards",
+     "id": "universecards:15216850993482",
+     "title": "Display Pokémon Japonais – Pokémon 151 SV2a",
+     "price": 265.0,
+     "available": false,
+     "url": "https://universecards00.com/products/display-pokemon-151-sv2a",
+     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_8.png?v=1764545893"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:11394722922839",
+     "title": "Pokémon - SV2A 151 20er Display - JPN",
+     "price": 379.9,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-sv2a-151-20er-display-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_151_20er_Display_-_JPN_11685b28edf210ec.webp?v=1795018227"
+    },
+    {
+     "store": "masquesobres",
+     "id": "masquesobres:11143359529302",
+     "title": "Booster Box 151 SV2a [JP]",
+     "price": 399.9,
+     "available": false,
+     "url": "https://masquesobres.com/products/booster-box-151-sv2a-jp",
+     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/26.png?v=1784910232"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831758045528",
+     "title": "Pokemon 151 Booster BOX [sv2a-JP]",
+     "price": 459.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-151-booster-box-sv2a-jap",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831758045528-ff2aef62607230f7b762cb7aa9d4297c5101d61a.jpg?v=1782435043"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:8658472665411:53406859460931",
+     "title": "Caja 20 Sobres Pokémon 151 sv2a – Japonés",
+     "price": 469.99,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/caja-pokemon-151?variant=53406859460931",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_151_Pokemon_Sin_Fondo_Pokemillon.png?v=1759863544"
     }
    ]
   },
@@ -9089,93 +9176,6 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-pack-oscuridad-absoluta-es",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/pitchpack.webp?v=1784198405"
-    }
-   ]
-  },
-  {
-   "title": "Sobre Violet EX - Japonés",
-   "saving": 2.04,
-   "offers": [
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:10554571522312",
-     "title": "Sobre Violet EX - Japonés",
-     "price": 2.95,
-     "available": true,
-     "url": "https://latiendadelascartas.com/products/sobre-violet-ex-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/POKEMON_SOBRE_VIOLET_EX.jpg?v=1770836578"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:9464934498601",
-     "title": "BOOSTER POKEMON SV1V SCARLET VIOLET EX - SOBRE JAPONÉS",
-     "price": 3.5,
-     "available": true,
-     "url": "https://sunnystore.es/products/booster-pokemon-sv1v-scarlet-violet-ex-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/s-l1200-1.jpg?v=1725019916"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10758843236689",
-     "title": "Sobre Violet EX | POKÉMON | Japonés",
-     "price": 3.89,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-violet-ex-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Violet_EX_POKeMON_Japones.png?v=1776423343"
-    },
-    {
-     "store": "hikaru",
-     "id": "hikaru:9976649515341",
-     "title": "Booster Violet Ex - SV1V - Japonais",
-     "price": 3.9,
-     "available": true,
-     "url": "https://hikarudistribution.com/products/booster-violet-ex-sv1v-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-sv1V.png?v=1740411592"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10636734234957",
-     "title": "Pokémon TCG: Violet EX Sv1V Booster Japanese",
-     "price": 4.0,
-     "available": true,
-     "url": "https://templarsarena.com/products/pokemon-tcg-violet-ex-sv1v-booster-japanese",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Pokemon-Violet-EX-Sv1V-Booster-Pack-Japanese.webp?v=1776969223"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:7979851677920",
-     "title": "Pokémon Scarlet EX Booster Pack",
-     "price": 2.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-sv1s-scarlet-ex-booster-pack",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/products/pokemon-scarlet-ex-booster-pack-7740412.webp?v=1755460896"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15297528660291:54308878254403",
-     "title": "Sobre Violet ex sv1V – Japonés",
-     "price": 3.12,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobre-violet-ex-sv1v?variant=54308878254403",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/pokemon-tcg-sobre-pokemon-scarlet-violet-sv1v-violet-ex-coreano.png?v=1782470333"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:9915888107863",
-     "title": "Pokémon - Violet EX (SV1V) Booster Pack - JPN",
-     "price": 4.19,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-violet-ex-sv1v-booster-pack-jpn",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Violet_EX_SV1V_Booster_Pack_-_JPN_f8012b1d1c5bf0fb.webp?v=1791208163"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831794811224",
-     "title": "Pokemon Scarlet EX Booster Pack [JP]",
-     "price": 4.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-scarlet-ex-booster-pack-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831794811224-43562fa9ec64debcd132a211924be74d186ad882.jpg?v=1782437051"
     }
    ]
   }
