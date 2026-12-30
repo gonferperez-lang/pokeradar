@@ -1,6 +1,26 @@
 {
  "stores": [
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.003,
+   "matched": 37,
+   "products": 364,
+   "score": 96
+  },
+  {
    "id": "pokemoncenter",
    "name": "Pokémon Center",
    "url": "https://www.pokemoncenter.com/en-gb",
@@ -63,26 +83,6 @@
    "score": 93
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.042,
-   "matched": 36,
-   "products": 364,
-   "score": 92
-  },
-  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -119,10 +119,30 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.067,
-   "matched": 323,
+   "price_index": 1.064,
+   "matched": 322,
    "products": 868,
    "score": 92
+  },
+  {
+   "id": "sunnystore",
+   "name": "SunnyStore",
+   "url": "https://sunnystore.es",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 294,
+    "url": "https://es.trustpilot.com/review/sunnystore.es"
+   },
+   "country": "ES",
+   "city": "Burgos",
+   "reliability": 88,
+   "price_index": 1.053,
+   "matched": 237,
+   "products": 459,
+   "score": 88
   },
   {
    "id": "jjcollection",
@@ -159,7 +179,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.052,
+   "price_index": 1.05,
    "matched": 41,
    "products": 207,
    "score": 88
@@ -240,29 +260,9 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.036,
+   "price_index": 1.037,
    "matched": 200,
    "products": 778,
-   "score": 87
-  },
-  {
-   "id": "sunnystore",
-   "name": "SunnyStore",
-   "url": "https://sunnystore.es",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 294,
-    "url": "https://es.trustpilot.com/review/sunnystore.es"
-   },
-   "country": "ES",
-   "city": "Burgos",
-   "reliability": 88,
-   "price_index": 1.054,
-   "matched": 238,
-   "products": 459,
    "score": 87
   },
   {
@@ -281,8 +281,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 96,
-   "price_index": 1.112,
-   "matched": 117,
+   "price_index": 1.121,
+   "matched": 116,
    "products": 902,
    "score": 86
   },
@@ -342,10 +342,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.063,
+   "price_index": 1.067,
    "matched": 137,
    "products": 276,
-   "score": 83
+   "score": 82
   },
   {
    "id": "cartadia",
@@ -403,7 +403,7 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.127,
+   "price_index": 1.13,
    "matched": 291,
    "products": 1684,
    "score": 79
@@ -464,8 +464,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.136,
-   "matched": 100,
+   "price_index": 1.133,
+   "matched": 101,
    "products": 887,
    "score": 77
   },
@@ -547,27 +547,6 @@
    "score": 70
   },
   {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.25,
-   "matched": 28,
-   "products": 440,
-   "score": 67
-  },
-  {
    "id": "kadoplay",
    "name": "Kadoplay",
    "url": "https://kadoplay.com",
@@ -582,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.224,
+   "price_index": 1.209,
    "matched": 120,
    "products": 273,
-   "score": 66
+   "score": 68
   },
   {
    "id": "todosaintseiya",
@@ -640,6 +619,27 @@
    "score": 63
   },
   {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.292,
+   "matched": 28,
+   "products": 440,
+   "score": 63
+  },
+  {
    "id": "noraku",
    "name": "Noraku",
    "url": "https://noraku.es",
@@ -670,10 +670,10 @@
    "country": "ES",
    "city": "",
    "reliability": 61,
-   "price_index": 1.148,
-   "matched": 94,
+   "price_index": 1.164,
+   "matched": 95,
    "products": 176,
-   "score": 62
+   "score": 60
   },
   {
    "id": "godofcards",
@@ -731,8 +731,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.181,
-   "matched": 78,
+   "price_index": 1.187,
+   "matched": 79,
    "products": 280,
    "score": 58
   },
@@ -774,7 +774,7 @@
    "lang": "en",
    "reliability": 80,
    "price_index": 1.332,
-   "matched": 201,
+   "matched": 203,
    "products": 985,
    "score": 55
   },
@@ -810,8 +810,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.498,
-   "matched": 201,
+   "price_index": 1.499,
+   "matched": 202,
    "products": 639,
    "score": 53
   },
@@ -883,8 +883,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.429,
-   "matched": 188,
+   "price_index": 1.458,
+   "matched": 189,
    "products": 448,
    "score": 46
   },
@@ -4299,6 +4299,111 @@
    ]
   },
   {
+   "title": "Pokemon Prismatic Evolutions Poster Collection",
+   "saving": 25.01,
+   "offers": [
+    {
+     "store": "bescards",
+     "id": "bescards:15829639430488",
+     "title": "Pokemon Prismatic Evolutions Poster Collection",
+     "price": 44.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-prismatic-evolutions-poster-collection",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15829639430488-14b61e80fa9321045ef6395adaaff3d16d707bd5.webp?v=1782322640"
+    },
+    {
+     "store": "beamcardshop",
+     "id": "beamcardshop:15579694596441",
+     "title": "Pokémon Scarlet & Violet – Prismatic Evolutions Poster Collection",
+     "price": 20.99,
+     "available": false,
+     "url": "https://beamcardshop.com/products/pokemon-scarlet-violet-prismatic-evolutions-poster-collection",
+     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/POC1126_1.png?v=1751974357"
+    },
+    {
+     "store": "cardverse",
+     "id": "cardverse:9270253912406",
+     "title": "Pokémon - Poster Collection Prismatic Evolutions (ENG)",
+     "price": 24.9,
+     "available": false,
+     "url": "https://cardverse.it/products/pokemon-poster-collection-prismatic-evolutions-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/Pokemon_1500x1500px_4_5f033547-8d1b-44fb-bf45-a659cb6d19d1.png?v=1730561339"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10320894755153",
+     "title": "Poster Collection Prismatic Evolutions | POKÉMON | Inglés",
+     "price": 29.99,
+     "available": false,
+     "url": "https://todohits.com/products/poster-collection-prismatic-evolutions-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/pokemon-sv85-poster-collection_b7ffec65-7ff6-43e2-83bb-cffc3fcb2d94.png?v=1756573859"
+    },
+    {
+     "store": "baruzcard",
+     "id": "baruzcard:8897405911307",
+     "title": "Pokemon Prismatic Evolutions - Poster Collection ENG",
+     "price": 34.9,
+     "available": false,
+     "url": "https://baruzcard.it/products/pokemon-prismatic-evolutions-poster-collection-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0701/5360/1291/files/pokemon-prismatic-evolutions-poster-collection-eng-92912.jpg?v=1771194666"
+    },
+    {
+     "store": "universetcg",
+     "id": "universetcg:9729518534997:55616506069333",
+     "title": "Pokémon TCG: Prismatic Evolutions Poster Collection – English",
+     "price": 34.9,
+     "available": false,
+     "url": "https://www.universetcg.com/products/pokemon-poster-collection-prismatic-evolutions-sv08-5?variant=55616506069333",
+     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/P10459_SV8pt5_3D_Poster_Collection_Box_Front_EN-3544x3292-8854455.jpg?v=1797329081"
+    },
+    {
+     "store": "otakura",
+     "id": "otakura:10094380122446",
+     "title": "Prismatic Evolutions - Poster Collection (ENG)",
+     "price": 34.9,
+     "available": false,
+     "url": "https://otakura.com/products/prismatic-evolutions-poster-collection-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/PrismaticEvolutionENGPoster_d91d4afe-f60f-4856-a06b-5951a3a748a1.webp?v=1737400253"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:9686371696963",
+     "title": "Pokémon Prismatic Evolutions Poster Collection Box",
+     "price": 34.95,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-prismatic-evolutions-poster-collection-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-prismatic-evolutions-poster-collection-box-5493437.webp?v=1755460019"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:9769582559575",
+     "title": "Pokémon - Scarlet & Violet - Prismatic Evolutions Poster Collection - EN",
+     "price": 34.99,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-prismatic-evolutions-poster-collection-en",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_-_Prismatic_Evolutions_Poster_Collection_-_EN_16db858a03bddcb8.webp?v=1791208358"
+    },
+    {
+     "store": "pokezilla",
+     "id": "pokezilla:7445342486618",
+     "title": "Scarlet & Violet-Prismatic Evolutions Poster Collection",
+     "price": 39.95,
+     "available": false,
+     "url": "https://pokezilla.com/products/scarlet-violet-prismatic-evolutions-poster-collection",
+     "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/P10459_10-10024-101_01.jpg?v=1744316491"
+    },
+    {
+     "store": "pikamon",
+     "id": "pikamon:10279681917257",
+     "title": "Pokémon TCG: Prismatic Evolutions Poster Collection - English",
+     "price": 46.0,
+     "available": false,
+     "url": "https://pikamon.eu/products/pokemon-tcg-prismatic-evolutions-poster-collection-english",
+     "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/0001-337152803183413508.png?v=1783413803"
+    }
+   ]
+  },
+  {
    "title": "Perfect Order ETB [Inglés]",
    "saving": 20.96,
    "offers": [
@@ -6813,6 +6918,93 @@
    ]
   },
   {
+   "title": "Pokemon Terapagos ex Ultra-Premium Collection",
+   "saving": 62.04,
+   "offers": [
+    {
+     "store": "bescards",
+     "id": "bescards:15831802872152",
+     "title": "Pokemon Terapagos ex Ultra-Premium Collection",
+     "price": 179.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-terapagos-ex-ultra-premium-collection",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831802872152-fb58477c5d1c9ffe6a549c80f8eaab97ea7234ba.jpg?v=1782437382"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:9629139861768",
+     "title": "Ultra Premium Collection Terapagos EX - Inglés",
+     "price": 117.95,
+     "available": false,
+     "url": "https://latiendadelascartas.com/products/ultra-premium-colletion-terapagos-ex",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon_TCG_Scarlet_Violet_Stellar_Crown_Ultra_Premium_Collection_Ex_png.jpg?v=1737417539"
+    },
+    {
+     "store": "godofcards",
+     "id": "godofcards:8950755393803",
+     "title": "Pokemon Ultra-Premium Collection Terapagos ex",
+     "price": 119.95,
+     "available": false,
+     "url": "https://godofcards.com/products/pokemon-ultra-premium-collection-terapagos-ex",
+     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/Ultra-PremiumCollectionTerapagosexKomprimiert.jpg?v=1741636503"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:9515914920279",
+     "title": "Pokémon - Terapagos ex Ultra Premium Collection - EN",
+     "price": 119.99,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-terapagos-ex-ultra-premium-collection-englisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Terapagos_ex_Ultra_Premium_Collection_-_EN_f78e85e66e05210f.webp?v=1791208519"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10320896950609",
+     "title": "Ultra Premium Collection Terapagos EX | POKÉMON | Inglés",
+     "price": 119.99,
+     "available": false,
+     "url": "https://todohits.com/products/ultra-premium-collection-terapagos-ex-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Ultra_Premium_Collection_Terapagos_EX_POK_MON_Espa_ol_ab85ce98-4fff-483b-9ebe-2b02384b5c3a.jpg?v=1756573927"
+    },
+    {
+     "store": "cardverse",
+     "id": "cardverse:9603386114390",
+     "title": "Pokémon - Ultra Premium Collection Terapagos Ex (ENG)",
+     "price": 129.9,
+     "available": false,
+     "url": "https://cardverse.it/products/pokemon-ultra-premium-collection-terapagos-ex-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/TerapagosExUPCENG1.png?v=1746602137"
+    },
+    {
+     "store": "baruzcard",
+     "id": "baruzcard:8778839195915",
+     "title": "Pokemon Ultra Premium Collection Terapagos ex ENG",
+     "price": 139.9,
+     "available": false,
+     "url": "https://baruzcard.it/products/pokemon-ultra-premium-collection-terapagos-ex-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0701/5360/1291/files/pokemon-ultra-premium-collection-terapagos-ex-ita-28899.png?v=1771095345"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10009335038285",
+     "title": "Terapagos ex Ultra-Premium Collection",
+     "price": 175.0,
+     "available": false,
+     "url": "https://templarsarena.com/products/terapagos-ex-ultra-premium-collection",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/pkm-terapagos-ex-ultra-premium-collection.png?v=1748083813"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:9586917146888",
+     "title": "Pokémon TCG Terapagos ex Ultra-Premium Collection – Inglés",
+     "price": 179.9,
+     "available": false,
+     "url": "https://kadoplay.com/products/pokemon-tcg-terapagos-ex-ultra-premium-collection-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-terapagos-ex-ultra-premium-collection.png?v=1768860102"
+    }
+   ]
+  },
+  {
    "title": "Pokemon White Flare Booster Bundle",
    "saving": 55.0,
    "offers": [
@@ -6896,6 +7088,93 @@
      "available": false,
      "url": "https://templarsarena.com/products/pokemon-scarlet-violet-white-flare-booster-bundle-english",
      "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/bb_pok_sv105_white_flare_1.jpg?v=1761738183"
+    }
+   ]
+  },
+  {
+   "title": "Pokemon Charizard ex Super-Premium Collection",
+   "saving": 52.01,
+   "offers": [
+    {
+     "store": "bescards",
+     "id": "bescards:15831766532440",
+     "title": "Pokemon Charizard ex Super-Premium Collection",
+     "price": 89.99,
+     "available": true,
+     "url": "https://www.bescards.com/products/pokemon-charizard-ex-super-premium-collection",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831766532440-34e3ee6fd5f57b8dd7a1fbb96e587825079383de.jpg?v=1782435486"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10320893772113",
+     "title": "Charizard EX Premium Collection | POKÉMON | Inglés",
+     "price": 46.99,
+     "available": false,
+     "url": "https://todohits.com/products/coleccion-premium-charizard-ex-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/1024-x-1024-tienda-nube-2024-05-09t173409-778-677ec423e05d4e97a017152869824328-640-0.png?v=1756573830"
+    },
+    {
+     "store": "beamcardshop",
+     "id": "beamcardshop:15928888197465",
+     "title": "Charizard EX Premium Collection",
+     "price": 47.42,
+     "available": false,
+     "url": "https://beamcardshop.com/products/charizard-ex-premium-collection",
+     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/Charizard-EX-Premium-Collection-Box_1.webp?v=1778670886"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:8706719285571:53935969239363",
+     "title": "Charizard ex Premium Collection – Inglés",
+     "price": 69.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/pokemon-caja-charizard-ex-premium-collection-ingles-2023?variant=53935969239363",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/P8977_3D_Charizard_Premium_Coll_Left_EN-2085x2000-1478e37.jpg?v=1754154282"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:9894418284888",
+     "title": "Caja Charizard EX Super Premium Collection - Ingles",
+     "price": 69.95,
+     "available": false,
+     "url": "https://cardzone.es/products/reserva-caja-charizard-ex-super-premium-collection-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/siguemeeninstagram_1920x1920px_-2024-08-01T155534.911_bfe96751-ea40-436d-8d58-260d0b63e0b3.png?v=1722520730"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:10748145172744",
+     "title": "Pokémon TCG: Charizard ex Super-Premium Collection – Inglés [CAJA DAÑADA]",
+     "price": 76.9,
+     "available": false,
+     "url": "https://kadoplay.com/products/pokemon-tcg-charizard-ex-super-premium-collection-ingles-caja-danada",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/charizard-ex-super-premium-collection-cajas-pokemon.png?v=1771348596"
+    },
+    {
+     "store": "thepokeshop",
+     "id": "thepokeshop:781",
+     "title": "Super-Premium Collection: Charizard EX – Inglés",
+     "price": 82.95,
+     "available": false,
+     "url": "https://thepoke.shop/comprar/super-premium-collection-charizard-ex/",
+     "image": "https://thepoke.shop/wp-content/uploads/2025/01/pokemon-charizard-ex.webp"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:9571376300355",
+     "title": "Pokémon Charizard EX Super Premium Collection",
+     "price": 89.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/charizard-ex-super-premium-collection",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-charizard-ex-super-premium-collection-2102423.webp?v=1755460176"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10139050934605",
+     "title": "Charizard ex Super-Premium Collection",
+     "price": 99.0,
+     "available": false,
+     "url": "https://templarsarena.com/products/charizard-ex-super-premium-collection",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Charizard1__38050.webp?v=1750927521"
     }
    ]
   },
@@ -8897,267 +9176,6 @@
      "available": false,
      "url": "https://www.bescards.com/products/pokemon-scarlet-ex-booster-pack-jp",
      "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831794811224-43562fa9ec64debcd132a211924be74d186ad882.jpg?v=1782437051"
-    }
-   ]
-  },
-  {
-   "title": "Pokemon TCG: Wild Force Booster - Japanese",
-   "saving": 2.0,
-   "offers": [
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10681519178061",
-     "title": "Pokemon TCG: Wild Force Booster - Japanese",
-     "price": 3.9,
-     "available": true,
-     "url": "https://templarsarena.com/products/pokemon-tcg-wild-force-booster-japanese-copy",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Pokemon-Scarlet-Violet-Wild_Force-Booster-Pack-Japanese.avif?v=1780065639"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10758675792209",
-     "title": "Sobre Wild Force | POKÉMON | Japonés",
-     "price": 3.99,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-wild-force-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Wild_Force_POKeMON_Japones.png?v=1776414803"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:9048255168835",
-     "title": "Pokémon Wild Force Booster Pack",
-     "price": 2.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-wild-force-sv5k-booster-pack",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-wild-force-booster-pack-2843743.webp?v=1755460740"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15277503578435:54244597498179",
-     "title": "Sobre Wild Force sv5K – Japonés",
-     "price": 3.47,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobre-wild-force-sv5k?variant=54244597498179",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Wild_Force_Sobre_Pokemillon.png?v=1772529912"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:9464854380841",
-     "title": "BOOSTER POKEMON SV5K WILD FORCE - SOBRE JAPONÉS",
-     "price": 4.0,
-     "available": false,
-     "url": "https://sunnystore.es/products/booster-pokemon-sv5k-wild-force-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/WILDFORCESOBRE-1-Photoroom.jpg?v=1725005940"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:9915929133399",
-     "title": "Pokémon - Wild Force (SV5K) Booster Pack - JPN",
-     "price": 4.59,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-wild-force-sv5k-booster-pack-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Wild_Force_SV5K_Booster_Pack_-_JPN_ead8809548df9404.webp?v=1798641515"
-    },
-    {
-     "store": "pokegeek",
-     "id": "pokegeek:14782215192908",
-     "title": "Booster Pokémon SV5K Wild Force – Japonais",
-     "price": 4.9,
-     "available": false,
-     "url": "https://www.poke-geek.fr/products/booster-pokemon-wild-force-sv5k",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-sv5k-wild-force-japonais-118.webp?v=1778717593"
-    },
-    {
-     "store": "hikaru",
-     "id": "hikaru:9976663212365",
-     "title": "Booster Wild Force - SV5K - Japonais",
-     "price": 4.9,
-     "available": false,
-     "url": "https://hikarudistribution.com/products/booster-wild-force-sv5k-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-sv5K.png?v=1740413066"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831807000920",
-     "title": "Pokemon Wild Force Booster Pack [JP]",
-     "price": 4.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-wild-force-booster-pack-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831807000920-6ac34b00d6cf818906192d10fe345e1ad4042a6d.jpg?v=1782437599"
-    }
-   ]
-  },
-  {
-   "title": "Sobre Evoluciones en Paldea (ESP)",
-   "saving": 1.88,
-   "offers": [
-    {
-     "store": "elbazartcg",
-     "id": "elbazartcg:16079609790812",
-     "title": "Sobre Evoluciones en Paldea (ESP)",
-     "price": 5.99,
-     "available": true,
-     "url": "https://elbazartcg.com/products/sobre-evoluciones-en-paldea-esp",
-     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/paldeasobreesp_4b7f0e07-aada-4f25-a94a-d3449a310618.png?v=1797096370"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320894263633",
-     "title": "Sobre Evoluciones en Paldea | POKÉMON | Español",
-     "price": 6.69,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-evoluciones-en-paldea-pokemon-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/display-sobres-cartas-pokemon-escarlata-y-violeta-evolved_14c44bcb-0243-43b6-a3fa-625e43350df1.jpg?v=1756573842"
-    },
-    {
-     "store": "bimbacards",
-     "id": "bimbacards:63828",
-     "title": "Evoluciones en Paldea Booster Pack",
-     "price": 6.9,
-     "available": true,
-     "url": "https://bimbacards.com/pokemon/evoluciones-en-paldea-booster-pack/",
-     "image": "https://bimbacards.com/wp-content/uploads/2026/11/evoluciones-paldea-booster-packs.webp"
-    },
-    {
-     "store": "madridnorte",
-     "id": "madridnorte:15339272601986",
-     "title": "Sobre Evoluciones de Paldea Español - Pokémon TCG",
-     "price": 7.08,
-     "available": true,
-     "url": "https://madridnortetcg.com/products/sobre-evoluciones-de-paldea-espanol-pokemon-tcg",
-     "image": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/sobre-evoluciones-de-paldea-espanol-pokemon-tcg.png?v=1779524132"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15040296059266",
-     "title": "SOBRE POKEMON SV2 EVOLUCIONES DE PALDEA (ESPAÑOL)",
-     "price": 5.2,
-     "available": false,
-     "url": "https://sunnystore.es/products/sobre-pokemon-sv2-evoluciones-de-paldea-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/PANDEA-SOBRES-1-Photoroom.jpg?v=1753115583"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15297378058563:54308405051715",
-     "title": "Sobre Evoluciones de Paldea | Paldea Evolved Booster – Español",
-     "price": 5.33,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/paldea-evolved-sobre?variant=54308405051715",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/products/Pokemon_TCG_Scarlet_Violet_Paldea_Evolved_Booster_Wrap_Chien_Pao_pokemillon.png?v=1775561980"
-    },
-    {
-     "store": "canarypop",
-     "id": "canarypop:9702865043803",
-     "title": "Sobre juego cartas coleccionables Evoluciones en Paldea Pokemon surtido español",
-     "price": 5.95,
-     "available": false,
-     "url": "https://canarypop.com/products/148436",
-     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/img_308537_2ab83e4a6a18c1f73d432a99ab735919_1.jpg?v=1739473871"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:10762691379464",
-     "title": "Sobre Pokémon Evoluciones En Paldea - Español",
-     "price": 6.5,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/sobre-pokemon-evoluciones-en-paldea-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/sobre-pokemon-evoluciones-en-pladea-crocalor_6e1a3dcd-1a55-47a8-8e1a-d4d233762c6e.jpg?v=1771542811"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15692685640029",
-     "title": "BOOSTER PACK - EVOLUCIONES EN PALDEA [ES]",
-     "price": 6.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-pack-evoluciones-en-paldea-arte-aleatorio",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/1_eb21b055-a745-48a5-bdf9-aa4f8cd5c6fa.webp?v=1760527677"
-    }
-   ]
-  },
-  {
-   "title": "Ninja Spinner Sobre [Japonés]",
-   "saving": 1.6,
-   "offers": [
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:ninja-spinner-sobre-japones",
-     "title": "Ninja Spinner Sobre [Japonés]",
-     "price": 2.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/ninja-spinner-sobre-japones/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/03/Producto_600x600px-22-9-2.webp"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10715166343505",
-     "title": "Sobre Ninja Spinner | POKÉMON | Japonés",
-     "price": 2.99,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-ninja-spinner-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Ninja_Spinner_POKEMON_Japones.webp?v=1774104227"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15300589158786",
-     "title": "BOOSTER POKEMON NINJA SPINNER M4 - SOBRE JAPONÉS",
-     "price": 3.0,
-     "available": true,
-     "url": "https://sunnystore.es/products/booster-pokemon-ninja-spinner-m4-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/nihil_booster_box_m4_pokemon_jp-Photoroom_d6324cb3-2de6-488f-94dd-d76ff0962c73.png?v=1774340745"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:11934336450824",
-     "title": "Sobre Pokémon Ninja Spinner M4 - Japonés",
-     "price": 3.5,
-     "available": true,
-     "url": "https://latiendadelascartas.com/products/sobre-pokemon-ninja-spinner-m4-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon-tcg-sobre-ninja-spinner-booster-japones.jpg?v=1776973601"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10581635826007",
-     "title": "Pokémon - Ninja Spinner Booster Pack - JPN",
-     "price": 3.9,
-     "available": true,
-     "url": "https://cardcosmos.de/products/pok-mon-ninja-spinner-booster-pack-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Ninja_Spinner_Booster_Pack_-_JPN_81ea7023e6e79888.webp?v=1791206777"
-    },
-    {
-     "store": "tigercards",
-     "id": "tigercards:8460149588153",
-     "title": "Sobre Pokémon Ninja Spinner M4 Japonés | 5 Cartas TCG Coleccionables",
-     "price": 3.99,
-     "available": true,
-     "url": "https://www.tigercards.es/products/ninja-spinner-sobre-m4",
-     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/sobre-pokemon-ninja-spinner-m4-japones-tiger-cards.png?v=1776330687"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10671786525005",
-     "title": "Ninja Spinner Booster - Japanese",
-     "price": 4.5,
-     "available": true,
-     "url": "https://templarsarena.com/products/ninja-spinne-booster-box-japanese-copy",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Pokemon-TCG_-Mega-Expansion-M4-Ninja-Spinner-Booster-Box-JPN-M4-NINJA-1.jpg?v=1779383938"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15297521975619:54308848238915",
-     "title": "Sobre Ninja Spinner m4 – Japonés",
-     "price": 3.29,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobre-ninja-spinner-m4?variant=54308848238915",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2026-02-15_234213.png?v=1787902418"
-    },
-    {
-     "store": "masquesobres",
-     "id": "masquesobres:11143360643414",
-     "title": "Sobre Ninja Spinner M4 [JP]",
-     "price": 3.4,
-     "available": false,
-     "url": "https://masquesobres.com/products/sobre-ninja-spinner-m4-jp",
-     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/43.png?v=1784905939"
     }
    ]
   }
