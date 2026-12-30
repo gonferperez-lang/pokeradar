@@ -1,26 +1,6 @@
 {
  "stores": [
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.003,
-   "matched": 33,
-   "products": 324,
-   "score": 96
-  },
-  {
    "id": "pokemoncenter",
    "name": "Pokémon Center",
    "url": "https://www.pokemoncenter.com/en-gb",
@@ -38,6 +18,26 @@
    "price_index": null,
    "matched": 0,
    "products": 0,
+   "score": 95
+  },
+  {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.016,
+   "matched": 34,
+   "products": 350,
    "score": 95
   },
   {
@@ -83,27 +83,6 @@
    "score": 93
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.06,
-   "matched": 322,
-   "products": 868,
-   "score": 93
-  },
-  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -122,6 +101,27 @@
    "price_index": 1.079,
    "matched": 124,
    "products": 772,
+   "score": 92
+  },
+  {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.067,
+   "matched": 323,
+   "products": 868,
    "score": 92
   },
   {
@@ -179,7 +179,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.052,
+   "price_index": 1.05,
    "matched": 41,
    "products": 207,
    "score": 88
@@ -260,7 +260,7 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.036,
+   "price_index": 1.037,
    "matched": 200,
    "products": 778,
    "score": 87
@@ -281,8 +281,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 96,
-   "price_index": 1.121,
-   "matched": 116,
+   "price_index": 1.112,
+   "matched": 117,
    "products": 903,
    "score": 86
   },
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.063,
+   "price_index": 1.066,
    "matched": 137,
    "products": 276,
    "score": 83
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.131,
+   "price_index": 1.13,
    "matched": 291,
    "products": 1684,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -443,9 +443,29 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.083,
-   "matched": 40,
+   "price_index": 1.084,
+   "matched": 39,
    "products": 81,
+   "score": 78
+  },
+  {
+   "id": "frikidenacimiento",
+   "name": "Friki de Nacimiento",
+   "url": "https://frikidenacimiento.es",
+   "platform": "woo_rss",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 153,
+    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 88,
+   "price_index": 1.153,
+   "matched": 160,
+   "products": 238,
    "score": 78
   },
   {
@@ -464,8 +484,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.133,
-   "matched": 101,
+   "price_index": 1.136,
+   "matched": 100,
    "products": 887,
    "score": 77
   },
@@ -487,26 +507,6 @@
    "price_index": 1.005,
    "matched": 33,
    "products": 80,
-   "score": 77
-  },
-  {
-   "id": "frikidenacimiento",
-   "name": "Friki de Nacimiento",
-   "url": "https://frikidenacimiento.es",
-   "platform": "woo_rss",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 153,
-    "url": "https://es.trustpilot.com/review/frikidenacimiento.es"
-   },
-   "country": "ES",
-   "city": "",
-   "reliability": 88,
-   "price_index": 1.155,
-   "matched": 159,
-   "products": 237,
    "score": 77
   },
   {
@@ -547,6 +547,27 @@
    "score": 70
   },
   {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.25,
+   "matched": 28,
+   "products": 440,
+   "score": 67
+  },
+  {
    "id": "kadoplay",
    "name": "Kadoplay",
    "url": "https://kadoplay.com",
@@ -561,10 +582,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.22,
+   "price_index": 1.223,
    "matched": 120,
    "products": 273,
-   "score": 67
+   "score": 66
   },
   {
    "id": "gamebros",
@@ -600,27 +621,6 @@
    "price_index": 1.175,
    "matched": 110,
    "products": 178,
-   "score": 63
-  },
-  {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.292,
-   "matched": 28,
-   "products": 440,
    "score": 63
   },
   {
@@ -810,25 +810,9 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.496,
-   "matched": 204,
+   "price_index": 1.5,
+   "matched": 202,
    "products": 639,
-   "score": 53
-  },
-  {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.174,
-   "matched": 13,
-   "products": 24,
    "score": 53
   },
   {
@@ -846,6 +830,22 @@
    "matched": 56,
    "products": 211,
    "score": 52
+  },
+  {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.187,
+   "matched": 12,
+   "products": 24,
+   "score": 51
   },
   {
    "id": "reinodecartas",
@@ -883,8 +883,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.457,
-   "matched": 190,
+   "price_index": 1.458,
+   "matched": 188,
    "products": 447,
    "score": 46
   },
@@ -4299,6 +4299,111 @@
    ]
   },
   {
+   "title": "Perfect Order ETB [Inglés]",
+   "saving": 20.96,
+   "offers": [
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:perfect-order-etb-ingles",
+     "title": "Perfect Order ETB [Inglés]",
+     "price": 69.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/ofertas-navidad-tcg/perfect-order-etb-ingles/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/12/Producto_600x600px-2026-12-30T114833.326.webp"
+    },
+    {
+     "store": "elduelista",
+     "id": "elduelista:15657927639371",
+     "title": "Pokémon Perfect Order Elite Trainer Box [POR]",
+     "price": 70.0,
+     "available": true,
+     "url": "https://www.elduelista.com/products/perfect-order-elite-trainer-box-perfect-order-865406",
+     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/sin-fondo-original-15657927639371.webp?v=1796327777"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10757528781137",
+     "title": "ETB Perfect Order | Elite Trainer Box | POKÉMON | Inglés",
+     "price": 67.99,
+     "available": false,
+     "url": "https://todohits.com/products/etb-perfect-order-elite-trainer-box-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Perfect_Order_Elite_Trainer_Box_POKeMON_Ingles.jpg?v=1776345961"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15325407904130",
+     "title": "ELITE TRAINER BOX POKEMON TCG PERFECT ORDER ETB (INGLÉS)",
+     "price": 69.9,
+     "available": false,
+     "url": "https://sunnystore.es/products/elite-trainer-box-pokemon-tcg-perfect-order-etb-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/f8a2ff_9e6fde9879ec4b9c837a91c79cafc458_mv2.jpg?v=1777047123"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:11850649141512",
+     "title": "ETB Pokémon Caja De Entrenador Elite Perfect Order - Inglés",
+     "price": 69.9,
+     "available": false,
+     "url": "https://latiendadelascartas.com/products/etb-pokemon-caja-de-entrenador-elite-perfect-order-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon_TCG_ETB_Mega_Evolution_Perfect_Order_Elite_Trainer_Box.jpg?v=1776461562"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16155623588189",
+     "title": "ELITE TRAINER BOX - PERFECT ORDER [EN]",
+     "price": 69.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/elite-trainer-box-perfect-order-en",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/3_cedf34b6-1d19-452c-b128-b530409632fc.webp?v=1777314479"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:15699807928664",
+     "title": "ETB Caja de Entrenador Elite Perfect Order - Ingles",
+     "price": 69.95,
+     "available": false,
+     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-perfect-order-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/etb-caja-de-entrenador-elite-equilibrio-perfecto-perfect-order-ingles-cartas-pokemon-tcg-cardzone.png?v=1775813349"
+    },
+    {
+     "store": "beamcardshop",
+     "id": "beamcardshop:16131360129369",
+     "title": "Pokémon Perfect Order - Elite Trainer Box",
+     "price": 69.95,
+     "available": false,
+     "url": "https://beamcardshop.com/products/pokemon-perfect-order-elite-trainer-box",
+     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/Perfect-Order-Elite-Trainer-Box_1_-Photoroom.png?v=1774604693"
+    },
+    {
+     "store": "beastland",
+     "id": "beastland:9932034408776",
+     "title": "Perfect Order: Elite Trainer Box",
+     "price": 69.99,
+     "available": false,
+     "url": "https://beastland.eu/products/mega-evolution-elite-trainer-box-gardevoir-copy",
+     "image": "https://cdn.shopify.com/s/files/1/0614/6926/2055/files/PerfectOrderETB_01.webp?v=1773232589"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:15308582519107",
+     "title": "Pokémon Perfect Order Elite Trainer Box",
+     "price": 74.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-perfect-order-elite-trainer-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/uhbqx3dr5z3dhkjhaatoolq6qdl4frmn.png?v=1775764463"
+    },
+    {
+     "store": "thepokeshop",
+     "id": "thepokeshop:1794",
+     "title": "ETB Perfect Order – Pokémon TCG inglés",
+     "price": 88.95,
+     "available": false,
+     "url": "https://thepoke.shop/comprar/etb-perfect-order-pokemon-tcg-ingles/",
+     "image": "https://thepoke.shop/wp-content/uploads/2026/02/prepedido-pokemon-tcg-.webp"
+    }
+   ]
+  },
+  {
    "title": "Caos Creciente Booster Box [Español]",
    "saving": 20.05,
    "offers": [
@@ -5512,7 +5617,7 @@
      "store": "pikamon",
      "id": "pikamon:10525792567625",
      "title": "Pokémon TCG: Black Bolt - Booster Box - Korean",
-     "price": 52.36,
+     "price": 52.29,
      "available": true,
      "url": "https://pikamon.eu/products/pokemon-tcg-black-bolt-booster-box-korean",
      "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/0001-6807713530799227170.png?v=1795116888"
@@ -5885,102 +5990,6 @@
      "available": false,
      "url": "https://mazobueno.es/producto/etb-corona-astral-espanol/",
      "image": "https://mazobueno.es/wp-content/uploads/2026/10/b3932246-54fa-4299-b67a-461e19a83aaf.png.webp"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon Perfect Order Elite Trainer Box [POR]",
-   "saving": 20.96,
-   "offers": [
-    {
-     "store": "elduelista",
-     "id": "elduelista:15657927639371",
-     "title": "Pokémon Perfect Order Elite Trainer Box [POR]",
-     "price": 70.0,
-     "available": true,
-     "url": "https://www.elduelista.com/products/perfect-order-elite-trainer-box-perfect-order-865406",
-     "image": "https://cdn.shopify.com/s/files/1/0865/7387/5531/files/sin-fondo-original-15657927639371.webp?v=1796327777"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10757528781137",
-     "title": "ETB Perfect Order | Elite Trainer Box | POKÉMON | Inglés",
-     "price": 67.99,
-     "available": false,
-     "url": "https://todohits.com/products/etb-perfect-order-elite-trainer-box-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Perfect_Order_Elite_Trainer_Box_POKeMON_Ingles.jpg?v=1776345961"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:15325407904130",
-     "title": "ELITE TRAINER BOX POKEMON TCG PERFECT ORDER ETB (INGLÉS)",
-     "price": 69.9,
-     "available": false,
-     "url": "https://sunnystore.es/products/elite-trainer-box-pokemon-tcg-perfect-order-etb-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/f8a2ff_9e6fde9879ec4b9c837a91c79cafc458_mv2.jpg?v=1777047123"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:11850649141512",
-     "title": "ETB Pokémon Caja De Entrenador Elite Perfect Order - Inglés",
-     "price": 69.9,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/etb-pokemon-caja-de-entrenador-elite-perfect-order-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon_TCG_ETB_Mega_Evolution_Perfect_Order_Elite_Trainer_Box.jpg?v=1776461562"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16155623588189",
-     "title": "ELITE TRAINER BOX - PERFECT ORDER [EN]",
-     "price": 69.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/elite-trainer-box-perfect-order-en",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/3_cedf34b6-1d19-452c-b128-b530409632fc.webp?v=1777314479"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15699807928664",
-     "title": "ETB Caja de Entrenador Elite Perfect Order - Ingles",
-     "price": 69.95,
-     "available": false,
-     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-perfect-order-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/etb-caja-de-entrenador-elite-equilibrio-perfecto-perfect-order-ingles-cartas-pokemon-tcg-cardzone.png?v=1775813349"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:16131360129369",
-     "title": "Pokémon Perfect Order - Elite Trainer Box",
-     "price": 69.95,
-     "available": false,
-     "url": "https://beamcardshop.com/products/pokemon-perfect-order-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/Perfect-Order-Elite-Trainer-Box_1_-Photoroom.png?v=1774604693"
-    },
-    {
-     "store": "beastland",
-     "id": "beastland:9932034408776",
-     "title": "Perfect Order: Elite Trainer Box",
-     "price": 69.99,
-     "available": false,
-     "url": "https://beastland.eu/products/mega-evolution-elite-trainer-box-gardevoir-copy",
-     "image": "https://cdn.shopify.com/s/files/1/0614/6926/2055/files/PerfectOrderETB_01.webp?v=1773232589"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15308582519107",
-     "title": "Pokémon Perfect Order Elite Trainer Box",
-     "price": 74.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-perfect-order-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/uhbqx3dr5z3dhkjhaatoolq6qdl4frmn.png?v=1775764463"
-    },
-    {
-     "store": "thepokeshop",
-     "id": "thepokeshop:1794",
-     "title": "ETB Perfect Order – Pokémon TCG inglés",
-     "price": 88.95,
-     "available": false,
-     "url": "https://thepoke.shop/comprar/etb-perfect-order-pokemon-tcg-ingles/",
-     "image": "https://thepoke.shop/wp-content/uploads/2026/02/prepedido-pokemon-tcg-.webp"
     }
    ]
   },
