@@ -21,6 +21,26 @@
    "score": 95
   },
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.016,
+   "matched": 36,
+   "products": 364,
+   "score": 95
+  },
+  {
    "id": "beamcardshop",
    "name": "Beam Card Shop",
    "url": "https://beamcardshop.com",
@@ -63,24 +83,25 @@
    "score": 93
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
    "trustpilot": {
     "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
    },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.042,
-   "matched": 36,
-   "products": 364,
-   "score": 92
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.058,
+   "matched": 324,
+   "products": 868,
+   "score": 93
   },
   {
    "id": "baruzcard",
@@ -101,27 +122,6 @@
    "price_index": 1.081,
    "matched": 123,
    "products": 772,
-   "score": 92
-  },
-  {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.067,
-   "matched": 323,
-   "products": 868,
    "score": 92
   },
   {
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.224,
+   "price_index": 1.209,
    "matched": 120,
    "products": 273,
-   "score": 66
+   "score": 68
   },
   {
    "id": "todosaintseiya",
@@ -774,25 +774,9 @@
    "lang": "en",
    "reliability": 80,
    "price_index": 1.332,
-   "matched": 201,
+   "matched": 203,
    "products": 985,
    "score": 55
-  },
-  {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.163,
-   "matched": 70,
-   "products": 147,
-   "score": 54
   },
   {
    "id": "bescards",
@@ -811,8 +795,24 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.498,
-   "matched": 201,
+   "matched": 203,
    "products": 639,
+   "score": 53
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.174,
+   "matched": 70,
+   "products": 147,
    "score": 53
   },
   {
@@ -832,22 +832,6 @@
    "score": 53
   },
   {
-   "id": "otakuya",
-   "name": "Otakuya",
-   "url": "https://tcg.otakuya.es",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Gandia (Valencia)",
-   "reliability": 50,
-   "price_index": 1.181,
-   "matched": 56,
-   "products": 211,
-   "score": 52
-  },
-  {
    "id": "reinodecartas",
    "name": "Reino de Cartas",
    "url": "https://reinodecartas.com",
@@ -862,10 +846,26 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.365,
+   "price_index": 1.351,
    "matched": 34,
    "products": 65,
-   "score": 50
+   "score": 52
+  },
+  {
+   "id": "otakuya",
+   "name": "Otakuya",
+   "url": "https://tcg.otakuya.es",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Gandia (Valencia)",
+   "reliability": 50,
+   "price_index": 1.181,
+   "matched": 56,
+   "products": 211,
+   "score": 52
   },
   {
    "id": "templarsarena",
@@ -883,29 +883,9 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.429,
+   "price_index": 1.457,
    "matched": 188,
    "products": 448,
-   "score": 46
-  },
-  {
-   "id": "madridnorte",
-   "name": "Madrid Norte TCG",
-   "url": "https://madridnortetcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Ojo: sus 4 reseñas en Trustpilot son de 1 estrella (preventas canceladas meses después y sin respuesta). Paga con un método que te proteja.",
-   "trustpilot": {
-    "score": 2.6,
-    "reviews": 4,
-    "url": "https://es.trustpilot.com/review/madridnortetcg.com"
-   },
-   "country": "ES",
-   "city": "San Sebastián de los Reyes (Madrid)",
-   "reliability": 50,
-   "price_index": 1.237,
-   "matched": 42,
-   "products": 66,
    "score": 46
   },
   {
@@ -923,10 +903,30 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.366,
-   "matched": 93,
+   "price_index": 1.364,
+   "matched": 95,
    "products": 344,
-   "score": 45
+   "score": 46
+  },
+  {
+   "id": "madridnorte",
+   "name": "Madrid Norte TCG",
+   "url": "https://madridnortetcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Ojo: sus 4 reseñas en Trustpilot son de 1 estrella (preventas canceladas meses después y sin respuesta). Paga con un método que te proteja.",
+   "trustpilot": {
+    "score": 2.6,
+    "reviews": 4,
+    "url": "https://es.trustpilot.com/review/madridnortetcg.com"
+   },
+   "country": "ES",
+   "city": "San Sebastián de los Reyes (Madrid)",
+   "reliability": 50,
+   "price_index": 1.242,
+   "matched": 41,
+   "products": 66,
+   "score": 46
   },
   {
    "id": "masquesobres",
@@ -3007,7 +3007,7 @@
      "price": 279.99,
      "available": false,
      "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-journey-together-enhanced-booster-box-en",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_Journey_Together_Enhanced_Booster_Box_-_EN_df57673e0ecaf4fa.webp?v=1798643368"
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_Journey_Together_Enhanced_Booster_Box_-_EN_df57673e0ecaf4fa.webp?v=1798644430"
     }
    ]
   },
