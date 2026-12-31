@@ -42,6 +42,26 @@
    "score": 95
   },
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.03,
+   "matched": 37,
+   "products": 377,
+   "score": 93
+  },
+  {
    "id": "otakura",
    "name": "Otakura",
    "url": "https://otakura.com",
@@ -63,24 +83,25 @@
    "score": 93
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
    "trustpilot": {
     "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
    },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.042,
-   "matched": 36,
-   "products": 377,
-   "score": 92
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.06,
+   "matched": 322,
+   "products": 868,
+   "score": 93
   },
   {
    "id": "baruzcard",
@@ -104,25 +125,24 @@
    "score": 92
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
+   "id": "sunnystore",
+   "name": "SunnyStore",
+   "url": "https://sunnystore.es",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "note": "",
    "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
+    "score": 4.7,
+    "reviews": 294,
+    "url": "https://es.trustpilot.com/review/sunnystore.es"
    },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.064,
-   "matched": 322,
-   "products": 868,
-   "score": 92
+   "country": "ES",
+   "city": "Burgos",
+   "reliability": 88,
+   "price_index": 1.053,
+   "matched": 237,
+   "products": 459,
+   "score": 88
   },
   {
    "id": "jjcollection",
@@ -159,7 +179,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.05,
+   "price_index": 1.052,
    "matched": 41,
    "products": 207,
    "score": 88
@@ -182,6 +202,27 @@
    "price_index": 1.046,
    "matched": 8,
    "products": 66,
+   "score": 88
+  },
+  {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.008,
+   "matched": 126,
+   "products": 439,
    "score": 88
   },
   {
@@ -219,50 +260,9 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.037,
+   "price_index": 1.036,
    "matched": 200,
    "products": 778,
-   "score": 87
-  },
-  {
-   "id": "sunnystore",
-   "name": "SunnyStore",
-   "url": "https://sunnystore.es",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 294,
-    "url": "https://es.trustpilot.com/review/sunnystore.es"
-   },
-   "country": "ES",
-   "city": "Burgos",
-   "reliability": 88,
-   "price_index": 1.054,
-   "matched": 238,
-   "products": 459,
-   "score": 87
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.021,
-   "matched": 126,
-   "products": 439,
    "score": 87
   },
   {
@@ -281,8 +281,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 96,
-   "price_index": 1.112,
-   "matched": 117,
+   "price_index": 1.121,
+   "matched": 116,
    "products": 902,
    "score": 86
   },
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
    "score": 78
   },
@@ -464,8 +464,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.136,
-   "matched": 100,
+   "price_index": 1.133,
+   "matched": 101,
    "products": 887,
    "score": 77
   },
@@ -547,25 +547,40 @@
    "score": 70
   },
   {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
+   "id": "kadoplay",
+   "name": "Kadoplay",
+   "url": "https://kadoplay.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "note": "",
    "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
+    "score": 4.7,
+    "reviews": 70,
+    "url": "https://es.trustpilot.com/review/kadoplay.com"
    },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.25,
-   "matched": 28,
-   "products": 440,
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 81,
+   "price_index": 1.22,
+   "matched": 120,
+   "products": 273,
    "score": 67
+  },
+  {
+   "id": "gamebros",
+   "name": "Game Bros Collection",
+   "url": "https://www.gamebroscollection.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 50,
+   "price_index": 1.04,
+   "matched": 12,
+   "products": 44,
+   "score": 66
   },
   {
    "id": "todosaintseiya",
@@ -582,42 +597,6 @@
    "matched": 16,
    "products": 25,
    "score": 66
-  },
-  {
-   "id": "kadoplay",
-   "name": "Kadoplay",
-   "url": "https://kadoplay.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 70,
-    "url": "https://es.trustpilot.com/review/kadoplay.com"
-   },
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 81,
-   "price_index": 1.237,
-   "matched": 120,
-   "products": 273,
-   "score": 65
-  },
-  {
-   "id": "gamebros",
-   "name": "Game Bros Collection",
-   "url": "https://www.gamebroscollection.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 50,
-   "price_index": 1.052,
-   "matched": 11,
-   "products": 44,
-   "score": 65
   },
   {
    "id": "thepokeshop",
@@ -637,6 +616,27 @@
    "price_index": 1.175,
    "matched": 110,
    "products": 178,
+   "score": 63
+  },
+  {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.292,
+   "matched": 28,
+   "products": 440,
    "score": 63
   },
   {
@@ -691,10 +691,10 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.382,
-   "matched": 60,
+   "price_index": 1.374,
+   "matched": 61,
    "products": 285,
-   "score": 59
+   "score": 60
   },
   {
    "id": "mazobueno",
@@ -731,8 +731,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.181,
-   "matched": 78,
+   "price_index": 1.187,
+   "matched": 79,
    "products": 280,
    "score": 58
   },
@@ -774,7 +774,7 @@
    "lang": "en",
    "reliability": 80,
    "price_index": 1.332,
-   "matched": 201,
+   "matched": 203,
    "products": 985,
    "score": 55
   },
@@ -795,6 +795,22 @@
    "score": 54
   },
   {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.165,
+   "matched": 14,
+   "products": 24,
+   "score": 54
+  },
+  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -810,10 +826,30 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.499,
-   "matched": 202,
+   "price_index": 1.498,
+   "matched": 203,
    "products": 639,
    "score": 53
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.351,
+   "matched": 34,
+   "products": 65,
+   "score": 52
   },
   {
    "id": "otakuya",
@@ -832,40 +868,25 @@
    "score": 52
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.365,
-   "matched": 33,
-   "products": 65,
-   "score": 50
-  },
-  {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
+   "id": "templarsarena",
+   "name": "Templars Arena",
+   "url": "https://templarsarena.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
-   "products": 24,
-   "score": 50
+   "note": "Envía desde Portugal (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.4,
+    "reviews": 45,
+    "url": "https://es.trustpilot.com/review/templarsarena.com"
+   },
+   "country": "PT",
+   "city": "",
+   "lang": "en",
+   "reliability": 76,
+   "price_index": 1.431,
+   "matched": 189,
+   "products": 448,
+   "score": 46
   },
   {
    "id": "madridnorte",
@@ -882,30 +903,9 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.231,
+   "price_index": 1.242,
    "matched": 41,
    "products": 66,
-   "score": 47
-  },
-  {
-   "id": "templarsarena",
-   "name": "Templars Arena",
-   "url": "https://templarsarena.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Portugal (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.4,
-    "reviews": 45,
-    "url": "https://es.trustpilot.com/review/templarsarena.com"
-   },
-   "country": "PT",
-   "city": "",
-   "lang": "en",
-   "reliability": 76,
-   "price_index": 1.429,
-   "matched": 188,
-   "products": 448,
    "score": 46
   },
   {
