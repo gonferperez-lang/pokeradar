@@ -1,26 +1,6 @@
 {
  "stores": [
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.003,
-   "matched": 36,
-   "products": 377,
-   "score": 96
-  },
-  {
    "id": "pokemoncenter",
    "name": "Pokémon Center",
    "url": "https://www.pokemoncenter.com/en-gb",
@@ -83,27 +63,6 @@
    "score": 93
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.06,
-   "matched": 322,
-   "products": 868,
-   "score": 93
-  },
-  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -123,6 +82,47 @@
    "matched": 123,
    "products": 772,
    "score": 92
+  },
+  {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.064,
+   "matched": 322,
+   "products": 868,
+   "score": 92
+  },
+  {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.059,
+   "matched": 36,
+   "products": 377,
+   "score": 90
   },
   {
    "id": "jjcollection",
@@ -159,7 +159,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.052,
+   "price_index": 1.05,
    "matched": 41,
    "products": 207,
    "score": 88
@@ -182,27 +182,6 @@
    "price_index": 1.046,
    "matched": 8,
    "products": 66,
-   "score": 88
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.008,
-   "matched": 126,
-   "products": 439,
    "score": 88
   },
   {
@@ -241,7 +220,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.036,
-   "matched": 200,
+   "matched": 201,
    "products": 778,
    "score": 87
   },
@@ -263,6 +242,27 @@
    "price_index": 1.054,
    "matched": 238,
    "products": 465,
+   "score": 87
+  },
+  {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.021,
+   "matched": 126,
+   "products": 439,
    "score": 87
   },
   {
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.067,
+   "price_index": 1.071,
    "matched": 139,
    "products": 279,
    "score": 82
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.132,
+   "price_index": 1.127,
    "matched": 291,
    "products": 1687,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
    "score": 78
   },
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.22,
+   "price_index": 1.224,
    "matched": 120,
    "products": 273,
-   "score": 67
+   "score": 66
   },
   {
    "id": "todosaintseiya",
@@ -640,22 +640,6 @@
    "score": 63
   },
   {
-   "id": "noraku",
-   "name": "Noraku",
-   "url": "https://noraku.es",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Catálogo pequeño. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Granada",
-   "reliability": 50,
-   "price_index": 1.08,
-   "matched": 14,
-   "products": 25,
-   "score": 62
-  },
-  {
    "id": "bimbacards",
    "name": "Bimba Cards",
    "url": "https://bimbacards.com",
@@ -670,9 +654,25 @@
    "country": "ES",
    "city": "",
    "reliability": 61,
-   "price_index": 1.148,
-   "matched": 96,
+   "price_index": 1.132,
+   "matched": 95,
    "products": 179,
+   "score": 63
+  },
+  {
+   "id": "noraku",
+   "name": "Noraku",
+   "url": "https://noraku.es",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Catálogo pequeño. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Granada",
+   "reliability": 50,
+   "price_index": 1.08,
+   "matched": 14,
+   "products": 25,
    "score": 62
   },
   {
@@ -773,8 +773,8 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.327,
-   "matched": 204,
+   "price_index": 1.332,
+   "matched": 203,
    "products": 985,
    "score": 55
   },
@@ -810,7 +810,7 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.496,
+   "price_index": 1.499,
    "matched": 202,
    "products": 639,
    "score": 53
@@ -826,30 +826,10 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 50,
-   "price_index": 1.167,
-   "matched": 11,
+   "price_index": 1.174,
+   "matched": 13,
    "products": 24,
    "score": 53
-  },
-  {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.351,
-   "matched": 34,
-   "products": 65,
-   "score": 52
   },
   {
    "id": "otakuya",
@@ -868,6 +848,26 @@
    "score": 52
   },
   {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.366,
+   "matched": 33,
+   "products": 65,
+   "score": 50
+  },
+  {
    "id": "templarsarena",
    "name": "Templars Arena",
    "url": "https://templarsarena.com",
@@ -883,7 +883,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.458,
+   "price_index": 1.429,
    "matched": 188,
    "products": 448,
    "score": 46
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.237,
-   "matched": 40,
+   "price_index": 1.242,
+   "matched": 41,
    "products": 69,
    "score": 46
   },
@@ -7906,15 +7906,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-s12a-vstar-universe-japonais-509.webp?v=1778716807"
     },
     {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:vstar-universe-sobre-japones",
-     "title": "VSTAR Universe Sobre [Japonés]",
-     "price": 28.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/vstar-universe-sobre-japones/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/12/Producto_600x600px-2026-12-07T114540.485.webp"
-    },
-    {
      "store": "latiendadelascartas",
      "id": "latiendadelascartas:10273815396616",
      "title": "Sobre Pokémon VSTAR Universe S12A - Japonés",
@@ -7958,6 +7949,15 @@
      "available": false,
      "url": "https://www.pokemillon.com/products/sobre-vstar-universe-s12a?variant=54308880023875",
      "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/71iC-sfywDL.png?v=1782470337"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:vstar-universe-sobre-japones",
+     "title": "VSTAR Universe Sobre [Japonés]",
+     "price": 28.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/vstar-universe-sobre-japones/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/12/Producto_600x600px-2026-12-07T114540.485.webp"
     },
     {
      "store": "cardcosmos",
