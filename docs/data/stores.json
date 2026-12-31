@@ -1,6 +1,26 @@
 {
  "stores": [
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.003,
+   "matched": 33,
+   "products": 377,
+   "score": 96
+  },
+  {
    "id": "pokemoncenter",
    "name": "Pokémon Center",
    "url": "https://www.pokemoncenter.com/en-gb",
@@ -84,26 +104,6 @@
    "score": 93
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.042,
-   "matched": 36,
-   "products": 377,
-   "score": 92
-  },
-  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -185,27 +185,6 @@
    "score": 88
   },
   {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.008,
-   "matched": 126,
-   "products": 439,
-   "score": 88
-  },
-  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -263,6 +242,27 @@
    "price_index": 1.054,
    "matched": 238,
    "products": 459,
+   "score": 87
+  },
+  {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.021,
+   "matched": 126,
+   "products": 439,
    "score": 87
   },
   {
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.127,
+   "price_index": 1.132,
    "matched": 291,
    "products": 1687,
-   "score": 79
+   "score": 78
   },
   {
    "id": "todohits",
@@ -567,22 +567,6 @@
    "score": 67
   },
   {
-   "id": "gamebros",
-   "name": "Game Bros Collection",
-   "url": "https://www.gamebroscollection.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 50,
-   "price_index": 1.04,
-   "matched": 12,
-   "products": 44,
-   "score": 66
-  },
-  {
    "id": "todosaintseiya",
    "name": "Todo Saint Seiya",
    "url": "https://www.todosaintseiya.com",
@@ -597,6 +581,22 @@
    "matched": 16,
    "products": 25,
    "score": 66
+  },
+  {
+   "id": "gamebros",
+   "name": "Game Bros Collection",
+   "url": "https://www.gamebroscollection.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 50,
+   "price_index": 1.052,
+   "matched": 11,
+   "products": 44,
+   "score": 65
   },
   {
    "id": "thepokeshop",
@@ -795,22 +795,6 @@
    "score": 54
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.165,
-   "matched": 14,
-   "products": 24,
-   "score": 54
-  },
-  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -832,24 +816,20 @@
    "score": 53
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
    "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
    "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.351,
-   "matched": 34,
-   "products": 65,
-   "score": 52
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.174,
+   "matched": 13,
+   "products": 24,
+   "score": 53
   },
   {
    "id": "otakuya",
@@ -868,6 +848,26 @@
    "score": 52
   },
   {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.365,
+   "matched": 33,
+   "products": 65,
+   "score": 50
+  },
+  {
    "id": "templarsarena",
    "name": "Templars Arena",
    "url": "https://templarsarena.com",
@@ -883,7 +883,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.429,
+   "price_index": 1.458,
    "matched": 188,
    "products": 448,
    "score": 46
@@ -904,7 +904,7 @@
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
    "price_index": 1.237,
-   "matched": 42,
+   "matched": 40,
    "products": 66,
    "score": 46
   },
