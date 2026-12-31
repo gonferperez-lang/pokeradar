@@ -99,8 +99,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.067,
-   "matched": 323,
+   "price_index": 1.064,
+   "matched": 322,
    "products": 868,
    "score": 92
   },
@@ -159,7 +159,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.052,
+   "price_index": 1.05,
    "matched": 41,
    "products": 207,
    "score": 88
@@ -222,7 +222,7 @@
    "reliability": 92,
    "price_index": 1.083,
    "matched": 281,
-   "products": 716,
+   "products": 700,
    "score": 87
   },
   {
@@ -240,8 +240,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.036,
-   "matched": 201,
+   "price_index": 1.037,
+   "matched": 200,
    "products": 778,
    "score": 87
   },
@@ -342,10 +342,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.066,
+   "price_index": 1.067,
    "matched": 137,
    "products": 276,
-   "score": 83
+   "score": 82
   },
   {
    "id": "cartadia",
@@ -561,25 +561,9 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.22,
+   "price_index": 1.223,
    "matched": 120,
    "products": 273,
-   "score": 67
-  },
-  {
-   "id": "gamebros",
-   "name": "Game Bros Collection",
-   "url": "https://www.gamebroscollection.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 50,
-   "price_index": 1.04,
-   "matched": 12,
-   "products": 45,
    "score": 66
   },
   {
@@ -597,6 +581,22 @@
    "matched": 16,
    "products": 25,
    "score": 66
+  },
+  {
+   "id": "gamebros",
+   "name": "Game Bros Collection",
+   "url": "https://www.gamebroscollection.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 50,
+   "price_index": 1.052,
+   "matched": 11,
+   "products": 45,
+   "score": 65
   },
   {
    "id": "thepokeshop",
@@ -795,22 +795,6 @@
    "score": 54
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.165,
-   "matched": 14,
-   "products": 24,
-   "score": 54
-  },
-  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -826,9 +810,25 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 201,
+   "price_index": 1.499,
+   "matched": 202,
    "products": 639,
+   "score": 53
+  },
+  {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.174,
+   "matched": 13,
+   "products": 24,
    "score": 53
   },
   {
@@ -883,7 +883,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.443,
+   "price_index": 1.429,
    "matched": 188,
    "products": 448,
    "score": 46
