@@ -21,26 +21,6 @@
    "score": 95
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.016,
-   "matched": 34,
-   "products": 377,
-   "score": 95
-  },
-  {
    "id": "beamcardshop",
    "name": "Beam Card Shop",
    "url": "https://beamcardshop.com",
@@ -98,10 +78,30 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.06,
-   "matched": 322,
+   "price_index": 1.058,
+   "matched": 324,
    "products": 868,
    "score": 93
+  },
+  {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.042,
+   "matched": 36,
+   "products": 377,
+   "score": 92
   },
   {
    "id": "baruzcard",
@@ -159,7 +159,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.05,
+   "price_index": 1.052,
    "matched": 41,
    "products": 207,
    "score": 88
@@ -221,7 +221,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.083,
-   "matched": 281,
+   "matched": 283,
    "products": 723,
    "score": 87
   },
@@ -240,7 +240,7 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.037,
+   "price_index": 1.036,
    "matched": 200,
    "products": 778,
    "score": 87
@@ -281,8 +281,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 96,
-   "price_index": 1.112,
-   "matched": 117,
+   "price_index": 1.121,
+   "matched": 116,
    "products": 902,
    "score": 86
   },
@@ -342,10 +342,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.067,
+   "price_index": 1.066,
    "matched": 137,
    "products": 276,
-   "score": 82
+   "score": 83
   },
   {
    "id": "cartadia",
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.131,
+   "price_index": 1.127,
    "matched": 291,
    "products": 1687,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
    "score": 78
   },
@@ -464,8 +464,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.136,
-   "matched": 100,
+   "price_index": 1.133,
+   "matched": 101,
    "products": 887,
    "score": 77
   },
@@ -547,27 +547,6 @@
    "score": 70
   },
   {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.25,
-   "matched": 28,
-   "products": 440,
-   "score": 67
-  },
-  {
    "id": "kadoplay",
    "name": "Kadoplay",
    "url": "https://kadoplay.com",
@@ -582,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.224,
-   "matched": 122,
+   "price_index": 1.22,
+   "matched": 120,
    "products": 273,
-   "score": 66
+   "score": 67
   },
   {
    "id": "todosaintseiya",
@@ -637,6 +616,27 @@
    "price_index": 1.175,
    "matched": 110,
    "products": 178,
+   "score": 63
+  },
+  {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.292,
+   "matched": 28,
+   "products": 440,
    "score": 63
   },
   {
@@ -774,7 +774,7 @@
    "lang": "en",
    "reliability": 80,
    "price_index": 1.332,
-   "matched": 201,
+   "matched": 203,
    "products": 985,
    "score": 55
   },
@@ -794,30 +794,10 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 201,
+   "price_index": 1.496,
+   "matched": 204,
    "products": 639,
    "score": 53
-  },
-  {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.351,
-   "matched": 34,
-   "products": 65,
-   "score": 52
   },
   {
    "id": "ryucards",
@@ -830,10 +810,26 @@
    "country": "ES",
    "city": "Mungia (Bizkaia)",
    "reliability": 50,
-   "price_index": 1.176,
+   "price_index": 1.174,
    "matched": 70,
    "products": 147,
-   "score": 52
+   "score": 53
+  },
+  {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.174,
+   "matched": 13,
+   "products": 24,
+   "score": 53
   },
   {
    "id": "otakuya",
@@ -852,20 +848,24 @@
    "score": 52
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
    "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
    "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.187,
-   "matched": 12,
-   "products": 24,
-   "score": 51
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.365,
+   "matched": 34,
+   "products": 65,
+   "score": 50
   },
   {
    "id": "templarsarena",
@@ -883,29 +883,9 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.458,
-   "matched": 188,
+   "price_index": 1.443,
+   "matched": 190,
    "products": 448,
-   "score": 46
-  },
-  {
-   "id": "pokezilla",
-   "name": "Pokezilla",
-   "url": "https://pokezilla.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Algunas reseñas mencionan retrasos en la entrega y preventas canceladas por falta de stock.",
-   "trustpilot": {
-    "score": 3.8,
-    "reviews": 81,
-    "url": "https://es.trustpilot.com/review/pokezilla.com"
-   },
-   "country": "ES",
-   "city": "Cambrils (Tarragona)",
-   "reliability": 70,
-   "price_index": 1.364,
-   "matched": 95,
-   "products": 344,
    "score": 46
   },
   {
@@ -923,10 +903,30 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.237,
-   "matched": 42,
+   "price_index": 1.242,
+   "matched": 41,
    "products": 66,
    "score": 46
+  },
+  {
+   "id": "pokezilla",
+   "name": "Pokezilla",
+   "url": "https://pokezilla.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Algunas reseñas mencionan retrasos en la entrega y preventas canceladas por falta de stock.",
+   "trustpilot": {
+    "score": 3.8,
+    "reviews": 81,
+    "url": "https://es.trustpilot.com/review/pokezilla.com"
+   },
+   "country": "ES",
+   "city": "Cambrils (Tarragona)",
+   "reliability": 70,
+   "price_index": 1.366,
+   "matched": 93,
+   "products": 344,
+   "score": 45
   },
   {
    "id": "masquesobres",
