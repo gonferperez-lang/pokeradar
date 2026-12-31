@@ -63,25 +63,24 @@
    "score": 93
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "note": "",
    "trustpilot": {
     "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
    },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.06,
-   "matched": 322,
-   "products": 868,
-   "score": 93
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.042,
+   "matched": 34,
+   "products": 371,
+   "score": 92
   },
   {
    "id": "baruzcard",
@@ -105,24 +104,25 @@
    "score": 92
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
    "trustpilot": {
     "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
    },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.059,
-   "matched": 36,
-   "products": 371,
-   "score": 90
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.067,
+   "matched": 323,
+   "products": 868,
+   "score": 92
   },
   {
    "id": "jjcollection",
@@ -281,8 +281,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 96,
-   "price_index": 1.121,
-   "matched": 116,
+   "price_index": 1.112,
+   "matched": 117,
    "products": 902,
    "score": 86
   },
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.127,
-   "matched": 291,
+   "price_index": 1.131,
+   "matched": 292,
    "products": 1687,
-   "score": 79
+   "score": 78
   },
   {
    "id": "todohits",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.084,
-   "matched": 39,
+   "price_index": 1.083,
+   "matched": 40,
    "products": 81,
    "score": 78
   },
@@ -464,8 +464,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.133,
-   "matched": 101,
+   "price_index": 1.136,
+   "matched": 100,
    "products": 887,
    "score": 77
   },
@@ -567,6 +567,27 @@
    "score": 67
   },
   {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.25,
+   "matched": 28,
+   "products": 440,
+   "score": 67
+  },
+  {
    "id": "todosaintseiya",
    "name": "Todo Saint Seiya",
    "url": "https://www.todosaintseiya.com",
@@ -616,27 +637,6 @@
    "price_index": 1.175,
    "matched": 110,
    "products": 178,
-   "score": 63
-  },
-  {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.292,
-   "matched": 28,
-   "products": 440,
    "score": 63
   },
   {
@@ -830,9 +830,25 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.499,
+   "price_index": 1.496,
    "matched": 202,
    "products": 640,
+   "score": 53
+  },
+  {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.174,
+   "matched": 13,
+   "products": 24,
    "score": 53
   },
   {
@@ -852,22 +868,6 @@
    "score": 52
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
-   "products": 24,
-   "score": 50
-  },
-  {
    "id": "templarsarena",
    "name": "Templars Arena",
    "url": "https://templarsarena.com",
@@ -883,9 +883,9 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.443,
-   "matched": 188,
-   "products": 453,
+   "price_index": 1.455,
+   "matched": 189,
+   "products": 454,
    "score": 46
   },
   {
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.237,
-   "matched": 40,
+   "price_index": 1.242,
+   "matched": 41,
    "products": 69,
    "score": 46
   },
