@@ -42,26 +42,6 @@
    "score": 95
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.03,
-   "matched": 33,
-   "products": 371,
-   "score": 93
-  },
-  {
    "id": "otakura",
    "name": "Otakura",
    "url": "https://otakura.com",
@@ -98,8 +78,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.06,
-   "matched": 322,
+   "price_index": 1.062,
+   "matched": 325,
    "products": 868,
    "score": 93
   },
@@ -123,6 +103,46 @@
    "matched": 123,
    "products": 772,
    "score": 92
+  },
+  {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.054,
+   "matched": 37,
+   "products": 371,
+   "score": 91
+  },
+  {
+   "id": "sunnystore",
+   "name": "SunnyStore",
+   "url": "https://sunnystore.es",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 294,
+    "url": "https://es.trustpilot.com/review/sunnystore.es"
+   },
+   "country": "ES",
+   "city": "Burgos",
+   "reliability": 88,
+   "price_index": 1.053,
+   "matched": 237,
+   "products": 465,
+   "score": 88
   },
   {
    "id": "jjcollection",
@@ -241,28 +261,8 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.036,
-   "matched": 201,
+   "matched": 200,
    "products": 778,
-   "score": 87
-  },
-  {
-   "id": "sunnystore",
-   "name": "SunnyStore",
-   "url": "https://sunnystore.es",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 294,
-    "url": "https://es.trustpilot.com/review/sunnystore.es"
-   },
-   "country": "ES",
-   "city": "Burgos",
-   "reliability": 88,
-   "price_index": 1.054,
-   "matched": 238,
-   "products": 465,
    "score": 87
   },
   {
@@ -281,8 +281,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 96,
-   "price_index": 1.112,
-   "matched": 117,
+   "price_index": 1.121,
+   "matched": 116,
    "products": 902,
    "score": 86
   },
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.067,
+   "price_index": 1.071,
    "matched": 139,
    "products": 279,
    "score": 82
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.132,
+   "price_index": 1.127,
    "matched": 291,
    "products": 1687,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -464,8 +464,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.136,
-   "matched": 100,
+   "price_index": 1.133,
+   "matched": 101,
    "products": 887,
    "score": 77
   },
@@ -547,27 +547,6 @@
    "score": 70
   },
   {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.25,
-   "matched": 28,
-   "products": 440,
-   "score": 67
-  },
-  {
    "id": "kadoplay",
    "name": "Kadoplay",
    "url": "https://kadoplay.com",
@@ -582,9 +561,25 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.224,
-   "matched": 120,
+   "price_index": 1.209,
+   "matched": 122,
    "products": 273,
+   "score": 68
+  },
+  {
+   "id": "gamebros",
+   "name": "Game Bros Collection",
+   "url": "https://www.gamebroscollection.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 50,
+   "price_index": 1.04,
+   "matched": 12,
+   "products": 45,
    "score": 66
   },
   {
@@ -602,22 +597,6 @@
    "matched": 16,
    "products": 25,
    "score": 66
-  },
-  {
-   "id": "gamebros",
-   "name": "Game Bros Collection",
-   "url": "https://www.gamebroscollection.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 50,
-   "price_index": 1.052,
-   "matched": 11,
-   "products": 45,
-   "score": 65
   },
   {
    "id": "thepokeshop",
@@ -640,23 +619,24 @@
    "score": 63
   },
   {
-   "id": "bimbacards",
-   "name": "Bimba Cards",
-   "url": "https://bimbacards.com",
-   "platform": "woocommerce",
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
    "tier": "especializada",
-   "note": "Pocas reseñas en Trustpilot (4), alguna por producto roto y reembolso solo parcial.",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
    "trustpilot": {
-    "score": 3.3,
-    "reviews": 4,
-    "url": "https://es.trustpilot.com/review/bimbacards.com"
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
    },
-   "country": "ES",
+   "country": "FR",
    "city": "",
-   "reliability": 61,
-   "price_index": 1.132,
-   "matched": 95,
-   "products": 179,
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.292,
+   "matched": 28,
+   "products": 440,
    "score": 63
   },
   {
@@ -673,6 +653,26 @@
    "price_index": 1.08,
    "matched": 14,
    "products": 25,
+   "score": 62
+  },
+  {
+   "id": "bimbacards",
+   "name": "Bimba Cards",
+   "url": "https://bimbacards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "Pocas reseñas en Trustpilot (4), alguna por producto roto y reembolso solo parcial.",
+   "trustpilot": {
+    "score": 3.3,
+    "reviews": 4,
+    "url": "https://es.trustpilot.com/review/bimbacards.com"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 61,
+   "price_index": 1.148,
+   "matched": 96,
+   "products": 179,
    "score": 62
   },
   {
@@ -731,8 +731,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.181,
-   "matched": 78,
+   "price_index": 1.187,
+   "matched": 79,
    "products": 280,
    "score": 58
   },
@@ -773,25 +773,25 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.332,
-   "matched": 202,
+   "price_index": 1.327,
+   "matched": 204,
    "products": 985,
    "score": 55
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
    "trustpilot": {},
    "country": "ES",
-   "city": "Mungia (Bizkaia)",
+   "city": "Murcia",
    "reliability": 50,
-   "price_index": 1.163,
-   "matched": 70,
-   "products": 147,
+   "price_index": 1.165,
+   "matched": 14,
+   "products": 24,
    "score": 54
   },
   {
@@ -832,24 +832,24 @@
    "reliability": 88,
    "price_index": 1.496,
    "matched": 202,
-   "products": 639,
+   "products": 640,
    "score": 53
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
    "trustpilot": {},
    "country": "ES",
-   "city": "Murcia",
+   "city": "Mungia (Bizkaia)",
    "reliability": 50,
-   "price_index": 1.174,
-   "matched": 13,
-   "products": 24,
-   "score": 53
+   "price_index": 1.176,
+   "matched": 70,
+   "products": 147,
+   "score": 52
   },
   {
    "id": "otakuya",
@@ -883,9 +883,29 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.458,
-   "matched": 188,
-   "products": 449,
+   "price_index": 1.431,
+   "matched": 189,
+   "products": 450,
+   "score": 46
+  },
+  {
+   "id": "pokezilla",
+   "name": "Pokezilla",
+   "url": "https://pokezilla.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Algunas reseñas mencionan retrasos en la entrega y preventas canceladas por falta de stock.",
+   "trustpilot": {
+    "score": 3.8,
+    "reviews": 81,
+    "url": "https://es.trustpilot.com/review/pokezilla.com"
+   },
+   "country": "ES",
+   "city": "Cambrils (Tarragona)",
+   "reliability": 70,
+   "price_index": 1.364,
+   "matched": 95,
+   "products": 344,
    "score": 46
   },
   {
@@ -907,26 +927,6 @@
    "matched": 41,
    "products": 69,
    "score": 46
-  },
-  {
-   "id": "pokezilla",
-   "name": "Pokezilla",
-   "url": "https://pokezilla.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Algunas reseñas mencionan retrasos en la entrega y preventas canceladas por falta de stock.",
-   "trustpilot": {
-    "score": 3.8,
-    "reviews": 81,
-    "url": "https://es.trustpilot.com/review/pokezilla.com"
-   },
-   "country": "ES",
-   "city": "Cambrils (Tarragona)",
-   "reliability": 70,
-   "price_index": 1.366,
-   "matched": 93,
-   "products": 344,
-   "score": 45
   },
   {
    "id": "masquesobres",
@@ -5724,6 +5724,102 @@
    ]
   },
   {
+   "title": "Pokémon: 30th Celebration Ditto Premium Collection (English)",
+   "saving": 65.1,
+   "offers": [
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:11013775720781",
+     "title": "Pokémon: 30th Celebration Ditto Premium Collection (English)",
+     "price": 89.9,
+     "available": true,
+     "url": "https://templarsarena.com/products/pokemon-30th-ditto-premium-collection-english",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/30th-celebration-ditto-premium-collection-169-en.png?v=1793890250"
+    },
+    {
+     "store": "laescotilla",
+     "id": "laescotilla:16462479688015",
+     "title": "Pokémon TCG - 30th Celebration - Ditto Premium Collection (Inglés)",
+     "price": 89.99,
+     "available": true,
+     "url": "https://laescotillajuegos.com/products/pokemon-tcg-30th-celebration-ditto-premium-collection-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0354/4688/2440/files/pokemon-tcg-30th-celebration-ditto-premium-collection-eng.png?v=1794308806"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:30th-celebration-premium-collection-ditto-ingles",
+     "title": "30th Celebration Premium Collection Ditto [Inglés]",
+     "price": 94.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/30th-celebration-premium-collection-ditto-ingles/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-33.png"
+    },
+    {
+     "store": "kadoplay",
+     "id": "kadoplay:12537119146248",
+     "title": "Pokémon TCG 30th Celebration Ditto Premium Collection - Inglés",
+     "price": 109.29,
+     "available": true,
+     "url": "https://kadoplay.com/products/pokemon-tcg-30th-celebration-ditto-premium-collection-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-30th-celebration-ditto-premium-collection-ingles.png?v=1796642895"
+    },
+    {
+     "store": "otakura",
+     "id": "otakura:16101104746830",
+     "title": "30th Celebration: Ditto Premium Collection - Pokémon TCG (ENG)",
+     "price": 64.9,
+     "available": false,
+     "url": "https://otakura.com/products/30th-celebration-ditto-premium-collection-pokemon-tcg-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/30th-celebration-ditto-premium-collection-eng.webp?v=1796477574"
+    },
+    {
+     "store": "beamcardshop",
+     "id": "beamcardshop:16454632210777",
+     "title": "Pokémon 30th Celebration Ditto Premium Collection",
+     "price": 69.95,
+     "available": false,
+     "url": "https://beamcardshop.com/products/30th-celebration-ditto-premium-collection",
+     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/30th-celebration-ditto-premium-collection-no-bg.webp?v=1785230219"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16741415158109",
+     "title": "PREMIUM COLLECTION - DITTO 30TH CELEBRATION [EN]",
+     "price": 89.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/premium-collection-ditto-30th-celebration-en",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/ditto30.webp?v=1793891608"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:16382135304536",
+     "title": "Pokemon 30th Celebration - Ditto Premium Collection",
+     "price": 89.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-30th-celebration-ditto-premium-collection",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16382135304536-a3a37f2c54688bda7273e6ae94761a8a164dff33.webp?v=1798729647"
+    },
+    {
+     "store": "masquesobres",
+     "id": "masquesobres:11143932150102",
+     "title": "Ditto Premium Collection 30th Celebration [EN]",
+     "price": 129.9,
+     "available": false,
+     "url": "https://masquesobres.com/products/ditto-premium-collection-30th-celebration-en",
+     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/54.png?v=1784916896"
+    },
+    {
+     "store": "universetcg",
+     "id": "universetcg:11763339198805:55592834826581",
+     "title": "Pokémon TCG: 30th Celebration Ditto Premium Collection – English",
+     "price": 130.0,
+     "available": false,
+     "url": "https://www.universetcg.com/products/pokemon-tcg-cel30-premium-collection-30th-celebration-ditto-premium-collection-en?variant=55592834826581",
+     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/Pokemon-TCG-30th-Celebration-Ditto-Premium-Collection-English-box.png?v=1794658791"
+    }
+   ]
+  },
+  {
    "title": "Pokemon Shrouded Fable Elite Trainer Box",
    "saving": 52.36,
    "offers": [
@@ -6932,93 +7028,6 @@
      "available": false,
      "url": "https://kadoplay.com/products/pokemon-tcg-caja-de-entrenador-elite-etb-heroes-ascendentes-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-caja-de-entrenador-elite-etb-heroes-ascendentes-espanol.png?v=1773082175"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon: 30th Celebration Ditto Premium Collection (English)",
-   "saving": 65.1,
-   "offers": [
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:11013775720781",
-     "title": "Pokémon: 30th Celebration Ditto Premium Collection (English)",
-     "price": 89.9,
-     "available": true,
-     "url": "https://templarsarena.com/products/pokemon-30th-ditto-premium-collection-english",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/30th-celebration-ditto-premium-collection-169-en.png?v=1793890250"
-    },
-    {
-     "store": "laescotilla",
-     "id": "laescotilla:16462479688015",
-     "title": "Pokémon TCG - 30th Celebration - Ditto Premium Collection (Inglés)",
-     "price": 89.99,
-     "available": true,
-     "url": "https://laescotillajuegos.com/products/pokemon-tcg-30th-celebration-ditto-premium-collection-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0354/4688/2440/files/pokemon-tcg-30th-celebration-ditto-premium-collection-eng.png?v=1794308806"
-    },
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:30th-celebration-premium-collection-ditto-ingles",
-     "title": "30th Celebration Premium Collection Ditto [Inglés]",
-     "price": 94.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/30th-celebration-premium-collection-ditto-ingles/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-33.png"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:12537119146248",
-     "title": "Pokémon TCG 30th Celebration Ditto Premium Collection - Inglés",
-     "price": 109.29,
-     "available": true,
-     "url": "https://kadoplay.com/products/pokemon-tcg-30th-celebration-ditto-premium-collection-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-30th-celebration-ditto-premium-collection-ingles.png?v=1796642895"
-    },
-    {
-     "store": "otakura",
-     "id": "otakura:16101104746830",
-     "title": "30th Celebration: Ditto Premium Collection - Pokémon TCG (ENG)",
-     "price": 64.9,
-     "available": false,
-     "url": "https://otakura.com/products/30th-celebration-ditto-premium-collection-pokemon-tcg-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/30th-celebration-ditto-premium-collection-eng.webp?v=1796477574"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:16454632210777",
-     "title": "Pokémon 30th Celebration Ditto Premium Collection",
-     "price": 69.95,
-     "available": false,
-     "url": "https://beamcardshop.com/products/30th-celebration-ditto-premium-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/30th-celebration-ditto-premium-collection-no-bg.webp?v=1785230219"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:16741415158109",
-     "title": "PREMIUM COLLECTION - DITTO 30TH CELEBRATION [EN]",
-     "price": 89.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/premium-collection-ditto-30th-celebration-en",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/ditto30.webp?v=1793891608"
-    },
-    {
-     "store": "masquesobres",
-     "id": "masquesobres:11143932150102",
-     "title": "Ditto Premium Collection 30th Celebration [EN]",
-     "price": 129.9,
-     "available": false,
-     "url": "https://masquesobres.com/products/ditto-premium-collection-30th-celebration-en",
-     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/54.png?v=1784916896"
-    },
-    {
-     "store": "universetcg",
-     "id": "universetcg:11763339198805:55592834826581",
-     "title": "Pokémon TCG: 30th Celebration Ditto Premium Collection – English",
-     "price": 130.0,
-     "available": false,
-     "url": "https://www.universetcg.com/products/pokemon-tcg-cel30-premium-collection-30th-celebration-ditto-premium-collection-en?variant=55592834826581",
-     "image": "https://cdn.shopify.com/s/files/1/0912/3554/9525/files/Pokemon-TCG-30th-Celebration-Ditto-Premium-Collection-English-box.png?v=1794658791"
     }
    ]
   },
