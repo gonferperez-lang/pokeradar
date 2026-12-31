@@ -63,6 +63,27 @@
    "score": 93
   },
   {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.06,
+   "matched": 322,
+   "products": 868,
+   "score": 93
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -84,27 +105,6 @@
    "score": 92
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.064,
-   "matched": 322,
-   "products": 868,
-   "score": 92
-  },
-  {
    "id": "elduelista",
    "name": "El Duelista",
    "url": "https://www.elduelista.com",
@@ -119,10 +119,10 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.054,
-   "matched": 35,
+   "price_index": 1.059,
+   "matched": 36,
    "products": 377,
-   "score": 91
+   "score": 90
   },
   {
    "id": "jjcollection",
@@ -159,7 +159,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.05,
+   "price_index": 1.052,
    "matched": 41,
    "products": 207,
    "score": 88
@@ -240,7 +240,7 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.037,
+   "price_index": 1.036,
    "matched": 200,
    "products": 778,
    "score": 87
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.071,
+   "price_index": 1.067,
    "matched": 139,
    "products": 279,
    "score": 82
@@ -403,7 +403,7 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.13,
+   "price_index": 1.127,
    "matched": 291,
    "products": 1687,
    "score": 79
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.223,
+   "price_index": 1.22,
    "matched": 120,
    "products": 273,
-   "score": 66
+   "score": 67
   },
   {
    "id": "todosaintseiya",
@@ -691,10 +691,10 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.382,
-   "matched": 60,
+   "price_index": 1.374,
+   "matched": 61,
    "products": 285,
-   "score": 59
+   "score": 60
   },
   {
    "id": "mazobueno",
@@ -810,8 +810,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 201,
+   "price_index": 1.498,
+   "matched": 203,
    "products": 639,
    "score": 53
   },
@@ -832,26 +832,6 @@
    "score": 53
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.351,
-   "matched": 34,
-   "products": 65,
-   "score": 52
-  },
-  {
    "id": "otakuya",
    "name": "Otakuya",
    "url": "https://tcg.otakuya.es",
@@ -866,6 +846,26 @@
    "matched": 56,
    "products": 211,
    "score": 52
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.365,
+   "matched": 35,
+   "products": 65,
+   "score": 50
   },
   {
    "id": "templarsarena",
@@ -883,7 +883,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.457,
+   "price_index": 1.429,
    "matched": 188,
    "products": 448,
    "score": 46
@@ -959,9 +959,9 @@
    "country": "ES",
    "city": "Mollet del Vallès",
    "reliability": 50,
-   "price_index": 1.418,
-   "matched": 44,
-   "products": 176,
+   "price_index": 1.407,
+   "matched": 45,
+   "products": 179,
    "score": 30
   },
   {
@@ -1777,6 +1777,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831762469208-f9a6904bd7567eb94ec45bf31718ae5855297e99.jpg?v=1782435302"
     },
     {
+     "store": "pokeca",
+     "id": "pokeca:14686524965187",
+     "title": "Pokémon Battle Partners Booster Box",
+     "price": 89.99,
+     "available": true,
+     "url": "https://pokeca.nl/products/pokemon-battle-partners-booster-box-sv9",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-battle-partners-booster-box-2650446.jpg?v=1755460351"
+    },
+    {
      "store": "cardverse",
      "id": "cardverse:9364441891158",
      "title": "Pokémon - Battle Partners Booster Box (JP)",
@@ -1829,15 +1838,6 @@
      "available": false,
      "url": "https://www.tigercards.es/products/booster-box-sv9-battle-partners-pokemon-japones-caja-sellada-30-sobres-pokemon-tcg-copia",
      "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/etb-pokemon-chaos-rising-ingles-tiger-cards_24.png?v=1787585198"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:14686524965187",
-     "title": "Pokémon Battle Partners Booster Box",
-     "price": 89.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-battle-partners-booster-box-sv9",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-battle-partners-booster-box-2650446.jpg?v=1755460351"
     },
     {
      "store": "thepokeshop",
@@ -3034,6 +3034,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/POSIBLESHITS_2.png?v=1766071911"
     },
     {
+     "store": "pokeca",
+     "id": "pokeca:9670155632963",
+     "title": "Pokémon Terastal Festival ex Booster Box",
+     "price": 149.99,
+     "available": true,
+     "url": "https://pokeca.nl/products/pokemon-terastal-festival-ex-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-terastal-festival-ex-booster-box-9440931.jpg?v=1755460340"
+    },
+    {
      "store": "todohits",
      "id": "todohits:10320893935953",
      "title": "Booster Box Terastal Festival | POKÉMON | Japonés",
@@ -3086,15 +3095,6 @@
      "available": false,
      "url": "https://www.bescards.com/products/pokemon-terastal-festival-ex-booster-box-jp",
      "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831802970456-91bd6ec411b6e130409434926aaefd34c753c19f.webp?v=1782437406"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:9670155632963",
-     "title": "Pokémon Terastal Festival ex Booster Box",
-     "price": 149.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-terastal-festival-ex-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-terastal-festival-ex-booster-box-9440931.jpg?v=1755460340"
     },
     {
      "store": "masquesobres",
