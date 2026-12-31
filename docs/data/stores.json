@@ -42,26 +42,6 @@
    "score": 95
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.03,
-   "matched": 33,
-   "products": 336,
-   "score": 93
-  },
-  {
    "id": "otakura",
    "name": "Otakura",
    "url": "https://otakura.com",
@@ -119,10 +99,30 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.067,
-   "matched": 323,
+   "price_index": 1.064,
+   "matched": 322,
    "products": 868,
    "score": 92
+  },
+  {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.059,
+   "matched": 36,
+   "products": 336,
+   "score": 90
   },
   {
    "id": "jjcollection",
@@ -185,6 +185,27 @@
    "score": 88
   },
   {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.008,
+   "matched": 126,
+   "products": 439,
+   "score": 88
+  },
+  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -242,27 +263,6 @@
    "price_index": 1.054,
    "matched": 238,
    "products": 465,
-   "score": 87
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.021,
-   "matched": 126,
-   "products": 439,
    "score": 87
   },
   {
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.131,
+   "price_index": 1.127,
    "matched": 292,
    "products": 1687,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -795,6 +795,26 @@
    "score": 54
   },
   {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.336,
+   "matched": 35,
+   "products": 65,
+   "score": 53
+  },
+  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -848,26 +868,6 @@
    "score": 52
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.365,
-   "matched": 34,
-   "products": 65,
-   "score": 50
-  },
-  {
    "id": "templarsarena",
    "name": "Templars Arena",
    "url": "https://templarsarena.com",
@@ -883,7 +883,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.458,
+   "price_index": 1.426,
    "matched": 189,
    "products": 454,
    "score": 46
@@ -5965,15 +5965,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_Black_Bolt_POK_MON_Coreano.webp?v=1764001163"
     },
     {
-     "store": "canarypop",
-     "id": "canarypop:10497120305499",
-     "title": "Booster Box - Pokémon Black Bolt- Coreano sv11B",
-     "price": 89.95,
-     "available": true,
-     "url": "https://canarypop.com/products/booster-box-pokemon-black-bolt-coreano-sv11b",
-     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/BlackboltKOR.png?v=1779796837"
-    },
-    {
      "store": "unsobremas",
      "id": "unsobremas:15581355934045",
      "title": "BOOSTER BOX - BLACK BOLT [KR]",
@@ -6008,6 +5999,15 @@
      "available": false,
      "url": "https://www.pokemillon.com/products/caja-black-bolt-ex?variant=53381186322755",
      "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/black_bolt-coreano-pokemillon.png?v=1769554721"
+    },
+    {
+     "store": "canarypop",
+     "id": "canarypop:10497120305499",
+     "title": "Booster Box - Pokémon Black Bolt- Coreano sv11B",
+     "price": 89.95,
+     "available": false,
+     "url": "https://canarypop.com/products/booster-box-pokemon-black-bolt-coreano-sv11b",
+     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/BlackboltKOR.png?v=1779796837"
     }
    ]
   },
@@ -7690,15 +7690,6 @@
      "image": "https://reinodecartas.com/wp-content/uploads/2026/03/Ninja-Spinner-Booster-Box-Reino-de-Cartas-e1773612326118.webp"
     },
     {
-     "store": "canarypop",
-     "id": "canarypop:10336897859931",
-     "title": "Booster Box - Ninja Spinner M4 Pokémon JAPONÉS 🇯🇵",
-     "price": 104.95,
-     "available": true,
-     "url": "https://canarypop.com/products/booster-box-ninja-spinner-m4-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/spinnercaja.jpg?v=1772065914"
-    },
-    {
      "store": "pokemillon",
      "id": "pokemillon:15265679704387:54195916472643",
      "title": "Caja de Sobres Ninja Spinner M4 – Japonés",
@@ -7724,6 +7715,15 @@
      "available": false,
      "url": "https://masquesobres.com/products/booster-box-ninja-spinner-m4-jp",
      "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/42.png?v=1784905939"
+    },
+    {
+     "store": "canarypop",
+     "id": "canarypop:10336897859931",
+     "title": "Booster Box - Ninja Spinner M4 Pokémon JAPONÉS 🇯🇵",
+     "price": 104.95,
+     "available": false,
+     "url": "https://canarypop.com/products/booster-box-ninja-spinner-m4-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/spinnercaja.jpg?v=1772065914"
     }
    ]
   },
