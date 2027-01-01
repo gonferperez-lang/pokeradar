@@ -78,8 +78,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.062,
-   "matched": 325,
+   "price_index": 1.06,
+   "matched": 322,
    "products": 868,
    "score": 93
   },
@@ -119,10 +119,10 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.054,
-   "matched": 35,
+   "price_index": 1.059,
+   "matched": 36,
    "products": 294,
-   "score": 91
+   "score": 90
   },
   {
    "id": "jjcollection",
@@ -185,6 +185,27 @@
    "score": 88
   },
   {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.008,
+   "matched": 126,
+   "products": 439,
+   "score": 88
+  },
+  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -220,7 +241,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.036,
-   "matched": 201,
+   "matched": 200,
    "products": 778,
    "score": 87
   },
@@ -242,27 +263,6 @@
    "price_index": 1.054,
    "matched": 238,
    "products": 465,
-   "score": 87
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.021,
-   "matched": 126,
-   "products": 439,
    "score": 87
   },
   {
@@ -403,7 +403,7 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.129,
+   "price_index": 1.127,
    "matched": 292,
    "products": 1686,
    "score": 79
@@ -640,6 +640,22 @@
    "score": 63
   },
   {
+   "id": "noraku",
+   "name": "Noraku",
+   "url": "https://noraku.es",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Catálogo pequeño. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Granada",
+   "reliability": 50,
+   "price_index": 1.08,
+   "matched": 14,
+   "products": 25,
+   "score": 62
+  },
+  {
    "id": "bimbacards",
    "name": "Bimba Cards",
    "url": "https://bimbacards.com",
@@ -654,25 +670,9 @@
    "country": "ES",
    "city": "",
    "reliability": 61,
-   "price_index": 1.132,
-   "matched": 95,
+   "price_index": 1.148,
+   "matched": 96,
    "products": 179,
-   "score": 63
-  },
-  {
-   "id": "noraku",
-   "name": "Noraku",
-   "url": "https://noraku.es",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Catálogo pequeño. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Granada",
-   "reliability": 50,
-   "price_index": 1.08,
-   "matched": 14,
-   "products": 25,
    "score": 62
   },
   {
@@ -779,6 +779,42 @@
    "score": 55
   },
   {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.163,
+   "matched": 70,
+   "products": 147,
+   "score": 54
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.336,
+   "matched": 35,
+   "products": 65,
+   "score": 53
+  },
+  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -794,25 +830,9 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.496,
+   "price_index": 1.499,
    "matched": 202,
    "products": 640,
-   "score": 53
-  },
-  {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.174,
-   "matched": 70,
-   "products": 147,
    "score": 53
   },
   {
@@ -830,26 +850,6 @@
    "matched": 13,
    "products": 24,
    "score": 53
-  },
-  {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.351,
-   "matched": 34,
-   "products": 65,
-   "score": 52
   },
   {
    "id": "otakuya",
@@ -883,8 +883,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.429,
-   "matched": 194,
+   "price_index": 1.427,
+   "matched": 192,
    "products": 458,
    "score": 46
   },
@@ -3455,111 +3455,6 @@
      "available": false,
      "url": "https://www.bescards.com/products/pokemon-delta-reign-booster-box",
      "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16237215973720-353a6415d12834376a467365b091d6b3d3ca63cb.webp?v=1794584614"
-    }
-   ]
-  },
-  {
-   "title": "Pokemon Black Bolt Elite Trainer Box",
-   "saving": 75.09,
-   "offers": [
-    {
-     "store": "bescards",
-     "id": "bescards:16272437641560",
-     "title": "Pokemon Black Bolt Elite Trainer Box",
-     "price": 139.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-black-bolt-elite-trainer-box",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16272437641560-c8d097926bfedba55da9b0d798f369de336a676b.webp?v=1795641522"
-    },
-    {
-     "store": "otakura",
-     "id": "otakura:10745821233486",
-     "title": "Black Bolt - Elite Trainer Box - Pokémon (ENG)",
-     "price": 64.9,
-     "available": false,
-     "url": "https://otakura.com/products/black-bolt-elite-trainer-box-pokemon-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0781/2425/3518/files/BlackBolt-EliteTrainerBox-Pokemon_ENG.webp?v=1755166964"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:15580504195417",
-     "title": "Pokémon Scarlet & Violet – Black Bolt Elite Trainer Box Zekrom",
-     "price": 64.99,
-     "available": false,
-     "url": "https://beamcardshop.com/products/pokemon-scarlet-violet-black-bolt-elite-trainer-box-zekrom",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/POC1162_1.png?v=1751979796"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:10490478723336",
-     "title": "Pokémon TCG Black Bolt Elite Trainer Box – Inglés",
-     "price": 74.9,
-     "available": false,
-     "url": "https://kadoplay.com/products/pokemon-tcg-black-bolt-elite-trainer-box-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-black-bolt-zekrom-elite-trainer-box-etb-ingles.png?v=1768859881"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10507668685137",
-     "title": "ETB Black Bolt | Elite Trainer Box | POKÉMON | Inglés",
-     "price": 74.99,
-     "available": false,
-     "url": "https://todohits.com/products/etb-black-bolt-elite-trainer-box-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Black_Bolt_Elite_Trainer_Box_POK_MON_Ingl_s.jpg?v=1764585043"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15269922275651",
-     "title": "Pokémon Black Bolt Elite Trainer Box Zekrom",
-     "price": 79.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-black-bolt-elite-trainer-box-zekrom",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/nsn3x65uxt54milqykq6ii4q32jvdyyd.png?v=1771686024"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:15247877505368",
-     "title": "ETB Caja de Entrenador Elite Black Bolt - Ingles",
-     "price": 84.95,
-     "available": false,
-     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-black-bolt-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/siguemeeninstagram_1920x1920px_-2025-08-13T110644.823.png?v=1755076219"
-    },
-    {
-     "store": "pokezilla",
-     "id": "pokezilla:7461958942810:41910512091226",
-     "title": "Scarlet & Violet - Black Bolt Elite Trainer Box – Inglés",
-     "price": 87.9,
-     "available": false,
-     "url": "https://pokezilla.com/products/pokemon-caja-elite-de-entrenador-etb-de-fulgor-negro?variant=41910512091226",
-     "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/0196214113701.main_530x_d5a61488-6b97-48a7-a1d8-06b743bb788d.jpg?v=1746714468"
-    },
-    {
-     "store": "thepokeshop",
-     "id": "thepokeshop:1442",
-     "title": "ETB Black Bolt Elite Trainer Box – Inglés – Pokémon",
-     "price": 89.95,
-     "available": false,
-     "url": "https://thepoke.shop/comprar/etb-black-bolt-elite-trainer-box/",
-     "image": "https://thepoke.shop/wp-content/uploads/2025/08/blackboltetb.jpg"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10103014359383",
-     "title": "Pokémon - Scarlet & Violet: Black Bolt Elite Trainer Box - EN",
-     "price": 94.99,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-black-bolt-elite-top-trainer-box-en",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_Black_Bolt_Elite_Trainer_Box_-_EN_aeedc006cc124544.webp?v=1798652835"
-    },
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:black-bolt-etb-ingles",
-     "title": "Black Bolt ETB [Inglés]",
-     "price": 139.9,
-     "available": false,
-     "url": "https://frikidenacimiento.es/ofertas-navidad-tcg/black-bolt-etb-ingles/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-38.webp"
     }
    ]
   },
@@ -8968,15 +8863,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Chaos_Rising_POKEMON_Ingles.webp?v=1779203800"
     },
     {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:caos-creciente-sobre-ingles",
-     "title": "Chaos Rising Sobre [Inglés]",
-     "price": 6.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/caos-creciente-sobre-ingles/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/05/Producto_600x600px-24-1.webp"
-    },
-    {
      "store": "bescards",
      "id": "bescards:15957768372568",
      "title": "Pokemon Chaos Rising Sleeved Booster Pack",
@@ -9011,6 +8897,15 @@
      "available": false,
      "url": "https://sunnystore.es/products/booster-pokemon-chaos-rising-sobre-ingles",
      "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/pokemon-chaos-rising-booster-box-eng-mentastore-6824207.jpg?v=1780646031"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:caos-creciente-sobre-ingles",
+     "title": "Chaos Rising Sobre [Inglés]",
+     "price": 6.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/caos-creciente-sobre-ingles/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/05/Producto_600x600px-24-1.webp"
     },
     {
      "store": "masquesobres",
@@ -9203,6 +9098,93 @@
      "available": false,
      "url": "https://www.bescards.com/products/pokemon-scarlet-ex-booster-pack-jp",
      "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831794811224-43562fa9ec64debcd132a211924be74d186ad882.jpg?v=1782437051"
+    }
+   ]
+  },
+  {
+   "title": "Pokemon TCG: Wild Force Booster - Japanese",
+   "saving": 2.0,
+   "offers": [
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10681519178061",
+     "title": "Pokemon TCG: Wild Force Booster - Japanese",
+     "price": 3.9,
+     "available": true,
+     "url": "https://templarsarena.com/products/pokemon-tcg-wild-force-booster-japanese-copy",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Pokemon-Scarlet-Violet-Wild_Force-Booster-Pack-Japanese.avif?v=1780065639"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10758675792209",
+     "title": "Sobre Wild Force | POKÉMON | Japonés",
+     "price": 3.99,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-wild-force-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Wild_Force_POKeMON_Japones.png?v=1776414803"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:9048255168835",
+     "title": "Pokémon Wild Force Booster Pack",
+     "price": 2.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-wild-force-sv5k-booster-pack",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-wild-force-booster-pack-2843743.webp?v=1755460740"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15277503578435:54244597498179",
+     "title": "Sobre Wild Force sv5K – Japonés",
+     "price": 3.47,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobre-wild-force-sv5k?variant=54244597498179",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Wild_Force_Sobre_Pokemillon.png?v=1772529912"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:9464854380841",
+     "title": "BOOSTER POKEMON SV5K WILD FORCE - SOBRE JAPONÉS",
+     "price": 4.0,
+     "available": false,
+     "url": "https://sunnystore.es/products/booster-pokemon-sv5k-wild-force-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/WILDFORCESOBRE-1-Photoroom.jpg?v=1725005940"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:9915929133399",
+     "title": "Pokémon - Wild Force (SV5K) Booster Pack - JPN",
+     "price": 4.59,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-wild-force-sv5k-booster-pack-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Wild_Force_SV5K_Booster_Pack_-_JPN_ead8809548df9404.webp?v=1798641515"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:14782215192908",
+     "title": "Booster Pokémon SV5K Wild Force – Japonais",
+     "price": 4.9,
+     "available": false,
+     "url": "https://www.poke-geek.fr/products/booster-pokemon-wild-force-sv5k",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-sv5k-wild-force-japonais-118.webp?v=1778717593"
+    },
+    {
+     "store": "hikaru",
+     "id": "hikaru:9976663212365",
+     "title": "Booster Wild Force - SV5K - Japonais",
+     "price": 4.9,
+     "available": false,
+     "url": "https://hikarudistribution.com/products/booster-wild-force-sv5k-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-sv5K.png?v=1740413066"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831807000920",
+     "title": "Pokemon Wild Force Booster Pack [JP]",
+     "price": 4.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-wild-force-booster-pack-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831807000920-6ac34b00d6cf818906192d10fe345e1ad4042a6d.jpg?v=1782437599"
     }
    ]
   }
