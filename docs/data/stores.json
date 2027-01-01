@@ -42,26 +42,6 @@
    "score": 95
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.03,
-   "matched": 33,
-   "products": 294,
-   "score": 93
-  },
-  {
    "id": "otakura",
    "name": "Otakura",
    "url": "https://otakura.com",
@@ -125,6 +105,26 @@
    "score": 92
   },
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.059,
+   "matched": 36,
+   "products": 294,
+   "score": 90
+  },
+  {
    "id": "jjcollection",
    "name": "JJCOLLECTION",
    "url": "https://www.jjcollection.es",
@@ -159,7 +159,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.05,
+   "price_index": 1.052,
    "matched": 41,
    "products": 207,
    "score": 88
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.071,
+   "price_index": 1.067,
    "matched": 139,
    "products": 279,
    "score": 82
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.131,
+   "price_index": 1.127,
    "matched": 292,
    "products": 1686,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -561,7 +561,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.223,
+   "price_index": 1.224,
    "matched": 120,
    "products": 273,
    "score": 66
@@ -773,8 +773,8 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.327,
-   "matched": 204,
+   "price_index": 1.332,
+   "matched": 202,
    "products": 985,
    "score": 55
   },
@@ -810,7 +810,7 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
+   "price_index": 1.496,
    "matched": 202,
    "products": 640,
    "score": 53
@@ -832,22 +832,6 @@
    "score": 53
   },
   {
-   "id": "otakuya",
-   "name": "Otakuya",
-   "url": "https://tcg.otakuya.es",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Gandia (Valencia)",
-   "reliability": 50,
-   "price_index": 1.181,
-   "matched": 56,
-   "products": 211,
-   "score": 52
-  },
-  {
    "id": "reinodecartas",
    "name": "Reino de Cartas",
    "url": "https://reinodecartas.com",
@@ -862,10 +846,26 @@
    "country": "ES",
    "city": "Sevilla",
    "reliability": 78,
-   "price_index": 1.365,
+   "price_index": 1.351,
    "matched": 34,
    "products": 65,
-   "score": 50
+   "score": 52
+  },
+  {
+   "id": "otakuya",
+   "name": "Otakuya",
+   "url": "https://tcg.otakuya.es",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Gandia (Valencia)",
+   "reliability": 50,
+   "price_index": 1.181,
+   "matched": 56,
+   "products": 211,
+   "score": 52
   },
   {
    "id": "templarsarena",
@@ -883,7 +883,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.458,
+   "price_index": 1.426,
    "matched": 189,
    "products": 454,
    "score": 46
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.237,
-   "matched": 42,
+   "price_index": 1.242,
+   "matched": 41,
    "products": 69,
    "score": 46
   },
