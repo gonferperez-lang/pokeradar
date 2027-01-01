@@ -691,10 +691,10 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.382,
-   "matched": 60,
+   "price_index": 1.374,
+   "matched": 61,
    "products": 285,
-   "score": 59
+   "score": 60
   },
   {
    "id": "mazobueno",
@@ -795,26 +795,6 @@
    "score": 54
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.336,
-   "matched": 35,
-   "products": 65,
-   "score": 53
-  },
-  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -830,8 +810,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.495,
-   "matched": 203,
+   "price_index": 1.496,
+   "matched": 204,
    "products": 640,
    "score": 53
   },
@@ -866,6 +846,26 @@
    "matched": 56,
    "products": 210,
    "score": 52
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.365,
+   "matched": 35,
+   "products": 65,
+   "score": 50
   },
   {
    "id": "templarsarena",
