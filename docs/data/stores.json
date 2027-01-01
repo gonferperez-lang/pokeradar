@@ -119,10 +119,30 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.059,
-   "matched": 36,
+   "price_index": 1.054,
+   "matched": 37,
    "products": 294,
-   "score": 90
+   "score": 91
+  },
+  {
+   "id": "sunnystore",
+   "name": "SunnyStore",
+   "url": "https://sunnystore.es",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 294,
+    "url": "https://es.trustpilot.com/review/sunnystore.es"
+   },
+   "country": "ES",
+   "city": "Burgos",
+   "reliability": 88,
+   "price_index": 1.053,
+   "matched": 237,
+   "products": 465,
+   "score": 88
   },
   {
    "id": "jjcollection",
@@ -185,6 +205,27 @@
    "score": 88
   },
   {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.008,
+   "matched": 126,
+   "products": 439,
+   "score": 88
+  },
+  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -222,47 +263,6 @@
    "price_index": 1.036,
    "matched": 201,
    "products": 778,
-   "score": 87
-  },
-  {
-   "id": "sunnystore",
-   "name": "SunnyStore",
-   "url": "https://sunnystore.es",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 294,
-    "url": "https://es.trustpilot.com/review/sunnystore.es"
-   },
-   "country": "ES",
-   "city": "Burgos",
-   "reliability": 88,
-   "price_index": 1.054,
-   "matched": 238,
-   "products": 465,
-   "score": 87
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.021,
-   "matched": 126,
-   "products": 439,
    "score": 87
   },
   {
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.067,
+   "price_index": 1.071,
    "matched": 139,
    "products": 279,
    "score": 82
@@ -691,10 +691,10 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.374,
-   "matched": 61,
+   "price_index": 1.382,
+   "matched": 60,
    "products": 285,
-   "score": 60
+   "score": 59
   },
   {
    "id": "mazobueno",
@@ -731,8 +731,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.181,
-   "matched": 78,
+   "price_index": 1.187,
+   "matched": 79,
    "products": 280,
    "score": 58
   },
@@ -795,6 +795,26 @@
    "score": 54
   },
   {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.336,
+   "matched": 35,
+   "products": 65,
+   "score": 53
+  },
+  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -810,8 +830,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.496,
-   "matched": 204,
+   "price_index": 1.495,
+   "matched": 203,
    "products": 640,
    "score": 53
   },
@@ -830,26 +850,6 @@
    "matched": 13,
    "products": 24,
    "score": 53
-  },
-  {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.351,
-   "matched": 34,
-   "products": 65,
-   "score": 52
   },
   {
    "id": "otakuya",
@@ -883,8 +883,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.426,
-   "matched": 189,
+   "price_index": 1.429,
+   "matched": 190,
    "products": 454,
    "score": 46
   },
@@ -959,8 +959,8 @@
    "country": "ES",
    "city": "Mollet del Vallès",
    "reliability": 50,
-   "price_index": 1.403,
-   "matched": 44,
+   "price_index": 1.407,
+   "matched": 45,
    "products": 186,
    "score": 30
   },
