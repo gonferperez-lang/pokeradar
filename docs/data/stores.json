@@ -63,6 +63,27 @@
    "score": 93
   },
   {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.06,
+   "matched": 322,
+   "products": 868,
+   "score": 93
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -84,27 +105,6 @@
    "score": 92
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.067,
-   "matched": 323,
-   "products": 868,
-   "score": 92
-  },
-  {
    "id": "elduelista",
    "name": "El Duelista",
    "url": "https://www.elduelista.com",
@@ -119,10 +119,30 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.059,
-   "matched": 36,
+   "price_index": 1.054,
+   "matched": 37,
    "products": 294,
-   "score": 90
+   "score": 91
+  },
+  {
+   "id": "sunnystore",
+   "name": "SunnyStore",
+   "url": "https://sunnystore.es",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 294,
+    "url": "https://es.trustpilot.com/review/sunnystore.es"
+   },
+   "country": "ES",
+   "city": "Burgos",
+   "reliability": 88,
+   "price_index": 1.053,
+   "matched": 237,
+   "products": 465,
+   "score": 88
   },
   {
    "id": "jjcollection",
@@ -159,7 +179,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.05,
+   "price_index": 1.052,
    "matched": 41,
    "products": 207,
    "score": 88
@@ -240,29 +260,9 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.037,
+   "price_index": 1.036,
    "matched": 200,
    "products": 778,
-   "score": 87
-  },
-  {
-   "id": "sunnystore",
-   "name": "SunnyStore",
-   "url": "https://sunnystore.es",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 294,
-    "url": "https://es.trustpilot.com/review/sunnystore.es"
-   },
-   "country": "ES",
-   "city": "Burgos",
-   "reliability": 88,
-   "price_index": 1.054,
-   "matched": 238,
-   "products": 465,
    "score": 87
   },
   {
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.083,
-   "matched": 40,
+   "price_index": 1.084,
+   "matched": 39,
    "products": 81,
    "score": 78
   },
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.223,
+   "price_index": 1.22,
    "matched": 120,
    "products": 273,
-   "score": 66
+   "score": 67
   },
   {
    "id": "todosaintseiya",
@@ -691,10 +691,10 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.382,
-   "matched": 60,
+   "price_index": 1.374,
+   "matched": 61,
    "products": 285,
-   "score": 59
+   "score": 60
   },
   {
    "id": "mazobueno",
@@ -731,8 +731,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.181,
-   "matched": 78,
+   "price_index": 1.187,
+   "matched": 79,
    "products": 280,
    "score": 58
   },
@@ -830,25 +830,9 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 201,
+   "price_index": 1.496,
+   "matched": 204,
    "products": 640,
-   "score": 53
-  },
-  {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.174,
-   "matched": 13,
-   "products": 24,
    "score": 53
   },
   {
@@ -868,6 +852,22 @@
    "score": 52
   },
   {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.187,
+   "matched": 12,
+   "products": 24,
+   "score": 51
+  },
+  {
    "id": "templarsarena",
    "name": "Templars Arena",
    "url": "https://templarsarena.com",
@@ -883,8 +883,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.431,
-   "matched": 189,
+   "price_index": 1.429,
+   "matched": 190,
    "products": 454,
    "score": 46
   },
@@ -8968,15 +8968,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Chaos_Rising_POKEMON_Ingles.webp?v=1779203800"
     },
     {
-     "store": "sunnystore",
-     "id": "sunnystore:15346809602434",
-     "title": "BOOSTER POKEMON CHAOS RISING - SOBRE INGLÉS",
-     "price": 6.8,
-     "available": true,
-     "url": "https://sunnystore.es/products/booster-pokemon-chaos-rising-sobre-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/pokemon-chaos-rising-booster-box-eng-mentastore-6824207.jpg?v=1780646031"
-    },
-    {
      "store": "frikidenacimiento",
      "id": "frikidenacimiento:caos-creciente-sobre-ingles",
      "title": "Chaos Rising Sobre [Inglés]",
@@ -9011,6 +9002,15 @@
      "available": true,
      "url": "https://madridnortetcg.com/products/sobre-chaos-rising-ingles-pokemon-tcg",
      "image": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/sobre-chaos-rising-ingles-pokemon-tcg.png?v=1781339149"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15346809602434",
+     "title": "BOOSTER POKEMON CHAOS RISING - SOBRE INGLÉS",
+     "price": 6.8,
+     "available": false,
+     "url": "https://sunnystore.es/products/booster-pokemon-chaos-rising-sobre-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/pokemon-chaos-rising-booster-box-eng-mentastore-6824207.jpg?v=1780646031"
     },
     {
      "store": "masquesobres",
