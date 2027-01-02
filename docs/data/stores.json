@@ -78,8 +78,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.058,
-   "matched": 324,
+   "price_index": 1.06,
+   "matched": 322,
    "products": 868,
    "score": 93
   },
@@ -119,10 +119,10 @@
    "country": "ES",
    "city": "Valladolid",
    "reliability": 94,
-   "price_index": 1.054,
-   "matched": 37,
+   "price_index": 1.059,
+   "matched": 36,
    "products": 294,
-   "score": 91
+   "score": 90
   },
   {
    "id": "jjcollection",
@@ -159,7 +159,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.05,
+   "price_index": 1.052,
    "matched": 41,
    "products": 207,
    "score": 88
@@ -221,7 +221,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.083,
-   "matched": 283,
+   "matched": 281,
    "products": 699,
    "score": 87
   },
@@ -260,8 +260,8 @@
    "country": "ES",
    "city": "Burgos",
    "reliability": 88,
-   "price_index": 1.056,
-   "matched": 237,
+   "price_index": 1.057,
+   "matched": 238,
    "products": 465,
    "score": 87
   },
@@ -342,10 +342,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.079,
+   "price_index": 1.067,
    "matched": 139,
    "products": 279,
-   "score": 81
+   "score": 82
   },
   {
    "id": "cartadia",
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.223,
+   "price_index": 1.22,
    "matched": 120,
    "products": 273,
-   "score": 66
+   "score": 67
   },
   {
    "id": "todosaintseiya",
@@ -731,8 +731,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.187,
-   "matched": 79,
+   "price_index": 1.181,
+   "matched": 78,
    "products": 280,
    "score": 58
   },
@@ -779,6 +779,42 @@
    "score": 55
   },
   {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.163,
+   "matched": 70,
+   "products": 147,
+   "score": 54
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.336,
+   "matched": 35,
+   "products": 65,
+   "score": 53
+  },
+  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -795,7 +831,7 @@
    "lang": "en",
    "reliability": 88,
    "price_index": 1.495,
-   "matched": 205,
+   "matched": 203,
    "products": 640,
    "score": 53
   },
@@ -810,25 +846,9 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 50,
-   "price_index": 1.174,
-   "matched": 13,
+   "price_index": 1.178,
+   "matched": 12,
    "products": 24,
-   "score": 53
-  },
-  {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.176,
-   "matched": 70,
-   "products": 147,
    "score": 52
   },
   {
@@ -848,26 +868,6 @@
    "score": 52
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.365,
-   "matched": 35,
-   "products": 65,
-   "score": 50
-  },
-  {
    "id": "templarsarena",
    "name": "Templars Arena",
    "url": "https://templarsarena.com",
@@ -883,8 +883,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.428,
-   "matched": 195,
+   "price_index": 1.424,
+   "matched": 192,
    "products": 458,
    "score": 46
   },
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.242,
-   "matched": 41,
+   "price_index": 1.237,
+   "matched": 40,
    "products": 69,
    "score": 46
   },
@@ -6936,93 +6936,6 @@
    ]
   },
   {
-   "title": "Pokemon Terapagos ex Ultra-Premium Collection",
-   "saving": 62.04,
-   "offers": [
-    {
-     "store": "bescards",
-     "id": "bescards:15831802872152",
-     "title": "Pokemon Terapagos ex Ultra-Premium Collection",
-     "price": 179.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-terapagos-ex-ultra-premium-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831802872152-fb58477c5d1c9ffe6a549c80f8eaab97ea7234ba.jpg?v=1782437382"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:9629139861768",
-     "title": "Ultra Premium Collection Terapagos EX - Inglés",
-     "price": 117.95,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/ultra-premium-colletion-terapagos-ex",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon_TCG_Scarlet_Violet_Stellar_Crown_Ultra_Premium_Collection_Ex_png.jpg?v=1737417539"
-    },
-    {
-     "store": "godofcards",
-     "id": "godofcards:8950755393803",
-     "title": "Pokemon Ultra-Premium Collection Terapagos ex",
-     "price": 119.95,
-     "available": false,
-     "url": "https://godofcards.com/products/pokemon-ultra-premium-collection-terapagos-ex",
-     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/Ultra-PremiumCollectionTerapagosexKomprimiert.jpg?v=1741636503"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:9515914920279",
-     "title": "Pokémon - Terapagos ex Ultra Premium Collection - EN",
-     "price": 119.99,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-terapagos-ex-ultra-premium-collection-englisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Terapagos_ex_Ultra_Premium_Collection_-_EN_f78e85e66e05210f.webp?v=1798656410"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320896950609",
-     "title": "Ultra Premium Collection Terapagos EX | POKÉMON | Inglés",
-     "price": 119.99,
-     "available": false,
-     "url": "https://todohits.com/products/ultra-premium-collection-terapagos-ex-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Ultra_Premium_Collection_Terapagos_EX_POK_MON_Espa_ol_ab85ce98-4fff-483b-9ebe-2b02384b5c3a.jpg?v=1756573927"
-    },
-    {
-     "store": "cardverse",
-     "id": "cardverse:9603386114390",
-     "title": "Pokémon - Ultra Premium Collection Terapagos Ex (ENG)",
-     "price": 129.9,
-     "available": false,
-     "url": "https://cardverse.it/products/pokemon-ultra-premium-collection-terapagos-ex-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/TerapagosExUPCENG1.png?v=1746602137"
-    },
-    {
-     "store": "baruzcard",
-     "id": "baruzcard:8778839195915",
-     "title": "Pokemon Ultra Premium Collection Terapagos ex ENG",
-     "price": 139.9,
-     "available": false,
-     "url": "https://baruzcard.it/products/pokemon-ultra-premium-collection-terapagos-ex-eng",
-     "image": "https://cdn.shopify.com/s/files/1/0701/5360/1291/files/pokemon-ultra-premium-collection-terapagos-ex-ita-28899.png?v=1771095345"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10009335038285",
-     "title": "Terapagos ex Ultra-Premium Collection",
-     "price": 175.0,
-     "available": false,
-     "url": "https://templarsarena.com/products/terapagos-ex-ultra-premium-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/pkm-terapagos-ex-ultra-premium-collection.png?v=1748083813"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:9586917146888",
-     "title": "Pokémon TCG Terapagos ex Ultra-Premium Collection – Inglés",
-     "price": 179.9,
-     "available": false,
-     "url": "https://kadoplay.com/products/pokemon-tcg-terapagos-ex-ultra-premium-collection-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-terapagos-ex-ultra-premium-collection.png?v=1768860102"
-    }
-   ]
-  },
-  {
    "title": "Pokemon White Flare Booster Bundle",
    "saving": 55.0,
    "offers": [
@@ -9194,6 +9107,93 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-pack-evoluciones-en-paldea-arte-aleatorio",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/1_eb21b055-a745-48a5-bdf9-aa4f8cd5c6fa.webp?v=1760527677"
+    }
+   ]
+  },
+  {
+   "title": "Ninja Spinner Sobre [Japonés]",
+   "saving": 1.6,
+   "offers": [
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:ninja-spinner-sobre-japones",
+     "title": "Ninja Spinner Sobre [Japonés]",
+     "price": 2.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/ninja-spinner-sobre-japones/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/03/Producto_600x600px-22-9-2.webp"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10715166343505",
+     "title": "Sobre Ninja Spinner | POKÉMON | Japonés",
+     "price": 2.99,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-ninja-spinner-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Ninja_Spinner_POKEMON_Japones.webp?v=1774104227"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15300589158786",
+     "title": "BOOSTER POKEMON NINJA SPINNER M4 - SOBRE JAPONÉS",
+     "price": 3.0,
+     "available": true,
+     "url": "https://sunnystore.es/products/booster-pokemon-ninja-spinner-m4-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/nihil_booster_box_m4_pokemon_jp-Photoroom_d6324cb3-2de6-488f-94dd-d76ff0962c73.png?v=1774340745"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:11934336450824",
+     "title": "Sobre Pokémon Ninja Spinner M4 - Japonés",
+     "price": 3.5,
+     "available": true,
+     "url": "https://latiendadelascartas.com/products/sobre-pokemon-ninja-spinner-m4-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon-tcg-sobre-ninja-spinner-booster-japones.jpg?v=1776973601"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10581635826007",
+     "title": "Pokémon - Ninja Spinner Booster Pack - JPN",
+     "price": 3.9,
+     "available": true,
+     "url": "https://cardcosmos.de/products/pok-mon-ninja-spinner-booster-pack-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Ninja_Spinner_Booster_Pack_-_JPN_81ea7023e6e79888.webp?v=1791206777"
+    },
+    {
+     "store": "tigercards",
+     "id": "tigercards:8460149588153",
+     "title": "Sobre Pokémon Ninja Spinner M4 Japonés | 5 Cartas TCG Coleccionables",
+     "price": 3.99,
+     "available": true,
+     "url": "https://www.tigercards.es/products/ninja-spinner-sobre-m4",
+     "image": "https://cdn.shopify.com/s/files/1/0777/5377/8361/files/sobre-pokemon-ninja-spinner-m4-japones-tiger-cards.png?v=1776330687"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10671786525005",
+     "title": "Ninja Spinner Booster - Japanese",
+     "price": 4.5,
+     "available": true,
+     "url": "https://templarsarena.com/products/ninja-spinne-booster-box-japanese-copy",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Pokemon-TCG_-Mega-Expansion-M4-Ninja-Spinner-Booster-Box-JPN-M4-NINJA-1.jpg?v=1779383938"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15297521975619:54308848238915",
+     "title": "Sobre Ninja Spinner m4 – Japonés",
+     "price": 3.29,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobre-ninja-spinner-m4?variant=54308848238915",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Captura_de_pantalla_2026-02-15_234213.png?v=1787902418"
+    },
+    {
+     "store": "masquesobres",
+     "id": "masquesobres:11143360643414",
+     "title": "Sobre Ninja Spinner M4 [JP]",
+     "price": 3.4,
+     "available": false,
+     "url": "https://masquesobres.com/products/sobre-ninja-spinner-m4-jp",
+     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/43.png?v=1784905939"
     }
    ]
   }
