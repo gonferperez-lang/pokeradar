@@ -42,26 +42,6 @@
    "score": 95
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.03,
-   "matched": 33,
-   "products": 294,
-   "score": 93
-  },
-  {
    "id": "otakura",
    "name": "Otakura",
    "url": "https://otakura.com",
@@ -125,6 +105,26 @@
    "score": 92
   },
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.059,
+   "matched": 36,
+   "products": 294,
+   "score": 90
+  },
+  {
    "id": "jjcollection",
    "name": "JJCOLLECTION",
    "url": "https://www.jjcollection.es",
@@ -185,6 +185,27 @@
    "score": 88
   },
   {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.008,
+   "matched": 126,
+   "products": 439,
+   "score": 88
+  },
+  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -220,7 +241,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.036,
-   "matched": 200,
+   "matched": 201,
    "products": 778,
    "score": 87
   },
@@ -242,27 +263,6 @@
    "price_index": 1.057,
    "matched": 238,
    "products": 465,
-   "score": 87
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.021,
-   "matched": 126,
-   "products": 439,
    "score": 87
   },
   {
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.131,
+   "price_index": 1.127,
    "matched": 292,
    "products": 1686,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -561,8 +561,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.22,
-   "matched": 120,
+   "price_index": 1.217,
+   "matched": 121,
    "products": 273,
    "score": 67
   },
@@ -640,22 +640,6 @@
    "score": 63
   },
   {
-   "id": "noraku",
-   "name": "Noraku",
-   "url": "https://noraku.es",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Catálogo pequeño. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Granada",
-   "reliability": 50,
-   "price_index": 1.08,
-   "matched": 14,
-   "products": 25,
-   "score": 62
-  },
-  {
    "id": "bimbacards",
    "name": "Bimba Cards",
    "url": "https://bimbacards.com",
@@ -670,9 +654,25 @@
    "country": "ES",
    "city": "",
    "reliability": 61,
-   "price_index": 1.148,
-   "matched": 96,
+   "price_index": 1.132,
+   "matched": 95,
    "products": 179,
+   "score": 63
+  },
+  {
+   "id": "noraku",
+   "name": "Noraku",
+   "url": "https://noraku.es",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Catálogo pequeño. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Granada",
+   "reliability": 50,
+   "price_index": 1.08,
+   "matched": 14,
+   "products": 25,
    "score": 62
   },
   {
@@ -779,22 +779,6 @@
    "score": 55
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.163,
-   "matched": 70,
-   "products": 147,
-   "score": 54
-  },
-  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -813,6 +797,22 @@
    "price_index": 1.495,
    "matched": 203,
    "products": 640,
+   "score": 53
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.17,
+   "matched": 70,
+   "products": 147,
    "score": 53
   },
   {
@@ -863,7 +863,7 @@
    "city": "Sevilla",
    "reliability": 78,
    "price_index": 1.365,
-   "matched": 34,
+   "matched": 35,
    "products": 65,
    "score": 50
   },
@@ -883,9 +883,29 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.443,
+   "price_index": 1.424,
    "matched": 192,
    "products": 458,
+   "score": 46
+  },
+  {
+   "id": "pokezilla",
+   "name": "Pokezilla",
+   "url": "https://pokezilla.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Algunas reseñas mencionan retrasos en la entrega y preventas canceladas por falta de stock.",
+   "trustpilot": {
+    "score": 3.8,
+    "reviews": 81,
+    "url": "https://es.trustpilot.com/review/pokezilla.com"
+   },
+   "country": "ES",
+   "city": "Cambrils (Tarragona)",
+   "reliability": 70,
+   "price_index": 1.365,
+   "matched": 94,
+   "products": 344,
    "score": 46
   },
   {
@@ -907,26 +927,6 @@
    "matched": 41,
    "products": 69,
    "score": 46
-  },
-  {
-   "id": "pokezilla",
-   "name": "Pokezilla",
-   "url": "https://pokezilla.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Algunas reseñas mencionan retrasos en la entrega y preventas canceladas por falta de stock.",
-   "trustpilot": {
-    "score": 3.8,
-    "reviews": 81,
-    "url": "https://es.trustpilot.com/review/pokezilla.com"
-   },
-   "country": "ES",
-   "city": "Cambrils (Tarragona)",
-   "reliability": 70,
-   "price_index": 1.366,
-   "matched": 93,
-   "products": 344,
-   "score": 45
   },
   {
    "id": "masquesobres",
@@ -7110,93 +7110,6 @@
    ]
   },
   {
-   "title": "Pokemon Charizard ex Super-Premium Collection",
-   "saving": 52.01,
-   "offers": [
-    {
-     "store": "bescards",
-     "id": "bescards:15831766532440",
-     "title": "Pokemon Charizard ex Super-Premium Collection",
-     "price": 89.99,
-     "available": true,
-     "url": "https://www.bescards.com/products/pokemon-charizard-ex-super-premium-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831766532440-34e3ee6fd5f57b8dd7a1fbb96e587825079383de.jpg?v=1782435486"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320893772113",
-     "title": "Charizard EX Premium Collection | POKÉMON | Inglés",
-     "price": 46.99,
-     "available": false,
-     "url": "https://todohits.com/products/coleccion-premium-charizard-ex-pokemon-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/1024-x-1024-tienda-nube-2024-05-09t173409-778-677ec423e05d4e97a017152869824328-640-0.png?v=1756573830"
-    },
-    {
-     "store": "beamcardshop",
-     "id": "beamcardshop:15928888197465",
-     "title": "Charizard EX Premium Collection",
-     "price": 47.42,
-     "available": false,
-     "url": "https://beamcardshop.com/products/charizard-ex-premium-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0946/2143/4201/files/Charizard-EX-Premium-Collection-Box_1.webp?v=1778670886"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:8706719285571:53935969239363",
-     "title": "Charizard ex Premium Collection – Inglés",
-     "price": 69.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/pokemon-caja-charizard-ex-premium-collection-ingles-2023?variant=53935969239363",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/P8977_3D_Charizard_Premium_Coll_Left_EN-2085x2000-1478e37.jpg?v=1754154282"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:9894418284888",
-     "title": "Caja Charizard EX Super Premium Collection - Ingles",
-     "price": 69.95,
-     "available": false,
-     "url": "https://cardzone.es/products/reserva-caja-charizard-ex-super-premium-collection-ingles",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/siguemeeninstagram_1920x1920px_-2024-08-01T155534.911_bfe96751-ea40-436d-8d58-260d0b63e0b3.png?v=1722520730"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:10748145172744",
-     "title": "Pokémon TCG: Charizard ex Super-Premium Collection – Inglés [CAJA DAÑADA]",
-     "price": 76.9,
-     "available": false,
-     "url": "https://kadoplay.com/products/pokemon-tcg-charizard-ex-super-premium-collection-ingles-caja-danada",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/charizard-ex-super-premium-collection-cajas-pokemon.png?v=1771348596"
-    },
-    {
-     "store": "thepokeshop",
-     "id": "thepokeshop:781",
-     "title": "Super-Premium Collection: Charizard EX – Inglés",
-     "price": 82.95,
-     "available": false,
-     "url": "https://thepoke.shop/comprar/super-premium-collection-charizard-ex/",
-     "image": "https://thepoke.shop/wp-content/uploads/2025/01/pokemon-charizard-ex.webp"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:9571376300355",
-     "title": "Pokémon Charizard EX Super Premium Collection",
-     "price": 89.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/charizard-ex-super-premium-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-charizard-ex-super-premium-collection-2102423.webp?v=1755460176"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10139050934605",
-     "title": "Charizard ex Super-Premium Collection",
-     "price": 99.0,
-     "available": false,
-     "url": "https://templarsarena.com/products/charizard-ex-super-premium-collection",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Charizard1__38050.webp?v=1750927521"
-    }
-   ]
-  },
-  {
    "title": "Cyber Judge Booster Box Japonés",
    "saving": 50.05,
    "offers": [
@@ -9194,6 +9107,93 @@
      "available": false,
      "url": "https://www.bescards.com/products/pokemon-wild-force-booster-pack-jp",
      "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831807000920-6ac34b00d6cf818906192d10fe345e1ad4042a6d.jpg?v=1782437599"
+    }
+   ]
+  },
+  {
+   "title": "Sobre Evoluciones en Paldea | POKÉMON | Español",
+   "saving": 1.88,
+   "offers": [
+    {
+     "store": "todohits",
+     "id": "todohits:10320894263633",
+     "title": "Sobre Evoluciones en Paldea | POKÉMON | Español",
+     "price": 6.69,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-evoluciones-en-paldea-pokemon-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/display-sobres-cartas-pokemon-escarlata-y-violeta-evolved_14c44bcb-0243-43b6-a3fa-625e43350df1.jpg?v=1756573842"
+    },
+    {
+     "store": "bimbacards",
+     "id": "bimbacards:63828",
+     "title": "Evoluciones en Paldea Booster Pack",
+     "price": 6.9,
+     "available": true,
+     "url": "https://bimbacards.com/pokemon/evoluciones-en-paldea-booster-pack/",
+     "image": "https://bimbacards.com/wp-content/uploads/2026/11/evoluciones-paldea-booster-packs.webp"
+    },
+    {
+     "store": "madridnorte",
+     "id": "madridnorte:15339272601986",
+     "title": "Sobre Evoluciones de Paldea Español - Pokémon TCG",
+     "price": 7.08,
+     "available": true,
+     "url": "https://madridnortetcg.com/products/sobre-evoluciones-de-paldea-espanol-pokemon-tcg",
+     "image": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/sobre-evoluciones-de-paldea-espanol-pokemon-tcg.png?v=1779524132"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15040296059266",
+     "title": "SOBRE POKEMON SV2 EVOLUCIONES DE PALDEA (ESPAÑOL)",
+     "price": 5.2,
+     "available": false,
+     "url": "https://sunnystore.es/products/sobre-pokemon-sv2-evoluciones-de-paldea-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/PANDEA-SOBRES-1-Photoroom.jpg?v=1753115583"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15297378058563:54308405051715",
+     "title": "Sobre Evoluciones de Paldea | Paldea Evolved Booster – Español",
+     "price": 5.33,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/paldea-evolved-sobre?variant=54308405051715",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/products/Pokemon_TCG_Scarlet_Violet_Paldea_Evolved_Booster_Wrap_Chien_Pao_pokemillon.png?v=1775561980"
+    },
+    {
+     "store": "canarypop",
+     "id": "canarypop:9702865043803",
+     "title": "Sobre juego cartas coleccionables Evoluciones en Paldea Pokemon surtido español",
+     "price": 5.95,
+     "available": false,
+     "url": "https://canarypop.com/products/148436",
+     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/img_308537_2ab83e4a6a18c1f73d432a99ab735919_1.jpg?v=1739473871"
+    },
+    {
+     "store": "elbazartcg",
+     "id": "elbazartcg:16079609790812",
+     "title": "Sobre Evoluciones en Paldea (ESP)",
+     "price": 5.99,
+     "available": false,
+     "url": "https://elbazartcg.com/products/sobre-evoluciones-en-paldea-esp",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/paldeasobreesp_4b7f0e07-aada-4f25-a94a-d3449a310618.png?v=1797096370"
+    },
+    {
+     "store": "latiendadelascartas",
+     "id": "latiendadelascartas:10762691379464",
+     "title": "Sobre Pokémon Evoluciones En Paldea - Español",
+     "price": 6.5,
+     "available": false,
+     "url": "https://latiendadelascartas.com/products/sobre-pokemon-evoluciones-en-paldea-espanol",
+     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/sobre-pokemon-evoluciones-en-pladea-crocalor_6e1a3dcd-1a55-47a8-8e1a-d4d233762c6e.jpg?v=1771542811"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:15692685640029",
+     "title": "BOOSTER PACK - EVOLUCIONES EN PALDEA [ES]",
+     "price": 6.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-pack-evoluciones-en-paldea-arte-aleatorio",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/1_eb21b055-a745-48a5-bdf9-aa4f8cd5c6fa.webp?v=1760527677"
     }
    ]
   }
