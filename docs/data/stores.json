@@ -63,6 +63,27 @@
    "score": 93
   },
   {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.06,
+   "matched": 322,
+   "products": 868,
+   "score": 93
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -81,27 +102,6 @@
    "price_index": 1.081,
    "matched": 123,
    "products": 772,
-   "score": 92
-  },
-  {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.067,
-   "matched": 323,
-   "products": 868,
    "score": 92
   },
   {
@@ -159,7 +159,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.05,
+   "price_index": 1.052,
    "matched": 41,
    "products": 207,
    "score": 88
@@ -182,6 +182,27 @@
    "price_index": 1.046,
    "matched": 8,
    "products": 66,
+   "score": 88
+  },
+  {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.008,
+   "matched": 126,
+   "products": 439,
    "score": 88
   },
   {
@@ -245,27 +266,6 @@
    "score": 87
   },
   {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.021,
-   "matched": 126,
-   "products": 439,
-   "score": 87
-  },
-  {
    "id": "hikaru",
    "name": "Hikaru Distribution",
    "url": "https://hikarudistribution.com",
@@ -281,8 +281,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 96,
-   "price_index": 1.121,
-   "matched": 116,
+   "price_index": 1.112,
+   "matched": 117,
    "products": 902,
    "score": 86
   },
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.071,
+   "price_index": 1.067,
    "matched": 139,
    "products": 279,
    "score": 82
@@ -464,8 +464,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.133,
-   "matched": 101,
+   "price_index": 1.136,
+   "matched": 100,
    "products": 887,
    "score": 77
   },
@@ -547,6 +547,27 @@
    "score": 70
   },
   {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.25,
+   "matched": 28,
+   "products": 440,
+   "score": 67
+  },
+  {
    "id": "kadoplay",
    "name": "Kadoplay",
    "url": "https://kadoplay.com",
@@ -567,6 +588,22 @@
    "score": 66
   },
   {
+   "id": "gamebros",
+   "name": "Game Bros Collection",
+   "url": "https://www.gamebroscollection.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 50,
+   "price_index": 1.04,
+   "matched": 12,
+   "products": 45,
+   "score": 66
+  },
+  {
    "id": "todosaintseiya",
    "name": "Todo Saint Seiya",
    "url": "https://www.todosaintseiya.com",
@@ -581,22 +618,6 @@
    "matched": 16,
    "products": 25,
    "score": 66
-  },
-  {
-   "id": "gamebros",
-   "name": "Game Bros Collection",
-   "url": "https://www.gamebroscollection.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 50,
-   "price_index": 1.052,
-   "matched": 11,
-   "products": 45,
-   "score": 65
   },
   {
    "id": "thepokeshop",
@@ -616,27 +637,6 @@
    "price_index": 1.175,
    "matched": 110,
    "products": 178,
-   "score": 63
-  },
-  {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.292,
-   "matched": 28,
-   "products": 440,
    "score": 63
   },
   {
@@ -773,10 +773,10 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.332,
-   "matched": 203,
+   "price_index": 1.339,
+   "matched": 202,
    "products": 985,
-   "score": 55
+   "score": 54
   },
   {
    "id": "ryucards",
@@ -795,6 +795,22 @@
    "score": 54
   },
   {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.156,
+   "matched": 13,
+   "products": 24,
+   "score": 54
+  },
+  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -810,25 +826,9 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
-   "matched": 203,
+   "price_index": 1.496,
+   "matched": 204,
    "products": 640,
-   "score": 53
-  },
-  {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.174,
-   "matched": 13,
-   "products": 24,
    "score": 53
   },
   {
@@ -847,8 +847,8 @@
    "city": "Sevilla",
    "reliability": 78,
    "price_index": 1.351,
-   "matched": 34,
-   "products": 65,
+   "matched": 36,
+   "products": 66,
    "score": 52
   },
   {
@@ -866,6 +866,26 @@
    "matched": 56,
    "products": 210,
    "score": 52
+  },
+  {
+   "id": "madridnorte",
+   "name": "Madrid Norte TCG",
+   "url": "https://madridnortetcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Ojo: sus 4 reseñas en Trustpilot son de 1 estrella (preventas canceladas meses después y sin respuesta). Paga con un método que te proteja.",
+   "trustpilot": {
+    "score": 2.6,
+    "reviews": 4,
+    "url": "https://es.trustpilot.com/review/madridnortetcg.com"
+   },
+   "country": "ES",
+   "city": "San Sebastián de los Reyes (Madrid)",
+   "reliability": 50,
+   "price_index": 1.231,
+   "matched": 41,
+   "products": 69,
+   "score": 47
   },
   {
    "id": "templarsarena",
@@ -886,26 +906,6 @@
    "price_index": 1.424,
    "matched": 192,
    "products": 458,
-   "score": 46
-  },
-  {
-   "id": "madridnorte",
-   "name": "Madrid Norte TCG",
-   "url": "https://madridnortetcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Ojo: sus 4 reseñas en Trustpilot son de 1 estrella (preventas canceladas meses después y sin respuesta). Paga con un método que te proteja.",
-   "trustpilot": {
-    "score": 2.6,
-    "reviews": 4,
-    "url": "https://es.trustpilot.com/review/madridnortetcg.com"
-   },
-   "country": "ES",
-   "city": "San Sebastián de los Reyes (Madrid)",
-   "reliability": 50,
-   "price_index": 1.237,
-   "matched": 42,
-   "products": 69,
    "score": 46
   },
   {
@@ -1164,6 +1164,165 @@
    ]
   },
   {
+   "title": "Pokémon - Mega Brave 30er Display - JPN",
+   "saving": 75.1,
+   "offers": [
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:10200847941975",
+     "title": "Pokémon - Mega Brave 30er Display - JPN",
+     "price": 64.9,
+     "available": true,
+     "url": "https://cardcosmos.de/products/pokemon-mega-brave-display-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Mega_Brave_30er_Display.webp?v=1798641629"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:15024195305795",
+     "title": "Pokémon Mega Brave Booster Box",
+     "price": 64.99,
+     "available": true,
+     "url": "https://pokeca.nl/products/pokemon-mega-brave-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-mega-brave-booster-box-9636043.webp?v=1755459691"
+    },
+    {
+     "store": "ryucards",
+     "id": "ryucards:10310953206099",
+     "title": "Mega Brave Booster Box Japonés",
+     "price": 67.9,
+     "available": true,
+     "url": "https://ryucardstcg.com/products/mega-brave-booster-box-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/Mega_Brave_Booster_Box_Japon_s.png?v=1765721820"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:pokemon-caja-mega-brave-japon",
+     "title": "Mega Brave Booster Box [Japonés]",
+     "price": 69.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/expansiones/megaevolucion/mega-evolution/pokemon-caja-mega-brave-japon/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2025/07/Producto_600x600px-11.webp"
+    },
+    {
+     "store": "pokezilla",
+     "id": "pokezilla:7532835471450",
+     "title": "Mega Evolutions - Mega Brave Japanese Booster Box",
+     "price": 99.95,
+     "available": true,
+     "url": "https://pokezilla.com/products/mega-evolutions-mega-brave-japanese-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/imgi_52_Capturadepantalla2025-06-27212015.png?v=1754253749"
+    },
+    {
+     "store": "cardverse",
+     "id": "cardverse:9675580965206",
+     "title": "Pokémon - Mega Brave Booster Box (JP)",
+     "price": 109.9,
+     "available": true,
+     "url": "https://cardverse.it/products/pokemon-mega-brave-booster-box-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/MegaBraveFullBox.png?v=1750807105"
+    },
+    {
+     "store": "reinodecartas",
+     "id": "reinodecartas:4160",
+     "title": "Pokémon M1L Mega Brave | Caja de Sobres (Japonés)",
+     "price": 119.99,
+     "available": true,
+     "url": "https://reinodecartas.com/tienda-tcg/pokemon-tcg/pokemon-m1l-mega-brave-caja-de-sobres-japones/",
+     "image": "https://reinodecartas.com/wp-content/uploads/2026/03/siguemeeninstagram_1920x1920px_-2025-08-04T174430.779-scaled.webp"
+    },
+    {
+     "store": "otakuya",
+     "id": "otakuya:15316087931257",
+     "title": "Caja 30 Sobres Mega Brave Pokemon",
+     "price": 129.99,
+     "available": true,
+     "url": "https://tcg.otakuya.es/products/caja-30-sobres-mega-brave",
+     "image": "https://cdn.shopify.com/s/files/1/0965/4019/7241/files/Caja-30-Sobres-Mega-Brave-Pokemon-67132711174521.webp?v=1771960126"
+    },
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10213275435341",
+     "title": "Mega Evolution - Mega Brave Booster Box (Japanese)",
+     "price": 140.0,
+     "available": true,
+     "url": "https://templarsarena.com/products/mega-evolutions-mega-brave-booster-box-japanese",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/mega-brave-booster-box-jp-5190511.webp?v=1754930053"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15026523996483:53378474115395",
+     "title": "Caja 30 Sobres Mega Brave m1L – Japonés",
+     "price": 69.9,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/caja-mega-brave?variant=53378474115395",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_30_Sobres_Mega_Brave_Sin_Fondo_Pokemillon.png?v=1759413767"
+    },
+    {
+     "store": "godofcards",
+     "id": "godofcards:10645292056843",
+     "title": "Pokemon Mega Brave 30er Display Japanisch",
+     "price": 84.95,
+     "available": false,
+     "url": "https://godofcards.com/products/pokemon-mega-brave-display-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/PokemonMegaBraveDisplayJapanischKomprimiert.jpg?v=1753120921"
+    },
+    {
+     "store": "jjcollection",
+     "id": "jjcollection:9948456059209",
+     "title": "Pokémon TCG - Booster Box Mega Brave (Japonés)",
+     "price": 84.99,
+     "available": false,
+     "url": "https://www.jjcollection.es/products/pokemon-tcg-mega-brave-booster-box-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/Megabravebb-Photoroom.png?v=1764456435"
+    },
+    {
+     "store": "universecards",
+     "id": "universecards:10302664343882",
+     "title": "Display Pokémon Japonais – Mega Brave",
+     "price": 89.0,
+     "available": false,
+     "url": "https://universecards00.com/products/mega-brave-30-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_12.png?v=1764550966"
+    },
+    {
+     "store": "masquesobres",
+     "id": "masquesobres:11143359758678",
+     "title": "Booster Box Mega Brave M1L [JP]",
+     "price": 89.9,
+     "available": false,
+     "url": "https://masquesobres.com/products/booster-box-mega-brave-m1l-jp",
+     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/28.png?v=1784909974"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:15581344170333",
+     "title": "BOOSTER BOX - MEGA BRAVE [JP]",
+     "price": 89.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/booster-box-mega-brave",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/1_6e6a9230-473f-4196-8478-94cde5a895b9.webp?v=1756678033"
+    },
+    {
+     "store": "canarypop",
+     "id": "canarypop:10057445146971",
+     "title": "Booster Box - Mega Brave M1L Pokemon JAPONÉS 🇯🇵",
+     "price": 119.95,
+     "available": false,
+     "url": "https://canarypop.com/products/pre-venta-booster-box-mega-brave-m1l-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/Mega-Brave-2.webp?v=1755596256"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831779770712",
+     "title": "Pokemon Mega Brave Booster BOX [M1L-JP]",
+     "price": 119.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-japanese-mega-brave-m1l-booster-box",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831779770712-346e4000518ba9bb1581e1023ead4ab3f234968f.jpg?v=1782436278"
+    }
+   ]
+  },
+  {
    "title": "Mega Symphonia Booster Box Japonés",
    "saving": 60.09,
    "offers": [
@@ -1319,156 +1478,6 @@
      "available": false,
      "url": "https://canarypop.com/products/booster-box-mega-symphonia-ms1-pokemon-japones",
      "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/Mega-Symphonia.webp?v=1755596083"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon - Mega Brave 30er Display - JPN",
-   "saving": 75.1,
-   "offers": [
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:10200847941975",
-     "title": "Pokémon - Mega Brave 30er Display - JPN",
-     "price": 64.9,
-     "available": true,
-     "url": "https://cardcosmos.de/products/pokemon-mega-brave-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Mega_Brave_30er_Display.webp?v=1798641629"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:15024195305795",
-     "title": "Pokémon Mega Brave Booster Box",
-     "price": 64.99,
-     "available": true,
-     "url": "https://pokeca.nl/products/pokemon-mega-brave-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-mega-brave-booster-box-9636043.webp?v=1755459691"
-    },
-    {
-     "store": "ryucards",
-     "id": "ryucards:10310953206099",
-     "title": "Mega Brave Booster Box Japonés",
-     "price": 67.9,
-     "available": true,
-     "url": "https://ryucardstcg.com/products/mega-brave-booster-box-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0979/7464/9171/files/Mega_Brave_Booster_Box_Japon_s.png?v=1765721820"
-    },
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:pokemon-caja-mega-brave-japon",
-     "title": "Mega Brave Booster Box [Japonés]",
-     "price": 69.9,
-     "available": true,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/expansiones/megaevolucion/mega-evolution/pokemon-caja-mega-brave-japon/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2025/07/Producto_600x600px-11.webp"
-    },
-    {
-     "store": "pokezilla",
-     "id": "pokezilla:7532835471450",
-     "title": "Mega Evolutions - Mega Brave Japanese Booster Box",
-     "price": 99.95,
-     "available": true,
-     "url": "https://pokezilla.com/products/mega-evolutions-mega-brave-japanese-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0649/4368/5722/files/imgi_52_Capturadepantalla2025-06-27212015.png?v=1754253749"
-    },
-    {
-     "store": "cardverse",
-     "id": "cardverse:9675580965206",
-     "title": "Pokémon - Mega Brave Booster Box (JP)",
-     "price": 109.9,
-     "available": true,
-     "url": "https://cardverse.it/products/pokemon-mega-brave-booster-box-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0826/3640/7126/files/MegaBraveFullBox.png?v=1750807105"
-    },
-    {
-     "store": "otakuya",
-     "id": "otakuya:15316087931257",
-     "title": "Caja 30 Sobres Mega Brave Pokemon",
-     "price": 129.99,
-     "available": true,
-     "url": "https://tcg.otakuya.es/products/caja-30-sobres-mega-brave",
-     "image": "https://cdn.shopify.com/s/files/1/0965/4019/7241/files/Caja-30-Sobres-Mega-Brave-Pokemon-67132711174521.webp?v=1771960126"
-    },
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10213275435341",
-     "title": "Mega Evolution - Mega Brave Booster Box (Japanese)",
-     "price": 140.0,
-     "available": true,
-     "url": "https://templarsarena.com/products/mega-evolutions-mega-brave-booster-box-japanese",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/mega-brave-booster-box-jp-5190511.webp?v=1754930053"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15026523996483:53378474115395",
-     "title": "Caja 30 Sobres Mega Brave m1L – Japonés",
-     "price": 69.9,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/caja-mega-brave?variant=53378474115395",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Caja_30_Sobres_Mega_Brave_Sin_Fondo_Pokemillon.png?v=1759413767"
-    },
-    {
-     "store": "godofcards",
-     "id": "godofcards:10645292056843",
-     "title": "Pokemon Mega Brave 30er Display Japanisch",
-     "price": 84.95,
-     "available": false,
-     "url": "https://godofcards.com/products/pokemon-mega-brave-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0588/9117/4037/files/PokemonMegaBraveDisplayJapanischKomprimiert.jpg?v=1753120921"
-    },
-    {
-     "store": "jjcollection",
-     "id": "jjcollection:9948456059209",
-     "title": "Pokémon TCG - Booster Box Mega Brave (Japonés)",
-     "price": 84.99,
-     "available": false,
-     "url": "https://www.jjcollection.es/products/pokemon-tcg-mega-brave-booster-box-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/Megabravebb-Photoroom.png?v=1764456435"
-    },
-    {
-     "store": "universecards",
-     "id": "universecards:10302664343882",
-     "title": "Display Pokémon Japonais – Mega Brave",
-     "price": 89.0,
-     "available": false,
-     "url": "https://universecards00.com/products/mega-brave-30-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0894/2610/0554/files/Photoroom-20251109_231147223_copie_12.png?v=1764550966"
-    },
-    {
-     "store": "masquesobres",
-     "id": "masquesobres:11143359758678",
-     "title": "Booster Box Mega Brave M1L [JP]",
-     "price": 89.9,
-     "available": false,
-     "url": "https://masquesobres.com/products/booster-box-mega-brave-m1l-jp",
-     "image": "https://cdn.shopify.com/s/files/1/1021/2386/4406/files/28.png?v=1784909974"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15581344170333",
-     "title": "BOOSTER BOX - MEGA BRAVE [JP]",
-     "price": 89.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/booster-box-mega-brave",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/1_6e6a9230-473f-4196-8478-94cde5a895b9.webp?v=1756678033"
-    },
-    {
-     "store": "canarypop",
-     "id": "canarypop:10057445146971",
-     "title": "Booster Box - Mega Brave M1L Pokemon JAPONÉS 🇯🇵",
-     "price": 119.95,
-     "available": false,
-     "url": "https://canarypop.com/products/pre-venta-booster-box-mega-brave-m1l-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/Mega-Brave-2.webp?v=1755596256"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831779770712",
-     "title": "Pokemon Mega Brave Booster BOX [M1L-JP]",
-     "price": 119.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-japanese-mega-brave-m1l-booster-box",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831779770712-346e4000518ba9bb1581e1023ead4ab3f234968f.jpg?v=1782436278"
     }
    ]
   },
