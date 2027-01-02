@@ -42,26 +42,6 @@
    "score": 95
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.03,
-   "matched": 33,
-   "products": 286,
-   "score": 93
-  },
-  {
    "id": "otakura",
    "name": "Otakura",
    "url": "https://otakura.com",
@@ -80,6 +60,27 @@
    "price_index": 1.0,
    "matched": 99,
    "products": 313,
+   "score": 93
+  },
+  {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.06,
+   "matched": 322,
+   "products": 868,
    "score": 93
   },
   {
@@ -104,25 +105,24 @@
    "score": 92
   },
   {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
    "platform": "shopify",
    "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "note": "",
    "trustpilot": {
     "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
    },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.064,
-   "matched": 322,
-   "products": 868,
-   "score": 92
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.059,
+   "matched": 36,
+   "products": 286,
+   "score": 90
   },
   {
    "id": "jjcollection",
@@ -159,7 +159,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.05,
+   "price_index": 1.052,
    "matched": 41,
    "products": 207,
    "score": 88
@@ -220,7 +220,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.036,
-   "matched": 201,
+   "matched": 200,
    "products": 778,
    "score": 87
   },
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.071,
+   "price_index": 1.067,
    "matched": 139,
    "products": 279,
    "score": 82
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.131,
+   "price_index": 1.127,
    "matched": 292,
    "products": 1686,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.223,
+   "price_index": 1.22,
    "matched": 120,
    "products": 273,
-   "score": 66
+   "score": 67
   },
   {
    "id": "todosaintseiya",
@@ -640,6 +640,22 @@
    "score": 63
   },
   {
+   "id": "noraku",
+   "name": "Noraku",
+   "url": "https://noraku.es",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Catálogo pequeño. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Granada",
+   "reliability": 50,
+   "price_index": 1.08,
+   "matched": 14,
+   "products": 25,
+   "score": 62
+  },
+  {
    "id": "bimbacards",
    "name": "Bimba Cards",
    "url": "https://bimbacards.com",
@@ -654,25 +670,9 @@
    "country": "ES",
    "city": "",
    "reliability": 61,
-   "price_index": 1.132,
-   "matched": 95,
+   "price_index": 1.148,
+   "matched": 96,
    "products": 179,
-   "score": 63
-  },
-  {
-   "id": "noraku",
-   "name": "Noraku",
-   "url": "https://noraku.es",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Catálogo pequeño. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Granada",
-   "reliability": 50,
-   "price_index": 1.08,
-   "matched": 14,
-   "products": 25,
    "score": 62
   },
   {
@@ -810,8 +810,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.498,
-   "matched": 203,
+   "price_index": 1.499,
+   "matched": 202,
    "products": 640,
    "score": 53
   },
@@ -883,7 +883,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.443,
+   "price_index": 1.428,
    "matched": 192,
    "products": 458,
    "score": 46
@@ -2329,7 +2329,7 @@
      "price": 12.9,
      "available": true,
      "url": "https://cardcosmos.de/products/pokemon-mega-dream-ex-highclass-booster-pack-jpn",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Mega_Dream_EX_Highclass_Booster_Pack_-_JPN_8baa897943bf85e0.webp?v=1791207150"
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Mega_Dream_EX_Highclass_Booster_Pack_-_JPN_8baa897943bf85e0.webp?v=1798890379"
     },
     {
      "store": "masquesobres",
@@ -2860,15 +2860,6 @@
      "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/1999990258y00.jpg?v=1794934753"
     },
     {
-     "store": "unsobremas",
-     "id": "unsobremas:16685181501789",
-     "title": "ELITE TRAINER BOX - DOMINIO DELTA [ES]",
-     "price": 69.95,
-     "available": true,
-     "url": "https://unsobremas.com/products/elite-trainer-box-dominio-delta-es",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/etbdelta.webp?v=1793891903"
-    },
-    {
      "store": "mazobueno",
      "id": "mazobueno:229",
      "title": "ETB Dominio Delta – Español",
@@ -2894,6 +2885,15 @@
      "available": false,
      "url": "https://frikidenacimiento.es/pokemon-tcg/elite-trainer-box-dominio-delta-etb-espanol/",
      "image": "https://frikidenacimiento.es/wp-content/uploads/2026/08/Producto_600x600px-4-4.webp"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16685181501789",
+     "title": "ELITE TRAINER BOX - DOMINIO DELTA [ES]",
+     "price": 69.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/elite-trainer-box-dominio-delta-es",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/etbdelta.webp?v=1793891903"
     },
     {
      "store": "cardzone",
@@ -5244,9 +5244,18 @@
    ]
   },
   {
-   "title": "30th CELEBRATION Japanese Booster Box",
+   "title": "30th Celebration Booster Box [Japonés]",
    "saving": 135.05,
    "offers": [
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:30th-celebration-booster-box-japones",
+     "title": "30th Celebration Booster Box [Japonés]",
+     "price": 154.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/30th-celebration-booster-box-japones/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/09/Producto_600x600px-4-42.webp"
+    },
     {
      "store": "pokezilla",
      "id": "pokezilla:8128169148506",
@@ -5291,15 +5300,6 @@
      "available": false,
      "url": "https://pikamon.eu/products/pokemon-tcg-30th-celebration-booster-box-japanese?variant=56041367830857",
      "image": "https://cdn.shopify.com/s/files/1/0721/5811/8206/files/0001-6227875081239757182.png?v=1795116821"
-    },
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:30th-celebration-booster-box-japones",
-     "title": "30th Celebration Booster Box [Japonés]",
-     "price": 154.9,
-     "available": false,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/30th-celebration-booster-box-japones/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/09/Producto_600x600px-4-42.webp"
     },
     {
      "store": "jjcollection",
@@ -6610,6 +6610,15 @@
      "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/sobre_Rivales_Predestinados_POK_MON_Espa_ol_4457e63c-4884-4a02-b032-6a9db93a6f7f.webp?v=1756573735"
     },
     {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:rivales-predestinados-sobre-espanol",
+     "title": "Rivales Predestinados Sobre [Español]",
+     "price": 6.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/ofertas-navidad-tcg/rivales-predestinados-sobre-espanol/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/12/Producto_600x600px-2026-12-07T122955.393.webp"
+    },
+    {
      "store": "bimbacards",
      "id": "bimbacards:63846",
      "title": "Rivales Predestinados Booster Pack",
@@ -6671,15 +6680,6 @@
      "available": false,
      "url": "https://kadoplay.com/products/pokemon-tcg-rivales-predestinados-sleeved-booster-pack-espanol",
      "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/pokemon-tcg-rivales-predestinados-sleeved-booster-pack-espanol.png?v=1768865261"
-    },
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:rivales-predestinados-sobre-espanol",
-     "title": "Rivales Predestinados Sobre [Español]",
-     "price": 6.9,
-     "available": false,
-     "url": "https://frikidenacimiento.es/ofertas-navidad-tcg/rivales-predestinados-sobre-espanol/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/12/Producto_600x600px-2026-12-07T122955.393.webp"
     }
    ]
   },
@@ -6982,7 +6982,7 @@
      "price": 44.99,
      "available": false,
      "url": "https://cardcosmos.de/products/pokemon-scarlet-und-violet-white-flare-booster-bundle-englisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_White_Flare_Booster_Bundle_-_EN_1a326eec41303a01.webp?v=1791207552"
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_White_Flare_Booster_Bundle_-_EN_1a326eec41303a01.webp?v=1798890562"
     },
     {
      "store": "pokeca",
@@ -7564,7 +7564,7 @@
      "price": 36.9,
      "available": true,
      "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-7-booster-box-chinesich",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/pokemon-gem-pack-vol-7-booster-box-chn.webp?v=1798649870"
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/pokemon-gem-pack-vol-7-booster-box-chn.webp?v=1798890376"
     },
     {
      "store": "frikidenacimiento",
@@ -8173,7 +8173,7 @@
      "price": 44.9,
      "available": true,
      "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-5-booster-box-chinesisch-sammler-edition",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Gem_Pack_Vol_5_Booster_Box_-_CHN_553bdecd1e08ae12.webp?v=1795020573"
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Gem_Pack_Vol_5_Booster_Box_-_CHN_553bdecd1e08ae12.webp?v=1798890376"
     },
     {
      "store": "elbazartcg",
@@ -8584,7 +8584,7 @@
      "price": 4.19,
      "available": false,
      "url": "https://cardcosmos.de/products/pokemon-cyber-judge-booster-pack-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Cyber_Judge_Booster_Pack_-_JPN_54b41a2790ad0fb4.webp?v=1791207498"
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Cyber_Judge_Booster_Pack_-_JPN_54b41a2790ad0fb4.webp?v=1798889992"
     },
     {
      "store": "bescards",
