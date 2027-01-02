@@ -36,8 +36,8 @@
    "city": "Valladolid",
    "reliability": 94,
    "price_index": 1.016,
-   "matched": 36,
-   "products": 288,
+   "matched": 34,
+   "products": 287,
    "score": 95
   },
   {
@@ -98,8 +98,8 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.06,
-   "matched": 322,
+   "price_index": 1.062,
+   "matched": 323,
    "products": 868,
    "score": 93
   },
@@ -159,7 +159,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.052,
+   "price_index": 1.05,
    "matched": 41,
    "products": 207,
    "score": 88
@@ -200,7 +200,7 @@
    "city": "Bilbao",
    "reliability": 92,
    "price_index": 1.083,
-   "matched": 281,
+   "matched": 282,
    "products": 699,
    "score": 87
   },
@@ -219,8 +219,8 @@
    "country": "ES",
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
-   "price_index": 1.036,
-   "matched": 201,
+   "price_index": 1.037,
+   "matched": 200,
    "products": 778,
    "score": 87
   },
@@ -239,8 +239,8 @@
    "country": "ES",
    "city": "Burgos",
    "reliability": 88,
-   "price_index": 1.057,
-   "matched": 238,
+   "price_index": 1.056,
+   "matched": 237,
    "products": 464,
    "score": 87
   },
@@ -281,8 +281,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 96,
-   "price_index": 1.112,
-   "matched": 117,
+   "price_index": 1.121,
+   "matched": 116,
    "products": 902,
    "score": 86
   },
@@ -342,10 +342,10 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.067,
+   "price_index": 1.079,
    "matched": 139,
    "products": 279,
-   "score": 82
+   "score": 81
   },
   {
    "id": "cartadia",
@@ -464,8 +464,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.136,
-   "matched": 100,
+   "price_index": 1.133,
+   "matched": 101,
    "products": 881,
    "score": 77
   },
@@ -561,31 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.22,
+   "price_index": 1.223,
    "matched": 120,
    "products": 273,
-   "score": 67
-  },
-  {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.25,
-   "matched": 28,
-   "products": 440,
-   "score": 67
+   "score": 66
   },
   {
    "id": "todosaintseiya",
@@ -640,23 +619,24 @@
    "score": 63
   },
   {
-   "id": "bimbacards",
-   "name": "Bimba Cards",
-   "url": "https://bimbacards.com",
-   "platform": "woocommerce",
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
    "tier": "especializada",
-   "note": "Pocas reseñas en Trustpilot (4), alguna por producto roto y reembolso solo parcial.",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
    "trustpilot": {
-    "score": 3.3,
-    "reviews": 4,
-    "url": "https://es.trustpilot.com/review/bimbacards.com"
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
    },
-   "country": "ES",
+   "country": "FR",
    "city": "",
-   "reliability": 61,
-   "price_index": 1.132,
-   "matched": 95,
-   "products": 179,
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.292,
+   "matched": 28,
+   "products": 440,
    "score": 63
   },
   {
@@ -673,6 +653,26 @@
    "price_index": 1.08,
    "matched": 14,
    "products": 25,
+   "score": 62
+  },
+  {
+   "id": "bimbacards",
+   "name": "Bimba Cards",
+   "url": "https://bimbacards.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "Pocas reseñas en Trustpilot (4), alguna por producto roto y reembolso solo parcial.",
+   "trustpilot": {
+    "score": 3.3,
+    "reviews": 4,
+    "url": "https://es.trustpilot.com/review/bimbacards.com"
+   },
+   "country": "ES",
+   "city": "",
+   "reliability": 61,
+   "price_index": 1.148,
+   "matched": 96,
+   "products": 179,
    "score": 62
   },
   {
@@ -731,8 +731,8 @@
    "country": "ES",
    "city": "Arona (Tenerife)",
    "reliability": 61,
-   "price_index": 1.181,
-   "matched": 78,
+   "price_index": 1.187,
+   "matched": 79,
    "products": 280,
    "score": 58
   },
@@ -758,22 +758,6 @@
    "score": 57
   },
   {
-   "id": "ryucards",
-   "name": "RyuCards",
-   "url": "https://ryucardstcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Mungia (Bizkaia)",
-   "reliability": 50,
-   "price_index": 1.15,
-   "matched": 73,
-   "products": 150,
-   "score": 55
-  },
-  {
    "id": "cardcosmos",
    "name": "CardCosmos",
    "url": "https://cardcosmos.de",
@@ -789,10 +773,26 @@
    "city": "",
    "lang": "en",
    "reliability": 80,
-   "price_index": 1.339,
-   "matched": 202,
+   "price_index": 1.333,
+   "matched": 204,
    "products": 985,
-   "score": 54
+   "score": 55
+  },
+  {
+   "id": "ryucards",
+   "name": "RyuCards",
+   "url": "https://ryucardstcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Mucho producto japonés, chino y coreano. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Mungia (Bizkaia)",
+   "reliability": 50,
+   "price_index": 1.154,
+   "matched": 74,
+   "products": 151,
+   "score": 55
   },
   {
    "id": "bescards",
@@ -810,8 +810,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.499,
-   "matched": 202,
+   "price_index": 1.496,
+   "matched": 204,
    "products": 640,
    "score": 53
   },
@@ -832,26 +832,6 @@
    "score": 53
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.351,
-   "matched": 36,
-   "products": 66,
-   "score": 52
-  },
-  {
    "id": "otakuya",
    "name": "Otakuya",
    "url": "https://tcg.otakuya.es",
@@ -866,6 +846,26 @@
    "matched": 57,
    "products": 210,
    "score": 52
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.365,
+   "matched": 36,
+   "products": 66,
+   "score": 50
   },
   {
    "id": "templarsarena",
@@ -883,8 +883,8 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.443,
-   "matched": 192,
+   "price_index": 1.455,
+   "matched": 195,
    "products": 458,
    "score": 46
   },
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.237,
-   "matched": 42,
+   "price_index": 1.242,
+   "matched": 41,
    "products": 69,
    "score": 46
   },
@@ -2842,6 +2842,15 @@
      "image": "https://bimbacards.com/wp-content/uploads/2026/10/pokemon-tcg-etb.webp"
     },
     {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:elite-trainer-box-dominio-delta-etb-espanol",
+     "title": "Dominio Delta ETB [Español]",
+     "price": 69.9,
+     "available": true,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/elite-trainer-box-dominio-delta-etb-espanol/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/08/Producto_600x600px-4-4.webp"
+    },
+    {
      "store": "gracianocards",
      "id": "gracianocards:42208",
      "title": "ETB Dominio Delta | Cartas Pokémon | 2026",
@@ -2876,15 +2885,6 @@
      "available": false,
      "url": "https://madridnortetcg.com/products/pokemon-dominio-delta-elite-trainer-box-etb-es",
      "image": "https://cdn.shopify.com/s/files/1/0952/7823/6034/files/pokemon-tcg-dominio-delta-elite-trainer-box-etb-espanol.png?v=1795539050"
-    },
-    {
-     "store": "frikidenacimiento",
-     "id": "frikidenacimiento:elite-trainer-box-dominio-delta-etb-espanol",
-     "title": "Dominio Delta ETB [Español]",
-     "price": 69.9,
-     "available": false,
-     "url": "https://frikidenacimiento.es/pokemon-tcg/elite-trainer-box-dominio-delta-etb-espanol/",
-     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/08/Producto_600x600px-4-4.webp"
     },
     {
      "store": "unsobremas",
