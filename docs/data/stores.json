@@ -63,6 +63,27 @@
    "score": 93
   },
   {
+   "id": "pokeca",
+   "name": "Pokeca",
+   "url": "https://pokeca.nl",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 987,
+    "url": "https://es.trustpilot.com/review/pokeca.nl"
+   },
+   "country": "NL",
+   "city": "",
+   "lang": "en",
+   "reliability": 98,
+   "price_index": 1.062,
+   "matched": 323,
+   "products": 868,
+   "score": 93
+  },
+  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -81,27 +102,6 @@
    "price_index": 1.081,
    "matched": 123,
    "products": 772,
-   "score": 92
-  },
-  {
-   "id": "pokeca",
-   "name": "Pokeca",
-   "url": "https://pokeca.nl",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Países Bajos (UE, sin aduanas). Mucho producto japonés, chino y coreano. Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 987,
-    "url": "https://es.trustpilot.com/review/pokeca.nl"
-   },
-   "country": "NL",
-   "city": "",
-   "lang": "en",
-   "reliability": 98,
-   "price_index": 1.064,
-   "matched": 322,
-   "products": 868,
    "score": 92
   },
   {
@@ -159,7 +159,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.05,
+   "price_index": 1.052,
    "matched": 41,
    "products": 207,
    "score": 88
@@ -182,6 +182,27 @@
    "price_index": 1.046,
    "matched": 8,
    "products": 66,
+   "score": 88
+  },
+  {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.008,
+   "matched": 126,
+   "products": 439,
    "score": 88
   },
   {
@@ -239,30 +260,9 @@
    "country": "ES",
    "city": "Burgos",
    "reliability": 88,
-   "price_index": 1.054,
+   "price_index": 1.057,
    "matched": 238,
    "products": 465,
-   "score": 87
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.021,
-   "matched": 126,
-   "products": 439,
    "score": 87
   },
   {
@@ -281,8 +281,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 96,
-   "price_index": 1.121,
-   "matched": 116,
+   "price_index": 1.112,
+   "matched": 117,
    "products": 902,
    "score": 86
   },
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.071,
+   "price_index": 1.067,
    "matched": 139,
    "products": 279,
    "score": 82
@@ -443,9 +443,9 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.083,
-   "matched": 40,
-   "products": 81,
+   "price_index": 1.084,
+   "matched": 39,
+   "products": 73,
    "score": 78
   },
   {
@@ -464,8 +464,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.133,
-   "matched": 101,
+   "price_index": 1.136,
+   "matched": 100,
    "products": 887,
    "score": 77
   },
@@ -561,10 +561,31 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.223,
+   "price_index": 1.22,
    "matched": 120,
    "products": 273,
-   "score": 66
+   "score": 67
+  },
+  {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.25,
+   "matched": 28,
+   "products": 440,
+   "score": 67
   },
   {
    "id": "todosaintseiya",
@@ -616,27 +637,6 @@
    "price_index": 1.175,
    "matched": 110,
    "products": 178,
-   "score": 63
-  },
-  {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.292,
-   "matched": 28,
-   "products": 440,
    "score": 63
   },
   {
@@ -810,7 +810,7 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.498,
+   "price_index": 1.495,
    "matched": 203,
    "products": 640,
    "score": 53
@@ -832,26 +832,6 @@
    "score": 53
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.351,
-   "matched": 34,
-   "products": 65,
-   "score": 52
-  },
-  {
    "id": "otakuya",
    "name": "Otakuya",
    "url": "https://tcg.otakuya.es",
@@ -866,6 +846,26 @@
    "matched": 56,
    "products": 210,
    "score": 52
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.365,
+   "matched": 35,
+   "products": 65,
+   "score": 50
   },
   {
    "id": "templarsarena",
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.242,
-   "matched": 41,
+   "price_index": 1.237,
+   "matched": 42,
    "products": 69,
    "score": 46
   },
@@ -6099,6 +6099,102 @@
    ]
   },
   {
+   "title": "Delta Reign Elite Trainer Box",
+   "saving": 20.05,
+   "offers": [
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10984331805005",
+     "title": "Delta Reign Elite Trainer Box",
+     "price": 84.9,
+     "available": true,
+     "url": "https://templarsarena.com/products/delta-reign-elite-trainer-box",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/shopping_5d7f1050-33d9-4e8c-bae2-cbcb065423f0.webp?v=1793201202"
+    },
+    {
+     "store": "elbazartcg",
+     "id": "elbazartcg:15993353404764",
+     "title": "ETB Delta Reign (ENG)",
+     "price": 84.99,
+     "available": true,
+     "url": "https://elbazartcg.com/products/etb-delta-reign-eng",
+     "image": "https://cdn.shopify.com/s/files/1/0893/1239/5612/files/DominioDeltaETBingles.png?v=1794845388"
+    },
+    {
+     "store": "mazobueno",
+     "id": "mazobueno:499",
+     "title": "ETB Delta Reign – Inglés",
+     "price": 93.0,
+     "available": true,
+     "url": "https://mazobueno.es/producto/etb-delta-reign-ingles/",
+     "image": "https://mazobueno.es/wp-content/uploads/2026/11/etb-delta-reign-ingles-sin-fondo.webp"
+    },
+    {
+     "store": "frikidenacimiento",
+     "id": "frikidenacimiento:delta-reign-etb-danada-ingles",
+     "title": "Delta Reign ETB *DAÑADA* [Inglés]",
+     "price": 79.9,
+     "available": false,
+     "url": "https://frikidenacimiento.es/pokemon-tcg/delta-reign-etb-danada-ingles/",
+     "image": "https://frikidenacimiento.es/wp-content/uploads/2026/12/Producto_600x600px-3.webp"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:15434061808002",
+     "title": "ETB POKEMON TCG DELTA REIGN ELITE TRAINER BOX (INGLÉS)",
+     "price": 84.9,
+     "available": false,
+     "url": "https://sunnystore.es/products/etb-pokemon-tcg-delta-reign-elite-trainer-box-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/DME0088_001_2x_c6cc6f7f-e780-4925-a457-99490b848f2c.jpg?v=1795000013"
+    },
+    {
+     "store": "unsobremas",
+     "id": "unsobremas:16704420053341",
+     "title": "ELITE TRAINER BOX - DELTA REIGN [EN]",
+     "price": 84.95,
+     "available": false,
+     "url": "https://unsobremas.com/products/elite-trainer-box-dominio-delta-en",
+     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/etbdelta.webp?v=1793891903"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:11325002842449",
+     "title": "ETB Delta Reign | Elite Trainer Box | POKÉMON | Inglés",
+     "price": 84.99,
+     "available": false,
+     "url": "https://todohits.com/products/etb-delta-reign-elite-trainer-box-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB_Delta_Reign_Elite_Trainer_Box_POKEMON_Ingl_s.webp?v=1793780741"
+    },
+    {
+     "store": "otakuya",
+     "id": "otakuya:15991863083385",
+     "title": "ETb Delta Reign inglés",
+     "price": 89.99,
+     "available": false,
+     "url": "https://tcg.otakuya.es/products/estuche-entrenador-elite-megaevolucion-dominio-delta-pokemon-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0965/4019/7241/files/etb-delta-reign-otakuya-tcg-pokemon-ingles.webp?v=1795251503"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:16237232882008",
+     "title": "Pokemon Delta Reign Elite Trainer Box",
+     "price": 89.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-delta-reign-elite-trainer-box",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/16237232882008-a509a47124be4dfb705aec59abecf3d924b0ac45.webp?v=1794584802"
+    },
+    {
+     "store": "cardzone",
+     "id": "cardzone:16285427007832",
+     "title": "ETB Caja de Entrenador Elite Delta Reign - Inglés",
+     "price": 99.95,
+     "available": false,
+     "url": "https://cardzone.es/products/etb-caja-de-entrenador-elite-delta-reign-ingles",
+     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/caja-entrenador-elite-dominio-delta-reign-etb-cartas-pokemon-tcg-cardzone.png?v=1796064173"
+    }
+   ]
+  },
+  {
    "title": "Mega Zygarde ex Premium Collection – Español",
    "saving": 14.96,
    "offers": [
@@ -9098,93 +9194,6 @@
      "available": false,
      "url": "https://www.bescards.com/products/pokemon-scarlet-ex-booster-pack-jp",
      "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831794811224-43562fa9ec64debcd132a211924be74d186ad882.jpg?v=1782437051"
-    }
-   ]
-  },
-  {
-   "title": "Pokemon TCG: Wild Force Booster - Japanese",
-   "saving": 2.0,
-   "offers": [
-    {
-     "store": "templarsarena",
-     "id": "templarsarena:10681519178061",
-     "title": "Pokemon TCG: Wild Force Booster - Japanese",
-     "price": 3.9,
-     "available": true,
-     "url": "https://templarsarena.com/products/pokemon-tcg-wild-force-booster-japanese-copy",
-     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Pokemon-Scarlet-Violet-Wild_Force-Booster-Pack-Japanese.avif?v=1780065639"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10758675792209",
-     "title": "Sobre Wild Force | POKÉMON | Japonés",
-     "price": 3.99,
-     "available": true,
-     "url": "https://todohits.com/products/sobre-wild-force-pokemon-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Wild_Force_POKeMON_Japones.png?v=1776414803"
-    },
-    {
-     "store": "pokeca",
-     "id": "pokeca:9048255168835",
-     "title": "Pokémon Wild Force Booster Pack",
-     "price": 2.99,
-     "available": false,
-     "url": "https://pokeca.nl/products/pokemon-wild-force-sv5k-booster-pack",
-     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-wild-force-booster-pack-2843743.webp?v=1755460740"
-    },
-    {
-     "store": "pokemillon",
-     "id": "pokemillon:15277503578435:54244597498179",
-     "title": "Sobre Wild Force sv5K – Japonés",
-     "price": 3.47,
-     "available": false,
-     "url": "https://www.pokemillon.com/products/sobre-wild-force-sv5k?variant=54244597498179",
-     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Wild_Force_Sobre_Pokemillon.png?v=1772529912"
-    },
-    {
-     "store": "sunnystore",
-     "id": "sunnystore:9464854380841",
-     "title": "BOOSTER POKEMON SV5K WILD FORCE - SOBRE JAPONÉS",
-     "price": 4.0,
-     "available": false,
-     "url": "https://sunnystore.es/products/booster-pokemon-sv5k-wild-force-sobre-japones",
-     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/WILDFORCESOBRE-1-Photoroom.jpg?v=1725005940"
-    },
-    {
-     "store": "cardcosmos",
-     "id": "cardcosmos:9915929133399",
-     "title": "Pokémon - Wild Force (SV5K) Booster Pack - JPN",
-     "price": 4.59,
-     "available": false,
-     "url": "https://cardcosmos.de/products/pokemon-wild-force-sv5k-booster-pack-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Wild_Force_SV5K_Booster_Pack_-_JPN_ead8809548df9404.webp?v=1798641515"
-    },
-    {
-     "store": "pokegeek",
-     "id": "pokegeek:14782215192908",
-     "title": "Booster Pokémon SV5K Wild Force – Japonais",
-     "price": 4.9,
-     "available": false,
-     "url": "https://www.poke-geek.fr/products/booster-pokemon-wild-force-sv5k",
-     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-sv5k-wild-force-japonais-118.webp?v=1778717593"
-    },
-    {
-     "store": "hikaru",
-     "id": "hikaru:9976663212365",
-     "title": "Booster Wild Force - SV5K - Japonais",
-     "price": 4.9,
-     "available": false,
-     "url": "https://hikarudistribution.com/products/booster-wild-force-sv5k-japonais",
-     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-sv5K.png?v=1740413066"
-    },
-    {
-     "store": "bescards",
-     "id": "bescards:15831807000920",
-     "title": "Pokemon Wild Force Booster Pack [JP]",
-     "price": 4.99,
-     "available": false,
-     "url": "https://www.bescards.com/products/pokemon-wild-force-booster-pack-jp",
-     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831807000920-6ac34b00d6cf818906192d10fe345e1ad4042a6d.jpg?v=1782437599"
     }
    ]
   }
