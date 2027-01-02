@@ -42,6 +42,26 @@
    "score": 95
   },
   {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.03,
+   "matched": 33,
+   "products": 294,
+   "score": 93
+  },
+  {
    "id": "otakura",
    "name": "Otakura",
    "url": "https://otakura.com",
@@ -99,30 +119,10 @@
    "city": "",
    "lang": "en",
    "reliability": 98,
-   "price_index": 1.064,
-   "matched": 322,
+   "price_index": 1.067,
+   "matched": 323,
    "products": 868,
    "score": 92
-  },
-  {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.059,
-   "matched": 36,
-   "products": 294,
-   "score": 90
   },
   {
    "id": "jjcollection",
@@ -159,7 +159,7 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 89,
-   "price_index": 1.05,
+   "price_index": 1.052,
    "matched": 41,
    "products": 207,
    "score": 88
@@ -182,6 +182,27 @@
    "price_index": 1.046,
    "matched": 8,
    "products": 66,
+   "score": 88
+  },
+  {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.008,
+   "matched": 126,
+   "products": 439,
    "score": 88
   },
   {
@@ -242,27 +263,6 @@
    "price_index": 1.057,
    "matched": 238,
    "products": 465,
-   "score": 87
-  },
-  {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.021,
-   "matched": 126,
-   "products": 439,
    "score": 87
   },
   {
@@ -342,7 +342,7 @@
    "country": "ES",
    "city": "Barcelona",
    "reliability": 82,
-   "price_index": 1.071,
+   "price_index": 1.067,
    "matched": 139,
    "products": 279,
    "score": 82
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.127,
+   "price_index": 1.131,
    "matched": 292,
    "products": 1686,
-   "score": 79
+   "score": 78
   },
   {
    "id": "todohits",
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.086,
-   "matched": 38,
+   "price_index": 1.084,
+   "matched": 39,
    "products": 73,
    "score": 78
   },
@@ -561,10 +561,10 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.223,
+   "price_index": 1.22,
    "matched": 120,
    "products": 273,
-   "score": 66
+   "score": 67
   },
   {
    "id": "todosaintseiya",
@@ -691,10 +691,10 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.382,
-   "matched": 60,
+   "price_index": 1.374,
+   "matched": 61,
    "products": 285,
-   "score": 59
+   "score": 60
   },
   {
    "id": "mazobueno",
@@ -795,6 +795,26 @@
    "score": 54
   },
   {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.336,
+   "matched": 35,
+   "products": 65,
+   "score": 53
+  },
+  {
    "id": "bescards",
    "name": "Bescards",
    "url": "https://www.bescards.com",
@@ -816,24 +836,20 @@
    "score": 53
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
    "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
    "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.351,
-   "matched": 34,
-   "products": 65,
-   "score": 52
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.174,
+   "matched": 13,
+   "products": 24,
+   "score": 53
   },
   {
    "id": "otakuya",
@@ -852,22 +868,6 @@
    "score": 52
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
-   "products": 24,
-   "score": 50
-  },
-  {
    "id": "templarsarena",
    "name": "Templars Arena",
    "url": "https://templarsarena.com",
@@ -883,7 +883,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.424,
+   "price_index": 1.443,
    "matched": 192,
    "products": 458,
    "score": 46
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.237,
-   "matched": 40,
+   "price_index": 1.242,
+   "matched": 41,
    "products": 69,
    "score": 46
   },
@@ -6849,93 +6849,6 @@
    ]
   },
   {
-   "title": "Chispas Fulgurantes ETB",
-   "saving": 74.95,
-   "offers": [
-    {
-     "store": "bimbacards",
-     "id": "bimbacards:57449",
-     "title": "Chispas Fulgurantes ETB",
-     "price": 129.9,
-     "available": true,
-     "url": "https://bimbacards.com/pokemon/etb-chispas-fulgurantes-pokemon-tcg/",
-     "image": "https://bimbacards.com/wp-content/uploads/2026/01/chispas-fulgurantes-etb.webp"
-    },
-    {
-     "store": "canarypop",
-     "id": "canarypop:9958630392155",
-     "title": "Caja Entrenador Elite POKEMON TCG Chispas Fulgurantes SV8 ESPAÑOL",
-     "price": 54.95,
-     "available": false,
-     "url": "https://canarypop.com/products/caja-entrenador-elite-pokemon-tcg-chispas-fulgurantes-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0635/2437/2719/files/IMG-8630.jpg?v=1750082515"
-    },
-    {
-     "store": "unsobremas",
-     "id": "unsobremas:15487805751645",
-     "title": "ELITE TRAINER BOX - CHISPAS FULGURANTES [ES]",
-     "price": 54.95,
-     "available": false,
-     "url": "https://unsobremas.com/products/elite-trainer-box-chispas-fulgurantes",
-     "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/CHISPAS.webp?v=1752060452"
-    },
-    {
-     "store": "cardzone",
-     "id": "cardzone:10083607839064",
-     "title": "ETB Caja de Entrenador Elite Chispas Fulgurantes - Español",
-     "price": 55.95,
-     "available": false,
-     "url": "https://cardzone.es/products/reserva-etb-caja-de-entrenador-elite-chispas-fulgurantes-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0654/3242/0590/files/siguemeeninstagram_1920x1920px_-2024-09-13T112247.696_b3981894-6ddd-42e7-85b8-93b9f508cfda.png?v=1729506012"
-    },
-    {
-     "store": "otakuya",
-     "id": "otakuya:15316088815993",
-     "title": "POKEMON CAJA DE ENTRENADOR DE ELITE CHISPAS FULGURANTES SV8",
-     "price": 56.95,
-     "available": false,
-     "url": "https://tcg.otakuya.es/products/pokemon-caja-de-entrenador-de-elite-chispas-fulgurantes-sv8",
-     "image": "https://cdn.shopify.com/s/files/1/0965/4019/7241/files/POKEMON-CAJA-DE-ENTRENADOR-DE-ELITE-CHISPAS-FULGURANTES-SV8-67132716122489.jpg?v=1771960097"
-    },
-    {
-     "store": "thepokeshop",
-     "id": "thepokeshop:1409",
-     "title": "ETB Chispas Fulgurantes – Pókemon Elite Trainer Box español",
-     "price": 59.95,
-     "available": false,
-     "url": "https://thepoke.shop/comprar/pokemon-etb-chispas-fulgurantes/",
-     "image": "https://thepoke.shop/wp-content/uploads/2025/08/chispas-fulgurantes-etb.webp"
-    },
-    {
-     "store": "todohits",
-     "id": "todohits:10320895902033",
-     "title": "ETB Chispas Fulgurantes | Elite Trainer Box | POKÉMON | Español",
-     "price": 64.99,
-     "available": false,
-     "url": "https://todohits.com/products/etb-chispas-fulgurantes-elite-trainer-box-pokemon-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/ETB-SURGING-SPARKS-2.jpg?v=1756573893"
-    },
-    {
-     "store": "kadoplay",
-     "id": "kadoplay:9579773657352",
-     "title": "Pokémon TCG: Escarlata y Púrpura – Chispas Fulgurantes Elite Trainer Box – Español",
-     "price": 69.9,
-     "available": false,
-     "url": "https://kadoplay.com/products/pokemon-tcg-escarlata-purpura-chispas-fulgurantes-elite-trainer-box-espanol",
-     "image": "https://cdn.shopify.com/s/files/1/0879/7863/9624/files/chispas-fulgurantes-caja-entrenador-elite-etb-cartas-pokemon.png?v=1768859993"
-    },
-    {
-     "store": "latiendadelascartas",
-     "id": "latiendadelascartas:9626300711176",
-     "title": "ETB Caja De Entrenador Elite Chispas Fulgurantes - Español",
-     "price": 75.95,
-     "available": false,
-     "url": "https://latiendadelascartas.com/products/etb-caja-de-entrenador-elite-chispas-fulgurantes-espanol-1",
-     "image": "https://cdn.shopify.com/s/files/1/0920/3885/6968/files/Pokemon_TCG_Scarlet_Violet_Surging_Sparks_ETB_ES_png.jpg?v=1737381361"
-    }
-   ]
-  },
-  {
    "title": "Héroes Ascendentes ETB",
    "saving": 74.95,
    "offers": [
@@ -9194,6 +9107,93 @@
      "available": false,
      "url": "https://www.bescards.com/products/pokemon-scarlet-ex-booster-pack-jp",
      "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831794811224-43562fa9ec64debcd132a211924be74d186ad882.jpg?v=1782437051"
+    }
+   ]
+  },
+  {
+   "title": "Pokemon TCG: Wild Force Booster - Japanese",
+   "saving": 2.0,
+   "offers": [
+    {
+     "store": "templarsarena",
+     "id": "templarsarena:10681519178061",
+     "title": "Pokemon TCG: Wild Force Booster - Japanese",
+     "price": 3.9,
+     "available": true,
+     "url": "https://templarsarena.com/products/pokemon-tcg-wild-force-booster-japanese-copy",
+     "image": "https://cdn.shopify.com/s/files/1/0873/2373/8445/files/Pokemon-Scarlet-Violet-Wild_Force-Booster-Pack-Japanese.avif?v=1780065639"
+    },
+    {
+     "store": "todohits",
+     "id": "todohits:10758675792209",
+     "title": "Sobre Wild Force | POKÉMON | Japonés",
+     "price": 3.99,
+     "available": true,
+     "url": "https://todohits.com/products/sobre-wild-force-pokemon-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Sobre_Wild_Force_POKeMON_Japones.png?v=1776414803"
+    },
+    {
+     "store": "pokeca",
+     "id": "pokeca:9048255168835",
+     "title": "Pokémon Wild Force Booster Pack",
+     "price": 2.99,
+     "available": false,
+     "url": "https://pokeca.nl/products/pokemon-wild-force-sv5k-booster-pack",
+     "image": "https://cdn.shopify.com/s/files/1/0642/9140/6048/files/pokemon-wild-force-booster-pack-2843743.webp?v=1755460740"
+    },
+    {
+     "store": "pokemillon",
+     "id": "pokemillon:15277503578435:54244597498179",
+     "title": "Sobre Wild Force sv5K – Japonés",
+     "price": 3.47,
+     "available": false,
+     "url": "https://www.pokemillon.com/products/sobre-wild-force-sv5k?variant=54244597498179",
+     "image": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/Wild_Force_Sobre_Pokemillon.png?v=1772529912"
+    },
+    {
+     "store": "sunnystore",
+     "id": "sunnystore:9464854380841",
+     "title": "BOOSTER POKEMON SV5K WILD FORCE - SOBRE JAPONÉS",
+     "price": 4.0,
+     "available": false,
+     "url": "https://sunnystore.es/products/booster-pokemon-sv5k-wild-force-sobre-japones",
+     "image": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/WILDFORCESOBRE-1-Photoroom.jpg?v=1725005940"
+    },
+    {
+     "store": "cardcosmos",
+     "id": "cardcosmos:9915929133399",
+     "title": "Pokémon - Wild Force (SV5K) Booster Pack - JPN",
+     "price": 4.59,
+     "available": false,
+     "url": "https://cardcosmos.de/products/pokemon-wild-force-sv5k-booster-pack-japanisch",
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Wild_Force_SV5K_Booster_Pack_-_JPN_ead8809548df9404.webp?v=1798641515"
+    },
+    {
+     "store": "pokegeek",
+     "id": "pokegeek:14782215192908",
+     "title": "Booster Pokémon SV5K Wild Force – Japonais",
+     "price": 4.9,
+     "available": false,
+     "url": "https://www.poke-geek.fr/products/booster-pokemon-wild-force-sv5k",
+     "image": "https://cdn.shopify.com/s/files/1/0573/1155/9839/files/booster-pokemon-sv5k-wild-force-japonais-118.webp?v=1778717593"
+    },
+    {
+     "store": "hikaru",
+     "id": "hikaru:9976663212365",
+     "title": "Booster Wild Force - SV5K - Japonais",
+     "price": 4.9,
+     "available": false,
+     "url": "https://hikarudistribution.com/products/booster-wild-force-sv5k-japonais",
+     "image": "https://cdn.shopify.com/s/files/1/0798/3313/7485/files/booster-sv5K.png?v=1740413066"
+    },
+    {
+     "store": "bescards",
+     "id": "bescards:15831807000920",
+     "title": "Pokemon Wild Force Booster Pack [JP]",
+     "price": 4.99,
+     "available": false,
+     "url": "https://www.bescards.com/products/pokemon-wild-force-booster-pack-jp",
+     "image": "https://cdn.shopify.com/s/files/1/0947/8681/4296/files/15831807000920-6ac34b00d6cf818906192d10fe345e1ad4042a6d.jpg?v=1782437599"
     }
    ]
   }
