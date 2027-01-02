@@ -84,26 +84,6 @@
    "score": 93
   },
   {
-   "id": "elduelista",
-   "name": "El Duelista",
-   "url": "https://www.elduelista.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.9,
-    "reviews": 445,
-    "url": "https://es.trustpilot.com/review/elduelista.com"
-   },
-   "country": "ES",
-   "city": "Valladolid",
-   "reliability": 94,
-   "price_index": 1.042,
-   "matched": 34,
-   "products": 263,
-   "score": 92
-  },
-  {
    "id": "baruzcard",
    "name": "BaruzCard",
    "url": "https://baruzcard.it",
@@ -123,6 +103,26 @@
    "matched": 123,
    "products": 772,
    "score": 92
+  },
+  {
+   "id": "elduelista",
+   "name": "El Duelista",
+   "url": "https://www.elduelista.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.9,
+    "reviews": 445,
+    "url": "https://es.trustpilot.com/review/elduelista.com"
+   },
+   "country": "ES",
+   "city": "Valladolid",
+   "reliability": 94,
+   "price_index": 1.059,
+   "matched": 36,
+   "products": 263,
+   "score": 90
   },
   {
    "id": "jjcollection",
@@ -220,7 +220,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.036,
-   "matched": 201,
+   "matched": 200,
    "products": 778,
    "score": 87
   },
@@ -403,10 +403,10 @@
    "country": "ES",
    "city": "Salou (Tarragona)",
    "reliability": 86,
-   "price_index": 1.131,
+   "price_index": 1.127,
    "matched": 292,
    "products": 1686,
-   "score": 78
+   "score": 79
   },
   {
    "id": "todohits",
@@ -561,8 +561,8 @@
    "country": "ES",
    "city": "Madrid",
    "reliability": 81,
-   "price_index": 1.22,
-   "matched": 120,
+   "price_index": 1.217,
+   "matched": 121,
    "products": 273,
    "score": 67
   },
@@ -691,10 +691,10 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.374,
-   "matched": 61,
+   "price_index": 1.382,
+   "matched": 60,
    "products": 285,
-   "score": 60
+   "score": 59
   },
   {
    "id": "mazobueno",
@@ -789,7 +789,7 @@
    "country": "ES",
    "city": "Mungia (Bizkaia)",
    "reliability": 50,
-   "price_index": 1.146,
+   "price_index": 1.154,
    "matched": 74,
    "products": 151,
    "score": 55
@@ -810,7 +810,7 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.5,
+   "price_index": 1.495,
    "matched": 203,
    "products": 640,
    "score": 53
@@ -832,26 +832,6 @@
    "score": 53
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
-   "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
-   "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.351,
-   "matched": 36,
-   "products": 66,
-   "score": 52
-  },
-  {
    "id": "otakuya",
    "name": "Otakuya",
    "url": "https://tcg.otakuya.es",
@@ -866,6 +846,26 @@
    "matched": 57,
    "products": 210,
    "score": 52
+  },
+  {
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
+   "tier": "especializada",
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
+   "country": "ES",
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.365,
+   "matched": 36,
+   "products": 66,
+   "score": 50
   },
   {
    "id": "templarsarena",
@@ -883,29 +883,9 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.431,
+   "price_index": 1.423,
    "matched": 193,
    "products": 458,
-   "score": 46
-  },
-  {
-   "id": "madridnorte",
-   "name": "Madrid Norte TCG",
-   "url": "https://madridnortetcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Ojo: sus 4 reseñas en Trustpilot son de 1 estrella (preventas canceladas meses después y sin respuesta). Paga con un método que te proteja.",
-   "trustpilot": {
-    "score": 2.6,
-    "reviews": 4,
-    "url": "https://es.trustpilot.com/review/madridnortetcg.com"
-   },
-   "country": "ES",
-   "city": "San Sebastián de los Reyes (Madrid)",
-   "reliability": 50,
-   "price_index": 1.242,
-   "matched": 41,
-   "products": 69,
    "score": 46
   },
   {
@@ -923,10 +903,30 @@
    "country": "ES",
    "city": "Cambrils (Tarragona)",
    "reliability": 70,
-   "price_index": 1.366,
-   "matched": 93,
+   "price_index": 1.364,
+   "matched": 95,
    "products": 344,
-   "score": 45
+   "score": 46
+  },
+  {
+   "id": "madridnorte",
+   "name": "Madrid Norte TCG",
+   "url": "https://madridnortetcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Ojo: sus 4 reseñas en Trustpilot son de 1 estrella (preventas canceladas meses después y sin respuesta). Paga con un método que te proteja.",
+   "trustpilot": {
+    "score": 2.6,
+    "reviews": 4,
+    "url": "https://es.trustpilot.com/review/madridnortetcg.com"
+   },
+   "country": "ES",
+   "city": "San Sebastián de los Reyes (Madrid)",
+   "reliability": 50,
+   "price_index": 1.237,
+   "matched": 42,
+   "products": 69,
+   "score": 46
   },
   {
    "id": "masquesobres",
@@ -5788,7 +5788,7 @@
      "price": 59.9,
      "available": false,
      "url": "https://cardcosmos.de/products/pokemon-black-bolt-booster-display-koreanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Black_Bolt_Display_-_KOR_89d1abb02ff8b897.webp?v=1798641629"
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Black_Bolt_Display_-_KOR_89d1abb02ff8b897.webp?v=1798904655"
     },
     {
      "store": "pokeca",
@@ -6886,7 +6886,7 @@
      "price": 44.99,
      "available": false,
      "url": "https://cardcosmos.de/products/pokemon-scarlet-und-violet-white-flare-booster-bundle-englisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_White_Flare_Booster_Bundle_-_EN_1a326eec41303a01.webp?v=1798890562"
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Scarlet_Violet_White_Flare_Booster_Bundle_-_EN_1a326eec41303a01.webp?v=1798904655"
     },
     {
      "store": "pokeca",
@@ -7294,7 +7294,7 @@
      "price": 54.9,
      "available": true,
      "url": "https://cardcosmos.de/products/pokemon-nihil-zero-display-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Nihil_Zero_30er_Display_-_JPN_5236303cc5760c1a.webp?v=1791206920"
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Nihil_Zero_30er_Display_-_JPN_5236303cc5760c1a.webp?v=1798904657"
     },
     {
      "store": "frikidenacimiento",
@@ -8077,7 +8077,7 @@
      "price": 44.9,
      "available": true,
      "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-5-booster-box-chinesisch-sammler-edition",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Gem_Pack_Vol_5_Booster_Box_-_CHN_553bdecd1e08ae12.webp?v=1798890376"
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Gem_Pack_Vol_5_Booster_Box_-_CHN_553bdecd1e08ae12.webp?v=1798904655"
     },
     {
      "store": "elbazartcg",
@@ -9070,7 +9070,7 @@
      "price": 3.9,
      "available": true,
      "url": "https://cardcosmos.de/products/pok-mon-ninja-spinner-booster-pack-japanisch",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Ninja_Spinner_Booster_Pack_-_JPN_81ea7023e6e79888.webp?v=1791206777"
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Ninja_Spinner_Booster_Pack_-_JPN_81ea7023e6e79888.webp?v=1798904656"
     },
     {
      "store": "tigercards",
