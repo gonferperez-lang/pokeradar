@@ -57,7 +57,7 @@
    "city": "",
    "lang": "it",
    "reliability": 89,
-   "price_index": 1.001,
+   "price_index": 1.0,
    "matched": 99,
    "products": 313,
    "score": 93
@@ -220,7 +220,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.036,
-   "matched": 201,
+   "matched": 200,
    "products": 778,
    "score": 87
   },
@@ -281,8 +281,8 @@
    "city": "",
    "lang": "fr",
    "reliability": 96,
-   "price_index": 1.112,
-   "matched": 117,
+   "price_index": 1.121,
+   "matched": 116,
    "products": 902,
    "score": 86
   },
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.086,
-   "matched": 38,
+   "price_index": 1.084,
+   "matched": 39,
    "products": 73,
    "score": 78
   },
@@ -464,9 +464,9 @@
    "city": "",
    "lang": "fr",
    "reliability": 84,
-   "price_index": 1.136,
-   "matched": 100,
-   "products": 885,
+   "price_index": 1.133,
+   "matched": 101,
+   "products": 882,
    "score": 77
   },
   {
@@ -567,43 +567,6 @@
    "score": 67
   },
   {
-   "id": "dracaugames",
-   "name": "Dracau Games",
-   "url": "https://www.dracaugames.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.5,
-    "reviews": 485,
-    "url": "https://es.trustpilot.com/review/dracaugames.com"
-   },
-   "country": "FR",
-   "city": "",
-   "lang": "fr",
-   "reliability": 87,
-   "price_index": 1.25,
-   "matched": 28,
-   "products": 440,
-   "score": 67
-  },
-  {
-   "id": "gamebros",
-   "name": "Game Bros Collection",
-   "url": "https://www.gamebroscollection.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Madrid",
-   "reliability": 50,
-   "price_index": 1.04,
-   "matched": 12,
-   "products": 45,
-   "score": 66
-  },
-  {
    "id": "todosaintseiya",
    "name": "Todo Saint Seiya",
    "url": "https://www.todosaintseiya.com",
@@ -618,6 +581,22 @@
    "matched": 16,
    "products": 25,
    "score": 66
+  },
+  {
+   "id": "gamebros",
+   "name": "Game Bros Collection",
+   "url": "https://www.gamebroscollection.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Madrid",
+   "reliability": 50,
+   "price_index": 1.052,
+   "matched": 11,
+   "products": 45,
+   "score": 65
   },
   {
    "id": "thepokeshop",
@@ -637,6 +616,27 @@
    "price_index": 1.175,
    "matched": 110,
    "products": 178,
+   "score": 63
+  },
+  {
+   "id": "dracaugames",
+   "name": "Dracau Games",
+   "url": "https://www.dracaugames.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Francia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.5,
+    "reviews": 485,
+    "url": "https://es.trustpilot.com/review/dracaugames.com"
+   },
+   "country": "FR",
+   "city": "",
+   "lang": "fr",
+   "reliability": 87,
+   "price_index": 1.292,
+   "matched": 28,
+   "products": 440,
    "score": 63
   },
   {
@@ -691,10 +691,10 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.374,
-   "matched": 61,
+   "price_index": 1.382,
+   "matched": 60,
    "products": 285,
-   "score": 60
+   "score": 59
   },
   {
    "id": "mazobueno",
@@ -810,8 +810,8 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.496,
-   "matched": 204,
+   "price_index": 1.495,
+   "matched": 203,
    "products": 640,
    "score": 53
   },
@@ -826,10 +826,10 @@
    "country": "ES",
    "city": "Murcia",
    "reliability": 50,
-   "price_index": 1.178,
-   "matched": 12,
+   "price_index": 1.174,
+   "matched": 13,
    "products": 24,
-   "score": 52
+   "score": 53
   },
   {
    "id": "otakuya",
@@ -863,29 +863,9 @@
    "city": "Sevilla",
    "reliability": 78,
    "price_index": 1.365,
-   "matched": 35,
+   "matched": 36,
    "products": 66,
    "score": 50
-  },
-  {
-   "id": "madridnorte",
-   "name": "Madrid Norte TCG",
-   "url": "https://madridnortetcg.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Ojo: sus 4 reseñas en Trustpilot son de 1 estrella (preventas canceladas meses después y sin respuesta). Paga con un método que te proteja.",
-   "trustpilot": {
-    "score": 2.6,
-    "reviews": 4,
-    "url": "https://es.trustpilot.com/review/madridnortetcg.com"
-   },
-   "country": "ES",
-   "city": "San Sebastián de los Reyes (Madrid)",
-   "reliability": 50,
-   "price_index": 1.231,
-   "matched": 41,
-   "products": 69,
-   "score": 47
   },
   {
    "id": "templarsarena",
@@ -906,6 +886,26 @@
    "price_index": 1.424,
    "matched": 192,
    "products": 458,
+   "score": 46
+  },
+  {
+   "id": "madridnorte",
+   "name": "Madrid Norte TCG",
+   "url": "https://madridnortetcg.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Ojo: sus 4 reseñas en Trustpilot son de 1 estrella (preventas canceladas meses después y sin respuesta). Paga con un método que te proteja.",
+   "trustpilot": {
+    "score": 2.6,
+    "reviews": 4,
+    "url": "https://es.trustpilot.com/review/madridnortetcg.com"
+   },
+   "country": "ES",
+   "city": "San Sebastián de los Reyes (Madrid)",
+   "reliability": 50,
+   "price_index": 1.242,
+   "matched": 41,
+   "products": 69,
    "score": 46
   },
   {
@@ -5110,15 +5110,6 @@
      "image": "https://frikidenacimiento.es/wp-content/uploads/2026/11/Producto_600x600px-28-1.webp"
     },
     {
-     "store": "mazobueno",
-     "id": "mazobueno:253",
-     "title": "Sobre Dominio Delta – Español",
-     "price": 5.99,
-     "available": true,
-     "url": "https://mazobueno.es/producto/sobre-dominio-delta-espanol/",
-     "image": "https://mazobueno.es/wp-content/uploads/2026/11/288380ff-a4f4-40d6-b213-eae413758c57.png.webp"
-    },
-    {
      "store": "madridnorte",
      "id": "madridnorte:15438148764034",
      "title": "Pokémon TCG Dominio Delta - Sobre Emblistado (ES)",
@@ -5144,6 +5135,15 @@
      "available": false,
      "url": "https://unsobremas.com/products/booster-pack-dominio-delta-es",
      "image": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/deltareigpack.webp?v=1794265737"
+    },
+    {
+     "store": "mazobueno",
+     "id": "mazobueno:253",
+     "title": "Sobre Dominio Delta – Español",
+     "price": 5.99,
+     "available": false,
+     "url": "https://mazobueno.es/producto/sobre-dominio-delta-espanol/",
+     "image": "https://mazobueno.es/wp-content/uploads/2026/11/288380ff-a4f4-40d6-b213-eae413758c57.png.webp"
     }
    ]
   },
@@ -8932,7 +8932,7 @@
      "price": 4.19,
      "available": false,
      "url": "https://cardcosmos.de/products/pokemon-violet-ex-sv1v-booster-pack-jpn",
-     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Violet_EX_SV1V_Booster_Pack_-_JPN_f8012b1d1c5bf0fb.webp?v=1791208163"
+     "image": "https://cdn.shopify.com/s/files/1/0809/9473/0327/files/Pok_mon_-_Violet_EX_SV1V_Booster_Pack_-_JPN_f8012b1d1c5bf0fb.webp?v=1798886030"
     },
     {
      "store": "bescards",
