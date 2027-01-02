@@ -220,7 +220,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.036,
-   "matched": 200,
+   "matched": 201,
    "products": 778,
    "score": 87
   },
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.086,
-   "matched": 38,
+   "price_index": 1.084,
+   "matched": 39,
    "products": 73,
    "score": 78
   },
@@ -640,22 +640,6 @@
    "score": 63
   },
   {
-   "id": "noraku",
-   "name": "Noraku",
-   "url": "https://noraku.es",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Catálogo pequeño. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Granada",
-   "reliability": 50,
-   "price_index": 1.08,
-   "matched": 14,
-   "products": 25,
-   "score": 62
-  },
-  {
    "id": "bimbacards",
    "name": "Bimba Cards",
    "url": "https://bimbacards.com",
@@ -670,9 +654,25 @@
    "country": "ES",
    "city": "",
    "reliability": 61,
-   "price_index": 1.148,
-   "matched": 96,
+   "price_index": 1.132,
+   "matched": 95,
    "products": 179,
+   "score": 63
+  },
+  {
+   "id": "noraku",
+   "name": "Noraku",
+   "url": "https://noraku.es",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Catálogo pequeño. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Granada",
+   "reliability": 50,
+   "price_index": 1.08,
+   "matched": 14,
+   "products": 25,
    "score": 62
   },
   {
@@ -691,10 +691,10 @@
    "city": "",
    "lang": "en",
    "reliability": 96,
-   "price_index": 1.382,
-   "matched": 60,
+   "price_index": 1.374,
+   "matched": 61,
    "products": 285,
-   "score": 59
+   "score": 60
   },
   {
    "id": "mazobueno",
@@ -810,9 +810,25 @@
    "city": "",
    "lang": "en",
    "reliability": 88,
-   "price_index": 1.499,
-   "matched": 202,
+   "price_index": 1.496,
+   "matched": 204,
    "products": 640,
+   "score": 53
+  },
+  {
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.174,
+   "matched": 13,
+   "products": 24,
    "score": 53
   },
   {
@@ -852,22 +868,6 @@
    "score": 52
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
-   "products": 24,
-   "score": 50
-  },
-  {
    "id": "templarsarena",
    "name": "Templars Arena",
    "url": "https://templarsarena.com",
@@ -883,7 +883,7 @@
    "city": "",
    "lang": "en",
    "reliability": 76,
-   "price_index": 1.426,
+   "price_index": 1.423,
    "matched": 193,
    "products": 458,
    "score": 46
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.237,
-   "matched": 40,
+   "price_index": 1.242,
+   "matched": 41,
    "products": 69,
    "score": 46
   },
