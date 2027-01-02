@@ -185,27 +185,6 @@
    "score": 88
   },
   {
-   "id": "cardverse",
-   "name": "Cardverse",
-   "url": "https://cardverse.it",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
-   "trustpilot": {
-    "score": 4.6,
-    "reviews": 111,
-    "url": "https://es.trustpilot.com/review/cardverse.it"
-   },
-   "country": "IT",
-   "city": "",
-   "lang": "it",
-   "reliability": 82,
-   "price_index": 1.008,
-   "matched": 126,
-   "products": 439,
-   "score": 88
-  },
-  {
    "id": "cardzone",
    "name": "CardZone",
    "url": "https://cardzone.es",
@@ -241,7 +220,7 @@
    "city": "Las Palmas de Gran Canaria",
    "reliability": 84,
    "price_index": 1.036,
-   "matched": 201,
+   "matched": 200,
    "products": 778,
    "score": 87
   },
@@ -263,6 +242,27 @@
    "price_index": 1.057,
    "matched": 238,
    "products": 465,
+   "score": 87
+  },
+  {
+   "id": "cardverse",
+   "name": "Cardverse",
+   "url": "https://cardverse.it",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Envía desde Italia (UE, sin aduanas). Revisa gastos y plazos de envío a España.",
+   "trustpilot": {
+    "score": 4.6,
+    "reviews": 111,
+    "url": "https://es.trustpilot.com/review/cardverse.it"
+   },
+   "country": "IT",
+   "city": "",
+   "lang": "it",
+   "reliability": 82,
+   "price_index": 1.021,
+   "matched": 126,
+   "products": 439,
    "score": 87
   },
   {
@@ -443,8 +443,8 @@
    "country": "ES",
    "city": "Cádiz",
    "reliability": 77,
-   "price_index": 1.086,
-   "matched": 38,
+   "price_index": 1.084,
+   "matched": 39,
    "products": 73,
    "score": 78
   },
@@ -640,6 +640,22 @@
    "score": 63
   },
   {
+   "id": "noraku",
+   "name": "Noraku",
+   "url": "https://noraku.es",
+   "platform": "shopify",
+   "tier": "especializada",
+   "note": "Catálogo pequeño. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
+   "country": "ES",
+   "city": "Granada",
+   "reliability": 50,
+   "price_index": 1.08,
+   "matched": 14,
+   "products": 25,
+   "score": 62
+  },
+  {
    "id": "bimbacards",
    "name": "Bimba Cards",
    "url": "https://bimbacards.com",
@@ -654,25 +670,9 @@
    "country": "ES",
    "city": "",
    "reliability": 61,
-   "price_index": 1.132,
-   "matched": 95,
+   "price_index": 1.148,
+   "matched": 96,
    "products": 179,
-   "score": 63
-  },
-  {
-   "id": "noraku",
-   "name": "Noraku",
-   "url": "https://noraku.es",
-   "platform": "shopify",
-   "tier": "especializada",
-   "note": "Catálogo pequeño. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
-   "country": "ES",
-   "city": "Granada",
-   "reliability": 50,
-   "price_index": 1.08,
-   "matched": 14,
-   "products": 25,
    "score": 62
   },
   {
@@ -816,24 +816,20 @@
    "score": 53
   },
   {
-   "id": "reinodecartas",
-   "name": "Reino de Cartas",
-   "url": "https://reinodecartas.com",
-   "platform": "woocommerce",
+   "id": "laescotilla",
+   "name": "La Escotilla",
+   "url": "https://laescotillajuegos.com",
+   "platform": "shopify",
    "tier": "especializada",
-   "note": "",
-   "trustpilot": {
-    "score": 4.7,
-    "reviews": 35,
-    "url": "https://es.trustpilot.com/review/reinodecartas.com"
-   },
+   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
+   "trustpilot": {},
    "country": "ES",
-   "city": "Sevilla",
-   "reliability": 78,
-   "price_index": 1.351,
-   "matched": 36,
-   "products": 66,
-   "score": 52
+   "city": "Murcia",
+   "reliability": 50,
+   "price_index": 1.174,
+   "matched": 13,
+   "products": 24,
+   "score": 53
   },
   {
    "id": "otakuya",
@@ -852,19 +848,23 @@
    "score": 52
   },
   {
-   "id": "laescotilla",
-   "name": "La Escotilla",
-   "url": "https://laescotillajuegos.com",
-   "platform": "shopify",
+   "id": "reinodecartas",
+   "name": "Reino de Cartas",
+   "url": "https://reinodecartas.com",
+   "platform": "woocommerce",
    "tier": "especializada",
-   "note": "Tienda de juegos con sección de Pokémon. Sin reseñas en Trustpilot.",
-   "trustpilot": {},
+   "note": "",
+   "trustpilot": {
+    "score": 4.7,
+    "reviews": 35,
+    "url": "https://es.trustpilot.com/review/reinodecartas.com"
+   },
    "country": "ES",
-   "city": "Murcia",
-   "reliability": 50,
-   "price_index": 1.2,
-   "matched": 11,
-   "products": 24,
+   "city": "Sevilla",
+   "reliability": 78,
+   "price_index": 1.365,
+   "matched": 35,
+   "products": 66,
    "score": 50
   },
   {
@@ -903,8 +903,8 @@
    "country": "ES",
    "city": "San Sebastián de los Reyes (Madrid)",
    "reliability": 50,
-   "price_index": 1.237,
-   "matched": 40,
+   "price_index": 1.242,
+   "matched": 41,
    "products": 69,
    "score": 46
   },
